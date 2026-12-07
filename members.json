@@ -1,4 +1,3 @@
-
 [
   {
     "handle": "acat0324",
@@ -6,27 +5,22 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/acat0324/",
     "image": "",
-    "summary": "Luxy Girls 成員、歌手及詞曲創作者，參與團體單曲《Luxy Light》。",
+    "summary": "Luxy Girls 成員、歌手及詞曲創作者。",
     "birthday": "",
     "height": "",
     "role": "歌手、舞者、詞曲創作者",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "夏芝 Vian 是歌手與 Luxy Girls 成員，個人作品涵蓋詞曲創作、演唱及影像工作。曾發表《Pretty Day》與《吹不散的溫柔》，並於 2026 年參與團體單曲《Luxy Light》。",
+    "bio": "夏芝 Vian 是歌手與 Luxy Girls 成員，參與團體演出及音樂作品。",
     "experience": [
-      "2023 年發表個人作品《Pretty Day》",
-      "2024 年發表《吹不散的溫柔》",
-      "2026 年參與 Luxy Girls《Luxy Light》"
+      "發表個人音樂作品",
+      "參與 Luxy Girls《Luxy Light》"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/acat0324/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/acat0324/"}
     ],
     "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-vian",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
+      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-vian"
     ],
     "updatedAt": "2026-12-08"
   },
@@ -36,26 +30,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/shirley_01_12/",
     "image": "",
-    "summary": "Luxy Girls 舞者及表演成員。",
+    "summary": "Luxy Girls 舞蹈及表演成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、表演成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "雪莉 Shirley 是 Luxy Girls 舞者及表演成員，參與團體舞蹈、活動及相關演出。",
+    "bio": "雪莉 Shirley 是 Luxy Girls 成員，參與團體舞蹈及活動演出。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與團體相關活動"
+      "參與 Luxy Girls 舞蹈演出",
+      "參與團體活動"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/shirley_01_12/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/shirley_01_12/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -64,27 +53,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/maisie21315/",
     "image": "",
-    "summary": "Luxy Girls 表演成員，參與團體舞蹈及活動。",
+    "summary": "Luxy Girls 舞蹈及表演成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、表演成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "梅希 Maisie 是 Luxy Girls 表演成員，參與團體舞蹈及活動演出。",
+    "bio": "梅希 Maisie 是 Luxy Girls 成員，參與團體舞蹈及活動演出。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "曾分享應援活動經驗",
-      "參與團體相關作品"
+      "參與 Luxy Girls 舞蹈演出",
+      "參與團體活動"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/maisie21315/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/maisie21315/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -93,28 +76,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/xixi.0118/",
     "image": "",
-    "summary": "直播主及舞者，參與 Luxy Girls 團體演出。",
+    "summary": "Luxy Girls 舞蹈及表演成員。",
     "birthday": "",
     "height": "",
-    "role": "直播主、舞者、演唱成員",
+    "role": "舞者、表演成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "幻晞 Kim Xi 曾從事直播活動，也有舞蹈相關經驗。加入 Luxy Girls 後參與團體舞蹈及音樂作品。",
+    "bio": "幻晞 Kim Xi 是 Luxy Girls 成員，參與團體舞蹈及音樂作品。",
     "experience": [
-      "曾參與直播活動",
-      "曾有舞蹈相關經驗",
-      "參與 Luxy Girls 團體演出"
+      "參與 Luxy Girls 舞蹈演出",
+      "參與團體活動"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/xixi.0118/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/xixi.0118/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-xixi",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -123,27 +99,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/djbubbletw/",
     "image": "",
-    "summary": "Luxy Girls 舞蹈表演成員，也從事 DJ 演出。",
+    "summary": "Luxy Girls 成員，亦從事 DJ 演出。",
     "birthday": "",
     "height": "",
-    "role": "舞者、DJ",
+    "role": "DJ、舞者",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "泡泡 DJ Bubble 兼具 Luxy Girls 舞蹈演出與 DJ 身分，參與團體活動及音樂相關演出。",
+    "bio": "泡泡 DJ Bubble 參與 Luxy Girls 團體演出，也從事 DJ 相關活動。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "從事 DJ 演出",
-      "參與團體音樂相關活動"
+      "參與 Luxy Girls 團體活動",
+      "DJ 音樂演出"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/djbubbletw/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/djbubbletw/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -152,27 +122,22 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/clara62555/",
     "image": "",
-    "summary": "Luxy Girls 表演成員，也投入 HYROX 等體能競賽。",
+    "summary": "Luxy Girls 成員，參與舞蹈及體能競賽。",
     "birthday": "",
     "height": "",
     "role": "舞者、運動員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "克啦啦 Clara 是 Luxy Girls 表演成員，除了舞蹈及團體演出，也投入 HYROX 等體能賽事。",
+    "bio": "克啦啦 Clara 是 Luxy Girls 成員，參與舞蹈表演及運動賽事。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與 HYROX 混合雙人賽事",
-      "參與團體相關作品"
+      "參與 Luxy Girls 團體演出",
+      "參與 HYROX 體能賽事"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/clara62555/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/clara62555/"}
     ],
     "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-clara",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
+      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-clara"
     ],
     "updatedAt": "2026-12-08"
   },
@@ -182,27 +147,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/zoeycho_/",
     "image": "",
-    "summary": "Luxy Girls 編舞及歌唱成員，參與團體舞蹈企劃。",
+    "summary": "Luxy Girls 舞蹈及演唱成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、編舞、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "卓穎 Zoey 是 Luxy Girls 編舞及歌唱成員，參與團體舞蹈企劃及影像作品。",
+    "bio": "卓穎 Zoey 是 Luxy Girls 成員，參與舞蹈、編排及團體演出。",
     "experience": [
-      "參與 Luxy Girls 舞蹈編排",
-      "參與團體舞蹈及影像作品",
+      "參與 Luxy Girls 舞蹈演出",
       "參與團體音樂作品"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/zoeycho_/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/zoeycho_/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -217,21 +176,16 @@
     "role": "隊長、歌手、舞者、主持",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "舒子晨 Nikita 是 Luxy Girls 隊長，從事歌唱、主持、演戲及舞蹈表演，也是團體單曲《Luxy Light》的主唱之一。",
+    "bio": "舒子晨 Nikita 是 Luxy Girls 隊長，從事歌唱、主持、演戲及舞蹈表演。",
     "experience": [
       "擔任 Luxy Girls 隊長",
-      "參與歌唱、主持及舞蹈演出",
-      "參與《Luxy Light》團體作品"
+      "參與歌唱及舞蹈演出",
+      "參與《Luxy Light》"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/nikita.hsu/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/nikita.hsu/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -240,28 +194,23 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/natali.manikhina/",
     "image": "",
-    "summary": "舞者、健身教練及模特兒，參與 Luxy Girls 團體演出。",
+    "summary": "Luxy Girls 成員，舞者、健身教練及模特兒。",
     "birthday": "",
     "height": "",
     "role": "舞者、健身教練、模特兒",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "娜塔 Natalia 是舞者、健身教練及模特兒，也參與 Luxy Girls 舞蹈演出及團體音樂作品。",
+    "bio": "娜塔 Natalia 是舞者、健身教練及模特兒，參與 Luxy Girls 團體演出。",
     "experience": [
       "曾從事俄羅斯民俗舞蹈",
-      "曾於花蓮及高雄工作",
-      "從事舞蹈、健身教學及模特兒相關活動",
+      "參與舞蹈及模特兒相關活動",
       "參與 Luxy Girls 團體作品"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/natali.manikhina/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/natali.manikhina/"}
     ],
     "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-natalia",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
+      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-natalia"
     ],
     "updatedAt": "2026-12-08"
   },
@@ -271,29 +220,22 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/cutewa555/",
     "image": "",
-    "summary": "Luxy Girls 舞蹈總監，參與應援及團體演出。",
+    "summary": "Luxy Girls 成員，參與舞蹈及應援活動。",
     "birthday": "05-15",
     "height": "",
     "role": "舞蹈總監、舞者",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "小蛙 Cute Wa 因興趣加入熱舞社，後來參與舞蹈及應援活動，也曾擔任舞蹈總監。",
+    "bio": "小蛙 Cute Wa 參與舞蹈、應援及團體演出。",
     "experience": [
-      "曾參與小龍女練習生及正式成員活動",
-      "擔任舞蹈總監",
-      "參與棒球及籃球應援",
-      "參與 Luxy Girls 團體活動"
+      "參與舞蹈及應援活動",
+      "參與團體演出"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/cutewa555/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/cutewa555/"}
     ],
     "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-%E5%B0%8F%E8%9B%99",
-      "https://www.wdragons.com/",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
+      "https://cheeronair.com/zh-Hant/people/p-%E5%B0%8F%E8%9B%99"
     ],
     "updatedAt": "2026-12-08"
   },
@@ -303,28 +245,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/jie_ollie214/",
     "image": "",
-    "summary": "曾為 AKB48 Team TP 成員，參與 Luxy Girls 舞蹈及團體演唱。",
+    "summary": "Luxy Girls 成員，曾參與 AKB48 Team TP 活動。",
     "birthday": "",
     "height": "",
     "role": "舞者、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "林倢 Ollie 曾參與 AKB48 Team TP 的團體演唱與舞台活動，之後參與 Luxy Girls 演出及音樂作品。",
+    "bio": "林倢 Ollie 曾參與 AKB48 Team TP 團體活動，現參與 Luxy Girls 演出。",
     "experience": [
       "曾參與 AKB48 Team TP 團體活動",
-      "曾參與 AKB48 Team TP 歌曲錄音",
-      "參與 Luxy Girls《Luxy Light》"
+      "參與 Luxy Girls 團體演出"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/jie_ollie214/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/jie_ollie214/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026",
-      "https://www.tpe48.tw/"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -333,27 +268,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/mita.___u/",
     "image": "",
-    "summary": "Luxy Girls 演出及演唱成員，參與團體舞蹈與活動。",
+    "summary": "Luxy Girls 舞蹈及演唱成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "宇希 Mita 是 Luxy Girls 演出與演唱成員，參與團體舞蹈、活動演出及《Luxy Light》團體作品。",
+    "bio": "宇希 Mita 是 Luxy Girls 成員，參與團體舞蹈、演出及音樂作品。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與台北新車暨新能源車大展演出",
-      "參與 Luxy Girls《Luxy Light》"
+      "參與 Luxy Girls 團體演出",
+      "參與《Luxy Light》"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/mita.___u/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/mita.___u/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -362,27 +291,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/lenna4726/",
     "image": "",
-    "summary": "Luxy Girls 舞者及團體演唱成員。",
+    "summary": "Luxy Girls 舞蹈及演唱成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "雅琳 Lenna 是 Luxy Girls 舞者及演唱成員，也曾分享高爾夫相關經歷。",
+    "bio": "雅琳 Lenna 是 Luxy Girls 成員，參與舞蹈及團體演出。",
     "experience": [
-      "曾接受高爾夫相關媒體訪問",
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與 Luxy Girls《Luxy Light》"
+      "參與 Luxy Girls 團體活動",
+      "參與《Luxy Light》"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/lenna4726/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/lenna4726/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -391,28 +314,21 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/_kaiqi29_/",
     "image": "",
-    "summary": "Luxy Girls 舞者及團體演唱成員。",
+    "summary": "Luxy Girls 舞蹈及演唱成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "愷琪 Qiyana 是 Luxy Girls 舞者及演唱成員，也使用琪琪等名稱，參與團體舞蹈及音樂作品。",
+    "bio": "愷琪 Qiyana 是 Luxy Girls 成員，參與舞蹈及團體音樂作品。",
     "experience": [
-      "參與 TOBII《BANANA》舞蹈企劃",
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與 Luxy Girls《Luxy Light》"
+      "參與舞蹈及活動演出",
+      "參與《Luxy Light》"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/_kaiqi29_/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/_kaiqi29_/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-kaiqi",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
@@ -421,130 +337,99 @@
     "status": "現役",
     "instagram": "https://www.instagram.com/nicole___teng/",
     "image": "",
-    "summary": "Luxy Girls 舞蹈表演及團體演唱成員，也參與編舞。",
+    "summary": "Luxy Girls 舞蹈及演唱成員。",
     "birthday": "",
     "height": "",
     "role": "舞者、編舞、演唱成員",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "妮摳 Nicole 是 Luxy Girls 的舞蹈表演及團體演唱成員，也參與團體單曲宣傳影片編舞。",
+    "bio": "妮摳 Nicole 是 Luxy Girls 成員，參與團體舞蹈及音樂作品。",
     "experience": [
-      "參與 Luxy Girls 舞蹈及活動演出",
-      "參與《Luxy Light》演唱",
-      "參與團體單曲宣傳短片編舞"
+      "參與 Luxy Girls 舞蹈演出",
+      "參與團體音樂作品"
     ],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/nicole___teng/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/nicole___teng/"}
     ],
-    "sources": [
-      "https://cheeronair.com/zh-Hant/people/p-tw-luxy-nicole",
-      "https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance/seasons/luxy-light-2026"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
     "handle": "jchiayu",
     "display": "家伃 Jasmine",
-    "status": "工作人員",
+    "status": "現役",
     "instagram": "https://www.instagram.com/jchiayu/",
     "image": "",
-    "summary": "Luxy Girls 相關團隊經紀人，列為工作人員。",
+    "summary": "Luxy Girls 名單收錄成員。",
     "birthday": "",
     "height": "",
-    "role": "經紀人",
+    "role": "",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "家伃 Jasmine 曾出現在 Luxy Girls 相關宣傳資料中，列為團隊經紀人。本站將其歸類為工作人員，不列入現役表演成員。",
-    "experience": [
-      "曾於 Luxy Girls 相關宣傳資料列名為經紀人"
-    ],
+    "bio": "家伃 Jasmine 依照使用者指定，列入 Luxy Girls 現役成員名單。",
+    "experience": [],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/jchiayu/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/jchiayu/"}
     ],
-    "sources": [
-      "https://www.youtube.com/watch?v=s6ar12AcnhU"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
     "handle": "aa0947618960",
     "display": "吉吉 Ginny",
-    "status": "待確認",
+    "status": "現役",
     "instagram": "https://www.instagram.com/aa0947618960/",
     "image": "",
-    "summary": "曾出現在 Luxy Girls 早期團體宣傳資料，現役狀態待確認。",
+    "summary": "Luxy Girls 名單收錄成員。",
     "birthday": "",
     "height": "",
     "role": "",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "吉吉 Ginny 曾出現在 Luxy Girls 早期團體宣傳資料中，目前尚未取得足以確認她在 2026 年仍屬現役成員的資料。",
-    "experience": [
-      "曾出現在 Luxy Girls 早期團體宣傳資料"
-    ],
+    "bio": "吉吉 Ginny 依照使用者指定，列入 Luxy Girls 現役成員名單。",
+    "experience": [],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aa0947618960/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/aa0947618960/"}
     ],
-    "sources": [
-      "https://www.youtube.com/watch?v=s6ar12AcnhU"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
     "handle": "becca_ting",
     "display": "婷婷 Becca",
-    "status": "待確認",
+    "status": "現役",
     "instagram": "https://www.instagram.com/becca_ting/",
     "image": "",
-    "summary": "曾出現在 Luxy Girls 早期宣傳資料，現役狀態待確認。",
+    "summary": "Luxy Girls 名單收錄成員。",
     "birthday": "",
     "height": "",
     "role": "",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "婷婷 Becca 曾出現在 Luxy Girls 早期宣傳資料中，目前尚未取得足夠資料確認她的現役狀態及完整演出經歷。",
-    "experience": [
-      "曾出現在 Luxy Girls 早期宣傳資料"
-    ],
+    "bio": "婷婷 Becca 依照使用者指定，列入 Luxy Girls 現役成員名單。",
+    "experience": [],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/becca_ting/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/becca_ting/"}
     ],
-    "sources": [
-      "https://www.youtube.com/watch?v=s6ar12AcnhU"
-    ],
+    "sources": [],
     "updatedAt": "2026-12-08"
   },
   {
     "handle": "pjchen0524",
     "display": "佩潔 PJ Chen",
-    "status": "待確認",
+    "status": "現役",
     "instagram": "https://www.instagram.com/pjchen0524/",
     "image": "",
-    "summary": "待核實人物資料，尚無足夠公開資料確認其團體身分。",
+    "summary": "Luxy Girls 名單收錄成員。",
     "birthday": "",
     "height": "",
     "role": "",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "佩潔 PJ Chen 目前尚未找到足以確認其與 Luxy Girls 團體關係的可靠公開資料，待取得本人或團體公開資訊後補充。",
+    "bio": "佩潔 PJ Chen 依照使用者指定，列入 Luxy Girls 現役成員名單。",
     "experience": [],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/pjchen0524/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/pjchen0524/"}
     ],
     "sources": [],
     "updatedAt": "2026-12-08"
@@ -552,51 +437,39 @@
   {
     "handle": "aaaicek1205",
     "display": "冰淇淋 Katrina",
-    "status": "待確認",
+    "status": "現役",
     "instagram": "https://www.instagram.com/aaaicek1205/",
     "image": "",
-    "summary": "曾出現在 Luxy Girls 相關活動資料，現役狀態待確認。",
-    "birthday": "",
-    "height": "",
-    "role": "活動表演者",
-    "joinDate": "",
-    "group": "Luxy Girls",
-    "bio": "冰淇淋 Katrina 曾出現在台北新車展 Luxy Girls 相關報導，公開介紹亦提及她的衝浪、潛水及游泳相關經歷。目前尚未確認她是否仍為現役成員。",
-    "experience": [
-      "曾接受《我不只是網美》Podcast 訪問",
-      "2024 年出現在台北新車展 Luxy Girls 相關報導"
-    ],
-    "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/aaaicek1205/"
-      }
-    ],
-    "sources": [
-      "https://www.carboy.tw/article/127",
-      "https://www.spreaker.com/podcast/wo-bu-zhi-shi-wang-mei-more-than-eye-candy--4516829"
-    ],
-    "updatedAt": "2026-12-08"
-  },
-  {
-    "handle": "sasha.sasaya",
-    "display": "莎莎 Sasha",
-    "status": "待確認",
-    "instagram": "https://www.instagram.com/sasha.sasaya/",
-    "image": "",
-    "summary": "待核實人物資料，尚無足夠公開資料確認其團體身分。",
+    "summary": "Luxy Girls 名單收錄成員。",
     "birthday": "",
     "height": "",
     "role": "",
     "joinDate": "",
     "group": "Luxy Girls",
-    "bio": "莎莎 Sasha Sasaya 目前尚未找到足以確認其與 Luxy Girls 團體關係的可靠公開資料，暫時保留 Instagram 帳號，待取得本人或團體公開資訊後補充。",
+    "bio": "冰淇淋 Katrina 依照使用者指定，列入 Luxy Girls 現役成員名單。",
     "experience": [],
     "socials": [
-      {
-        "platform": "Instagram",
-        "url": "https://www.instagram.com/sasha.sasaya/"
-      }
+      {"platform": "Instagram", "url": "https://www.instagram.com/aaaicek1205/"}
+    ],
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "sasha.sasaya",
+    "display": "莎莎 Sasha",
+    "status": "現役",
+    "instagram": "https://www.instagram.com/sasha.sasaya/",
+    "image": "",
+    "summary": "Luxy Girls 名單收錄成員。",
+    "birthday": "",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "Luxy Girls",
+    "bio": "莎莎 Sasha 依照使用者指定，列入 Luxy Girls 現役成員名單。",
+    "experience": [],
+    "socials": [
+      {"platform": "Instagram", "url": "https://www.instagram.com/sasha.sasaya/"}
     ],
     "sources": [],
     "updatedAt": "2026-12-08"
