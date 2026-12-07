@@ -6,34 +6,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f6f3">
 <title>LuxyGirls Archive｜現役成員百科</title>
-<meta name="description" content="LuxyGirls Archive 非官方人物百科，整理團體與現役成員的公開資料。">
+<meta name="description" content="LuxyGirls Archive 非官方人物百科，整理團體與現役成員公開資料。">
 
 <style>
 :root {
   --paper:#f7f6f3;
-  --white:#ffffff;
+  --white:#fff;
   --ink:#29282d;
   --muted:#81818d;
   --line:#e5e1dc;
   --accent:#a88c78;
   --green:#718c78;
 }
-
 * { box-sizing:border-box; }
-
 html { scroll-behavior:smooth; }
-
 body {
   margin:0;
   background:var(--paper);
   color:var(--ink);
   font-family:Arial,"Noto Sans TC",sans-serif;
 }
-
-a {
-  color:inherit;
-  text-decoration:none;
-}
+a { color:inherit;text-decoration:none; }
 
 header {
   background:rgba(255,255,255,.97);
@@ -44,46 +37,36 @@ header {
   align-items:center;
   gap:20px;
 }
-
 .logo {
   font-family:Georgia,serif;
   font-size:clamp(19px,4vw,30px);
   letter-spacing:4px;
-  white-space:nowrap;
 }
-
 .logo-sub {
   color:var(--muted);
   font-size:12px;
   letter-spacing:3px;
   margin-top:5px;
 }
-
 nav {
   display:flex;
   gap:25px;
   font-size:14px;
   white-space:nowrap;
 }
-
 nav a:hover { color:var(--accent); }
 
 main {
   width:min(1120px,90%);
   margin:auto;
 }
-
-.hero {
-  padding:90px 0 65px;
-}
-
+.hero { padding:90px 0 65px; }
 .eyebrow {
   color:var(--accent);
   letter-spacing:5px;
   font-size:13px;
   margin-bottom:30px;
 }
-
 .hero h1 {
   font-family:Georgia,"Noto Serif TC",serif;
   font-size:clamp(52px,10vw,86px);
@@ -91,25 +74,21 @@ main {
   font-weight:400;
   margin:0 0 35px;
 }
-
 .intro {
   color:var(--muted);
   font-size:17px;
   line-height:2;
   max-width:780px;
 }
-
 .stats {
   display:flex;
   gap:55px;
   margin-top:65px;
 }
-
 .stat-number {
   font-family:Georgia,serif;
   font-size:52px;
 }
-
 .stat-label {
   color:var(--muted);
   font-size:14px;
@@ -122,9 +101,7 @@ main {
   gap:14px;
   margin:25px 0 65px;
 }
-
-.toolbar input,
-.toolbar select {
+.toolbar input,.toolbar select {
   background:white;
   border:1px solid var(--line);
   border-radius:3px;
@@ -133,9 +110,7 @@ main {
   font-size:15px;
   min-width:0;
 }
-
 .toolbar input { flex:1; }
-
 .toolbar select { width:180px; }
 
 .section-heading {
@@ -145,13 +120,11 @@ main {
   margin-bottom:28px;
   gap:15px;
 }
-
 .section-heading h2 {
   font-size:34px;
   margin:0;
   font-weight:600;
 }
-
 .count {
   color:var(--muted);
   font-size:13px;
@@ -163,7 +136,6 @@ main {
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:22px;
 }
-
 .member {
   background:var(--white);
   border:1px solid var(--line);
@@ -172,19 +144,16 @@ main {
   height:100%;
   transition:transform .2s,box-shadow .2s;
 }
-
 .member:hover {
   transform:translateY(-3px);
   box-shadow:0 12px 30px rgba(40,35,30,.05);
 }
-
 .member-top {
   display:flex;
   justify-content:space-between;
   align-items:center;
   margin-bottom:35px;
 }
-
 .avatar {
   width:65px;
   height:65px;
@@ -197,13 +166,11 @@ main {
   font-size:25px;
   overflow:hidden;
 }
-
 .avatar img {
   width:100%;
   height:100%;
   object-fit:cover;
 }
-
 .status {
   border:1px solid #d9e4db;
   color:var(--green);
@@ -211,26 +178,21 @@ main {
   font-size:12px;
   letter-spacing:2px;
 }
-
 .member h3 {
   font-family:Georgia,"Noto Serif TC",serif;
   font-size:27px;
   font-weight:500;
   margin:0 0 10px;
 }
-
 .member-name {
   display:inline-block;
 }
-
 .member-name:hover { color:var(--accent); }
-
 .handle {
   color:var(--muted);
   font-size:15px;
   margin-bottom:18px;
 }
-
 .summary {
   color:#777680;
   font-size:14px;
@@ -239,7 +201,6 @@ main {
   margin-bottom:25px;
   overflow-wrap:anywhere;
 }
-
 .card-actions {
   display:flex;
   justify-content:space-between;
@@ -249,23 +210,18 @@ main {
   border-top:1px solid var(--line);
   padding-top:18px;
 }
-
-.profile-link,
-.instagram {
+.profile-link,.instagram {
   display:inline-block;
   font-size:12px;
   letter-spacing:1px;
   padding-bottom:5px;
   border-bottom:1px solid #b8a18e;
 }
-
 .profile-link { color:var(--accent); }
-
 .instagram { color:var(--ink); }
-
-.profile-link:hover,
-.instagram:hover { color:var(--green); }
-
+.profile-link:hover,.instagram:hover {
+  color:var(--green);
+}
 .message {
   text-align:center;
   padding:55px 15px;
@@ -273,18 +229,15 @@ main {
   line-height:2;
   grid-column:1/-1;
 }
-
 #about {
   padding-top:100px;
   padding-bottom:50px;
 }
-
 .about-title {
   font-family:Georgia,serif;
   font-weight:400;
   font-size:38px;
 }
-
 footer {
   margin-top:100px;
   padding:45px 5%;
@@ -296,7 +249,6 @@ footer {
   line-height:2;
   letter-spacing:1px;
 }
-
 footer strong {
   font-family:Georgia,serif;
   color:var(--ink);
@@ -311,47 +263,34 @@ footer strong {
     align-items:flex-start;
     flex-direction:column;
   }
-
   nav {
     width:100%;
     justify-content:flex-start;
     gap:25px;
   }
-
   .hero { padding:65px 0 45px; }
-
   .intro { font-size:15px; }
-
   .stats {
     gap:35px;
     margin-top:45px;
   }
-
   .stat-number { font-size:42px; }
-
-  .toolbar {
-    margin:15px 0 50px;
-  }
-
+  .toolbar { margin:15px 0 50px; }
   .toolbar input {
     width:60%;
     padding:14px 12px;
     font-size:14px;
   }
-
   .toolbar select {
     width:125px;
     padding:12px 7px;
     font-size:13px;
   }
-
   .grid {
     grid-template-columns:1fr;
     gap:15px;
   }
-
   .member { padding:26px; }
-
   .section-heading h2 { font-size:29px; }
 }
 </style>
@@ -364,7 +303,6 @@ footer strong {
     <div class="logo">LUXYGIRLS ARCHIVE</div>
     <div class="logo-sub">UNOFFICIAL FAN DATABASE</div>
   </div>
-
   <nav>
     <a href="#members">現役成員</a>
     <a href="#about">關於本站</a>
@@ -375,7 +313,6 @@ footer strong {
 
 <section class="hero">
   <div class="eyebrow">A LIVING DIRECTORY · 2026</div>
-
   <h1>Meet the<br>LuxyGirls.</h1>
 
   <div class="intro">
@@ -389,7 +326,6 @@ footer strong {
       <div class="stat-number" id="total">--</div>
       <div class="stat-label">現役成員</div>
     </div>
-
     <div>
       <div class="stat-number">01</div>
       <div class="stat-label">官方帳號</div>
@@ -426,7 +362,6 @@ footer strong {
 
 <section id="about">
   <div class="eyebrow">ABOUT THIS ARCHIVE</div>
-
   <h2 class="about-title">About the Archive.</h2>
 
   <div class="intro">
@@ -453,13 +388,18 @@ footer strong {
 </footer>
 
 <script>
-const search = document.getElementById('search');
-const sort = document.getElementById('sort');
+'use strict';
+
+const searchInput = document.getElementById('search');
+const sortSelect = document.getElementById('sort');
 const grid = document.getElementById('grid');
 const count = document.getElementById('count');
 const total = document.getElementById('total');
 
 let members = [];
+
+/* 統一使用目前網站所在目錄 */
+const siteBase = new URL('./', window.location.href);
 
 function escapeHTML(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -484,8 +424,7 @@ function safeInstagram(value, handle) {
 
     if (
       parsed.protocol === 'https:' &&
-      ['instagram.com','www.instagram.com']
-        .includes(parsed.hostname)
+      ['instagram.com','www.instagram.com'].includes(parsed.hostname)
     ) {
       return parsed.href;
     }
@@ -496,11 +435,10 @@ function safeInstagram(value, handle) {
 
 function safeImage(value) {
   const url = String(value || '').trim();
-
   if (!url) return '';
 
   try {
-    const parsed = new URL(url, location.href);
+    const parsed = new URL(url, siteBase);
 
     if (
       parsed.protocol === 'https:' ||
@@ -513,22 +451,27 @@ function safeImage(value) {
   return '';
 }
 
+/* 個人百科連結統一指向 member.html */
+function getProfileUrl(handle) {
+  const url = new URL('member.html', siteBase);
+  url.searchParams.set('handle', String(handle || '').replace(/^@/, ''));
+  return url.href;
+}
+
 function render() {
-  const keyword = search.value.trim().toLowerCase();
+  const keyword = searchInput.value.trim().toLowerCase();
 
   let list = members.filter(member => {
-    const display = String(member.display || '');
-    const handle = String(member.handle || '');
-    const summary = String(member.summary || '');
+    const text = [
+      member.display,
+      member.handle,
+      member.summary
+    ].join(' ').toLowerCase();
 
-    return (
-      (display + ' ' + handle + ' ' + summary)
-        .toLowerCase()
-        .includes(keyword)
-    );
+    return text.includes(keyword);
   });
 
-  if (sort.value === 'name') {
+  if (sortSelect.value === 'name') {
     list.sort((a, b) =>
       String(a.display || '').localeCompare(
         String(b.display || ''),
@@ -564,10 +507,9 @@ function render() {
     );
 
     const image = safeImage(member.image);
-
-    const profileUrl =
-      './member.html?handle=' +
-      encodeURIComponent(String(member.handle || ''));
+    const profileUrl = escapeHTML(
+      getProfileUrl(member.handle)
+    );
 
     const avatar = image
       ? `<img src="${escapeHTML(image)}"
@@ -595,7 +537,6 @@ function render() {
         <div class="summary">${summary}</div>
 
         <div class="card-actions">
-
           <a class="profile-link" href="${profileUrl}">
             VIEW PROFILE →
           </a>
@@ -610,7 +551,6 @@ function render() {
                  </a>`
               : ''
           }
-
         </div>
 
       </article>
@@ -620,22 +560,28 @@ function render() {
 
 async function load() {
   try {
-    const response = await fetch('./members.json', {
+    const dataUrl = new URL('members.json', siteBase);
+
+    dataUrl.searchParams.set('_', String(Date.now()));
+
+    const response = await fetch(dataUrl.href, {
       cache:'no-store'
     });
 
     if (!response.ok) {
-      throw new Error('無法讀取 members.json');
+      throw new Error('無法讀取 members.json：' + response.status);
     }
 
     const data = await response.json();
 
     if (!Array.isArray(data)) {
-      throw new Error('人物資料格式錯誤');
+      throw new Error('members.json 必須是 JSON 陣列');
     }
 
     members = data.filter(member =>
-      String(member.status || '').includes('現役')
+      member &&
+      String(member.status || '').includes('現役') &&
+      String(member.handle || '').trim()
     );
 
     total.textContent = members.length;
@@ -643,23 +589,24 @@ async function load() {
     render();
 
   } catch (error) {
-    console.error(error);
+    console.error('成員資料載入錯誤：', error);
 
     total.textContent = '0';
     count.textContent = '資料載入失敗';
 
     grid.innerHTML = `
       <div class="message">
-        無法載入成員資料。<br>
-        請確認 members.json 已放在網站根目錄，
-        並確認 JSON 格式正確。
+        成員資料暫時無法載入。<br>
+        請確認 members.json 是否存在於網站根目錄，
+        並確認 JSON 格式正確。<br>
+        ${escapeHTML(error.message)}
       </div>
     `;
   }
 }
 
-search.addEventListener('input', render);
-sort.addEventListener('change', render);
+searchInput.addEventListener('input', render);
+sortSelect.addEventListener('change', render);
 
 load();
 </script>
