@@ -5,212 +5,82 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f6f3">
+<meta name="description" content="LuxyGirls Archive 現役人物個人介紹。">
 <title>人物介紹｜LuxyGirls Archive</title>
 
 <style>
-:root {
+:root{
   --paper:#f7f6f3;
+  --white:#fff;
   --ink:#29282d;
   --muted:#85838e;
   --line:#e5e1dc;
   --accent:#a88c78;
   --green:#718c78;
 }
-
-* { box-sizing:border-box; }
-
-body {
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
   font-family:Arial,"Noto Sans TC",sans-serif;
 }
-
-a {
-  color:inherit;
-  text-decoration:none;
+a{color:inherit;text-decoration:none}
+header{
+  padding:26px 5%;background:white;border-bottom:1px solid var(--line);
+  display:flex;justify-content:space-between;align-items:center;gap:15px;
 }
-
-header {
-  padding:26px 5%;
-  background:white;
-  border-bottom:1px solid var(--line);
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
+.logo{font-family:Georgia,serif;font-size:clamp(18px,4vw,23px);letter-spacing:3px}
+.sub{color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:5px}
+.back{font-size:13px;color:var(--muted);white-space:nowrap}
+.back:hover{color:var(--accent)}
+main{width:min(950px,90%);margin:auto}
+.hero{padding:75px 0 55px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:4px;margin-bottom:30px}
+.portrait{
+  width:100%;aspect-ratio:16/9;max-height:420px;
+  background:#eeeae5;display:flex;justify-content:center;align-items:center;
+  color:#a39487;font-family:Georgia,serif;font-size:85px;
+  margin-bottom:35px;overflow:hidden;
 }
-
-.logo {
-  font-family:Georgia,serif;
-  font-size:23px;
-  letter-spacing:3px;
-}
-
-.sub {
-  color:var(--muted);
-  font-size:10px;
-  letter-spacing:2px;
-  margin-top:5px;
-}
-
-.back {
-  font-size:13px;
-  color:var(--muted);
-  white-space:nowrap;
-}
-
-main {
-  width:min(950px,90%);
-  margin:auto;
-}
-
-.hero {
-  padding:75px 0 55px;
-  border-bottom:1px solid var(--line);
-}
-
-.eyebrow {
-  color:var(--accent);
-  font-size:12px;
-  letter-spacing:4px;
-  margin-bottom:30px;
-}
-
-.portrait {
-  width:100%;
-  aspect-ratio:16/9;
-  max-height:360px;
-  background:#eeeae5;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  color:#a39487;
-  font-family:Georgia,serif;
-  font-size:70px;
-  margin-bottom:35px;
-  overflow:hidden;
-}
-
-.portrait img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-}
-
-.status {
-  color:var(--green);
-  font-size:12px;
-  letter-spacing:3px;
-}
-
-h1 {
+.portrait img{width:100%;height:100%;object-fit:cover}
+.status{color:var(--green);font-size:12px;letter-spacing:3px}
+h1{
   font-family:Georgia,"Noto Serif TC",serif;
-  font-size:clamp(42px,9vw,70px);
-  font-weight:400;
-  margin:20px 0 12px;
+  font-size:clamp(42px,9vw,70px);font-weight:400;margin:20px 0 12px;
 }
-
-.handle {
-  color:var(--muted);
-  font-size:17px;
+.handle{color:var(--muted);font-size:17px;overflow-wrap:anywhere}
+.intro{color:#777680;font-size:16px;line-height:2;max-width:680px;margin-top:30px}
+.instagram{
+  display:inline-block;margin-top:25px;padding:16px 25px;
+  background:var(--ink);color:white;font-size:13px;letter-spacing:1px;
 }
-
-.intro {
-  color:#777680;
-  font-size:16px;
-  line-height:2;
-  max-width:680px;
-  margin-top:30px;
-}
-
-.instagram {
-  display:inline-block;
-  margin-top:25px;
-  padding:13px 20px;
-  background:var(--ink);
-  color:white;
-  font-size:13px;
-  letter-spacing:1px;
-}
-
-section {
-  padding:55px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.section-title {
+.instagram:hover{opacity:.8}
+section{padding:55px 0;border-bottom:1px solid var(--line)}
+.section-title{
   font-family:Georgia,"Noto Serif TC",serif;
-  font-size:30px;
-  font-weight:400;
-  margin:0 0 30px;
+  font-size:30px;font-weight:400;margin:0 0 30px;
 }
-
-.info-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:0;
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.info-item{padding:22px 10px 22px 0;border-bottom:1px solid var(--line)}
+.info-label{color:var(--muted);font-size:12px;letter-spacing:2px;margin-bottom:12px}
+.info-value{font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.pending{color:#aaa6a1}
+.experience{color:#777680;line-height:2;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}
+.source-list{color:var(--muted);font-size:13px;line-height:2;overflow-wrap:anywhere}
+.source-list a{text-decoration:underline;text-underline-offset:3px}
+.error{text-align:center;padding:100px 15px;color:var(--muted);line-height:2}
+.error a{color:var(--accent);text-decoration:underline}
+footer{
+  padding:45px 5%;text-align:center;background:white;
+  color:var(--muted);font-size:11px;letter-spacing:1px;line-height:2;
 }
-
-.info-item {
-  padding:22px 10px 22px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.info-label {
-  color:var(--muted);
-  font-size:12px;
-  letter-spacing:2px;
-  margin-bottom:12px;
-}
-
-.info-value {
-  font-size:16px;
-  line-height:1.8;
-  overflow-wrap:anywhere;
-}
-
-.pending {
-  color:#aaa6a1;
-}
-
-.experience {
-  color:#777680;
-  line-height:2;
-  font-size:15px;
-}
-
-.source-list {
-  color:var(--muted);
-  font-size:13px;
-  line-height:2;
-  overflow-wrap:anywhere;
-}
-
-footer {
-  padding:45px 5%;
-  text-align:center;
-  background:white;
-  color:var(--muted);
-  font-size:11px;
-  letter-spacing:1px;
-  line-height:2;
-}
-
-footer strong {
-  font-family:Georgia,serif;
-  font-size:16px;
-  color:var(--ink);
-  letter-spacing:3px;
-  font-weight:400;
-}
-
-@media(max-width:600px) {
-  header { padding:22px 5%; }
-  .logo { font-size:19px; }
-  .hero { padding:55px 0 40px; }
-  .intro { font-size:15px; }
-  .info-grid { grid-template-columns:1fr 1fr; }
+footer strong{font-family:Georgia,serif;font-size:16px;color:var(--ink);letter-spacing:3px;font-weight:400}
+@media(max-width:600px){
+  header{padding:22px 5%}
+  .logo{font-size:18px}
+  .hero{padding:55px 0 40px}
+  .intro{font-size:15px}
+  .info-grid{grid-template-columns:1fr 1fr}
+  .section-title{font-size:27px}
 }
 </style>
 </head>
@@ -226,153 +96,131 @@ footer strong {
 </header>
 
 <main>
-
 <div id="content">
-  <div class="hero">
-    <div class="eyebrow">MEMBER PROFILE</div>
-    <h1>載入人物資料中...</h1>
-  </div>
+  <div class="error">正在載入人物資料...</div>
 </div>
-
 </main>
 
 <footer>
-  <strong>LUXYGIRLS ARCHIVE</strong>
-  <br>
-  UNOFFICIAL FAN DATABASE · 2026
-  <br>
+  <strong>LUXYGIRLS ARCHIVE</strong><br>
+  UNOFFICIAL FAN DATABASE · 2026<br>
   Independent archive. Not affiliated with the official organization.
 </footer>
 
 <script>
-const content = document.getElementById('content');
-const params = new URLSearchParams(location.search);
+const content=document.getElementById('content');
 
-const requestedHandle = (params.get('handle') || '')
-  .replace(/^@/, '')
-  .trim()
-  .toLowerCase();
+const params=new URLSearchParams(location.search);
+const requestedHandle=(params.get('handle')||'')
+  .replace(/^@/,'').trim().toLowerCase();
 
-function escapeHTML(value) {
-  return String(value ?? '').replace(/[&<>"']/g, c => ({
-    '&':'&amp;',
-    '<':'&lt;',
-    '>':'&gt;',
-    '"':'&quot;',
-    "'":'&#39;'
+function escapeHTML(value){
+  return String(value??'').replace(/[&<>"']/g,c=>({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
   })[c]);
 }
 
-function field(value) {
-  return value
-    ? escapeHTML(value)
-    : '<span class="pending">資料待補</span>';
+function field(value){
+  if(value===undefined||value===null||String(value).trim()==='')
+    return '<span class="pending">資料待補</span>';
+  return escapeHTML(value);
 }
 
-function safeInstagram(value, handle) {
-  let url = String(value || '').trim();
+function safeInstagram(value,handle){
+  let url=String(value||'').trim();
+  if(!url&&handle)
+    url='https://www.instagram.com/'+String(handle).replace(/^@/,'')+'/';
 
-  if (!url && handle) {
-    url = 'https://www.instagram.com/' +
-      String(handle).replace(/^@/, '') + '/';
-  }
-
-  try {
-    const parsed = new URL(url);
-
-    if (
-      parsed.protocol === 'https:' &&
-      ['instagram.com','www.instagram.com']
-        .includes(parsed.hostname)
-    ) {
+  try{
+    const parsed=new URL(url);
+    if(parsed.protocol==='https:'&&
+      ['instagram.com','www.instagram.com'].includes(parsed.hostname))
       return parsed.href;
-    }
-  } catch (error) {}
-
+  }catch(e){}
   return '';
 }
 
-async function loadProfile() {
-  if (!requestedHandle) {
-    content.innerHTML =
-      '<section>未指定人物帳號，請從人物列表進入。</section>';
+function safeImage(value){
+  if(!value)return '';
+  try{
+    const parsed=new URL(String(value),location.href);
+    if(parsed.protocol==='https:'||parsed.origin===location.origin)
+      return parsed.href;
+  }catch(e){}
+  return '';
+}
+
+function sourceHTML(value){
+  if(!Array.isArray(value))return field(value);
+  if(!value.length)return field('');
+  return value.map(item=>{
+    if(typeof item==='string')return escapeHTML(item);
+    const url=String(item.url||'');
+    const title=escapeHTML(item.title||url||'資料來源');
+    try{
+      const parsed=new URL(url);
+      if(parsed.protocol==='https:')
+        return `<a href="${escapeHTML(parsed.href)}" target="_blank" rel="noopener noreferrer">${title} ↗</a>`;
+    }catch(e){}
+    return title;
+  }).join('<br>');
+}
+
+async function loadProfile(){
+  if(!requestedHandle){
+    content.innerHTML='<div class="error">未指定人物帳號。<br><a href="./index.html">返回人物列表</a></div>';
     return;
   }
 
-  try {
-    const response = await fetch('./members.json');
+  try{
+    const response=await fetch('./members.json');
+    if(!response.ok)throw new Error('資料讀取失敗');
 
-    if (!response.ok) throw new Error('資料讀取失敗');
+    const members=await response.json();
+    if(!Array.isArray(members))throw new Error('資料格式錯誤');
 
-    const members = await response.json();
-
-    const member = members.find(m =>
-      String(m.handle || '')
-        .replace(/^@/,'')
-        .toLowerCase() === requestedHandle
+    const member=members.find(m=>
+      String(m.handle||'').replace(/^@/,'').toLowerCase()===requestedHandle
     );
 
-    if (!member) {
-      content.innerHTML =
-        '<section>找不到這位人物的資料。</section>';
+    if(!member){
+      content.innerHTML='<div class="error">找不到這位人物的資料。<br><a href="./index.html">返回人物列表</a></div>';
       return;
     }
 
-    const name = escapeHTML(member.display || '未命名');
-    const handle = escapeHTML(member.handle || '');
-    const status = escapeHTML(member.status || '現役');
-    const summary = escapeHTML(
-      member.summary || '個人簡介資料待補'
-    );
+    const name=escapeHTML(member.display||'未命名');
+    const handle=escapeHTML('@'+String(member.handle||''));
+    const status=escapeHTML(member.status||'現役');
+    const summary=field(member.summary||member.bio);
+    const image=safeImage(member.image);
+    const instagram=safeInstagram(member.instagram,member.handle);
 
-    const instagram = safeInstagram(
-      member.instagram,
-      member.handle
-    );
-
-    const image = member.image
-      ? `<img src="${escapeHTML(member.image)}"
-          alt="${name}"
-          onerror="this.remove()">`
-      : '';
-
-    const biography = field(member.bio);
-    const experience = field(member.experience);
-    const sources = field(member.sources);
-
-    content.innerHTML = `
+    content.innerHTML=`
       <article>
-
         <div class="hero">
           <div class="eyebrow">MEMBER PROFILE · 2026</div>
 
           <div class="portrait">
-            ${image || escapeHTML(
-              String(member.display || 'L').charAt(0)
-            )}
+            ${image
+              ? `<img src="${escapeHTML(image)}" alt="${name}" onerror="this.style.display='none';this.parentElement.textContent='${escapeHTML(String(member.display||'L').charAt(0))}'">`
+              : escapeHTML(String(member.display||'L').charAt(0))
+            }
           </div>
 
           <div class="status">● ${status}</div>
-
           <h1>${name}</h1>
-
           <div class="handle">${handle}</div>
-
           <div class="intro">${summary}</div>
 
-          ${
-            instagram
-              ? `<a class="instagram"
-                  href="${escapeHTML(instagram)}"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  VISIT INSTAGRAM ↗
-                </a>`
-              : ''
-          }
+          ${instagram?`
+            <a class="instagram" href="${escapeHTML(instagram)}"
+              target="_blank" rel="noopener noreferrer">
+              VISIT INSTAGRAM ↗
+            </a>`:''}
         </div>
 
         <section>
+          <div class="eyebrow">PROFILE</div>
           <h2 class="section-title">Personal Information.</h2>
 
           <div class="info-grid">
@@ -380,66 +228,79 @@ async function loadProfile() {
               <div class="info-label">藝名 / DISPLAY NAME</div>
               <div class="info-value">${name}</div>
             </div>
-
             <div class="info-item">
               <div class="info-label">社群帳號 / INSTAGRAM</div>
-              <div class="info-value">${handle || '資料待補'}</div>
+              <div class="info-value">${handle}</div>
             </div>
-
             <div class="info-item">
               <div class="info-label">本名 / REAL NAME</div>
               <div class="info-value">${field(member.realName)}</div>
             </div>
-
             <div class="info-item">
               <div class="info-label">職務 / ROLE</div>
               <div class="info-value">${field(member.role)}</div>
             </div>
-
             <div class="info-item">
               <div class="info-label">生日 / BIRTHDAY</div>
               <div class="info-value">${field(member.birthday)}</div>
             </div>
-
             <div class="info-item">
               <div class="info-label">身高 / HEIGHT</div>
               <div class="info-value">${field(member.height)}</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">狀態 / STATUS</div>
+              <div class="info-value">${status}</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">其他資訊 / OTHER</div>
+              <div class="info-value">${field(member.other)}</div>
             </div>
           </div>
         </section>
 
         <section>
+          <div class="eyebrow">BIOGRAPHY</div>
           <h2 class="section-title">Biography.</h2>
-          <div class="experience">${biography}</div>
+          <div class="experience">${field(member.bio)}</div>
         </section>
 
         <section>
+          <div class="eyebrow">EXPERIENCE</div>
           <h2 class="section-title">Experience.</h2>
-          <div class="experience">${experience}</div>
+          <div class="experience">${field(member.experience)}</div>
         </section>
 
         <section>
+          <div class="eyebrow">SOCIAL MEDIA</div>
+          <h2 class="section-title">Social Media.</h2>
+          ${instagram?`
+            <a class="instagram" href="${escapeHTML(instagram)}"
+              target="_blank" rel="noopener noreferrer">
+              VISIT INSTAGRAM ↗
+            </a>`:'<div class="experience">資料待補</div>'}
+        </section>
+
+        <section>
+          <div class="eyebrow">REFERENCES</div>
           <h2 class="section-title">References.</h2>
-          <div class="source-list">${sources}</div>
+          <div class="source-list">${sourceHTML(member.sources)}</div>
           <p class="source-list">
             本頁內容依公開資料整理，未取得或未確認的資料不作推測。
           </p>
         </section>
-
       </article>
     `;
 
-    document.title = name + '｜LuxyGirls Archive';
+    document.title=(member.display||'人物介紹')+'｜LuxyGirls Archive';
 
-  } catch (error) {
+  }catch(error){
     console.error(error);
-    content.innerHTML =
-      '<section>人物資料載入失敗，請確認 members.json 是否存在。</section>';
+    content.innerHTML='<div class="error">人物資料載入失敗。<br>請確認 members.json 是否存在且格式正確。<br><a href="./index.html">返回首頁</a></div>';
   }
 }
 
 loadProfile();
 </script>
-
 </body>
 </html>
