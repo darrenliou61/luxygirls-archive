@@ -72,31 +72,38 @@
     "sources": [],
     "updatedAt": "2026-12-08"
   },
-  {
-    "handle": "ivankahua",
-    "display": "艾雲 Ivanka",
-    "status": "現役",
-    "image": "",
-    "birthday": "02-01",
-    "height": "",
-    "role": "創團團長／執行長",
-    "joinDate": "",
-    "group": "LuxyGirls",
-    "bio": "LuxyGirls 創團團長及執行長，負責團隊管理、演出統籌與幕後製作，曾帶領團隊參與大型籃球賽事應援。",
-    "experience": [
-      "2023｜帶領 LuxyGirls 參與瓊斯盃中華男籃應援",
-      "2023｜接受媒體專訪，分享團隊應援與管理工作",
-      "2026｜參與 LuxyGirls 官方影片監製及服裝規劃"
-    ],
-    "socials": {
-      "instagram": "https://www.instagram.com/ivankahua/"
-    },
-    "sources": [
-      "https://www.nownews.com/news/6228525",
-      "https://news.tvbs.com.tw/entertainment/2088226"
-    ],
-    "updatedAt": "2026-12-08"
+{
+  "handle": "ivankahua",
+  "display": "艾雲 Ivanka",
+  "status": "現役",
+  "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-19/730004150_18595853287033352_2207676542297094147_n.jpg",
+  "birthday": "02-01",
+  "height": "",
+  "role": "創辦人／團長",
+  "joinDate": "",
+  "group": "LuxyGirls",
+  "bio": "Ivanka（伊凡卡）是台灣啦啦隊團體 LuxyGirls 的創辦人及核心經營者。個人公開簡介標示其從事服裝設計，並創辦 @space.x_moon。除團隊經營外，也參與演出製作、影像企劃及服裝規劃等幕後工作。2023 年帶領 LuxyGirls 參與瓊斯盃中華男籃應援，並接受媒體專訪，分享團隊籌備及演出經驗。",
+  "experience": [
+    "2023｜帶領 LuxyGirls 參與威廉瓊斯盃中華男籃應援",
+    "2023｜接受 NOWnews 專訪，分享團隊管理、演出籌備及服裝設計工作",
+    "2023｜參與 LuxyGirls 官方影片製作，涉及製作、後製、攝影及服裝工作",
+    "2024｜參與 LuxyGirls、LuxyBoyz 與 Space x Moon 相關合作企劃",
+    "2026｜參與 LuxyGirls 官方影片監製及服裝規劃"
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/ivankahua/",
+    "team": "https://www.instagram.com/luxygirlcrew/",
+    "related": "https://www.instagram.com/space.x_moon/"
   },
+  "sources": [
+    "https://imginn.com/ivankahua/",
+    "https://www.nownews.com/news/6228525",
+    "https://www.youtube.com/watch?v=ynWebIbh0AU",
+    "https://www.youtube.com/watch?v=FTWZNHLU24w",
+    "https://www.movieupstudio.com/business-film-1"
+  ],
+  "updatedAt": "2026-12-08"
+}
   {
     "handle": "jie_ollie214",
     "display": "林倢 Ollie",
