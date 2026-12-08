@@ -7,6 +7,7 @@
   <meta name="description" content="LuxyGirls Archive 媒體詳細資料。">
   <title>媒體詳細資料｜LuxyGirls Archive</title>
   <link rel="stylesheet" href="assets/css/style.css">
+
   <style>
     .detail-page {
       width: min(900px, 92%);
@@ -46,6 +47,11 @@
       font-size: 13px;
     }
 
+    .detail-cover-wrap {
+      width: 100%;
+      margin: 25px 0 32px;
+    }
+
     .detail-cover {
       display: block;
       width: 100%;
@@ -54,7 +60,21 @@
       object-fit: cover;
       border-radius: 16px;
       background: var(--surface, #f2f2f2);
-      margin: 25px 0 32px;
+    }
+
+    .detail-cover-fallback {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 220px;
+      padding: 24px;
+      box-sizing: border-box;
+      border-radius: 16px;
+      background: var(--surface, #f2f2f2);
+      color: var(--muted, #777);
+      text-align: center;
+      line-height: 1.8;
     }
 
     .detail-section {
@@ -125,6 +145,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <div id="site-header"></div>
@@ -161,6 +182,7 @@
 
       try {
         const url = new URL(value, location.href);
+
         if (url.protocol === "http:" || url.protocol === "https:") {
           return url.href;
         }
@@ -234,6 +256,7 @@
           ${sources.map(source => {
             if (typeof source === "string") {
               const url = safeURL(source);
+
               return url
                 ? `<li><a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(url)}</a></li>`
                 : `<li>${escapeHTML(source)}</li>`;
@@ -256,14 +279,56 @@
       `;
     }
 
+    // 圖片備援機制
+    function setupCover(primaryImage, backupImage) {
+      const image = document.getElementById("detail-cover");
+      const fallback = document.getElementById("detail-cover-fallback");
+
+      if (!image || !fallback) return;
+
+      let backupAttempted = false;
+
+      image.addEventListener("error", function () {
+        if (
+          !backupAttempted &&
+          backupImage &&
+          backupImage !== primaryImage
+        ) {
+          backupAttempted = true;
+          image.src = backupImage;
+          return;
+        }
+
+        image.style.display = "none";
+        fallback.style.display = "flex";
+      });
+
+      if (primaryImage || backupImage) {
+        image.src = primaryImage || backupImage;
+      } else {
+        image.style.display = "none";
+        fallback.style.display = "flex";
+      }
+    }
+
     function renderMedia(item, members, events) {
       const title = item.title || "未命名媒體";
       const type = item.type || "未分類";
       const date = getDate(item);
       const description = item.description || "尚無內容介紹。";
       const platform = item.platform || "";
-      const image = safeURL(item.image || item.cover || item.thumbnail);
-      const sourceURL = safeURL(item.url || item.sourceUrl || item.link);
+
+      const primaryImage = safeURL(
+        item.image || item.cover || item.thumbnail
+      );
+
+      const backupImage = safeURL(item.imageBackup);
+
+      const sourceURL = safeURL(
+        item.url || item.sourceUrl || item.link
+      );
+
+      const imageAlt = item.imageAlt || title;
 
       document.title = title + "｜LuxyGirls Archive";
 
@@ -278,11 +343,20 @@
           </div>
         </header>
 
-        ${
-          image
-            ? `<img class="detail-cover" src="${escapeHTML(image)}" alt="${escapeHTML(title)}">`
-            : ""
-        }
+        <div class="detail-cover-wrap">
+          <img
+            id="detail-cover"
+            class="detail-cover"
+            alt="${escapeHTML(imageAlt)}"
+          >
+          <div
+            id="detail-cover-fallback"
+            class="detail-cover-fallback"
+            style="display:none;"
+          >
+            封面圖片暫時無法顯示
+          </div>
+        </div>
 
         <section class="detail-section">
           <h2>內容介紹</h2>
@@ -313,6 +387,8 @@
           ${renderSources(item.sources)}
         </section>
       `;
+
+      setupCover(primaryImage, backupImage);
     }
 
     async function loadDetail() {
@@ -344,13 +420,17 @@
           eventResponse.json()
         ]);
 
-        if (!Array.isArray(mediaData) ||
-            !Array.isArray(memberData) ||
-            !Array.isArray(eventData)) {
+        if (
+          !Array.isArray(mediaData) ||
+          !Array.isArray(memberData) ||
+          !Array.isArray(eventData)
+        ) {
           throw new Error("資料格式不正確");
         }
 
-        const item = mediaData.find(entry => String(entry.id) === mediaId);
+        const item = mediaData.find(
+          entry => String(entry.id) === mediaId
+        );
 
         if (!item) {
           article.innerHTML = `
