@@ -1,150 +1,387 @@
-
 [
-  {
-    "handle": "acat0324",
-    "display": "夏芝 Vian",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/acat0324/",
-    "summary": "個人頁資料待補"
-  },
   {
     "handle": "shirley_01_12",
     "display": "雪莉 Shirley",
     "status": "現役",
-    "instagram": "https://www.instagram.com/shirley_01_12/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "maisie21315",
-    "display": "梅希 Maisie",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/maisie21315/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "01-12",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/shirley_01_12/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
     "handle": "xixi.0118",
     "display": "幻晞 Kim Xi",
     "status": "現役",
-    "instagram": "https://www.instagram.com/xixi.0118/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "djbubbletw",
-    "display": "泡泡 DJ Bubble",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/djbubbletw/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "clara62555",
-    "display": "克啦啦 Clara",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/clara62555/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "zoeycho_",
-    "display": "卓穎 Zoey",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/zoeycho_/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "nikita.hsu",
-    "display": "舒子晨 Nikita",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/nikita.hsu/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "natali.manikhina",
-    "display": "娜塔 Natalia",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/natali.manikhina/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "cutewa555",
-    "display": "小蛙 Cute Wa",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/cutewa555/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "jie_ollie214",
-    "display": "林倢 Ollie",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/jie_ollie214/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "mita.___u",
-    "display": "宇希 Mita",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/mita.___u/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "01-18",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/xixi.0118/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
     "handle": "lenna4726",
     "display": "雅琳 Lenna",
     "status": "現役",
-    "instagram": "https://www.instagram.com/lenna4726/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "01-26",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/lenna4726/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
-    "handle": "_kaiqi29_",
-    "display": "愷琪 Qiyana",
+    "handle": "djbubbletw",
+    "display": "泡泡 DJ Bubble",
     "status": "現役",
-    "instagram": "https://www.instagram.com/_kaiqi29_/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "01-31",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/djbubbletw/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
-    "handle": "nicole___teng",
-    "display": "妮摳 Nicole",
+    "handle": "",
+    "display": "艾雲 Ivanka",
     "status": "現役",
-    "instagram": "https://www.instagram.com/nicole___teng/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "02-01",
+    "height": "",
+    "role": "團長",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 團長。",
+    "experience": [
+      "LuxyGirls 團長"
+    ],
+    "socials": {
+      "instagram": ""
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
-    "handle": "jchiayu",
-    "display": "家伃 Jasmine",
+    "handle": "jie_ollie214",
+    "display": "林倢 Ollie",
     "status": "現役",
-    "instagram": "https://www.instagram.com/jchiayu/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "aa0947618960",
-    "display": "吉吉 Ginny",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/aa0947618960/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "becca_ting",
-    "display": "婷婷 Becca",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/becca_ting/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "pjchen0524",
-    "display": "佩潔 PJ Chen",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/pjchen0524/",
-    "summary": "個人頁資料待補"
-  },
-  {
-    "handle": "aaaicek1205",
-    "display": "冰淇淋 Katrina",
-    "status": "現役",
-    "instagram": "https://www.instagram.com/aaaicek1205/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "02-14",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/jie_ollie214/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   },
   {
     "handle": "sasha.sasaya",
     "display": "莎莎 Sasha Sasaya",
     "status": "現役",
-    "instagram": "https://www.instagram.com/sasha.sasaya/",
-    "summary": "個人頁資料待補"
+    "image": "",
+    "birthday": "03-12",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/sasha.sasaya/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "maisie21315",
+    "display": "梅希 Maisie",
+    "status": "現役",
+    "image": "",
+    "birthday": "03-15",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/maisie21315/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "acat0324",
+    "display": "夏芝 Vian",
+    "status": "現役",
+    "image": "",
+    "birthday": "03-24",
+    "height": "",
+    "role": "歌手、詞曲創作者、啦啦隊表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "夏芝 Vian，曾以易芝之名參與演藝活動，參與女團選秀節目《菱格世代 DD52》，並推出個人單曲《Pretty Day》，參與作詞、作曲及演唱。加入 LuxyGirls 後，持續累積團體舞蹈及舞台演出經驗。",
+    "experience": [
+      "曾以易芝之名參與《菱格世代 DD52》",
+      "推出個人單曲《Pretty Day》",
+      "參與個人音樂創作及演唱",
+      "參與 LuxyGirls 團體演出"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/acat0324/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "mita.___u",
+    "display": "宇希 Mita",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-05",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/mita.___u/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "nikita.hsu",
+    "display": "舒子晨 Nikita",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-06",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/nikita.hsu/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "cutewa555",
+    "display": "小蛙 Cute Wa",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-15",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/cutewa555/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "pjchen0524",
+    "display": "佩潔 PJ Chen",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-24",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/pjchen0524/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "clara62555",
+    "display": "克啦啦 Clara",
+    "status": "現役",
+    "image": "",
+    "birthday": "06-25",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/clara62555/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "natali.manikhina",
+    "display": "娜塔 Natalia",
+    "status": "現役",
+    "image": "",
+    "birthday": "06-27",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/natali.manikhina/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "jchiayu",
+    "display": "家伃 Jasmine",
+    "status": "現役",
+    "image": "",
+    "birthday": "07-04",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/jchiayu/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "zoeycho_",
+    "display": "卓穎 Zoey",
+    "status": "現役",
+    "image": "",
+    "birthday": "08-29",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/zoeycho_/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "_kaiqi29_",
+    "display": "愷琪 Qiyana",
+    "status": "現役",
+    "image": "",
+    "birthday": "10-29",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/_kaiqi29_/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "aa0947618960",
+    "display": "吉吉 Ginny",
+    "status": "現役",
+    "image": "",
+    "birthday": "11-26",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/aa0947618960/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "aaaicek1205",
+    "display": "冰淇淋 Katrina",
+    "status": "現役",
+    "image": "",
+    "birthday": "12-05",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/aaaicek1205/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "handle": "nicole___teng",
+    "display": "妮摳 Nicole",
+    "status": "現役",
+    "image": "",
+    "birthday": "12-11",
+    "height": "",
+    "role": "",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/nicole___teng/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08"
   }
 ]
