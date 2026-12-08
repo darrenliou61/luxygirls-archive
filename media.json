@@ -76,22 +76,5 @@
     ],
     "updatedAt": "2026-12-08"
   },
-  {
-    "id": "test-image-fallback-001",
-    "title": "【系統測試】圖片自動備援測試",
-    "type": "測試資料",
-    "date": "2026-12-08",
-    "platform": "LuxyGirls Archive",
-    "description": "這是一筆暫時性的圖片備援測試資料。主圖片故意設定為無效網址，用來確認系統是否能自動切換至 GitHub 本地備份圖片。測試完成後會刪除。",
-    "image": "https://example.invalid/broken-test-image.jpg",
-    "imageBackup": "assets/images/media/custom/IMG_8287.jpeg",
-    "imageType": "external",
-    "imageStatus": "待確認",
-    "imageAlt": "圖片備援測試圖片",
-    "url": "",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [],
-    "updatedAt": "2026-12-08"
-  }
+
 ]
