@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>經歷索引｜LuxyGirls Archive</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/common.js" defer></script>
+  <style>
+    .experience-page {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      padding: 42px 0 64px;
+    }
+    .experience-intro {
+      margin-bottom: 28px;
+    }
+    .experience-intro h1 {
+      margin-bottom: 10px;
+    }
+    .experience-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 22px 0 30px;
+    }
+    .experience-stat {
+      flex: 1 1 150px;
+      padding: 18px;
+      border: 1px solid var(--border, #e5e7eb);
+      border-radius: 14px;
+      background: var(--card, #fff);
+    }
+    .experience-stat strong {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 4px;
+    }
+    .experience-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .experience-card {
+      padding: 20px;
+      border: 1px solid var(--border, #e5e7eb);
+      border-radius: 14px;
+      background: var(--card, #fff);
+    }
+    .experience-card h2 {
+      font-size: 18px;
+      margin: 0 0 14px;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+    .experience-members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .experience-member {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 20px;
+      background: var(--surface, #f3f4f6);
+      text-decoration: none;
+      color: inherit;
+      font-size: 14px;
+    }
+    .experience-member:hover {
+      text-decoration: underline;
+    }
+    .experience-empty {
+      padding: 28px;
+      border: 1px dashed var(--border, #d1d5db);
+      border-radius: 14px;
+      text-align: center;
+      color: var(--muted, #777);
+    }
+    .experience-note {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted, #777);
+      line-height: 1.8;
+    }
+    @media (max-width: 650px) {
+      .experience-list {
+        grid-template-columns: 1fr;
+      }
+      .experience-page {
+        padding-top: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="experience-page">
+    <section class="experience-intro">
+      <p>LuxyGirls Archive / DATABASE</p>
+      <h1>經歷索引</h1>
+      <p>依照目前已整理的人物經歷，建立交叉查詢索引。</p>
+    </section>
+
+    <section class="experience-stats">
+      <div class="experience-stat">
+        <strong id="member-count">—</strong>
+        <span>現役人物</span>
+      </div>
+      <div class="experience-stat">
+        <strong id="experience-count">—</strong>
+        <span>經歷項目</span>
+      </div>
+      <div class="experience-stat">
+        <strong id="pending-count">—</strong>
+        <span>尚無經歷資料</span>
+      </div>
+    </section>
+
+    <section>
+      <div id="experience-list" class="experience-list">
+        <p>正在載入經歷資料……</p>
+      </div>
+    </section>
+
+    <p class="experience-note">
+      資料說明：本頁依照人物資料中的 experience 欄位整理。
+      相同文字才會合併顯示；不同文字不會自行判定為同一項經歷。
+      資料尚未建立或尚未確認的內容不會自行補入。
+    </p>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    const escapeHTML = (value) => String(value ?? "").replace(
+      /[&<>"']/g,
+      char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      })[char]
+    );
+
+    async function loadExperiences() {
+      const list = document.getElementById("experience-list");
+
+      try {
+        const response = await fetch(
+          "./members.json?updated=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("無法讀取 members.json");
+        }
+
+        const members = await response.json();
+
+        if (!Array.isArray(members)) {
+          throw new Error("人物資料格式不正確");
+        }
+
+        const activeMembers = members.filter(
+          member => member.status === "現役"
+        );
+
+        const experienceMap = new Map();
+        let pendingCount = 0;
+
+        activeMembers.forEach(member => {
+          const experiences = Array.isArray(member.experience)
+            ? member.experience
+            : [];
+
+          const validExperiences = experiences
+            .filter(item => typeof item === "string")
+            .map(item => item.trim())
+            .filter(Boolean);
+
+          if (validExperiences.length === 0) {
+            pendingCount++;
+            return;
+          }
+
+          validExperiences.forEach(experience => {
+            if (!experienceMap.has(experience)) {
+              experienceMap.set(experience, []);
+            }
+
+            experienceMap.get(experience).push(member);
+          });
+        });
+
+        const entries = Array.from(experienceMap.entries())
+          .sort((a, b) => a[0].localeCompare(b[0], "zh-Hant"));
+
+        document.getElementById("member-count").textContent =
+          activeMembers.length;
+
+        document.getElementById("experience-count").textContent =
+          entries.length;
+
+        document.getElementById("pending-count").textContent =
+          pendingCount;
+
+        if (entries.length === 0) {
+          list.innerHTML = `
+            <div class="experience-empty">
+              <h2>尚無已整理的經歷資料</h2>
+              <p>待人物經歷資料建立後，這裡會自動產生索引。</p>
+            </div>
+          `;
+          return;
+        }
+
+        list.innerHTML = entries.map(([experience, people]) => {
+          const uniquePeople = [
+            ...new Map(
+              people.map(person => [person.handle, person])
+            ).values()
+          ];
+
+          const peopleHTML = uniquePeople.map(person => {
+            const name = escapeHTML(
+              person.display || person.handle
+            );
+
+            const handle = encodeURIComponent(person.handle);
+
+            return `
+              <a class="experience-member"
+                 href="./member.html?handle=${handle}">
+                ${name}
+              </a>
+            `;
+          }).join("");
+
+          return `
+            <article class="experience-card">
+              <h2>${escapeHTML(experience)}</h2>
+              <div class="experience-members">
+                ${peopleHTML}
+              </div>
+              <p class="experience-note">
+                相關人物：${uniquePeople.length} 位
+              </p>
+            </article>
+          `;
+        }).join("");
+
+      } catch (error) {
+        console.error(error);
+        list.innerHTML = `
+          <div class="experience-empty">
+            <h2>經歷資料載入失敗</h2>
+            <p>請確認 members.json 是否存在，以及資料格式是否正確。</p>
+          </div>
+        `;
+      }
+    }
+
+    loadExperiences();
+  </script>
+</body>
+</html>
