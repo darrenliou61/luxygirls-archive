@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -116,6 +115,35 @@
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
+    }
+
+    .podcast-version-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .podcast-version-item {
+      padding: 15px 16px;
+      border: 1px solid #eee;
+      border-radius: 12px;
+    }
+
+    .podcast-version-label {
+      margin-bottom: 6px;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .podcast-version-title {
+      margin-bottom: 10px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    .podcast-version-meta {
+      margin-top: 8px;
+      color: #888;
+      font-size: 12px;
     }
 
     .podcast-action-link {
@@ -336,7 +364,8 @@
 
       if (backup) return backup;
 
-      const videoId = getYouTubeId(podcast.videoUrl);
+      const firstVideo = Array.isArray(podcast.videoVersions) ? podcast.videoVersions[0] : null;
+      const videoId = getYouTubeId(podcast.videoUrl || (firstVideo && firstVideo.url));
 
       if (videoId) {
         return `https://img.youtube.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
@@ -592,32 +621,70 @@
         </section>
       ` : "";
 
-      // 單集播放連結
-      const links = [];
+      // 影音與音訊版本：支援同一集有多個官方版本
+      const videoVersions = Array.isArray(podcast.videoVersions) && podcast.videoVersions.length
+        ? podcast.videoVersions
+        : (videoURL ? [{
+            label: "主要影片",
+            title: podcast.title || "",
+            url: videoURL,
+            platform: "YouTube"
+          }] : []);
 
-      if (videoURL) {
-        links.push(`
-          <a
-            class="podcast-action-link"
-            href="${escapeHTML(videoURL)}"
-            target="_blank"
-            rel="noopener noreferrer">
-            前往 YouTube ↗
-          </a>
-        `);
+      const audioVersions = Array.isArray(podcast.audioVersions) && podcast.audioVersions.length
+        ? podcast.audioVersions
+        : (audioURL ? [{
+            label: "Podcast 音訊",
+            title: podcast.audioTitle || podcast.title || "",
+            url: audioURL,
+            platform: podcast.platform || "Podcast"
+          }] : []);
+
+      function renderVersionItems(items) {
+        return items.map(item => {
+          const url = safeURL(item.url || item.audioUrl || item.videoUrl);
+          if (!url) return "";
+
+          const meta = [item.platform, item.date || item.publishedAt, item.duration]
+            .filter(Boolean).join("｜");
+
+          return `
+            <div class="podcast-version-item">
+              ${item.label ? `
+                <div class="podcast-version-label">${escapeHTML(item.label)}</div>
+              ` : ""}
+              ${item.title ? `
+                <div class="podcast-version-title">${escapeHTML(item.title)}</div>
+              ` : ""}
+              <a class="podcast-action-link"
+                 href="${escapeHTML(url)}"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                前往收聽／觀看 ↗
+              </a>
+              ${meta ? `<div class="podcast-version-meta">${escapeHTML(meta)}</div>` : ""}
+            </div>
+          `;
+        }).filter(Boolean).join("");
       }
 
-      if (audioURL) {
-        links.push(`
-          <a
-            class="podcast-action-link"
-            href="${escapeHTML(audioURL)}"
-            target="_blank"
-            rel="noopener noreferrer">
-            收聽 Podcast 音訊 ↗
-          </a>
-        `);
-      }
+      const videoVersionSection = videoVersions.length ? `
+        <section class="podcast-detail-section">
+          <h2>影音版本</h2>
+          <div class="podcast-version-list">
+            ${renderVersionItems(videoVersions)}
+          </div>
+        </section>
+      ` : "";
+
+      const audioVersionSection = audioVersions.length ? `
+        <section class="podcast-detail-section">
+          <h2>Podcast 音訊版本</h2>
+          <div class="podcast-version-list">
+            ${renderVersionItems(audioVersions)}
+          </div>
+        </section>
+      ` : "";
 
       const hostSection = renderMembers(
         podcast.hostIds,
@@ -701,15 +768,9 @@
 
           ${videoSection}
 
-          ${links.length ? `
-            <section class="podcast-detail-section">
-              <h2>收聽與原始連結</h2>
+          ${videoVersionSection}
 
-              <div class="podcast-link-list">
-                ${links.join("")}
-              </div>
-            </section>
-          ` : ""}
+          ${audioVersionSection}
 
           ${hostSection}
           ${memberSection}
