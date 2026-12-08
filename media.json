@@ -9,7 +9,11 @@
     "description": "中天新聞邀請泡泡、Zoey（卓穎）與夏芝接受專訪，談論加入LuxyGirls以來的表演經驗、團隊風格，以及面對外界評論的想法。",
     "image": "",
     "url": "https://ctinews.com/news/items/JpnqNqVOWM",
-    "memberIds": ["djbubbletw", "zoeycho_", "acat0324"],
+    "memberIds": [
+      "djbubbletw",
+      "zoeycho_",
+      "acat0324"
+    ],
     "eventIds": [],
     "sources": [
       {
@@ -28,7 +32,9 @@
     "description": "鏡週刊人物專訪幻晞，談及過去直播工作的經歷、生活轉變，以及加入LuxyGirls後的發展。",
     "image": "",
     "url": "https://www.mirrormedia.mg/story/amp/20260702ent003",
-    "memberIds": ["xixi.0118"],
+    "memberIds": [
+      "xixi.0118"
+    ],
     "eventIds": [],
     "sources": [
       {
@@ -47,7 +53,10 @@
     "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。影片說明列出Zoey負責舞蹈編排、Ivanka負責監製與服裝設計，並列有拍攝及場地合作資訊。",
     "image": "",
     "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-    "memberIds": ["zoeycho_", "ivankahua"],
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua"
+    ],
     "eventIds": [],
     "sources": [
       {
@@ -66,7 +75,11 @@
     "description": "LuxyGirls官方發布的幕後花絮影片。影片說明列有舞蹈編排、服裝監製、經紀及攝影團隊等製作資訊。",
     "image": "",
     "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
-    "memberIds": ["zoeycho_", "ivankahua", "jchiayu"],
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua",
+      "jchiayu"
+    ],
     "eventIds": [],
     "sources": [
       {
@@ -75,6 +88,5 @@
       }
     ],
     "updatedAt": "2026-12-08"
-  },
-
+  }
 ]
