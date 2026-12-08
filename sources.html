@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxyGirls Archive 資料來源索引。">
+  <title>資料來源｜LuxyGirls Archive</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/common.js" defer></script>
+
+  <style>
+    .sources-page {
+      width: min(1050px, 92%);
+      margin: 0 auto;
+      padding: 42px 0 70px;
+    }
+
+    .sources-intro {
+      margin-bottom: 28px;
+    }
+
+    .sources-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 13px;
+      margin: 25px 0;
+    }
+
+    .sources-stat {
+      padding: 18px;
+      border: 1px solid var(--border, #e5e7eb);
+      border-radius: 14px;
+      background: var(--card, #fff);
+    }
+
+    .sources-stat strong {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 5px;
+    }
+
+    .sources-stat span {
+      color: var(--muted, #777);
+      font-size: 13px;
+    }
+
+    .sources-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .sources-search,
+    .sources-filter {
+      padding: 12px 14px;
+      border: 1px solid var(--border, #ddd);
+      border-radius: 10px;
+      background: var(--card, #fff);
+      color: inherit;
+      font: inherit;
+    }
+
+    .sources-search {
+      flex: 1 1 240px;
+      min-width: 0;
+    }
+
+    .sources-filter {
+      flex: 0 1 200px;
+    }
+
+    .sources-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .source-card {
+      padding: 20px;
+      border: 1px solid var(--border, #e5e7eb);
+      border-radius: 14px;
+      background: var(--card, #fff);
+      min-width: 0;
+    }
+
+    .source-type {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: var(--surface, #f2f2f2);
+      color: var(--muted, #666);
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .source-card h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      overflow-wrap: anywhere;
+    }
+
+    .source-description {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--muted, #777);
+      margin: 0 0 12px;
+    }
+
+    .source-url {
+      display: inline-block;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .source-date {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--muted, #888);
+    }
+
+    .sources-empty {
+      grid-column: 1 / -1;
+      padding: 40px 20px;
+      border: 1px dashed var(--border, #ccc);
+      border-radius: 15px;
+      text-align: center;
+      color: var(--muted, #777);
+    }
+
+    .sources-note {
+      margin-top: 25px;
+      font-size: 12px;
+      line-height: 1.9;
+      color: var(--muted, #777);
+    }
+
+    @media (max-width: 650px) {
+      .sources-page {
+        padding-top: 28px;
+      }
+
+      .sources-list {
+        grid-template-columns: 1fr;
+      }
+
+      .sources-filter {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main class="sources-page">
+    <section class="sources-intro">
+      <p>LuxyGirls Archive / DATABASE</p>
+      <h1>資料來源索引</h1>
+      <p>集中整理人物、團體、活動及媒體資料的公開來源。</p>
+    </section>
+
+    <section class="sources-stats">
+      <div class="sources-stat">
+        <strong id="source-total">—</strong>
+        <span>來源總數</span>
+      </div>
+      <div class="sources-stat">
+        <strong id="source-types">—</strong>
+        <span>來源類型</span>
+      </div>
+      <div class="sources-stat">
+        <strong id="source-pending">—</strong>
+        <span>待確認來源</span>
+      </div>
+    </section>
+
+    <section class="sources-toolbar">
+      <input
+        id="source-search"
+        class="sources-search"
+        type="search"
+        placeholder="搜尋來源名稱、描述或網址……"
+        aria-label="搜尋資料來源"
+      >
+
+      <select id="source-filter" class="sources-filter"
+              aria-label="來源類型篩選">
+        <option value="">全部來源類型</option>
+      </select>
+    </section>
+
+    <section id="sources-list" class="sources-list">
+      <div class="sources-empty">正在載入資料來源……</div>
+    </section>
+
+    <p class="sources-note">
+      資料說明：本頁僅整理已登錄的公開資料來源。
+      尚未確認的來源不會自行補入；來源網址及內容仍應以原始發布頁面為準。
+    </p>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    const escapeHTML = value => String(value ?? "").replace(
+      /[&<>"']/g,
+      char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      })[char]
+    );
+
+    function safeURL(value) {
+      if (typeof value !== "string" || !value.trim()) return "";
+
+      try {
+        const url = new URL(value);
+        if (url.protocol === "https:" || url.protocol === "http:") {
+          return url.href;
+        }
+      } catch (error) {
+        return "";
+      }
+
+      return "";
+    }
+
+    let allSources = [];
+
+    function getSourceName(source) {
+      return source.title || source.name || "未命名來源";
+    }
+
+    function getSourceType(source) {
+      return source.type || "待分類";
+    }
+
+    function renderSources() {
+      const list = document.getElementById("sources-list");
+      const keyword = document.getElementById("source-search")
+        .value.trim().toLowerCase();
+      const type = document.getElementById("source-filter").value;
+
+      const filtered = allSources.filter(source => {
+        const searchable = [
+          getSourceName(source),
+          source.description,
+          source.url,
+          getSourceType(source)
+        ].join(" ").toLowerCase();
+
+        return searchable.includes(keyword) &&
+          (!type || getSourceType(source) === type);
+      });
+
+      if (filtered.length === 0) {
+        list.innerHTML = `
+          <div class="sources-empty">
+            <h2>${keyword || type ? "找不到符合的來源" : "資料來源準備中"}</h2>
+            <p>${keyword || type
+              ? "請調整搜尋條件。"
+              : "目前尚未登錄資料來源，待整理後會在這裡顯示。"}
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = filtered.map(source => {
+        const name = escapeHTML(getSourceName(source));
+        const sourceType = escapeHTML(getSourceType(source));
+        const description = escapeHTML(
+          source.description || "尚無來源說明。"
+        );
+        const url = safeURL(source.url);
+
+        return `
+          <article class="source-card">
+            <span class="source-type">${sourceType}</span>
+            <h2>${name}</h2>
+            <p class="source-description">${description}</p>
+            ${
+              url
+                ? `<a class="source-url"
+                     href="${escapeHTML(url)}"
+                     target="_blank"
+                     rel="noopener noreferrer">開啟原始來源 ↗</a>`
+                : `<span class="source-url">尚未提供有效網址</span>`
+            }
+            ${
+              source.updatedAt
+                ? `<div class="source-date">更新日期：${escapeHTML(source.updatedAt)}</div>`
+                : ""
+            }
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderStats() {
+      const types = new Set(
+        allSources.map(getSourceType)
+      );
+
+      const pending = allSources.filter(source =>
+        !safeURL(source.url)
+      ).length;
+
+      document.getElementById("source-total").textContent =
+        allSources.length;
+
+      document.getElementById("source-types").textContent =
+        types.size;
+
+      document.getElementById("source-pending").textContent =
+        pending;
+
+      const filter = document.getElementById("source-filter");
+
+      [...types].sort().forEach(type => {
+        const option = document.createElement("option");
+        option.value = type;
+        option.textContent = type;
+        filter.appendChild(option);
+      });
+    }
+
+    async function loadSources() {
+      const list = document.getElementById("sources-list");
+
+      try {
+        const response = await fetch(
+          "./sources.json?updated=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("無法讀取 sources.json");
+        }
+
+        const sources = await response.json();
+
+        if (!Array.isArray(sources)) {
+          throw new Error("資料來源格式不正確");
+        }
+
+        allSources = sources.filter(source =>
+          source && typeof source === "object" &&
+          !Array.isArray(source)
+        );
+
+        renderStats();
+        renderSources();
+
+      } catch (error) {
+        console.error(error);
+        list.innerHTML = `
+          <div class="sources-empty">
+            <h2>資料來源載入失敗</h2>
+            <p>請確認 sources.json 與 sources.html 位於相同資料夾。</p>
+          </div>
+        `;
+      }
+    }
+
+    document.getElementById("source-search")
+      .addEventListener("input", renderSources);
+
+    document.getElementById("source-filter")
+      .addEventListener("change", renderSources);
+
+    loadSources();
+  </script>
+</body>
+</html>
