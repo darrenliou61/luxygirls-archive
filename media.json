@@ -51,7 +51,12 @@
     "date": "2026-02-16",
     "platform": "YouTube",
     "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。影片說明列出Zoey負責舞蹈編排、Ivanka負責監製與服裝設計，並列有拍攝及場地合作資訊。",
-    "image": "",
+    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube 官方影片縮圖",
+    "imageStatus": "待確認",
+    "imageAlt": "LuxyGirls Y2K 舞池派對官方影片封面",
     "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
     "memberIds": [
       "zoeycho_",
