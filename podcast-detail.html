@@ -363,11 +363,16 @@
       const audioURL = safeURL(podcast.audioUrl);
       const videoId = getYouTubeId(videoURL);
 
-      const categoryName = podcast.category === "original"
-        ? "LuxyGirls 自製節目"
-        : podcast.category === "guest"
-          ? "外部節目受訪"
-          : "Podcast";
+      const categoryName = (
+  podcast.category === "original" ||
+  podcast.category === "group"
+)
+  ? "LuxyGirls 團體節目"
+  : podcast.category === "subgroup"
+    ? "LuxyGirls 小組節目"
+    : podcast.category === "guest"
+      ? "外部節目受訪"
+      : "Podcast";
 
       const episodeText = [
         podcast.episode,
