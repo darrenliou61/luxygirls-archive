@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxyGirls Archive 媒體詳細資料。">
+  <title>媒體詳細資料｜LuxyGirls Archive</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .detail-page {
+      width: min(900px, 92%);
+      margin: 0 auto;
+      padding: 42px 0 72px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 25px;
+      color: var(--muted, #777);
+      text-decoration: none;
+    }
+
+    .detail-heading {
+      margin-bottom: 24px;
+    }
+
+    .detail-heading h1 {
+      margin: 12px 0;
+      line-height: 1.5;
+    }
+
+    .detail-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      color: var(--muted, #777);
+      font-size: 14px;
+    }
+
+    .detail-type {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 20px;
+      background: var(--surface, #f2f2f2);
+      font-size: 13px;
+    }
+
+    .detail-cover {
+      display: block;
+      width: 100%;
+      max-height: 520px;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 16px;
+      background: var(--surface, #f2f2f2);
+      margin: 25px 0 32px;
+    }
+
+    .detail-section {
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border, #e8e8e8);
+    }
+
+    .detail-section h2 {
+      margin: 0 0 15px;
+      font-size: 20px;
+    }
+
+    .detail-description {
+      line-height: 2;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .detail-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--link, #456b91);
+      overflow-wrap: anywhere;
+    }
+
+    .related-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .related-item {
+      display: inline-block;
+      padding: 9px 14px;
+      border: 1px solid var(--border, #e5e5e5);
+      border-radius: 24px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .source-list {
+      padding-left: 20px;
+      line-height: 2;
+    }
+
+    .detail-empty,
+    .detail-error {
+      padding: 55px 20px;
+      border: 1px dashed var(--border, #ddd);
+      border-radius: 14px;
+      text-align: center;
+      line-height: 1.8;
+      color: var(--muted, #777);
+    }
+
+    .detail-error {
+      color: #a33;
+    }
+
+    @media (max-width: 600px) {
+      .detail-page {
+        padding-top: 28px;
+      }
+
+      .detail-heading h1 {
+        font-size: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="site-header"></div>
+
+  <main class="detail-page">
+    <a class="back-link" href="media.html">← 返回媒體資料庫</a>
+
+    <article id="media-detail">
+      <div class="detail-empty">媒體資料載入中...</div>
+    </article>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/common.js"></script>
+
+  <script>
+    const article = document.getElementById("media-detail");
+    const params = new URLSearchParams(location.search);
+    const mediaId = params.get("id");
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[char]);
+    }
+
+    function safeURL(value) {
+      if (!value || typeof value !== "string") return "";
+
+      try {
+        const url = new URL(value, location.href);
+        if (url.protocol === "http:" || url.protocol === "https:") {
+          return url.href;
+        }
+      } catch (error) {}
+
+      return "";
+    }
+
+    function getDate(item) {
+      const value = item.date || item.publishedAt || "";
+      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : "";
+    }
+
+    function renderMembers(memberIds, members) {
+      if (!Array.isArray(memberIds) || !memberIds.length) {
+        return "<p>尚未建立相關成員資料。</p>";
+      }
+
+      const currentMembers = memberIds
+        .map(id => members.find(member => member.handle === id))
+        .filter(member => member && member.status === "現役");
+
+      if (!currentMembers.length) {
+        return "<p>目前沒有可顯示的現役成員資料。</p>";
+      }
+
+      return `
+        <div class="related-list">
+          ${currentMembers.map(member => `
+            <a class="related-item"
+               href="member.html?handle=${encodeURIComponent(member.handle)}">
+              ${escapeHTML(member.display || member.handle)}
+            </a>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    function renderEvents(eventIds, events) {
+      if (!Array.isArray(eventIds) || !eventIds.length) {
+        return "<p>尚未建立相關活動資料。</p>";
+      }
+
+      const relatedEvents = eventIds
+        .map(id => events.find(event => event.id === id))
+        .filter(Boolean);
+
+      if (!relatedEvents.length) {
+        return "<p>目前沒有可顯示的相關活動。</p>";
+      }
+
+      return `
+        <div class="related-list">
+          ${relatedEvents.map(event => `
+            <a class="related-item"
+               href="event.html?id=${encodeURIComponent(event.id)}">
+              ${escapeHTML(event.title || "未命名活動")}
+            </a>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    function renderSources(sources) {
+      if (!Array.isArray(sources) || !sources.length) {
+        return "<p>尚未建立資料來源。</p>";
+      }
+
+      return `
+        <ul class="source-list">
+          ${sources.map(source => {
+            if (typeof source === "string") {
+              const url = safeURL(source);
+              return url
+                ? `<li><a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(url)}</a></li>`
+                : `<li>${escapeHTML(source)}</li>`;
+            }
+
+            const title = source.title || source.name || "資料來源";
+            const url = safeURL(source.url);
+
+            return `
+              <li>
+                ${
+                  url
+                    ? `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(title)}</a>`
+                    : escapeHTML(title)
+                }
+              </li>
+            `;
+          }).join("")}
+        </ul>
+      `;
+    }
+
+    function renderMedia(item, members, events) {
+      const title = item.title || "未命名媒體";
+      const type = item.type || "未分類";
+      const date = getDate(item);
+      const description = item.description || "尚無內容介紹。";
+      const platform = item.platform || "";
+      const image = safeURL(item.image || item.cover || item.thumbnail);
+      const sourceURL = safeURL(item.url || item.sourceUrl || item.link);
+
+      document.title = title + "｜LuxyGirls Archive";
+
+      article.innerHTML = `
+        <header class="detail-heading">
+          <span class="detail-type">${escapeHTML(type)}</span>
+          <h1>${escapeHTML(title)}</h1>
+
+          <div class="detail-meta">
+            <span>${date ? "發布日期：" + escapeHTML(date) : "日期未提供"}</span>
+            ${platform ? `<span>平台：${escapeHTML(platform)}</span>` : ""}
+          </div>
+        </header>
+
+        ${
+          image
+            ? `<img class="detail-cover" src="${escapeHTML(image)}" alt="${escapeHTML(title)}">`
+            : ""
+        }
+
+        <section class="detail-section">
+          <h2>內容介紹</h2>
+          <div class="detail-description">${escapeHTML(description)}</div>
+        </section>
+
+        <section class="detail-section">
+          <h2>原始媒體</h2>
+          ${
+            sourceURL
+              ? `<a class="detail-link" href="${escapeHTML(sourceURL)}" target="_blank" rel="noopener noreferrer">開啟原始內容 ↗</a>`
+              : "<p>尚未提供原始媒體連結。</p>"
+          }
+        </section>
+
+        <section class="detail-section">
+          <h2>相關成員</h2>
+          ${renderMembers(item.memberIds, members)}
+        </section>
+
+        <section class="detail-section">
+          <h2>相關活動</h2>
+          ${renderEvents(item.eventIds, events)}
+        </section>
+
+        <section class="detail-section">
+          <h2>資料來源</h2>
+          ${renderSources(item.sources)}
+        </section>
+      `;
+    }
+
+    async function loadDetail() {
+      if (!mediaId) {
+        article.innerHTML = `
+          <div class="detail-empty">
+            尚未指定媒體資料。
+            <br>
+            請從媒體資料庫選擇一筆內容。
+          </div>
+        `;
+        return;
+      }
+
+      try {
+        const [mediaResponse, memberResponse, eventResponse] = await Promise.all([
+          fetch("media.json?t=" + Date.now(), { cache: "no-store" }),
+          fetch("members.json?t=" + Date.now(), { cache: "no-store" }),
+          fetch("events.json?t=" + Date.now(), { cache: "no-store" })
+        ]);
+
+        if (!mediaResponse.ok || !memberResponse.ok || !eventResponse.ok) {
+          throw new Error("資料讀取失敗");
+        }
+
+        const [mediaData, memberData, eventData] = await Promise.all([
+          mediaResponse.json(),
+          memberResponse.json(),
+          eventResponse.json()
+        ]);
+
+        if (!Array.isArray(mediaData) ||
+            !Array.isArray(memberData) ||
+            !Array.isArray(eventData)) {
+          throw new Error("資料格式不正確");
+        }
+
+        const item = mediaData.find(entry => String(entry.id) === mediaId);
+
+        if (!item) {
+          article.innerHTML = `
+            <div class="detail-empty">
+              找不到這筆媒體資料。
+              <br>
+              請返回媒體資料庫重新選擇。
+            </div>
+          `;
+          return;
+        }
+
+        renderMedia(item, memberData, eventData);
+
+      } catch (error) {
+        console.error("媒體詳細資料載入失敗：", error);
+
+        article.innerHTML = `
+          <div class="detail-error">
+            媒體資料載入失敗，請確認 media.json、members.json 與 events.json。
+          </div>
+        `;
+      }
+    }
+
+    loadDetail();
+  </script>
+
+</body>
+</html>
