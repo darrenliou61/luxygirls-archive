@@ -47,7 +47,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 14px;
-      margin: 24px 0 30px;
+      margin: 24px 0 36px;
     }
 
     .podcast-stat {
@@ -68,8 +68,7 @@
       font-size: 13px;
     }
 
-    /* 三大分類入口 */
-    .podcast-category-grid {
+    .podcast-category-nav {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
@@ -89,42 +88,41 @@
 
     .podcast-category-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 8px 22px rgba(0,0,0,.07);
+      box-shadow: 0 8px 24px rgba(0,0,0,.07);
     }
 
     .podcast-category-number {
       display: block;
       margin-bottom: 12px;
-      color: #58799d;
+      color: #75859a;
       font-size: 12px;
       letter-spacing: 2px;
     }
 
-    .podcast-category-card h3 {
+    .podcast-category-card h2 {
       margin: 0 0 8px;
-      font-size: 18px;
+      font-size: 19px;
     }
 
     .podcast-category-card p {
-      min-height: 44px;
-      margin: 0;
+      min-height: 42px;
+      margin: 0 0 14px;
       color: var(--text-muted, #777);
       font-size: 13px;
       line-height: 1.7;
     }
 
-    .podcast-category-status {
+    .podcast-category-count {
       display: inline-block;
-      margin-top: 14px;
-      padding: 4px 9px;
+      padding: 5px 10px;
       border-radius: 20px;
-      background: #edf1f5;
-      color: #344e6d;
-      font-size: 11px;
+      background: #f1f3f6;
+      color: #52657a;
+      font-size: 12px;
     }
 
     .podcast-section {
-      margin-top: 42px;
+      margin-top: 46px;
       scroll-margin-top: 90px;
     }
 
@@ -159,7 +157,6 @@
     }
 
     .podcast-feature-image {
-      display: block;
       width: 100%;
       aspect-ratio: 16 / 10;
       object-fit: cover;
@@ -172,7 +169,6 @@
       flex-direction: column;
       justify-content: center;
       gap: 10px;
-      min-width: 0;
     }
 
     .podcast-feature-content h3 {
@@ -240,22 +236,6 @@
       background: var(--card-bg, #fff);
       color: inherit;
       font: inherit;
-    }
-
-    .podcast-filter {
-      padding: 11px 15px;
-      border: 1px solid var(--border-color, #ddd);
-      border-radius: 9px;
-      background: var(--card-bg, #fff);
-      color: inherit;
-      font: inherit;
-      cursor: pointer;
-    }
-
-    .podcast-filter.active {
-      background: #243b59;
-      color: #fff;
-      border-color: #243b59;
     }
 
     .podcast-grid {
@@ -356,10 +336,8 @@
       .podcast-feature-image {
         aspect-ratio: 16 / 9;
       }
-    }
 
-    @media (max-width: 650px) {
-      .podcast-category-grid {
+      .podcast-category-nav {
         grid-template-columns: 1fr;
       }
     }
@@ -403,65 +381,72 @@
 
   <main class="podcast-page">
 
-    <!-- 頁面主視覺 -->
     <section class="podcast-hero">
       <div class="eyebrow">LUXYGIRLS ARCHIVE · AUDIO & VIDEO</div>
       <h1>Podcast 節目資料庫</h1>
       <p>
-        收錄 LuxyGirls 團體節目、小組節目，以及成員參與的外部 Podcast 與訪談。
+        收錄 LuxyGirls 團體節目、小組節目與成員參與的外部 Podcast。
         從節目系列、單集內容到參與人物，建立完整的影音資料索引。
       </p>
     </section>
 
-    <!-- 資料統計 -->
     <section class="podcast-stats">
       <div class="podcast-stat">
         <strong id="podcast-total">—</strong>
         <span>已收錄單集</span>
       </div>
+
       <div class="podcast-stat">
         <strong id="podcast-series-total">—</strong>
         <span>節目系列</span>
       </div>
+
       <div class="podcast-stat">
         <strong id="podcast-video-total">—</strong>
         <span>影片連結</span>
       </div>
     </section>
 
-    <!-- 三大分類入口 -->
-    <section class="podcast-category-grid">
+    <nav class="podcast-category-nav" aria-label="Podcast 節目分類">
 
       <a class="podcast-category-card" href="#group-programs">
         <span class="podcast-category-number">CATEGORY 01</span>
-        <h3>LuxyGirls 團體節目</h3>
-        <p>由 LuxyGirls 團體製作或共同參與的 Podcast 節目。</p>
-        <span class="podcast-category-status">Luxy黑白宮</span>
+        <h2>LuxyGirls 團體節目</h2>
+        <p>由 LuxyGirls 團體參與製作的 Podcast 系列。</p>
+        <span class="podcast-category-count" id="group-count">載入中</span>
       </a>
 
       <a class="podcast-category-card" href="#subgroup-programs">
         <span class="podcast-category-number">CATEGORY 02</span>
-        <h3>LuxyGirls 小組節目</h3>
-        <p>由部分成員組成的小組節目，未來持續擴充。</p>
-        <span class="podcast-category-status">資料待補充</span>
+        <h2>LuxyGirls 小組節目</h2>
+        <p>收錄團體內不同成員組合所製作的節目。</p>
+        <span class="podcast-category-count" id="subgroup-count">載入中</span>
       </a>
 
       <a class="podcast-category-card" href="#guest-programs">
         <span class="podcast-category-number">CATEGORY 03</span>
-        <h3>外部節目受訪</h3>
-        <p>收錄成員受邀參與的外部 Podcast 與訪談節目。</p>
-        <span class="podcast-category-status">持續收錄</span>
+        <h2>外部節目受訪</h2>
+        <p>收錄成員參與外部 Podcast、網路節目及訪談。</p>
+        <span class="podcast-category-count" id="guest-count">載入中</span>
       </a>
 
-    </section>
+    </nav>
 
-    <!-- 第一類：團體節目 -->
+    <div class="podcast-toolbar">
+      <input
+        id="podcast-search"
+        class="podcast-search"
+        type="search"
+        placeholder="搜尋節目名稱、集數或關鍵字……"
+        aria-label="搜尋 Podcast"
+      >
+    </div>
+
     <section class="podcast-section" id="group-programs">
-
       <div class="podcast-section-heading">
         <div>
-          <h2>LuxyGirls 團體節目</h2>
-          <p>由 LuxyGirls 團體製作或共同參與的 Podcast 系列</p>
+          <h2>01｜LuxyGirls 團體節目</h2>
+          <p>由 LuxyGirls 團體參與製作的 Podcast 系列</p>
         </div>
       </div>
 
@@ -469,67 +454,43 @@
         <div class="podcast-empty">正在載入節目資料……</div>
       </div>
 
-      <div class="podcast-toolbar">
-        <input
-          id="podcast-search"
-          class="podcast-search"
-          type="search"
-          placeholder="搜尋節目名稱、集數或關鍵字……"
-          aria-label="搜尋 Podcast"
-        >
-
-        <button class="podcast-filter active" data-filter="all">
-          全部單集
-        </button>
-
-        <button class="podcast-filter" data-filter="group">
-          團體節目
-        </button>
-      </div>
-
-      <div id="podcast-list" class="podcast-grid">
+      <div id="group-list" class="podcast-grid">
         <div class="podcast-empty">正在載入資料……</div>
       </div>
-
     </section>
 
-    <!-- 第二類：小組節目 -->
     <section class="podcast-section" id="subgroup-programs">
-
       <div class="podcast-section-heading">
         <div>
-          <h2>LuxyGirls 小組節目</h2>
-          <p>由部分成員組成的小組節目</p>
+          <h2>02｜LuxyGirls 小組節目</h2>
+          <p>收錄團體內不同成員組合所製作的節目</p>
         </div>
       </div>
 
-      <div id="podcast-subgroup-list" class="podcast-grid">
+      <div id="subgroup-list" class="podcast-grid">
         <div class="podcast-empty">
-          小組節目資料待補充，後續開放收錄。
+          <strong>小組節目資料持續整理中</strong><br>
+          後續將依實際節目資料新增。
         </div>
       </div>
-
     </section>
 
-    <!-- 第三類：外部節目受訪 -->
     <section class="podcast-section" id="guest-programs">
-
       <div class="podcast-section-heading">
         <div>
-          <h2>外部節目受訪</h2>
-          <p>LuxyGirls 成員參與的外部 Podcast、網路訪談與節目專訪</p>
+          <h2>03｜外部節目受訪</h2>
+          <p>收錄成員參與外部 Podcast、網路訪談與節目專訪</p>
         </div>
       </div>
 
-      <div id="podcast-guest-list" class="podcast-grid">
+      <div id="guest-list" class="podcast-grid">
         <div class="podcast-empty">
-          外部受訪節目資料持續整理中。
+          <strong>外部受訪節目資料持續整理中</strong><br>
+          後續將收錄成員參與的外部節目及訪談內容。
         </div>
       </div>
-
     </section>
 
-    <!-- 非官方聲明 -->
     <div class="podcast-disclaimer">
       本網站為非官方 LuxyGirls 粉絲資料庫，與團體、經紀公司及節目製作單位無隸屬或合作關係。
       節目名稱、影片及相關內容之權利均屬原權利人所有。
@@ -543,14 +504,14 @@
   <script src="assets/js/common.js"></script>
 
   <script>
-    const podcastList = document.getElementById("podcast-list");
+    const groupList = document.getElementById("group-list");
+    const subgroupList = document.getElementById("subgroup-list");
+    const guestList = document.getElementById("guest-list");
+
     const podcastSearch = document.getElementById("podcast-search");
     const podcastFeatureArea = document.getElementById("podcast-feature-area");
-    const podcastSubgroupList = document.getElementById("podcast-subgroup-list");
-    const podcastGuestList = document.getElementById("podcast-guest-list");
 
     let podcastData = [];
-    let currentFilter = "all";
 
     function escapeHTML(value) {
       return String(value ?? "").replace(/[&<>"']/g, char => ({
@@ -564,7 +525,7 @@
 
     function formatDate(date) {
       if (!date) return "日期待確認";
-      return String(date).replaceAll("-", ".");
+      return date.replaceAll("-", ".");
     }
 
     function getEpisodeLabel(item) {
@@ -573,9 +534,12 @@
         .join(" ");
     }
 
-    // 將舊有 original 分類兼容為團體節目
+    // 相容舊分類 original
     function getCategory(item) {
-      if (item.category === "original" || item.category === "group") {
+      if (
+        item.category === "original" ||
+        item.category === "group"
+      ) {
         return "group";
       }
 
@@ -587,20 +551,17 @@
         return "guest";
       }
 
-      return "other";
+      return "unknown";
     }
 
-    function getCategoryName(item) {
+    function getCategoryLabel(item) {
       const category = getCategory(item);
 
-      const names = {
-        group: "團體節目",
-        subgroup: "小組節目",
-        guest: "外部節目受訪",
-        other: "其他節目"
-      };
+      if (category === "group") return "團體節目";
+      if (category === "subgroup") return "小組節目";
+      if (category === "guest") return "外部節目受訪";
 
-      return names[category];
+      return "Podcast";
     }
 
     function getPodcastImage(item) {
@@ -608,26 +569,14 @@
         return item.image;
       }
 
-      if (item.imageBackup && /^https?:\/\//i.test(item.imageBackup)) {
-        return item.imageBackup;
-      }
-
       if (item.videoUrl) {
-        try {
-          const url = new URL(item.videoUrl);
-          let videoId = "";
+        const match = item.videoUrl.match(/[?&]v=([^&]+)/);
 
-          if (url.hostname.includes("youtu.be")) {
-            videoId = url.pathname.slice(1);
-          } else if (url.hostname.includes("youtube.com")) {
-            videoId = url.searchParams.get("v") || "";
-          }
-
-          if (videoId) {
-            return "https://img.youtube.com/vi/" +
-              encodeURIComponent(videoId) + "/hqdefault.jpg";
-          }
-        } catch (error) {}
+        if (match) {
+          return "https://img.youtube.com/vi/" +
+            encodeURIComponent(match[1]) +
+            "/hqdefault.jpg";
+        }
       }
 
       return "";
@@ -638,8 +587,9 @@
 
       if (!image) {
         return `
-          <div class="${className}"
-               style="display:flex;align-items:center;justify-content:center;color:#888;">
+          <div
+            class="${className}"
+            style="display:flex;align-items:center;justify-content:center;color:#888;">
             Podcast
           </div>
         `;
@@ -660,8 +610,10 @@
       const episode = escapeHTML(getEpisodeLabel(item));
       const title = escapeHTML(item.title || "標題待補");
       const date = escapeHTML(formatDate(item.date));
-      const category = escapeHTML(getCategoryName(item));
-      const detailUrl = "podcast-detail.html?id=" +
+      const category = escapeHTML(getCategoryLabel(item));
+
+      const detailUrl =
+        "podcast-detail.html?id=" +
         encodeURIComponent(item.id);
 
       return `
@@ -696,17 +648,46 @@
       `;
     }
 
-    // 最新團體節目
+    function getSearchableText(item) {
+      return [
+        item.title,
+        item.audioTitle,
+        item.series,
+        item.seriesEn,
+        item.episode,
+        item.part,
+        item.description,
+        item.platform
+      ].join(" ").toLowerCase();
+    }
+
+    function filterBySearch(items) {
+      const keyword = podcastSearch.value.trim().toLowerCase();
+
+      if (!keyword) return items;
+
+      return items.filter(item =>
+        getSearchableText(item).includes(keyword)
+      );
+    }
+
+    function sortByDate(items) {
+      return [...items].sort((a, b) =>
+        (b.date || "").localeCompare(a.date || "")
+      );
+    }
+
     function renderFeature() {
-      const groupPrograms = podcastData
-        .filter(item => getCategory(item) === "group")
-        .sort((a, b) =>
-          (b.date || "").localeCompare(a.date || "")
-        );
+      const groupPrograms = sortByDate(
+        podcastData.filter(item => getCategory(item) === "group")
+      );
 
       if (!groupPrograms.length) {
-        podcastFeatureArea.innerHTML =
-          '<div class="podcast-empty">目前尚無團體節目資料。</div>';
+        podcastFeatureArea.innerHTML = `
+          <div class="podcast-empty">
+            目前尚無團體節目資料。
+          </div>
+        `;
         return;
       }
 
@@ -721,9 +702,7 @@
 
             <span class="podcast-tag">最新收錄節目</span>
 
-            <h3>
-              ${escapeHTML(latest.series || "LuxyGirls Podcast")}
-            </h3>
+            <h3>${escapeHTML(latest.series || "LuxyGirls Podcast")}</h3>
 
             <p>
               ${escapeHTML(getEpisodeLabel(latest))}
@@ -733,21 +712,23 @@
             <p>
               ${escapeHTML(
                 latest.description ||
-                "收錄 LuxyGirls 團體節目單集與相關影音資料。"
+                "收錄 LuxyGirls 團體 Podcast 單集與相關影音資料。"
               )}
             </p>
 
             <div class="podcast-actions">
 
-              <a class="podcast-button"
-                 href="podcast-detail.html?id=${encodeURIComponent(latest.id)}">
+              <a
+                class="podcast-button"
+                href="podcast-detail.html?id=${encodeURIComponent(latest.id)}">
                 查看最新單集
               </a>
 
-              <a class="podcast-button secondary"
-                 href="https://www.youtube.com/playlist?list=PLipMasKagMPs8r8nMCQwe9zB0oVlVn6To"
-                 target="_blank"
-                 rel="noopener noreferrer">
+              <a
+                class="podcast-button secondary"
+                href="https://www.youtube.com/playlist?list=PLipMasKagMPs8r8nMCQwe9zB0oVlVn6To"
+                target="_blank"
+                rel="noopener noreferrer">
                 YouTube 播放清單
               </a>
 
@@ -757,84 +738,40 @@
       `;
     }
 
-    // 團體節目列表
-    function renderGroupList() {
-      const keyword = podcastSearch.value.trim().toLowerCase();
-
-      const filtered = podcastData.filter(item => {
-        const categoryMatch =
-          getCategory(item) === "group";
-
-        const searchable = [
-          item.title,
-          item.audioTitle,
-          item.series,
-          item.episode,
-          item.part,
-          item.description,
-          item.platform
-        ].join(" ").toLowerCase();
-
-        return categoryMatch && searchable.includes(keyword);
-      });
-
-      filtered.sort((a, b) =>
-        (b.date || "").localeCompare(a.date || "")
+    function renderCategoryList(category, container) {
+      const matched = podcastData.filter(
+        item => getCategory(item) === category
       );
 
+      const filtered = sortByDate(filterBySearch(matched));
+
       if (!filtered.length) {
-        podcastList.innerHTML = `
+        const message = podcastSearch.value.trim()
+          ? "沒有符合搜尋條件的節目資料。"
+          : category === "group"
+            ? "目前尚無團體節目資料。"
+            : category === "subgroup"
+              ? "小組節目資料持續整理中。"
+              : "外部受訪節目資料持續整理中。";
+
+        container.innerHTML = `
           <div class="podcast-empty">
-            沒有符合條件的團體節目資料。
+            ${escapeHTML(message)}
           </div>
         `;
+
         return;
       }
 
-      podcastList.innerHTML = filtered.map(createCard).join("");
+      container.innerHTML = filtered.map(createCard).join("");
     }
 
-    // 小組節目列表
-    function renderSubgroupList() {
-      const items = podcastData
-        .filter(item => getCategory(item) === "subgroup")
-        .sort((a, b) =>
-          (b.date || "").localeCompare(a.date || "")
-        );
-
-      if (!items.length) {
-        podcastSubgroupList.innerHTML = `
-          <div class="podcast-empty">
-            小組節目資料待補充，後續開放收錄。
-          </div>
-        `;
-        return;
-      }
-
-      podcastSubgroupList.innerHTML = items.map(createCard).join("");
+    function renderAllLists() {
+      renderCategoryList("group", groupList);
+      renderCategoryList("subgroup", subgroupList);
+      renderCategoryList("guest", guestList);
     }
 
-    // 外部受訪列表
-    function renderGuestList() {
-      const items = podcastData
-        .filter(item => getCategory(item) === "guest")
-        .sort((a, b) =>
-          (b.date || "").localeCompare(a.date || "")
-        );
-
-      if (!items.length) {
-        podcastGuestList.innerHTML = `
-          <div class="podcast-empty">
-            外部受訪節目資料持續整理中。
-          </div>
-        `;
-        return;
-      }
-
-      podcastGuestList.innerHTML = items.map(createCard).join("");
-    }
-
-    // 統計資料
     function renderStats() {
       document.getElementById("podcast-total").textContent =
         podcastData.length;
@@ -848,27 +785,35 @@
 
       document.getElementById("podcast-video-total").textContent =
         podcastData.filter(item => item.videoUrl).length;
+
+      const countGroup = podcastData.filter(
+        item => getCategory(item) === "group"
+      ).length;
+
+      const countSubgroup = podcastData.filter(
+        item => getCategory(item) === "subgroup"
+      ).length;
+
+      const countGuest = podcastData.filter(
+        item => getCategory(item) === "guest"
+      ).length;
+
+      document.getElementById("group-count").textContent =
+        `${countGroup} 筆單集`;
+
+      document.getElementById("subgroup-count").textContent =
+        countSubgroup
+          ? `${countSubgroup} 筆單集`
+          : "資料建置中";
+
+      document.getElementById("guest-count").textContent =
+        countGuest
+          ? `${countGuest} 筆單集`
+          : "資料建置中";
     }
 
-    // 篩選按鈕
-    document.querySelectorAll(".podcast-filter").forEach(button => {
-      button.addEventListener("click", () => {
+    podcastSearch.addEventListener("input", renderAllLists);
 
-        document.querySelectorAll(".podcast-filter").forEach(item => {
-          item.classList.remove("active");
-        });
-
-        button.classList.add("active");
-        currentFilter = button.dataset.filter;
-
-        renderGroupList();
-      });
-    });
-
-    // 搜尋
-    podcastSearch.addEventListener("input", renderGroupList);
-
-    // 載入 Podcast 資料
     async function loadPodcasts() {
       try {
         const response = await fetch("podcasts.json", {
@@ -885,15 +830,11 @@
           throw new Error("Podcast 資料格式錯誤");
         }
 
-        podcastData = data.filter(item =>
-          item && typeof item === "object"
-        );
+        podcastData = data;
 
         renderStats();
         renderFeature();
-        renderGroupList();
-        renderSubgroupList();
-        renderGuestList();
+        renderAllLists();
 
       } catch (error) {
         console.error("Podcast 載入失敗：", error);
@@ -904,9 +845,9 @@
           </div>
         `;
 
-        podcastList.innerHTML = "";
-        podcastSubgroupList.innerHTML = "";
-        podcastGuestList.innerHTML = "";
+        groupList.innerHTML = "";
+        subgroupList.innerHTML = "";
+        guestList.innerHTML = "";
       }
     }
 
