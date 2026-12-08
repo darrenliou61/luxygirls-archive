@@ -36,6 +36,7 @@
     }
 
     .podcast-detail-cover {
+      display: block;
       width: 100%;
       aspect-ratio: 1 / 1;
       object-fit: cover;
@@ -103,6 +104,7 @@
     }
 
     .podcast-player {
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
       border: 0;
@@ -164,7 +166,7 @@
 
     .podcast-source-list {
       display: grid;
-      gap: 10px;
+      gap: 12px;
     }
 
     .podcast-source-item {
@@ -172,15 +174,40 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 10px;
-      padding: 14px 16px;
+      gap: 12px;
+      padding: 15px 16px;
       border: 1px solid #eee;
+      border-radius: 12px;
+    }
+
+    .podcast-source-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .podcast-source-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
       border-radius: 10px;
+      background: #f5f5f5;
+      font-size: 19px;
     }
 
     .podcast-source-name {
       font-weight: 600;
       line-height: 1.6;
+    }
+
+    .podcast-source-note {
+      margin-top: 3px;
+      color: #888;
+      font-size: 12px;
     }
 
     .podcast-source-link {
@@ -192,12 +219,6 @@
 
     .podcast-source-link:hover {
       text-decoration: underline;
-    }
-
-    .podcast-source-note {
-      color: #888;
-      font-size: 12px;
-      margin-top: 3px;
     }
 
     .podcast-empty,
@@ -233,7 +254,9 @@
   <div id="site-header"></div>
 
   <main class="podcast-detail">
-    <a class="podcast-back" href="podcasts.html">← 返回 Podcast 首頁</a>
+    <a class="podcast-back" href="podcasts.html">
+      ← 返回 Podcast 首頁
+    </a>
 
     <div id="podcast-content">
       <div class="podcast-empty">正在載入單集資料……</div>
@@ -247,6 +270,7 @@
   <script>
     const content = document.getElementById("podcast-content");
 
+    // HTML 安全處理
     function escapeHTML(value) {
       return String(value ?? "").replace(/[&<>"']/g, char => ({
         "&": "&amp;",
@@ -257,13 +281,19 @@
       })[char]);
     }
 
+    // 網址安全檢查
     function safeURL(value) {
-      if (typeof value !== "string" || !value.trim()) return "";
+      if (typeof value !== "string" || !value.trim()) {
+        return "";
+      }
 
       try {
         const url = new URL(value, location.href);
 
-        if (url.protocol === "https:" || url.protocol === "http:") {
+        if (
+          url.protocol === "https:" ||
+          url.protocol === "http:"
+        ) {
           return url.href;
         }
       } catch (error) {}
@@ -271,6 +301,7 @@
       return "";
     }
 
+    // 取得 YouTube 影片 ID
     function getYouTubeId(value) {
       if (!value) return "";
 
@@ -287,6 +318,7 @@
           }
 
           const match = url.pathname.match(/\/embed\/([^/?]+)/);
+
           return match ? match[1] : "";
         }
       } catch (error) {}
@@ -294,11 +326,14 @@
       return "";
     }
 
+    // 取得封面圖片
     function getImageURL(podcast) {
       const image = safeURL(podcast.image);
+
       if (image) return image;
 
       const backup = safeURL(podcast.imageBackup);
+
       if (backup) return backup;
 
       const videoId = getYouTubeId(podcast.videoUrl);
@@ -310,19 +345,28 @@
       return "";
     }
 
+    // 基本資料欄位
     function renderMeta(label, value) {
       if (!value) return "";
 
       return `
         <div class="podcast-meta-item">
-          <span class="podcast-meta-label">${escapeHTML(label)}</span>
-          <span class="podcast-meta-value">${escapeHTML(value)}</span>
+          <span class="podcast-meta-label">
+            ${escapeHTML(label)}
+          </span>
+
+          <span class="podcast-meta-value">
+            ${escapeHTML(value)}
+          </span>
         </div>
       `;
     }
 
+    // 主持人及參與成員
     function renderMembers(ids, members, label) {
-      if (!Array.isArray(ids) || !ids.length) return "";
+      if (!Array.isArray(ids) || !ids.length) {
+        return "";
+      }
 
       const matched = ids
         .map(id => members.find(member => member.handle === id))
@@ -336,8 +380,9 @@
 
           <div class="podcast-member-list">
             ${matched.map(member => `
-              <a class="podcast-member-card"
-                 href="member.html?handle=${encodeURIComponent(member.handle)}">
+              <a
+                class="podcast-member-card"
+                href="member.html?handle=${encodeURIComponent(member.handle)}">
 
                 <div class="podcast-member-name">
                   ${escapeHTML(member.display || member.handle)}
@@ -354,90 +399,161 @@
       `;
     }
 
-    // 資料來源名稱與頻道／節目首頁
-    function renderSources(sourceItems, sources) {
-      if (!Array.isArray(sourceItems) || !sourceItems.length) return "";
+    // 統一資料來源顯示
+    function renderSources(sourceItems) {
+      if (!Array.isArray(sourceItems) || !sourceItems.length) {
+        return "";
+      }
 
-      const items = sourceItems.map(item => {
-        if (typeof item === "string") {
-          return sources.find(source => source.id === item) || {
-            title: item,
-            url: ""
-          };
+      const youtubePlaylist = {
+        platform: "YouTube",
+        name: "Luxy黑白宮官方播放清單",
+        description: "LuxyGirls 團體節目影音",
+        icon: "▶",
+        url: "https://www.youtube.com/playlist?list=PLipMasKagMPs8r8nMCQwe9zB0oVlVn6To"
+      };
+
+      const appleProgram = {
+        platform: "Apple Podcasts",
+        name: "Luxy黑白宮",
+        description: "LuxyGirls 團體 Podcast 節目",
+        icon: "◉",
+        url: "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
+      };
+
+      const detected = [];
+
+      sourceItems.forEach(item => {
+        const rawURL = typeof item === "string"
+          ? item
+          : (
+              item.sourceUrl ||
+              item.url ||
+              item.id ||
+              ""
+            );
+
+        const url = safeURL(rawURL);
+
+        const textToCheck = [
+          rawURL,
+          typeof item === "object" ? item.platform : "",
+          typeof item === "object" ? item.type : "",
+          typeof item === "object" ? item.title : "",
+          typeof item === "object" ? item.name : ""
+        ].join(" ").toLowerCase();
+
+        if (
+          textToCheck.includes("youtube.com") ||
+          textToCheck.includes("youtu.be") ||
+          textToCheck.includes("youtube")
+        ) {
+          detected.push(youtubePlaylist);
         }
 
-        return item;
-      }).filter(Boolean);
+        if (
+          textToCheck.includes("podcasts.apple.com") ||
+          textToCheck.includes("apple podcasts") ||
+          textToCheck.includes("apple")
+        ) {
+          detected.push(appleProgram);
+        }
 
-      if (!items.length) return "";
+        // 其他平台只顯示明確提供頻道／節目首頁的資料
+        if (
+          typeof item === "object" &&
+          item !== null &&
+          !textToCheck.includes("youtube") &&
+          !textToCheck.includes("apple")
+        ) {
+          const channelURL = safeURL(
+            item.channelUrl ||
+            item.homepageUrl ||
+            item.programUrl ||
+            item.platformUrl
+          );
+
+          if (channelURL) {
+            detected.push({
+              platform: item.platform || item.type || "其他平台",
+              name: item.channelName ||
+                item.programName ||
+                item.title ||
+                item.name ||
+                "官方頻道",
+              description: item.description || "",
+              icon: "↗",
+              url: channelURL
+            });
+          }
+        }
+      });
+
+      // 去除重複平台
+      const uniqueSources = [
+        ...new Map(
+          detected.map(source => [
+            source.platform + "|" + source.name,
+            source
+          ])
+        ).values()
+      ];
+
+      if (!uniqueSources.length) return "";
 
       return `
         <section class="podcast-detail-section">
           <h2>資料來源</h2>
 
           <div class="podcast-source-list">
+            ${uniqueSources.map(source => `
+              <div class="podcast-source-item">
 
-            ${items.map(source => {
-              const platform = source.type || source.platform || "";
-              const title = source.channelName ||
-                source.programName ||
-                source.title ||
-                source.name ||
-                source.id ||
-                "資料來源";
-
-              // 只使用明確標示的頻道／節目首頁網址
-              const channelURL = safeURL(
-                source.channelUrl ||
-                source.channelURL ||
-                source.homepageUrl ||
-                source.programUrl ||
-                source.platformUrl
-              );
-
-              const displayName = platform
-                ? `${platform}｜${title}`
-                : title;
-
-              return `
-                <div class="podcast-source-item">
+                <div class="podcast-source-info">
+                  <div class="podcast-source-icon">
+                    ${escapeHTML(source.icon)}
+                  </div>
 
                   <div>
                     <div class="podcast-source-name">
-                      ${escapeHTML(displayName)}
+                      ${escapeHTML(source.platform)}｜
+                      ${escapeHTML(source.name)}
                     </div>
 
                     ${source.description
-                      ? `<div class="podcast-source-note">${escapeHTML(source.description)}</div>`
+                      ? `
+                        <div class="podcast-source-note">
+                          ${escapeHTML(source.description)}
+                        </div>
+                      `
                       : ""
                     }
                   </div>
-
-                  ${channelURL
-                    ? `<a class="podcast-source-link"
-                         href="${escapeHTML(channelURL)}"
-                         target="_blank"
-                         rel="noopener noreferrer">
-                         前往頻道／節目頁 ↗
-                       </a>`
-                    : ""
-                  }
-
                 </div>
-              `;
-            }).join("")}
 
+                <a
+                  class="podcast-source-link"
+                  href="${escapeHTML(source.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  前往出處 ↗
+                </a>
+
+              </div>
+            `).join("")}
           </div>
         </section>
       `;
     }
 
-    function renderPodcast(podcast, members, sources) {
+    // 顯示 Podcast 單集
+    function renderPodcast(podcast, members) {
       const imageURL = getImageURL(podcast);
       const videoURL = safeURL(podcast.videoUrl);
       const audioURL = safeURL(podcast.audioUrl);
       const videoId = getYouTubeId(videoURL);
 
+      // 三大分類，兼容舊資料 original
       const categoryName = (
         podcast.category === "original" ||
         podcast.category === "group"
@@ -454,8 +570,12 @@
         podcast.part
       ].filter(Boolean).join(" ");
 
-      const title = podcast.title || podcast.audioTitle || "未命名單集";
+      const title =
+        podcast.title ||
+        podcast.audioTitle ||
+        "未命名單集";
 
+      // YouTube 播放器
       const videoSection = videoId ? `
         <section class="podcast-detail-section">
           <h2>影音播放</h2>
@@ -472,14 +592,16 @@
         </section>
       ` : "";
 
+      // 單集播放連結
       const links = [];
 
       if (videoURL) {
         links.push(`
-          <a class="podcast-action-link"
-             href="${escapeHTML(videoURL)}"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a
+            class="podcast-action-link"
+            href="${escapeHTML(videoURL)}"
+            target="_blank"
+            rel="noopener noreferrer">
             前往 YouTube ↗
           </a>
         `);
@@ -487,10 +609,11 @@
 
       if (audioURL) {
         links.push(`
-          <a class="podcast-action-link"
-             href="${escapeHTML(audioURL)}"
-             target="_blank"
-             rel="noopener noreferrer">
+          <a
+            class="podcast-action-link"
+            href="${escapeHTML(audioURL)}"
+            target="_blank"
+            rel="noopener noreferrer">
             收聽 Podcast 音訊 ↗
           </a>
         `);
@@ -508,6 +631,7 @@
         "參與成員"
       );
 
+      // 單集完整內容
       content.innerHTML = `
         <article>
 
@@ -515,11 +639,16 @@
 
             <div>
               ${imageURL
-                ? `<img class="podcast-detail-cover"
-                        src="${escapeHTML(imageURL)}"
-                        alt="${escapeHTML(podcast.imageAlt || title)}"
-                        onerror="this.style.display='none'">`
-                : `<div class="podcast-detail-cover"></div>`
+                ? `
+                  <img
+                    class="podcast-detail-cover"
+                    src="${escapeHTML(imageURL)}"
+                    alt="${escapeHTML(podcast.imageAlt || title)}"
+                    onerror="this.style.display='none'">
+                `
+                : `
+                  <div class="podcast-detail-cover"></div>
+                `
               }
             </div>
 
@@ -542,7 +671,11 @@
               </h1>
 
               ${episodeText
-                ? `<div class="podcast-detail-series">${escapeHTML(episodeText)}</div>`
+                ? `
+                  <div class="podcast-detail-series">
+                    ${escapeHTML(episodeText)}
+                  </div>
+                `
                 : ""
               }
 
@@ -559,7 +692,10 @@
           ${podcast.description ? `
             <section class="podcast-detail-section">
               <h2>單集介紹</h2>
-              <div class="podcast-description">${escapeHTML(podcast.description)}</div>
+
+              <div class="podcast-description">
+                ${escapeHTML(podcast.description)}
+              </div>
             </section>
           ` : ""}
 
@@ -568,16 +704,22 @@
           ${links.length ? `
             <section class="podcast-detail-section">
               <h2>收聽與原始連結</h2>
-              <div class="podcast-link-list">${links.join("")}</div>
+
+              <div class="podcast-link-list">
+                ${links.join("")}
+              </div>
             </section>
           ` : ""}
 
           ${hostSection}
           ${memberSection}
-          ${renderSources(podcast.sources, sources)}
+
+          ${renderSources(podcast.sources)}
 
           <section class="podcast-detail-section">
-            <a class="podcast-action-link" href="podcasts.html">
+            <a
+              class="podcast-action-link"
+              href="podcasts.html">
               ← 返回 Podcast 首頁
             </a>
           </section>
@@ -586,6 +728,7 @@
       `;
     }
 
+    // 載入單集資料
     async function loadPodcast() {
       const params = new URLSearchParams(location.search);
       const id = params.get("id");
@@ -598,31 +741,36 @@
             <a href="podcasts.html">返回 Podcast 首頁</a>
           </div>
         `;
+
         return;
       }
 
       try {
-        const [podcastResponse, memberResponse, sourceResponse] =
+        const [podcastResponse, memberResponse] =
           await Promise.all([
             fetch("podcasts.json", { cache: "no-store" }),
-            fetch("members.json", { cache: "no-store" }),
-            fetch("sources.json", { cache: "no-store" })
+            fetch("members.json", { cache: "no-store" })
           ]);
 
         if (!podcastResponse.ok || !memberResponse.ok) {
           throw new Error("資料檔案讀取失敗");
         }
 
-        const podcasts = await podcastResponse.json();
-        const members = await memberResponse.json();
+        const [podcasts, members] = await Promise.all([
+          podcastResponse.json(),
+          memberResponse.json()
+        ]);
 
-        let sources = [];
-
-        if (sourceResponse.ok) {
-          sources = await sourceResponse.json();
+        if (
+          !Array.isArray(podcasts) ||
+          !Array.isArray(members)
+        ) {
+          throw new Error("資料格式不正確");
         }
 
-        const podcast = podcasts.find(item => item.id === id);
+        const podcast = podcasts.find(
+          item => item.id === id
+        );
 
         if (!podcast) {
           content.innerHTML = `
@@ -632,16 +780,17 @@
               <a href="podcasts.html">返回 Podcast 首頁</a>
             </div>
           `;
+
           return;
         }
 
-        renderPodcast(podcast, members, sources);
+        renderPodcast(podcast, members);
 
         document.title =
           `${podcast.title || "Podcast 單集"}｜LuxyGirls Archive`;
 
       } catch (error) {
-        console.error(error);
+        console.error("Podcast 載入失敗：", error);
 
         content.innerHTML = `
           <div class="podcast-error">
