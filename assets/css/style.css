@@ -1,0 +1,330 @@
+
+/* =========================================
+   LuxyGirls Archive
+   Global Stylesheet
+   Version: 1.0
+========================================= */
+
+:root {
+  --lga-bg: #f7f7f8;
+  --lga-surface: #ffffff;
+  --lga-text: #24242a;
+  --lga-muted: #777781;
+  --lga-border: #e8e8ec;
+  --lga-primary: #303044;
+  --lga-accent: #b99aab;
+  --lga-accent-light: #f3edf1;
+  --lga-radius: 16px;
+  --lga-content-width: 1120px;
+  --lga-shadow: 0 8px 28px rgba(30, 30, 45, 0.06);
+}
+
+/* 基礎設定 */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--lga-bg);
+  color: var(--lga-text);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Noto Sans TC",
+    "Microsoft JhengHei",
+    sans-serif;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* 共用容器 */
+
+.lga-container {
+  width: min(
+    calc(100% - 40px),
+    var(--lga-content-width)
+  );
+  margin-inline: auto;
+}
+
+.lga-main {
+  min-height: 65vh;
+  padding-top: 32px;
+  padding-bottom: 64px;
+}
+
+/* 頁首 */
+
+.lga-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--lga-border);
+  backdrop-filter: blur(12px);
+}
+
+.lga-header-inner {
+  width: min(
+    calc(100% - 40px),
+    var(--lga-content-width)
+  );
+  min-height: 76px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.lga-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  flex-shrink: 0;
+}
+
+.lga-brand-name {
+  color: var(--lga-primary);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.lga-brand-subtitle {
+  margin-top: 5px;
+  color: var(--lga-muted);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.lga-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lga-nav a {
+  padding: 9px 14px;
+  border-radius: 999px;
+  color: var(--lga-muted);
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.lga-nav a:hover,
+.lga-nav a.is-active {
+  background: var(--lga-accent-light);
+  color: var(--lga-primary);
+}
+
+.lga-menu-button {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--lga-border);
+  border-radius: 12px;
+  background: var(--lga-surface);
+  color: var(--lga-primary);
+  font-size: 21px;
+}
+
+/* 頁尾 */
+
+.lga-footer {
+  padding: 32px 20px;
+  background: #292936;
+  color: #ffffff;
+}
+
+.lga-footer-inner {
+  width: min(100%, var(--lga-content-width));
+  margin-inline: auto;
+}
+
+.lga-footer-title {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+
+.lga-footer-description {
+  margin: 0;
+  color: #d0d0d8;
+  font-size: 13px;
+}
+
+.lga-footer-note {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: #b8b8c2;
+  font-size: 12px;
+}
+
+/* 共用標題 */
+
+.lga-page-heading {
+  margin-bottom: 28px;
+}
+
+.lga-page-heading h1 {
+  margin: 0;
+  color: var(--lga-primary);
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1.3;
+}
+
+.lga-page-heading p {
+  margin: 10px 0 0;
+  color: var(--lga-muted);
+  font-size: 14px;
+}
+
+/* 共用卡片 */
+
+.lga-card {
+  padding: 22px;
+  border: 1px solid var(--lga-border);
+  border-radius: var(--lga-radius);
+  background: var(--lga-surface);
+  box-shadow: var(--lga-shadow);
+}
+
+.lga-card-title {
+  margin: 0 0 12px;
+  color: var(--lga-primary);
+  font-size: 18px;
+  font-weight: 750;
+}
+
+/* 標籤 */
+
+.lga-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--lga-accent-light);
+  color: var(--lga-primary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+/* 連結按鈕 */
+
+.lga-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 42px;
+  padding: 9px 18px;
+  border: 1px solid var(--lga-primary);
+  border-radius: 999px;
+  background: var(--lga-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 650;
+  transition: 0.2s ease;
+}
+
+.lga-button:hover {
+  background: #48485e;
+}
+
+/* 響應式：平板與手機 */
+
+@media (max-width: 760px) {
+  .lga-container {
+    width: min(calc(100% - 28px), var(--lga-content-width));
+  }
+
+  .lga-header-inner {
+    width: calc(100% - 28px);
+    min-height: 68px;
+  }
+
+  .lga-brand-name {
+    font-size: 18px;
+  }
+
+  .lga-menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lga-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 12px 14px 18px;
+    border-bottom: 1px solid var(--lga-border);
+    background: #ffffff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .lga-nav.is-open {
+    display: flex;
+  }
+
+  .lga-nav a {
+    padding: 12px 16px;
+    border-radius: 10px;
+  }
+
+  .lga-main {
+    padding-top: 24px;
+    padding-bottom: 44px;
+  }
+
+  .lga-card {
+    padding: 17px;
+  }
+
+  .lga-footer {
+    padding: 26px 16px;
+  }
+}
+
+/* 無障礙焦點 */
+
+.lga-nav a:focus-visible,
+.lga-menu-button:focus-visible,
+.lga-button:focus-visible {
+  outline: 3px solid var(--lga-accent);
+  outline-offset: 3px;
+}
