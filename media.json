@@ -44,30 +44,26 @@
     ],
     "updatedAt": "2026-12-08"
   },
-{
-  "id": "media-20260216-y2k-party",
-  "title": "LuxyGirls｜Y2K 舞池派對",
-  "type": "官方影音",
-  "date": "2026-02-16",
-  "platform": "YouTube",
-
-  "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
-  "imageType": "external",
-  "imageSource": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-  "imageOriginal": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
-  "imageStatus": "已確認",
-  "imageAlt": "LuxyGirls Y2K 舞池派對影片封面",
-
-  "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。",
-  "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-  "memberIds": [
-    "zoeycho_",
-    "ivankahua"
-  ],
-  "eventIds": [],
-  "sources": [],
-  "updatedAt": "2026-12-08"
-},
+  {
+    "id": "media-20260216-y2k-party",
+    "title": "LuxyGirls｜Y2K 舞池派對",
+    "type": "官方影音",
+    "date": "2026-02-16",
+    "platform": "YouTube",
+    "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。影片說明列出Zoey負責舞蹈編排、Ivanka負責監製與服裝設計，並列有拍攝及場地合作資訊。",
+    "image": "",
+    "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
+        "url": "https://www.youtube.com/watch?v=s6ar12AcnhU"
+      }
+    ],
     "updatedAt": "2026-12-08"
   },
   {
