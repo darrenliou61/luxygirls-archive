@@ -7,356 +7,471 @@
 <meta name="description" content="LuxyGirls Archive 現役成員人物介紹。">
 <title>人物介紹｜LuxyGirls Archive</title>
 
+<!-- 共用樣式 -->
+<link rel="stylesheet" href="./assets/css/style.css">
+
+<!-- 共用頁首與頁尾 -->
+<script src="./assets/js/common.js" defer></script>
+
 <style>
-:root{
-  --ink:#24242a;
-  --muted:#777783;
-  --paper:#f7f6f3;
-  --line:#e8e5df;
-  --accent:#a98772;
-  --dark:#29272a;
+:root {
+  --ink: #24242a;
+  --muted: #777783;
+  --paper: #f7f6f3;
+  --line: #e8e5df;
+  --accent: #a98772;
 }
-*{box-sizing:border-box}
-body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:Inter,-apple-system,BlinkMacSystemFont,
-  "Noto Sans TC","PingFang TC",sans-serif;
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Noto Sans TC", "PingFang TC", sans-serif;
 }
-header{
-  padding:22px max(22px,calc((100% - 960px)/2));
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-bottom:1px solid var(--line);
-  background:#fff;
+
+.profile-main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 42px 24px 80px;
 }
-.logo{
-  font-family:Georgia,serif;
-  letter-spacing:.16em;
-  font-size:18px;
+
+.profile-back {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 12px;
+  color: var(--accent);
 }
-.tag{
-  font-size:11px;
-  letter-spacing:.12em;
-  color:var(--muted);
+
+.profile-card {
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 2px;
 }
-a{color:var(--accent);text-decoration:none}
-a:hover{opacity:.7}
-main{
-  max-width:960px;
-  margin:0 auto;
-  padding:48px 24px 80px;
+
+.profile-hero {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 36px;
+  align-items: center;
 }
-.back{
-  font-size:12px;
-  display:inline-block;
-  margin-bottom:28px;
+
+.profile-avatar {
+  width: 190px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: var(--paper);
+  border-radius: 2px;
 }
-.profile{
-  background:#fff;
-  border:1px solid var(--line);
-  padding:clamp(24px,5vw,48px);
+
+.profile-avatar-placeholder {
+  width: 190px;
+  aspect-ratio: 1;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: 36px;
 }
-.hero{
-  display:grid;
-  grid-template-columns:190px 1fr;
-  gap:36px;
-  align-items:center;
+
+.profile-eyebrow {
+  font-size: 11px;
+  letter-spacing: .18em;
+  color: var(--accent);
+  text-transform: uppercase;
 }
-.avatar{
-  width:190px;
-  aspect-ratio:1;
-  object-fit:cover;
-  background:var(--paper);
-  border-radius:2px;
+
+.profile-name {
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: clamp(36px, 6vw, 58px);
+  font-weight: 500;
+  margin: 12px 0 8px;
+  line-height: 1.2;
 }
-.avatar-placeholder{
-  width:190px;
-  aspect-ratio:1;
-  background:var(--paper);
-  display:grid;
-  place-items:center;
-  color:var(--muted);
-  font-family:Georgia,serif;
-  font-size:36px;
+
+.profile-handle {
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
 }
-.eyebrow{
-  font-size:11px;
-  letter-spacing:.18em;
-  color:var(--accent);
-  text-transform:uppercase;
+
+.profile-status {
+  display: inline-block;
+  margin-top: 18px;
+  border: 1px solid #dbe5dc;
+  color: #657b69;
+  padding: 6px 10px;
+  font-size: 11px;
 }
-h1{
-  font-family:Georgia,"Noto Serif TC",serif;
-  font-size:clamp(36px,6vw,58px);
-  font-weight:500;
-  margin:12px 0 8px;
+
+.profile-bio {
+  font-size: 15px;
+  line-height: 2;
+  margin: 30px 0;
+  color: #555;
+  white-space: pre-line;
 }
-.handle{font-size:13px;color:var(--muted)}
-.status{
-  display:inline-block;
-  margin-top:18px;
-  border:1px solid #dbe5dc;
-  color:#657b69;
-  padding:6px 10px;
-  font-size:11px;
+
+.profile-section-title {
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-weight: 500;
+  font-size: 24px;
+  margin: 38px 0 14px;
 }
-.bio{
-  font-size:15px;
-  line-height:2;
-  margin:30px 0;
-  color:#555;
-  white-space:pre-line;
+
+.profile-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 30px;
+  margin: 0;
 }
-h2{
-  font-family:Georgia,"Noto Serif TC",serif;
-  font-weight:500;
-  font-size:24px;
-  margin:38px 0 14px;
+
+.profile-field {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
 }
-dl{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:0 30px;
-  margin:0;
+
+.profile-field dt {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
 }
-dl div{
-  padding:14px 0;
-  border-bottom:1px solid var(--line);
+
+.profile-field dd {
+  margin: 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
 }
-dt{font-size:11px;color:var(--muted);margin-bottom:6px}
-dd{margin:0;font-size:14px}
-ul{padding-left:20px;line-height:2;font-size:14px}
-.links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
-.source-list{font-size:12px;line-height:2;word-break:break-all}
-.empty{color:var(--muted);font-size:13px;line-height:1.9}
-.special{
-  margin-top:24px;
-  padding:22px;
-  background:#f8f6f2;
-  border-left:2px solid var(--accent);
+
+.profile-experience {
+  padding-left: 20px;
+  line-height: 2;
+  font-size: 14px;
 }
-.special-title{
-  font-family:Georgia,"Noto Serif TC",serif;
-  font-size:20px;
-  margin-bottom:10px;
+
+.profile-links {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
 }
-footer{
-  background:var(--dark);
-  color:#fff;
-  padding:30px 24px;
-  text-align:center;
-  font-size:11px;
-  line-height:1.9;
+
+.profile-source-list {
+  font-size: 12px;
+  line-height: 2;
+  overflow-wrap: anywhere;
 }
-@media(max-width:560px){
-  header{padding:18px 20px}
-  main{padding:30px 16px 54px}
-  .profile{padding:24px 20px}
-  .hero{grid-template-columns:1fr;gap:22px}
-  .avatar,.avatar-placeholder{
-    width:100%;
-    max-width:220px;
+
+.profile-empty {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.profile-special {
+  margin-top: 24px;
+  padding: 22px;
+  background: #f8f6f2;
+  border-left: 2px solid var(--accent);
+}
+
+.profile-special-title {
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+@media(max-width:560px) {
+  .profile-main {
+    padding: 30px 16px 54px;
   }
-  dl{grid-template-columns:1fr}
+
+  .profile-card {
+    padding: 24px 20px;
+  }
+
+  .profile-hero {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .profile-avatar,
+  .profile-avatar-placeholder {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .profile-fields {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
 
 <body>
-<header>
-  <div>
-    <div class="logo">LUXYGIRLS ARCHIVE</div>
-    <div class="tag">UNOFFICIAL FAN DATABASE</div>
-  </div>
-  <a href="./index.html">返回成員總覽</a>
-</header>
 
-<main>
-  <a class="back" href="./index.html">← 返回現役成員</a>
+<!-- 共用頁首 -->
+<div id="site-header"></div>
 
-  <article class="profile" id="profile">
-    <div class="empty">正在載入人物資料…</div>
+<main class="profile-main">
+
+  <a class="profile-back" href="./index.html">
+    ← 返回現役成員
+  </a>
+
+  <article class="profile-card" id="profile">
+    <div class="profile-empty">正在載入人物資料…</div>
   </article>
+
 </main>
 
-<footer>
-  本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。
-</footer>
+<!-- 共用頁尾 -->
+<div id="site-footer"></div>
 
 <script>
+"use strict";
+
 const params = new URLSearchParams(location.search);
 const handle = params.get("handle");
 const profile = document.getElementById("profile");
 
-const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({
-  "&":"&amp;",
-  "<":"&lt;",
-  ">":"&gt;",
-  '"':"&quot;",
-  "'":"&#39;"
-}[c]));
+const esc = value =>
+  String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[c]));
 
-function safeUrl(value){
-  try{
+function safeUrl(value) {
+  try {
     const url = new URL(value);
-    return ["https:","http:"].includes(url.protocol)
+
+    return ["https:", "http:"].includes(url.protocol)
       ? url.href
       : "";
-  }catch{
+  } catch {
     return "";
   }
 }
 
-function showError(message){
-  profile.innerHTML = `<p class="empty">${esc(message)}</p>`;
+function showError(message) {
+  profile.innerHTML =
+    `<p class="profile-empty">${esc(message)}</p>`;
 }
 
-function show(m){
+function formatBirthday(value) {
+  if (!value) return "尚未公開";
 
-  document.title = `${m.display || m.handle}｜LuxyGirls Archive`;
+  const match = /^(\d{2})-(\d{2})$/.exec(String(value));
+
+  if (!match) return esc(value);
+
+  return `${match[1]} 月 ${match[2]} 日`;
+}
+
+function renderSocialLinks(socials) {
+  const labels = {
+    instagram: "Instagram",
+    team: "團隊官方帳號",
+    related: "相關品牌／帳號",
+    facebook: "Facebook",
+    youtube: "YouTube",
+    tiktok: "TikTok"
+  };
+
+  const links = Object.entries(socials || {})
+    .filter(([key, value]) => safeUrl(value))
+    .map(([key, value]) => `
+      <a
+        href="${esc(safeUrl(value))}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        ${esc(labels[key] || key)} ↗
+      </a>
+    `);
+
+  return links.length
+    ? links.join("")
+    : '<span class="profile-empty">尚未提供社群連結</span>';
+}
+
+function renderSources(sources) {
+  if (!Array.isArray(sources) || !sources.length) {
+    return '<p class="profile-empty">尚未整理可列示的公開資料來源。</p>';
+  }
+
+  const items = sources.map((source, index) => {
+    const url = safeUrl(source);
+
+    if (!url) return "";
+
+    return `
+      <div>
+        <a
+          href="${esc(url)}"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          參考來源 ${index + 1} ↗
+        </a>
+      </div>
+    `;
+  }).filter(Boolean);
+
+  return items.length
+    ? `<div class="profile-source-list">${items.join("")}</div>`
+    : '<p class="profile-empty">尚未整理可列示的公開資料來源。</p>';
+}
+
+function renderExperience(experience) {
+  if (!Array.isArray(experience) || !experience.length) {
+    return '<p class="profile-empty">目前尚無已核實的公開經歷資料。</p>';
+  }
+
+  return `
+    <ul class="profile-experience">
+      ${experience.map(item => `<li>${esc(item)}</li>`).join("")}
+    </ul>
+  `;
+}
+
+function show(m) {
+
+  document.title =
+    `${m.display || m.handle}｜LuxyGirls Archive`;
 
   const socials = m.socials || {};
 
-  const socialLabels = {
-    instagram:"Instagram",
-    team:"團隊官方帳號",
-    related:"相關品牌／帳號",
-    facebook:"Facebook",
-    youtube:"YouTube",
-    tiktok:"TikTok"
-  };
-
-  const socialLinks = Object.entries(socials)
-    .filter(([key,value]) => value && safeUrl(value))
-    .map(([key,value]) => {
-      const label = socialLabels[key] || key;
-      return `<a href="${esc(safeUrl(value))}"
-        target="_blank" rel="noopener noreferrer">
-        ${esc(label)} ↗
-      </a>`;
-    });
-
   const fields = [
-    ["生日",m.birthday
-      ? esc(m.birthday).replace("-", " 月 ") + " 日"
-      : "尚未公開"],
-    ["身高",m.height ? esc(m.height) + " cm" : "尚未公開"],
-    ["團內職務",m.role || "尚未確認"],
-    ["加入時間",m.joinDate || "尚未確認"],
-    ["所屬團體",m.group || "LuxyGirls"],
-    ["資料更新",m.updatedAt || "尚未提供"]
+    ["生日", formatBirthday(m.birthday)],
+    ["身高", m.height ? `${esc(m.height)} cm` : "尚未公開"],
+    ["團內職務", m.role || "尚未確認"],
+    ["加入時間", m.joinDate || "尚未確認"],
+    ["所屬團體", m.group || "LuxyGirls"],
+    ["資料更新", m.updatedAt || "尚未提供"]
   ];
-
-  const experience = Array.isArray(m.experience)
-    ? m.experience
-    : [];
-
-  const sources = Array.isArray(m.sources)
-    ? m.sources
-    : [];
-
-  const experienceHTML = experience.length
-    ? `<ul>${experience.map(item =>
-        `<li>${esc(item)}</li>`
-      ).join("")}</ul>`
-    : `<p class="empty">目前尚無已核實的公開經歷資料。</p>`;
-
-  const sourcesHTML = sources.length
-    ? `<div class="source-list">${
-        sources.map((source,index) => {
-          const url = safeUrl(source);
-          return url
-            ? `<div><a href="${esc(url)}"
-                target="_blank" rel="noopener noreferrer">
-                參考來源 ${index + 1} ↗
-              </a></div>`
-            : "";
-        }).join("")
-      }</div>`
-    : `<p class="empty">尚未整理可列示的公開資料來源。</p>`;
 
   const imageURL = safeUrl(m.image || "");
 
   const avatarHTML = imageURL
-    ? `<img class="avatar"
+    ? `
+      <img
+        class="profile-avatar"
+        id="profile-avatar"
         src="${esc(imageURL)}"
-        alt="${esc(m.display)}"
-        onerror="this.outerHTML='<div class=&quot;avatar-placeholder&quot;>LG</div>'">`
-    : `<div class="avatar-placeholder">LG</div>`;
+        alt="${esc(m.display || m.handle)}"
+      >
+    `
+    : `
+      <div class="profile-avatar-placeholder">LG</div>
+    `;
 
-  const isFounder = /創辦人|創團|Founder/i.test(m.role || "");
+  const isFounder =
+    /創辦人|創團|Founder/i.test(m.role || "");
 
   profile.innerHTML = `
-    <section class="hero">
+    <section class="profile-hero">
+
       ${avatarHTML}
+
       <div>
-        <div class="eyebrow">CURRENT MEMBER · LUXYGIRLS</div>
-        <h1>${esc(m.display || m.handle)}</h1>
-        <div class="handle">@${esc(m.handle)}</div>
-        <span class="status">${esc(m.status || "現役")}</span>
+        <div class="profile-eyebrow">
+          CURRENT MEMBER · LUXYGIRLS
+        </div>
+
+        <h1 class="profile-name">
+          ${esc(m.display || m.handle)}
+        </h1>
+
+        <div class="profile-handle">
+          @${esc(m.handle)}
+        </div>
+
+        <span class="profile-status">
+          ${esc(m.status || "現役")}
+        </span>
       </div>
+
     </section>
 
-    <p class="bio">
+    <p class="profile-bio">
       ${m.bio
         ? esc(m.bio)
         : "人物介紹資料持續整理中，後續將依本人或官方公開資訊補充。"}
     </p>
 
     ${isFounder ? `
-      <section class="special">
-        <div class="eyebrow">FOUNDER PROFILE</div>
-        <div class="special-title">創辦人與幕後製作</div>
-        <p class="bio" style="margin:0">
-          本頁收錄創辦人身分、團隊經營、服裝設計、
-          影像製作及相關公開企劃紀錄。
+      <section class="profile-special">
+        <div class="profile-eyebrow">FOUNDER PROFILE</div>
+
+        <div class="profile-special-title">
+          創辦人資料
+        </div>
+
+        <p class="profile-empty">
+          本區將依可查證的公開資料補充創辦人相關介紹與紀錄。
         </p>
       </section>
     ` : ""}
 
-    <h2>基本資料</h2>
-    <dl>
-      ${fields.map(([key,value]) =>
-        `<div>
+    <h2 class="profile-section-title">基本資料</h2>
+
+    <dl class="profile-fields">
+      ${fields.map(([key, value]) => `
+        <div class="profile-field">
           <dt>${esc(key)}</dt>
-          <dd>${esc(value)}</dd>
-        </div>`
-      ).join("")}
+          <dd>${value}</dd>
+        </div>
+      `).join("")}
     </dl>
 
-    <h2>公開經歷</h2>
-    ${experienceHTML}
+    <h2 class="profile-section-title">公開經歷</h2>
 
-    <h2>社群連結</h2>
-    <div class="links">
-      ${socialLinks.length
-        ? socialLinks.join("")
-        : '<span class="empty">尚未提供社群連結</span>'}
+    ${renderExperience(m.experience)}
+
+    <h2 class="profile-section-title">社群連結</h2>
+
+    <div class="profile-links">
+      ${renderSocialLinks(socials)}
     </div>
 
-    <h2>資料來源</h2>
-    ${sourcesHTML}
+    <h2 class="profile-section-title">資料來源</h2>
+
+    ${renderSources(m.sources)}
   `;
+
+  const avatar = document.getElementById("profile-avatar");
+
+  if (avatar) {
+    avatar.addEventListener("error", function () {
+      const placeholder = document.createElement("div");
+      placeholder.className = "profile-avatar-placeholder";
+      placeholder.textContent = "LG";
+      avatar.replaceWith(placeholder);
+    });
+  }
 }
 
-async function loadProfile(){
+async function loadProfile() {
 
-  if(!handle){
+  if (!handle) {
     showError("缺少人物帳號參數，請從成員總覽進入個人頁。");
     return;
   }
 
-  try{
+  try {
 
     const response = await fetch(
       "./members.json?updated=" + Date.now(),
-      {cache:"no-store"}
+      { cache: "no-store" }
     );
 
-    if(!response.ok){
+    if (!response.ok) {
       throw new Error(
         "members.json 讀取失敗，HTTP 狀態：" + response.status
       );
@@ -364,8 +479,10 @@ async function loadProfile(){
 
     const list = await response.json();
 
-    if(!Array.isArray(list)){
-      throw new Error("members.json 格式錯誤：資料最外層必須是陣列。");
+    if (!Array.isArray(list)) {
+      throw new Error(
+        "members.json 格式錯誤：資料最外層必須是陣列。"
+      );
     }
 
     const member = list.find(item =>
@@ -373,27 +490,27 @@ async function loadProfile(){
       item.status === "現役"
     );
 
-    if(!member){
+    if (!member) {
       showError("找不到這位現役成員：" + handle);
       return;
     }
 
     show(member);
 
-  }catch(error){
+  } catch (error) {
 
-    console.error("LuxyGirls Archive:",error);
+    console.error("LuxyGirls Archive:", error);
 
     showError(
       "人物資料載入失敗：" +
       (error.message || "未知錯誤") +
       "。請確認 members.json 是否存在、格式正確，且與 member.html 位於同一資料夾。"
     );
-
   }
 }
 
 loadProfile();
 </script>
+
 </body>
 </html>
