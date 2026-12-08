@@ -1,167 +1,740 @@
-
 [
   {
-    "id": "media-20251030-luxy-black-white-ep4",
-    "title": "EP4完整版！投資啦啦隊竟然瑟瑟發抖的進良與典林來啦｜Luxy黑白宮",
-    "type": "官方影音",
-    "date": "2025-10-30",
-    "platform": "YouTube",
-    "description": "LuxyGirls官方頻道發布的《Luxy黑白宮》EP4完整節目。本集邀請進良與典林，內容包含來賓與LuxyGirls的互動、團隊相關話題及生活經驗分享。",
-    "image": "https://img.youtube.com/vi/DFFJVrrKpDU/hqdefault.jpg",
-    "imageBackup": "",
-    "imageType": "external",
-    "imageSource": "YouTube 官方影片縮圖",
-    "imageStatus": "待確認",
-    "imageAlt": "Luxy黑白宮 EP4 官方節目封面",
-    "url": "https://www.youtube.com/watch?v=DFFJVrrKpDU",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [
-      {
-        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
-        "url": "https://www.youtube.com/watch?v=DFFJVrrKpDU"
-      }
-    ],
-    "updatedAt": "2026-12-08"
-  },
-  {
-    "id": "media-20250801-jones-cup-highlights",
-    "title": "才一分鐘而已給我看爆｜中華藍國家隊啦啦隊代表 44 屆瓊斯盃精華",
-    "type": "官方影音",
-    "date": "2025-08-01",
-    "platform": "YouTube",
-    "description": "LuxyGirls官方發布的第44屆瓊斯盃應援精華影片，記錄團隊於賽事期間的啦啦隊表演。官方影片說明列有參與成員及拍攝團隊資訊。",
-    "image": "https://img.youtube.com/vi/evWmhX0jA18/hqdefault.jpg",
-    "imageBackup": "",
-    "imageType": "external",
-    "imageSource": "YouTube 官方影片縮圖",
-    "imageStatus": "待確認",
-    "imageAlt": "LuxyGirls 第44屆瓊斯盃應援精華封面",
-    "url": "https://www.youtube.com/watch?v=evWmhX0jA18",
-    "memberIds": [
-      "nikita.hsu",
-      "ivankahua",
-      "lenna4726",
-      "zoeycho_",
-      "clara62555",
-      "aa0947618960",
-      "jie_ollie214",
-      "acat0324",
-      "natali.manikhina",
-      "djbubbletw",
-      "cutewa555",
-      "nicole___teng",
-      "xixi.0118",
-      "shirley_01_12",
-      "_kaiqi29_",
-      "maisie21315"
-    ],
-    "eventIds": [],
-    "sources": [
-      {
-        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
-        "url": "https://www.youtube.com/watch?v=evWmhX0jA18"
-      }
-    ],
-    "updatedAt": "2026-12-08"
-  },
-  {
-    "id": "media-20250921-cti-interview",
-    "title": "專訪｜LuxyGirls秀健康性感 化質疑為流量「邀酸民多多進場」",
-    "type": "人物專訪",
-    "date": "2025-09-21",
-    "platform": "中天新聞網",
-    "description": "中天新聞邀請泡泡、Zoey（卓穎）與夏芝接受專訪，談論加入LuxyGirls以來的表演經驗、團隊風格，以及面對外界評論的想法。",
+    "handle": "shirley_01_12",
+    "display": "雪莉 Shirley",
+    "status": "現役",
     "image": "",
-    "url": "https://ctinews.com/news/items/JpnqNqVOWM",
-    "memberIds": [
-      "djbubbletw",
-      "zoeycho_",
-      "acat0324"
+    "birthday": "01-12",
+    "height": "170",
+    "role": "表演者、模特兒",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "早期曾於伊林模特兒體系發展，曾參與《DD52》及豹系啦啦隊相關演出，現為 LuxyGirls 表演者。公開使用過 Adela、Sabrina 等工作名稱。",
+    "experience": [
+      "2020｜參與選秀節目《DD52》，所屬雪鑽石組",
+      "2021–2022｜參與 Leopard Girls／電豹女相關演出"
     ],
-    "eventIds": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/shirley_01_12/"
+    },
     "sources": [
-      {
-        "title": "中天新聞網原始報導",
-        "url": "https://ctinews.com/news/items/JpnqNqVOWM"
-      }
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
     ],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-08"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-003",
+      "source-014",
+      "source-024",
+      "source-025"
+    ]
   },
   {
-    "id": "media-20260709-mirror-xixi",
-    "title": "5年很難休一天假 晞晞披露直播主悽慘生活",
-    "type": "人物專訪",
-    "date": "2026-07-09",
-    "platform": "鏡週刊",
-    "description": "鏡週刊人物專訪幻晞，談及過去直播工作的經歷、生活轉變，以及加入LuxyGirls後的發展。",
+    "handle": "xixi.0118",
+    "display": "幻晞 Kim Xi",
+    "status": "現役",
     "image": "",
-    "url": "https://www.mirrormedia.mg/story/amp/20260702ent003",
-    "memberIds": [
-      "xixi.0118"
+    "birthday": "01-18",
+    "height": "",
+    "role": "表演者、內容創作者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "曾從事直播工作，並有赴韓學習經驗；現為 LuxyGirls 表演者，參與團體演出及公開活動。直播年資在不同資料中說法不一，故不列年數。",
+    "experience": [
+      "2024｜以練習生身分參與台灣運動文化展相關活動"
     ],
-    "eventIds": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/xixi.0118/"
+    },
     "sources": [
-      {
-        "title": "鏡週刊原始報導",
-        "url": "https://www.mirrormedia.mg/story/amp/20260702ent003"
-      }
+      "https://www.mirrormedia.mg/story/amp/20260702ent003",
+      "https://jkforum.net/thread-15858907-1-1.html",
+      "https://jkforum.net/thread-15849972-1-1.html"
     ],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-03"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-017",
+      "source-005",
+      "source-004"
+    ]
   },
   {
-    "id": "media-20260216-y2k-party",
-    "title": "LuxyGirls｜Y2K 舞池派對",
-    "type": "官方影音",
-    "date": "2026-02-16",
-    "platform": "YouTube",
-    "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。影片說明列出Zoey負責舞蹈編排、Ivanka負責監製與服裝設計，並列有拍攝及場地合作資訊。",
-    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
-    "imageBackup": "",
-    "imageType": "external",
-    "imageSource": "YouTube 官方影片縮圖",
-    "imageStatus": "待確認",
-    "imageAlt": "LuxyGirls Y2K 舞池派對官方影片封面",
-    "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-    "memberIds": [
-      "zoeycho_",
-      "ivankahua"
+    "handle": "lenna4726",
+    "display": "雅琳 Lenna",
+    "status": "現役",
+    "image": "",
+    "birthday": "01-26",
+    "height": "",
+    "role": "表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/lenna4726/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16"
     ],
-    "eventIds": [],
-    "sources": [
-      {
-        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
-        "url": "https://www.youtube.com/watch?v=s6ar12AcnhU"
-      }
+    "groupIds": [
+      "luxygirls"
     ],
-    "updatedAt": "2026-12-08"
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
   },
   {
-    "id": "media-20260222-behind-scenes",
-    "title": "公主們私底下的樣子原來是...｜幕後花絮",
-    "type": "官方影音",
-    "date": "2026-02-22",
-    "platform": "YouTube",
-    "description": "LuxyGirls官方發布的幕後花絮影片。影片說明列有舞蹈編排、服裝監製、經紀及攝影團隊等製作資訊。",
-    "image": "https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg",
-    "imageBackup": "",
-    "imageType": "external",
-    "imageSource": "YouTube 官方影片縮圖",
-    "imageStatus": "待確認",
-    "imageAlt": "LuxyGirls 幕後花絮官方影片封面",
-    "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
-    "memberIds": [
-      "zoeycho_",
-      "ivankahua",
-      "jchiayu"
+    "handle": "djbubbletw",
+    "display": "泡泡 DJ Bubble",
+    "status": "現役",
+    "image": "",
+    "birthday": "01-31",
+    "height": "",
+    "role": "表演者、DJ",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "DJ 與表演工作者，曾接受媒體專訪分享演藝工作經驗，現為 LuxyGirls 表演者。",
+    "experience": [
+      "2025｜接受中天新聞網專訪"
     ],
-    "eventIds": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/djbubbletw/"
+    },
     "sources": [
-      {
-        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
-        "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw"
-      }
+      "https://ctinews.com/news/items/JpnqNqVOWM"
     ],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-01"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-001"
+    ]
+  },
+  {
+    "handle": "ivankahua",
+    "display": "艾雲 Ivanka",
+    "status": "現役",
+    "image": "",
+    "birthday": "02-01",
+    "height": "",
+    "role": "表演者、創團團長／執行長、團隊管理",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 創團團長及執行長，負責團隊管理、演出統籌與幕後製作，亦參與團體表演。",
+    "experience": [
+      "2023｜帶領 LuxyGirls 參與瓊斯盃中華男籃應援",
+      "2023｜接受媒體專訪，分享團隊應援與管理工作",
+      "2026｜參與 LuxyGirls 官方影片監製及服裝規劃"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/ivankahua/"
+    },
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-04",
+      "role-05"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-018",
+      "source-006"
+    ]
+  },
+  {
+    "handle": "jie_ollie214",
+    "display": "林倢 Ollie",
+    "status": "現役",
+    "image": "",
+    "birthday": "02-14",
+    "height": "165",
+    "role": "表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "曾為 AKB48 Team TP 第一屆正式成員，2023 年於舞台活動中宣布畢業；現為 LuxyGirls 表演者。",
+    "experience": [
+      "2015｜參與 AKB48 台灣徵選",
+      "2018｜加入 TPE48，後隨團體更名為 AKB48 Team TP",
+      "2018｜以 AKB48 Team TP 一期生身分正式出道",
+      "2019｜首次入選 AKB48 Team TP 選拔，參與〈看見夕陽了嗎？〉",
+      "2023｜於「手牽手」舞台宣布畢業"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/jie_ollie214/"
+    },
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-008"
+    ]
+  },
+  {
+    "handle": "sasha.sasaya",
+    "display": "沙沙 Sasha Sasaya",
+    "status": "現役",
+    "image": "",
+    "birthday": "03-12",
+    "height": "",
+    "role": "表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/sasha.sasaya/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "maisie21315",
+    "display": "梅希 Maisie",
+    "status": "現役",
+    "image": "",
+    "birthday": "03-15",
+    "height": "",
+    "role": "表演者、模特兒、內容創作者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 表演者，亦從事模特兒及社群內容創作，參與團體演出、商業拍攝與品牌合作。",
+    "experience": [
+      "參與 LuxyGirls 單曲〈Luxy Light〉及團體公開演出"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/maisie21315/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-08",
+      "role-03"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "acat0324",
+    "display": "夏芝 Vian",
+    "status": "現役",
+    "image": "",
+    "birthday": "03-24",
+    "height": "",
+    "role": "表演者、歌手",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "歌手及表演者，參與 LuxyGirls 團體演出與音樂作品，亦主持《Luxy黑白宮》節目預告。",
+    "experience": [
+      "參與音樂作品〈想你的一到九遍〉、〈溝通不良〉、〈知道嗎〉",
+      "2025｜主持《Luxy黑白宮》EP0 節目預告"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/acat0324/"
+    },
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-09"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "works": [
+      "work-vian-01",
+      "work-vian-02",
+      "work-vian-03"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-001"
+    ]
+  },
+  {
+    "handle": "mita.___u",
+    "display": "宇希 Mita",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-05",
+    "height": "",
+    "role": "表演者、模特兒、內容創作者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 表演者、模特兒及內容創作者，公開內容包含舞蹈、拍攝、旅遊與生活分享；不列為歌手。",
+    "experience": [
+      "參與 LuxyGirls 團體歌曲及公開演出相關內容"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/mita.___u/"
+    },
+    "sources": [
+      "https://www.facebook.com/MitaElfin/",
+      "https://www.instagram.com/reel/DeMWWq1CYVP/"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-08",
+      "role-03"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-010",
+      "source-015"
+    ]
+  },
+  {
+    "handle": "nikita.hsu",
+    "display": "舒子晨 Nikita",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-06",
+    "height": "",
+    "role": "表演者、歌手、藝人、團隊隊長",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "歌手、藝人及表演者，曾參與電視節目與音樂作品，並擔任 LuxyGirls 團隊隊長。",
+    "experience": [
+      "曾參與《大學生了沒》及《超級模王大道2》",
+      "2015｜推出單曲〈鐵血公主〉",
+      "2016｜與夏語心、茵茵組成「犯規小姐」",
+      "2023｜回歸 LuxyGirls 並擔任隊長"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/nikita.hsu/"
+    },
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-09",
+      "role-15",
+      "role-06"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "works": [
+      "work-nikita-01",
+      "work-nikita-02",
+      "work-nikita-03"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-007"
+    ]
+  },
+  {
+    "handle": "cutewa555",
+    "display": "小蛙 Cute Wa",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-15",
+    "height": "155",
+    "role": "表演者、小龍女舞蹈總監",
+    "joinDate": "",
+    "group": "LuxyGirls；Dragon Beauties（小龍女）",
+    "bio": "LuxyGirls 表演者，亦為 Dragon Beauties（小龍女）成員及舞蹈總監。",
+    "experience": [
+      "2022｜加入 Dragon Beauties 培訓體系",
+      "2024｜擔任小龍女舞蹈總監"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/cutewa555/"
+    },
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-07"
+    ],
+    "groupIds": [
+      "luxygirls",
+      "dragon-beauties"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-020",
+      "source-019"
+    ]
+  },
+  {
+    "handle": "pjchen0524",
+    "display": "佩潔 PJ Chen",
+    "status": "現役",
+    "image": "",
+    "birthday": "05-24",
+    "height": "",
+    "role": "表演者、歌手",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "歌手及表演者，曾獲《超級偶像7》亞軍，並擔任 HOt SHOCk 第五代主唱，持續參與現場演出。",
+    "experience": [
+      "2012｜參與《超級偶像7》並獲亞軍",
+      "2020｜加入 HOt SHOCk，擔任第五代主唱"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/pjchen0524/"
+    },
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-09"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-002"
+    ]
+  },
+  {
+    "handle": "clara62555",
+    "display": "克啦啦 Clara",
+    "status": "現役",
+    "image": "",
+    "birthday": "06-25",
+    "height": "",
+    "role": "表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/clara62555/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "natali.manikhina",
+    "display": "娜塔 Natalia",
+    "status": "現役",
+    "image": "",
+    "birthday": "06-27",
+    "height": "",
+    "role": "表演者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "來自俄羅斯，幼年開始學習舞蹈，曾於俄羅斯從事民族舞蹈演出，來台後加入 LuxyGirls。",
+    "experience": [
+      "曾於俄羅斯從事民族舞蹈演出逾兩年",
+      "2023｜接受民視新聞相關報導"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/natali.manikhina/"
+    },
+    "sources": [
+      "https://www.ftvnews.com.tw/news/detail/2023315W0193"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-011"
+    ]
+  },
+  {
+    "handle": "jchiayu",
+    "display": "家伃 Jasmine",
+    "status": "現役",
+    "image": "",
+    "birthday": "07-04",
+    "height": "",
+    "role": "表演者、經紀人（兼任）",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 表演者，兼任官方經紀工作，負責商業演出、活動及品牌合作等對外接洽。",
+    "experience": [
+      "參與 LuxyGirls 官方幕後花絮及《Luxy黑白宮》相關內容"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/jchiayu/"
+    },
+    "sources": [
+      "https://www.instagram.com/jchiayu/"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-12"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-013"
+    ]
+  },
+  {
+    "handle": "zoeycho_",
+    "display": "卓穎 Zoey",
+    "status": "現役",
+    "image": "",
+    "birthday": "08-29",
+    "height": "",
+    "role": "表演者、歌手、舞蹈老師",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "歌手、表演者及舞蹈老師，參與 LuxyGirls 團體演出與音樂活動。",
+    "experience": [
+      "2025｜接受中天新聞網專訪，分享啦啦隊與舞蹈工作經驗"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/zoeycho_/"
+    },
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-09",
+      "role-14"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-001"
+    ]
+  },
+  {
+    "handle": "_kaiqi29_",
+    "display": "愷琪 Qiyana",
+    "status": "現役",
+    "image": "",
+    "birthday": "10-29",
+    "height": "",
+    "role": "表演者、舞蹈老師",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/_kaiqi29_/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-14"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "aa0947618960",
+    "display": "吉吉 Ginny",
+    "status": "現役",
+    "image": "",
+    "birthday": "11-26",
+    "height": "",
+    "role": "表演者、模特兒、Show Girl",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/aa0947618960/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-08",
+      "role-02"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "aaaicek1205",
+    "display": "冰淇淋 Katrina",
+    "status": "現役",
+    "image": "",
+    "birthday": "12-05",
+    "height": "",
+    "role": "表演者、游泳教練、模特兒、內容創作者",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "游泳教練、模特兒及內容創作者，具救生及游泳教學相關資格，亦參與 LuxyGirls 演出。",
+    "experience": [
+      "參與模特兒拍攝、游泳教學及團體公開活動"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/aaaicek1205/"
+    },
+    "sources": [
+      "https://www.justmake.tw/case/katrina/",
+      "https://www.youtube.com/watch?v=qSXr70nMZcM"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-11",
+      "role-08",
+      "role-03"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-016",
+      "source-022"
+    ]
+  },
+  {
+    "handle": "nicole___teng",
+    "display": "妮摳 Nicole",
+    "status": "現役",
+    "image": "",
+    "birthday": "",
+    "height": "",
+    "role": "表演者、舞蹈老師、編舞",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "",
+    "experience": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/nicole___teng/"
+    },
+    "sources": [],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-14",
+      "role-13"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": []
+  },
+  {
+    "handle": "becca_ting",
+    "display": "婷婷 Becca",
+    "status": "現役",
+    "image": "",
+    "birthday": "",
+    "height": "165",
+    "role": "表演者、模特兒、Show Girl、活動主持",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "模特兒、Show Girl、活動主持及表演者，公開作品集列有展覽、品牌活動、產品發表與商業活動工作經歷。",
+    "experience": [
+      "參與 WirForce、車展、展覽及品牌活動等商業工作（依公開作品集整理）"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/becca_ting/"
+    },
+    "sources": [
+      "https://www.instagram.com/becca_ting/",
+      "https://www.facebook.com/Becca0811/"
+    ],
+    "updatedAt": "2026-12-08",
+    "roleIds": [
+      "role-16",
+      "role-08",
+      "role-02",
+      "role-10"
+    ],
+    "groupIds": [
+      "luxygirls"
+    ],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": [
+      "source-012",
+      "source-009"
+    ]
   }
 ]
