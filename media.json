@@ -1,1 +1,92 @@
-[]
+
+[
+  {
+    "id": "media-20250921-cti-interview",
+    "title": "專訪｜LuxyGirls秀健康性感 化質疑為流量「邀酸民多多進場」",
+    "type": "人物專訪",
+    "date": "2025-09-21",
+    "platform": "中天新聞網",
+    "description": "中天新聞邀請泡泡、Zoey（卓穎）與夏芝接受專訪，談論加入LuxyGirls以來的表演經驗、團隊風格，以及面對外界評論的想法。",
+    "image": "",
+    "url": "https://ctinews.com/news/items/JpnqNqVOWM",
+    "memberIds": [
+      "djbubbletw",
+      "zoeycho_",
+      "acat0324"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "中天新聞網原始報導",
+        "url": "https://ctinews.com/news/items/JpnqNqVOWM"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "media-20260709-mirror-xixi",
+    "title": "5年很難休一天假 晞晞披露直播主悽慘生活",
+    "type": "人物專訪",
+    "date": "2026-07-09",
+    "platform": "鏡週刊",
+    "description": "鏡週刊人物專訪幻晞，談及過去直播工作的經歷、生活轉變，以及加入LuxyGirls後的發展。",
+    "image": "",
+    "url": "https://www.mirrormedia.mg/story/amp/20260702ent003",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "鏡週刊原始報導",
+        "url": "https://www.mirrormedia.mg/story/amp/20260702ent003"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "media-20260216-y2k-party",
+    "title": "LuxyGirls｜Y2K 舞池派對",
+    "type": "官方影音",
+    "date": "2026-02-16",
+    "platform": "YouTube",
+    "description": "LuxyGirls官方發布的Y2K舞池派對團體影片。影片說明列出Zoey負責舞蹈編排、Ivanka負責監製與服裝設計，並列有拍攝及場地合作資訊。",
+    "image": "",
+    "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
+        "url": "https://www.youtube.com/watch?v=s6ar12AcnhU"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "media-20260222-behind-scenes",
+    "title": "公主們私底下的樣子原來是...｜幕後花絮",
+    "type": "官方影音",
+    "date": "2026-02-22",
+    "platform": "YouTube",
+    "description": "LuxyGirls官方發布的幕後花絮影片。影片說明列有舞蹈編排、服裝監製、經紀及攝影團隊等製作資訊。",
+    "image": "",
+    "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua",
+      "jchiayu"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
+        "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  }
+]
