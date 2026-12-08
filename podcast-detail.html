@@ -164,17 +164,40 @@
 
     .podcast-source-list {
       display: grid;
-      gap: 12px;
+      gap: 10px;
     }
 
     .podcast-source-item {
-      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 16px;
       border: 1px solid #eee;
       border-radius: 10px;
     }
 
-    .podcast-source-item a {
-      overflow-wrap: anywhere;
+    .podcast-source-name {
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    .podcast-source-link {
+      color: var(--primary, #344e6d);
+      text-decoration: none;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .podcast-source-link:hover {
+      text-decoration: underline;
+    }
+
+    .podcast-source-note {
+      color: #888;
+      font-size: 12px;
+      margin-top: 3px;
     }
 
     .podcast-empty,
@@ -236,12 +259,15 @@
 
     function safeURL(value) {
       if (typeof value !== "string" || !value.trim()) return "";
+
       try {
         const url = new URL(value, location.href);
+
         if (url.protocol === "https:" || url.protocol === "http:") {
           return url.href;
         }
       } catch (error) {}
+
       return "";
     }
 
@@ -250,13 +276,16 @@
 
       try {
         const url = new URL(value);
+
         if (url.hostname.includes("youtu.be")) {
           return url.pathname.slice(1);
         }
+
         if (url.hostname.includes("youtube.com")) {
           if (url.searchParams.get("v")) {
             return url.searchParams.get("v");
           }
+
           const match = url.pathname.match(/\/embed\/([^/?]+)/);
           return match ? match[1] : "";
         }
@@ -273,6 +302,7 @@
       if (backup) return backup;
 
       const videoId = getYouTubeId(podcast.videoUrl);
+
       if (videoId) {
         return `https://img.youtube.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
       }
@@ -303,16 +333,20 @@
       return `
         <section class="podcast-detail-section">
           <h2>${escapeHTML(label)}</h2>
+
           <div class="podcast-member-list">
             ${matched.map(member => `
               <a class="podcast-member-card"
                  href="member.html?handle=${encodeURIComponent(member.handle)}">
+
                 <div class="podcast-member-name">
                   ${escapeHTML(member.display || member.handle)}
                 </div>
+
                 <div class="podcast-member-handle">
                   @${escapeHTML(member.handle)}
                 </div>
+
               </a>
             `).join("")}
           </div>
@@ -320,6 +354,7 @@
       `;
     }
 
+    // 資料來源名稱與頻道／節目首頁
     function renderSources(sourceItems, sources) {
       if (!Array.isArray(sourceItems) || !sourceItems.length) return "";
 
@@ -330,6 +365,7 @@
             url: ""
           };
         }
+
         return item;
       }).filter(Boolean);
 
@@ -338,20 +374,59 @@
       return `
         <section class="podcast-detail-section">
           <h2>資料來源</h2>
+
           <div class="podcast-source-list">
+
             ${items.map(source => {
-              const title = source.title || source.name || source.id || "資料來源";
-              const url = safeURL(source.url);
+              const platform = source.type || source.platform || "";
+              const title = source.channelName ||
+                source.programName ||
+                source.title ||
+                source.name ||
+                source.id ||
+                "資料來源";
+
+              // 只使用明確標示的頻道／節目首頁網址
+              const channelURL = safeURL(
+                source.channelUrl ||
+                source.channelURL ||
+                source.homepageUrl ||
+                source.programUrl ||
+                source.platformUrl
+              );
+
+              const displayName = platform
+                ? `${platform}｜${title}`
+                : title;
 
               return `
                 <div class="podcast-source-item">
-                  <strong>${escapeHTML(title)}</strong>
-                  ${source.type ? `<div>${escapeHTML(source.type)}</div>` : ""}
-                  ${source.description ? `<p>${escapeHTML(source.description)}</p>` : ""}
-                  ${url ? `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">查看原始來源 ↗</a>` : ""}
+
+                  <div>
+                    <div class="podcast-source-name">
+                      ${escapeHTML(displayName)}
+                    </div>
+
+                    ${source.description
+                      ? `<div class="podcast-source-note">${escapeHTML(source.description)}</div>`
+                      : ""
+                    }
+                  </div>
+
+                  ${channelURL
+                    ? `<a class="podcast-source-link"
+                         href="${escapeHTML(channelURL)}"
+                         target="_blank"
+                         rel="noopener noreferrer">
+                         前往頻道／節目頁 ↗
+                       </a>`
+                    : ""
+                  }
+
                 </div>
               `;
             }).join("")}
+
           </div>
         </section>
       `;
@@ -364,15 +439,15 @@
       const videoId = getYouTubeId(videoURL);
 
       const categoryName = (
-  podcast.category === "original" ||
-  podcast.category === "group"
-)
-  ? "LuxyGirls 團體節目"
-  : podcast.category === "subgroup"
-    ? "LuxyGirls 小組節目"
-    : podcast.category === "guest"
-      ? "外部節目受訪"
-      : "Podcast";
+        podcast.category === "original" ||
+        podcast.category === "group"
+      )
+        ? "LuxyGirls 團體節目"
+        : podcast.category === "subgroup"
+          ? "LuxyGirls 小組節目"
+          : podcast.category === "guest"
+            ? "外部節目受訪"
+            : "Podcast";
 
       const episodeText = [
         podcast.episode,
@@ -384,6 +459,7 @@
       const videoSection = videoId ? `
         <section class="podcast-detail-section">
           <h2>影音播放</h2>
+
           <iframe
             class="podcast-player"
             src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}"
@@ -397,11 +473,27 @@
       ` : "";
 
       const links = [];
+
       if (videoURL) {
-        links.push(`<a class="podcast-action-link" href="${escapeHTML(videoURL)}" target="_blank" rel="noopener noreferrer">前往 YouTube ↗</a>`);
+        links.push(`
+          <a class="podcast-action-link"
+             href="${escapeHTML(videoURL)}"
+             target="_blank"
+             rel="noopener noreferrer">
+            前往 YouTube ↗
+          </a>
+        `);
       }
+
       if (audioURL) {
-        links.push(`<a class="podcast-action-link" href="${escapeHTML(audioURL)}" target="_blank" rel="noopener noreferrer">收聽 Podcast 音訊 ↗</a>`);
+        links.push(`
+          <a class="podcast-action-link"
+             href="${escapeHTML(audioURL)}"
+             target="_blank"
+             rel="noopener noreferrer">
+            收聽 Podcast 音訊 ↗
+          </a>
+        `);
       }
 
       const hostSection = renderMembers(
@@ -418,22 +510,36 @@
 
       content.innerHTML = `
         <article>
+
           <div class="podcast-detail-hero">
+
             <div>
               ${imageURL
-                ? `<img class="podcast-detail-cover" src="${escapeHTML(imageURL)}" alt="${escapeHTML(podcast.imageAlt || title)}" onerror="this.style.display='none'">`
+                ? `<img class="podcast-detail-cover"
+                        src="${escapeHTML(imageURL)}"
+                        alt="${escapeHTML(podcast.imageAlt || title)}"
+                        onerror="this.style.display='none'">`
                 : `<div class="podcast-detail-cover"></div>`
               }
             </div>
 
             <div>
-              <span class="podcast-detail-category">${escapeHTML(categoryName)}</span>
+
+              <span class="podcast-detail-category">
+                ${escapeHTML(categoryName)}
+              </span>
+
               <div class="podcast-detail-series">
                 ${escapeHTML(podcast.series || "LuxyGirls Podcast")}
-                ${podcast.seriesEn ? `｜${escapeHTML(podcast.seriesEn)}` : ""}
+                ${podcast.seriesEn
+                  ? `｜${escapeHTML(podcast.seriesEn)}`
+                  : ""
+                }
               </div>
 
-              <h1 class="podcast-detail-title">${escapeHTML(title)}</h1>
+              <h1 class="podcast-detail-title">
+                ${escapeHTML(title)}
+              </h1>
 
               ${episodeText
                 ? `<div class="podcast-detail-series">${escapeHTML(episodeText)}</div>`
@@ -446,6 +552,7 @@
                 ${renderMeta("節目集數", podcast.episode)}
                 ${renderMeta("資料狀態", podcast.verificationStatus)}
               </div>
+
             </div>
           </div>
 
@@ -470,8 +577,11 @@
           ${renderSources(podcast.sources, sources)}
 
           <section class="podcast-detail-section">
-            <a class="podcast-action-link" href="podcasts.html">← 返回 Podcast 首頁</a>
+            <a class="podcast-action-link" href="podcasts.html">
+              ← 返回 Podcast 首頁
+            </a>
           </section>
+
         </article>
       `;
     }
@@ -507,6 +617,7 @@
         const members = await memberResponse.json();
 
         let sources = [];
+
         if (sourceResponse.ok) {
           sources = await sourceResponse.json();
         }
@@ -525,10 +636,13 @@
         }
 
         renderPodcast(podcast, members, sources);
-        document.title = `${podcast.title || "Podcast 單集"}｜LuxyGirls Archive`;
+
+        document.title =
+          `${podcast.title || "Podcast 單集"}｜LuxyGirls Archive`;
 
       } catch (error) {
         console.error(error);
+
         content.innerHTML = `
           <div class="podcast-error">
             <h2>Podcast 資料載入失敗</h2>
@@ -543,4 +657,3 @@
   </script>
 </body>
 </html>
-
