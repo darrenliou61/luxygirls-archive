@@ -47,30 +47,34 @@
       font-size: 13px;
     }
 
+    /* 封面圖片區域：固定比例，只保留一個顯示區 */
     .detail-cover-wrap {
+      position: relative;
       width: 100%;
-      margin: 25px 0 32px;
-    }
-
-    .detail-cover {
-      display: block;
-      width: 100%;
-      max-height: 520px;
       aspect-ratio: 16 / 9;
-      object-fit: cover;
+      margin: 25px 0 32px;
+      overflow: hidden;
       border-radius: 16px;
       background: var(--surface, #f2f2f2);
     }
 
+    .detail-cover {
+      display: none;
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
     .detail-cover-fallback {
-      display: flex;
+      display: none;
+      position: absolute;
+      inset: 0;
       align-items: center;
       justify-content: center;
-      width: 100%;
-      min-height: 220px;
       padding: 24px;
       box-sizing: border-box;
-      border-radius: 16px;
       background: var(--surface, #f2f2f2);
       color: var(--muted, #777);
       text-align: center;
@@ -118,6 +122,7 @@
     .source-list {
       padding-left: 20px;
       line-height: 2;
+      overflow-wrap: anywhere;
     }
 
     .detail-empty,
@@ -183,7 +188,10 @@
       try {
         const url = new URL(value, location.href);
 
-        if (url.protocol === "http:" || url.protocol === "https:") {
+        if (
+          url.protocol === "http:" ||
+          url.protocol === "https:"
+        ) {
           return url.href;
         }
       } catch (error) {}
@@ -193,7 +201,10 @@
 
     function getDate(item) {
       const value = item.date || item.publishedAt || "";
-      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : "";
+
+      return /^\d{4}-\d{2}-\d{2}$/.test(value)
+        ? value
+        : "";
     }
 
     function renderMembers(memberIds, members) {
@@ -279,7 +290,7 @@
       `;
     }
 
-    // 圖片備援機制
+    // 封面圖片載入與備援
     function setupCover(primaryImage, backupImage) {
       const image = document.getElementById("detail-cover");
       const fallback = document.getElementById("detail-cover-fallback");
@@ -288,7 +299,19 @@
 
       let backupAttempted = false;
 
+      image.style.display = "none";
+      fallback.style.display = "none";
+
+      // 圖片成功載入
+      image.addEventListener("load", function () {
+        image.style.display = "block";
+        fallback.style.display = "none";
+      });
+
+      // 圖片載入失敗
       image.addEventListener("error", function () {
+        image.style.display = "none";
+
         if (
           !backupAttempted &&
           backupImage &&
@@ -299,14 +322,15 @@
           return;
         }
 
-        image.style.display = "none";
         fallback.style.display = "flex";
       });
 
-      if (primaryImage || backupImage) {
-        image.src = primaryImage || backupImage;
+      // 優先使用主圖片
+      if (primaryImage) {
+        image.src = primaryImage;
+      } else if (backupImage) {
+        image.src = backupImage;
       } else {
-        image.style.display = "none";
         fallback.style.display = "flex";
       }
     }
@@ -349,10 +373,10 @@
             class="detail-cover"
             alt="${escapeHTML(imageAlt)}"
           >
+
           <div
             id="detail-cover-fallback"
             class="detail-cover-fallback"
-            style="display:none;"
           >
             封面圖片暫時無法顯示
           </div>
@@ -404,17 +428,29 @@
       }
 
       try {
-        const [mediaResponse, memberResponse, eventResponse] = await Promise.all([
+        const [
+          mediaResponse,
+          memberResponse,
+          eventResponse
+        ] = await Promise.all([
           fetch("media.json?t=" + Date.now(), { cache: "no-store" }),
           fetch("members.json?t=" + Date.now(), { cache: "no-store" }),
           fetch("events.json?t=" + Date.now(), { cache: "no-store" })
         ]);
 
-        if (!mediaResponse.ok || !memberResponse.ok || !eventResponse.ok) {
+        if (
+          !mediaResponse.ok ||
+          !memberResponse.ok ||
+          !eventResponse.ok
+        ) {
           throw new Error("資料讀取失敗");
         }
 
-        const [mediaData, memberData, eventData] = await Promise.all([
+        const [
+          mediaData,
+          memberData,
+          eventData
+        ] = await Promise.all([
           mediaResponse.json(),
           memberResponse.json(),
           eventResponse.json()
