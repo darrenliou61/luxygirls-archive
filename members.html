@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxyGirls Archive 現役成員完整人物名錄。">
+<title>現役成員｜LuxyGirls Archive</title>
+
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/common.js" defer></script>
+
+<style>
+.directory-main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.directory-heading {
+  margin-bottom: 32px;
+}
+
+.directory-kicker {
+  color: #a98772;
+  font-size: 11px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.directory-heading h1 {
+  margin: 12px 0;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: clamp(36px, 6vw, 58px);
+  font-weight: 500;
+}
+
+.directory-heading p {
+  max-width: 650px;
+  color: #777783;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.directory-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 28px 0;
+}
+
+.directory-stat {
+  padding: 15px 22px;
+  background: #fff;
+  border: 1px solid #e8e5df;
+  min-width: 120px;
+}
+
+.directory-stat strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.directory-stat span {
+  font-size: 11px;
+  color: #777783;
+}
+
+.directory-toolbar {
+  display: grid;
+  grid-template-columns: 1fr 180px 180px;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.directory-toolbar input,
+.directory-toolbar select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #e8e5df;
+  background: #fff;
+  border-radius: 3px;
+  color: #24242a;
+  font: inherit;
+  font-size: 13px;
+}
+
+.directory-result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  color: #777783;
+}
+
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.directory-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 190px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e8e5df;
+  transition: .2s ease;
+}
+
+.directory-card:hover {
+  transform: translateY(-3px);
+  border-color: #c8b6a8;
+}
+
+.directory-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.directory-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #eee8e2;
+  color: #806b5d;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.directory-status {
+  color: #657b69;
+  border: 1px solid #dbe5dc;
+  padding: 5px 8px;
+  font-size: 10px;
+}
+
+.directory-card h2 {
+  margin: 18px 0 4px;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.directory-name {
+  color: #24242a;
+  text-decoration: none;
+}
+
+.directory-name:hover {
+  color: #a98772;
+}
+
+.directory-handle {
+  font-size: 12px;
+  color: #777783;
+  overflow-wrap: anywhere;
+}
+
+.directory-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.directory-role {
+  color: #777783;
+  font-size: 11px;
+}
+
+.directory-detail {
+  color: #a98772;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.directory-empty {
+  grid-column: 1 / -1;
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e8e5df;
+  color: #777783;
+  font-size: 13px;
+}
+
+@media(max-width:760px) {
+  .directory-main {
+    padding: 32px 20px 54px;
+  }
+
+  .directory-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .directory-toolbar input {
+    grid-column: 1 / -1;
+  }
+
+  .directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:480px) {
+  .directory-main {
+    padding-inline: 14px;
+  }
+
+  .directory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .directory-card {
+    min-height: 165px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main class="directory-main">
+
+  <section class="directory-heading">
+    <div class="directory-kicker">
+      PEOPLE DIRECTORY · LUXYGIRLS
+    </div>
+
+    <h1>現役成員名錄</h1>
+
+    <p>
+      收錄 LuxyGirls 現役成員的公開人物資料，
+      提供人物搜尋、職務分類及個人介紹入口。
+      資料以可查證的公開資訊為基礎，持續整理更新。
+    </p>
+  </section>
+
+  <section class="directory-stats">
+
+    <div class="directory-stat">
+      <strong id="total-count">--</strong>
+      <span>現役成員</span>
+    </div>
+
+    <div class="directory-stat">
+      <strong id="role-count">--</strong>
+      <span>已登錄職務</span>
+    </div>
+
+  </section>
+
+  <section class="directory-toolbar">
+
+    <input
+      id="search"
+      type="search"
+      placeholder="搜尋中文名、英文名或 Instagram 帳號…"
+      aria-label="搜尋成員"
+    >
+
+    <select id="role-filter" aria-label="職務篩選">
+      <option value="">全部職務</option>
+    </select>
+
+    <select id="sort" aria-label="排序方式">
+      <option value="default">預設排序</option>
+      <option value="name">名稱排序</option>
+      <option value="handle">帳號排序</option>
+      <option value="birthday">生日排序</option>
+    </select>
+
+  </section>
+
+  <section>
+
+    <div class="directory-result">
+      <span>現役成員資料</span>
+      <span id="result-count">載入中…</span>
+    </div>
+
+    <div class="directory-grid" id="member-grid">
+      <div class="directory-empty">正在載入人物資料…</div>
+    </div>
+
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script>
+"use strict";
+
+let members = [];
+
+const grid = document.getElementById("member-grid");
+const search = document.getElementById("search");
+const sort = document.getElementById("sort");
+const roleFilter = document.getElementById("role-filter");
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[char]));
+}
+
+function getSearchText(member) {
+  return [
+    member.display,
+    member.handle,
+    member.role,
+    ...(Array.isArray(member.experience)
+      ? member.experience
+      : [])
+  ].join(" ").toLowerCase();
+}
+
+function getInitial(display) {
+  return String(display || "L")
+    .replace(/[^A-Za-z\u4e00-\u9fff]/g, "")
+    .slice(0, 1) || "L";
+}
+
+function setupRoleFilter() {
+
+  const roles = [...new Set(
+    members
+      .map(member => String(member.role || "").trim())
+      .filter(Boolean)
+  )].sort((a, b) => a.localeCompare(b, "zh-Hant"));
+
+  document.getElementById("role-count").textContent =
+    roles.length;
+
+  roleFilter.innerHTML =
+    '<option value="">全部職務</option>' +
+    roles.map(role => `
+      <option value="${escapeHTML(role)}">
+        ${escapeHTML(role)}
+      </option>
+    `).join("");
+}
+
+function render() {
+
+  const keyword = search.value.trim().toLowerCase();
+  const selectedRole = roleFilter.value;
+
+  let rows = members.filter(member => {
+
+    const matchesSearch =
+      getSearchText(member).includes(keyword);
+
+    const matchesRole =
+      !selectedRole || (member.role || "").trim() === selectedRole;
+
+    return matchesSearch && matchesRole;
+  });
+
+  if (sort.value === "name") {
+    rows.sort((a, b) =>
+      (a.display || "").localeCompare(
+        b.display || "",
+        "zh-Hant"
+      )
+    );
+  }
+
+  if (sort.value === "handle") {
+    rows.sort((a, b) =>
+      (a.handle || "").localeCompare(b.handle || "")
+    );
+  }
+
+  if (sort.value === "birthday") {
+    rows.sort((a, b) =>
+      (a.birthday || "99-99").localeCompare(
+        b.birthday || "99-99"
+      )
+    );
+  }
+
+  document.getElementById("result-count").textContent =
+    `${rows.length} / ${members.length} MEMBERS`;
+
+  if (!rows.length) {
+    grid.innerHTML = `
+      <div class="directory-empty">
+        找不到符合條件的成員資料。
+      </div>
+    `;
+    return;
+  }
+
+  grid.innerHTML = rows.map(member => {
+
+    const display = escapeHTML(
+      member.display || member.handle
+    );
+
+    const handle = escapeHTML(
+      member.handle || ""
+    );
+
+    const role = escapeHTML(
+      member.role || "人物資料持續補齊"
+    );
+
+    const status = escapeHTML(
+      member.status || "現役"
+    );
+
+    const profileURL =
+      "./member.html?handle=" +
+      encodeURIComponent(member.handle || "");
+
+    return `
+      <article class="directory-card">
+
+        <div>
+
+          <div class="directory-card-top">
+
+            <div class="directory-avatar">
+              ${escapeHTML(getInitial(member.display))}
+            </div>
+
+            <span class="directory-status">
+              ${status}
+            </span>
+
+          </div>
+
+          <h2>
+            <a
+              class="directory-name"
+              href="${profileURL}"
+            >
+              ${display}
+            </a>
+          </h2>
+
+          <div class="directory-handle">
+            @${handle || "Instagram 帳號待補"}
+          </div>
+
+        </div>
+
+        <div class="directory-card-bottom">
+
+          <span class="directory-role">
+            ${role}
+          </span>
+
+          <a
+            class="directory-detail"
+            href="${profileURL}"
+          >
+            查看介紹 →
+          </a>
+
+        </div>
+
+      </article>
+    `;
+  }).join("");
+}
+
+async function loadMembers() {
+
+  try {
+
+    const response = await fetch(
+      "./members.json?updated=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("無法讀取 members.json");
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+      throw new Error("members.json 格式錯誤");
+    }
+
+    members = data.filter(member =>
+      member.status === "現役"
+    );
+
+    document.getElementById("total-count").textContent =
+      members.length;
+
+    setupRoleFilter();
+    render();
+
+  } catch (error) {
+
+    console.error("LuxyGirls Archive:", error);
+
+    grid.innerHTML = `
+      <div class="directory-empty">
+        人物資料載入失敗。
+        請確認 members.json 是否存在且格式正確。
+      </div>
+    `;
+
+    document.getElementById("result-count").textContent =
+      "資料載入失敗";
+  }
+}
+
+search.addEventListener("input", render);
+sort.addEventListener("change", render);
+roleFilter.addEventListener("change", render);
+
+loadMembers();
+</script>
+
+</body>
+</html>
