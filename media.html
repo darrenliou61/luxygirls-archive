@@ -104,13 +104,17 @@
       background: var(--surface, #f2f2f2);
     }
 
+    /* 圖片預設隱藏，載入成功後才顯示 */
     .media-cover {
-      display: block;
+      display: none;
+      position: absolute;
+      inset: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
 
+    /* 預設顯示圖片提示 */
     .media-cover-placeholder {
       position: absolute;
       inset: 0;
@@ -122,12 +126,6 @@
       color: var(--muted, #888);
       font-size: 14px;
       text-align: center;
-    }
-
-    /* 重要：hidden 狀態一定要真正隱藏 */
-    .media-cover[hidden],
-    .media-cover-placeholder[hidden] {
-      display: none !important;
     }
 
     .media-card-content {
@@ -345,36 +343,25 @@
         ).join("");
     }
 
-    // 建立封面圖片及備援功能
+    // 建立封面圖片區域
     function createCover(item, title) {
-      const primaryImage = safeURL(
-        item.image || item.cover || item.thumbnail
-      );
-
-      const backupImage = safeURL(item.imageBackup);
       const imageAlt = item.imageAlt || title;
-
-      const placeholderText = primaryImage || backupImage
-        ? "封面圖片暫時無法顯示"
-        : "尚未提供媒體封面";
 
       return `
         <div class="media-cover-wrap">
           <img
             class="media-cover"
             alt="${escapeHTML(imageAlt)}"
-            loading="lazy"
-            hidden
           >
 
           <div class="media-cover-placeholder">
-            ${placeholderText}
+            尚未提供媒體封面
           </div>
         </div>
       `;
     }
 
-    // 設定每張卡片的圖片載入順序
+    // 圖片載入與本機備援
     function setupCardImages() {
       grid.querySelectorAll(".media-card").forEach(card => {
         const image = card.querySelector(".media-cover");
@@ -387,13 +374,19 @@
 
         let backupAttempted = false;
 
+        // 初始狀態
+        image.style.display = "none";
+        placeholder.style.display = "grid";
+
+        // 成功載入圖片
         image.addEventListener("load", function () {
-          image.hidden = false;
-          placeholder.hidden = true;
+          image.style.display = "block";
+          placeholder.style.display = "none";
         });
 
+        // 圖片載入失敗
         image.addEventListener("error", function () {
-          image.hidden = true;
+          image.style.display = "none";
 
           if (
             !backupAttempted &&
@@ -405,16 +398,20 @@
             return;
           }
 
-          placeholder.hidden = false;
+          placeholder.textContent = primaryImage || backupImage
+            ? "封面圖片暫時無法顯示"
+            : "尚未提供媒體封面";
+
+          placeholder.style.display = "grid";
         });
 
+        // 直接載入，不使用 lazy loading
         if (primaryImage) {
           image.src = primaryImage;
         } else if (backupImage) {
           image.src = backupImage;
         } else {
-          image.hidden = true;
-          placeholder.hidden = false;
+          placeholder.textContent = "尚未提供媒體封面";
         }
       });
     }
