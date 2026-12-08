@@ -1,0 +1,359 @@
+
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxyGirls Archive 現役成員職務分類索引。">
+<title>職務索引｜LuxyGirls Archive</title>
+
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/common.js" defer></script>
+
+<style>
+.roles-main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 48px 24px 80px;
+}
+
+.roles-heading {
+  margin-bottom: 32px;
+}
+
+.roles-kicker {
+  color: #a98772;
+  font-size: 11px;
+  letter-spacing: .2em;
+}
+
+.roles-heading h1 {
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: clamp(36px, 6vw, 58px);
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.roles-heading p {
+  color: #777783;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.roles-summary {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 28px 0;
+}
+
+.roles-summary-card {
+  background: #fff;
+  border: 1px solid #e8e5df;
+  padding: 16px 22px;
+  min-width: 130px;
+}
+
+.roles-summary-card strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.roles-summary-card span {
+  color: #777783;
+  font-size: 11px;
+}
+
+.roles-section {
+  margin-top: 34px;
+}
+
+.roles-section h2 {
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.role-card {
+  background: #fff;
+  border: 1px solid #e8e5df;
+  padding: 22px;
+}
+
+.role-card h3 {
+  margin: 0 0 8px;
+  font-family: Georgia, "Noto Serif TC", serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.role-count {
+  color: #777783;
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.role-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.role-members a {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #f8f6f2;
+  color: #806b5d;
+  font-size: 12px;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.role-members a:hover {
+  background: #eee8e2;
+}
+
+.roles-pending {
+  background: #fff;
+  border: 1px solid #e8e5df;
+  padding: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.roles-pending a {
+  color: #777783;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.roles-empty {
+  background: #fff;
+  border: 1px solid #e8e5df;
+  padding: 28px;
+  color: #777783;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@media(max-width:650px) {
+  .roles-main {
+    padding: 32px 18px 54px;
+  }
+
+  .roles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+<main class="roles-main">
+
+  <section class="roles-heading">
+    <div class="roles-kicker">PEOPLE · ROLE INDEX</div>
+    <h1>人物職務索引</h1>
+    <p>
+      依照目前已整理的人物公開資料，
+      建立 LuxyGirls 現役成員職務索引。
+      未確認或尚未填寫的職務不會自行分類。
+    </p>
+  </section>
+
+  <section class="roles-summary">
+
+    <div class="roles-summary-card">
+      <strong id="member-total">--</strong>
+      <span>現役成員</span>
+    </div>
+
+    <div class="roles-summary-card">
+      <strong id="role-total">--</strong>
+      <span>已登錄職務</span>
+    </div>
+
+    <div class="roles-summary-card">
+      <strong id="pending-total">--</strong>
+      <span>待確認職務</span>
+    </div>
+
+  </section>
+
+  <section class="roles-section">
+    <h2>職務分類</h2>
+    <div class="roles-grid" id="roles-grid">
+      <div class="roles-empty">正在整理職務資料…</div>
+    </div>
+  </section>
+
+  <section class="roles-section">
+    <h2>尚未確認職務</h2>
+    <div class="roles-pending" id="pending-list">
+      <span class="roles-empty">正在載入資料…</span>
+    </div>
+  </section>
+
+</main>
+
+<div id="site-footer"></div>
+
+<script>
+"use strict";
+
+const rolesGrid = document.getElementById("roles-grid");
+const pendingList = document.getElementById("pending-list");
+
+function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[c]));
+}
+
+function profileLink(member) {
+  return "./member.html?handle=" +
+    encodeURIComponent(member.handle || "");
+}
+
+async function loadRoles() {
+
+  try {
+
+    const response = await fetch(
+      "./members.json?updated=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("無法讀取 members.json");
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+      throw new Error("members.json 格式錯誤");
+    }
+
+    const members = data.filter(member =>
+      member.status === "現役"
+    );
+
+    const grouped = new Map();
+    const pending = [];
+
+    members.forEach(member => {
+
+      const role = String(member.role || "").trim();
+
+      if (!role) {
+        pending.push(member);
+        return;
+      }
+
+      if (!grouped.has(role)) {
+        grouped.set(role, []);
+      }
+
+      grouped.get(role).push(member);
+    });
+
+    const sortedRoles = [...grouped.entries()]
+      .sort((a, b) =>
+        a[0].localeCompare(b[0], "zh-Hant")
+      );
+
+    document.getElementById("member-total").textContent =
+      members.length;
+
+    document.getElementById("role-total").textContent =
+      sortedRoles.length;
+
+    document.getElementById("pending-total").textContent =
+      pending.length;
+
+    if (!sortedRoles.length) {
+
+      rolesGrid.innerHTML = `
+        <div class="roles-empty">
+          目前尚無已登錄的職務資料。
+        </div>
+      `;
+
+    } else {
+
+      rolesGrid.innerHTML = sortedRoles.map(([role, people]) => `
+
+        <article class="role-card">
+
+          <h3>${esc(role)}</h3>
+
+          <div class="role-count">
+            ${people.length} 位現役成員
+          </div>
+
+          <div class="role-members">
+            ${people.map(member => `
+              <a href="${profileLink(member)}">
+                ${esc(member.display || member.handle)}
+              </a>
+            `).join("")}
+          </div>
+
+        </article>
+
+      `).join("");
+
+    }
+
+    if (!pending.length) {
+
+      pendingList.innerHTML =
+        '<span class="roles-empty">目前所有成員皆已填寫職務欄位。</span>';
+
+    } else {
+
+      pendingList.innerHTML = pending.map(member => `
+        <a href="${profileLink(member)}">
+          ${esc(member.display || member.handle)}
+        </a>
+      `).join("");
+
+    }
+
+  } catch (error) {
+
+    console.error("LuxyGirls Archive:", error);
+
+    rolesGrid.innerHTML = `
+      <div class="roles-empty">
+        職務資料載入失敗，請確認 members.json 是否存在且格式正確。
+      </div>
+    `;
+
+    pendingList.innerHTML = "";
+
+  }
+}
+
+loadRoles();
+</script>
+
+</body>
+</html>
