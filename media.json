@@ -78,7 +78,12 @@
     "date": "2026-02-22",
     "platform": "YouTube",
     "description": "LuxyGirls官方發布的幕後花絮影片。影片說明列有舞蹈編排、服裝監製、經紀及攝影團隊等製作資訊。",
-    "image": "",
+    "image": "https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube 官方影片縮圖",
+    "imageStatus": "待確認",
+    "imageAlt": "LuxyGirls 幕後花絮官方影片封面",
     "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
     "memberIds": [
       "zoeycho_",
