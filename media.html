@@ -7,6 +7,7 @@
   <meta name="description" content="LuxyGirls Archive 媒體資料庫，整理公開影音、新聞、專訪與社群內容。">
   <title>媒體資料庫｜LuxyGirls Archive</title>
   <link rel="stylesheet" href="assets/css/style.css">
+
   <style>
     .media-page {
       width: min(1100px, 92%);
@@ -94,9 +95,14 @@
       box-shadow: 0 8px 24px rgba(0,0,0,.07);
     }
 
-    .media-cover {
+    .media-cover,
+    .media-cover-placeholder {
       width: 100%;
       aspect-ratio: 16 / 9;
+    }
+
+    .media-cover {
+      display: block;
       object-fit: cover;
       background: var(--surface, #f2f2f2);
     }
@@ -104,11 +110,12 @@
     .media-cover-placeholder {
       display: grid;
       place-items: center;
-      width: 100%;
-      aspect-ratio: 16 / 9;
+      padding: 20px;
+      box-sizing: border-box;
       background: var(--surface, #f2f2f2);
       color: var(--muted, #888);
       font-size: 14px;
+      text-align: center;
     }
 
     .media-card-content {
@@ -197,11 +204,13 @@
     }
   </style>
 </head>
+
 <body>
 
   <div id="site-header"></div>
 
   <main class="media-page">
+
     <section class="media-heading">
       <h1>媒體資料庫</h1>
       <p>整理 LuxyGirls 相關公開影音、新聞報導、人物專訪及社群內容。</p>
@@ -212,10 +221,12 @@
         <strong id="total-count">0</strong>
         <span>媒體總筆數</span>
       </div>
+
       <div class="media-stat">
         <strong id="type-count">0</strong>
         <span>媒體類型</span>
       </div>
+
       <div class="media-stat">
         <strong id="member-count">0</strong>
         <span>涉及成員</span>
@@ -244,6 +255,7 @@
     <section id="media-grid" class="media-grid" aria-live="polite">
       <div class="media-empty">媒體資料載入中...</div>
     </section>
+
   </main>
 
   <div id="site-footer"></div>
@@ -275,7 +287,13 @@
 
       try {
         const url = new URL(value, location.href);
-        if (url.protocol === "http:" || url.protocol === "https:") {
+
+        if (
+          (url.protocol === "http:" || url.protocol === "https:") &&
+          url.origin === location.origin ||
+          url.protocol === "https:" ||
+          url.protocol === "http:"
+        ) {
           return url.href;
         }
       } catch (error) {}
@@ -335,26 +353,59 @@
         const description = item.description || "尚無內容介紹。";
         const type = getType(item);
         const date = getDate(item);
-        const image = safeURL(item.image || item.cover || item.thumbnail);
-        const detailURL = "media-detail.html?id=" + encodeURIComponent(id);
+
+        const image = safeURL(item.image);
+        const imageAlt = item.imageAlt || title;
+
+        const detailURL =
+          "media-detail.html?id=" + encodeURIComponent(id);
+
+        const imageHTML = image
+          ? `
+            <img
+              class="media-cover"
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(imageAlt)}"
+              loading="lazy"
+            >
+            <div class="media-cover-placeholder" hidden>
+              封面圖片暫時無法顯示
+            </div>
+          `
+          : `
+            <div class="media-cover-placeholder">
+              尚未提供媒體封面
+            </div>
+          `;
 
         return `
           <a class="media-card" href="${detailURL}">
-            ${
-              image
-                ? `<img class="media-cover" src="${escapeHTML(image)}" alt="${escapeHTML(title)}" loading="lazy">`
-                : `<div class="media-cover-placeholder">尚無媒體封面</div>`
-            }
+            ${imageHTML}
 
             <div class="media-card-content">
               <span class="media-type">${escapeHTML(type)}</span>
               <h2>${escapeHTML(title)}</h2>
               <p>${escapeHTML(description)}</p>
-              <div class="media-date">${date ? escapeHTML(date) : "日期未提供"}</div>
+              <div class="media-date">
+                ${date ? escapeHTML(date) : "日期未提供"}
+              </div>
             </div>
           </a>
         `;
       }).join("");
+
+      // 圖片載入失敗時，切換成預設封面
+      grid.querySelectorAll(".media-cover").forEach(img => {
+        img.addEventListener("error", function () {
+          this.hidden = true;
+
+          const fallback = this.nextElementSibling;
+
+          if (fallback) {
+            fallback.hidden = false;
+          }
+        });
+      });
     }
 
     function applyFilters() {
@@ -370,8 +421,11 @@
           item.platform
         ].filter(Boolean).join(" ").toLowerCase();
 
-        const matchesKeyword = !keyword || text.includes(keyword);
-        const matchesType = !selectedType || getType(item) === selectedType;
+        const matchesKeyword =
+          !keyword || text.includes(keyword);
+
+        const matchesType =
+          !selectedType || getType(item) === selectedType;
 
         return matchesKeyword && matchesType;
       });
@@ -382,7 +436,10 @@
         result.sort((a, b) => getDate(a).localeCompare(getDate(b)));
       } else if (sort === "title") {
         result.sort((a, b) =>
-          String(a.title || "").localeCompare(String(b.title || ""), "zh-Hant")
+          String(a.title || "").localeCompare(
+            String(b.title || ""),
+            "zh-Hant"
+          )
         );
       }
 
@@ -391,9 +448,10 @@
 
     async function loadMedia() {
       try {
-        const response = await fetch(DATA_URL + "?t=" + Date.now(), {
-          cache: "no-store"
-        });
+        const response = await fetch(
+          DATA_URL + "?t=" + Date.now(),
+          { cache: "no-store" }
+        );
 
         if (!response.ok) {
           throw new Error("HTTP " + response.status);
