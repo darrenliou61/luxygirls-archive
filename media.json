@@ -1,6 +1,71 @@
 
 [
   {
+    "id": "media-20251030-luxy-black-white-ep4",
+    "title": "EP4完整版！投資啦啦隊竟然瑟瑟發抖的進良與典林來啦｜Luxy黑白宮",
+    "type": "官方影音",
+    "date": "2025-10-30",
+    "platform": "YouTube",
+    "description": "LuxyGirls官方頻道發布的《Luxy黑白宮》EP4完整節目。本集邀請進良與典林，內容包含來賓與LuxyGirls的互動、團隊相關話題及生活經驗分享。",
+    "image": "https://img.youtube.com/vi/DFFJVrrKpDU/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube 官方影片縮圖",
+    "imageStatus": "待確認",
+    "imageAlt": "Luxy黑白宮 EP4 官方節目封面",
+    "url": "https://www.youtube.com/watch?v=DFFJVrrKpDU",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
+        "url": "https://www.youtube.com/watch?v=DFFJVrrKpDU"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "media-20250801-jones-cup-highlights",
+    "title": "才一分鐘而已給我看爆｜中華藍國家隊啦啦隊代表 44 屆瓊斯盃精華",
+    "type": "官方影音",
+    "date": "2025-08-01",
+    "platform": "YouTube",
+    "description": "LuxyGirls官方發布的第44屆瓊斯盃應援精華影片，記錄團隊於賽事期間的啦啦隊表演。官方影片說明列有參與成員及拍攝團隊資訊。",
+    "image": "https://img.youtube.com/vi/evWmhX0jA18/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube 官方影片縮圖",
+    "imageStatus": "待確認",
+    "imageAlt": "LuxyGirls 第44屆瓊斯盃應援精華封面",
+    "url": "https://www.youtube.com/watch?v=evWmhX0jA18",
+    "memberIds": [
+      "nikita.hsu",
+      "ivankahua",
+      "lenna4726",
+      "zoeycho_",
+      "clara62555",
+      "aa0947618960",
+      "jie_ollie214",
+      "acat0324",
+      "natali.manikhina",
+      "djbubbletw",
+      "cutewa555",
+      "nicole___teng",
+      "xixi.0118",
+      "shirley_01_12",
+      "_kaiqi29_",
+      "maisie21315"
+    ],
+    "eventIds": [],
+    "sources": [
+      {
+        "title": "LUXY GIRLS TAIWAN Official｜YouTube",
+        "url": "https://www.youtube.com/watch?v=evWmhX0jA18"
+      }
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
     "id": "media-20250921-cti-interview",
     "title": "專訪｜LuxyGirls秀健康性感 化質疑為流量「邀酸民多多進場」",
     "type": "人物專訪",
