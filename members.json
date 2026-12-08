@@ -71,26 +71,33 @@
     "sources": [],
     "updatedAt": "2026-12-08"
   },
-  {
-    "handle": "",
-    "display": "艾雲 Ivanka",
-    "status": "現役",
-    "image": "",
-    "birthday": "02-01",
-    "height": "",
-    "role": "團長",
-    "joinDate": "",
-    "group": "LuxyGirls",
-    "bio": "LuxyGirls 團長。",
-    "experience": [
-      "LuxyGirls 團長"
-    ],
-    "socials": {
-      "instagram": ""
-    },
-    "sources": [],
-    "updatedAt": "2026-12-08"
+{
+  "handle": "ivankahua",
+  "display": "艾雲 Ivanka",
+  "status": "現役",
+  "image": "",
+  "birthday": "02-01",
+  "height": "",
+  "role": "創團團長／執行長",
+  "joinDate": "",
+  "group": "LuxyGirls",
+  "bio": "LuxyGirls 創團團長及執行長，負責團隊管理、演出統籌與幕後製作，曾帶領團隊參與大型籃球賽事應援。",
+  "experience": [
+    "2023｜帶領 LuxyGirls 參與瓊斯盃中華男籃應援",
+    "2023｜接受 TVBS 專訪，分享團隊應援與管理工作",
+    "2026｜參與 LuxyGirls 官方影片監製及服裝規劃",
+    "2026｜以創團團長身分分享團隊創立理念"
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/ivankahua/"
   },
+  "sources": [
+    "https://www.nownews.com/news/6228525",
+    "https://news.tvbs.com.tw/entertainment/2088226",
+    "https://www.youtube.com/watch?v=BhWMWCCcoWw"
+  ],
+  "updatedAt": "2026-12-08"
+}
   {
     "handle": "jie_ollie214",
     "display": "林倢 Ollie",
