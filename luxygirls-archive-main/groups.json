@@ -1,0 +1,41 @@
+[
+  {
+    "id": "luxygirls",
+    "name": "LuxyGirls",
+    "type": "primary",
+    "memberIds": [
+      "shirley_01_12",
+      "xixi.0118",
+      "lenna4726",
+      "djbubbletw",
+      "ivankahua",
+      "jie_ollie214",
+      "sasha.sasaya",
+      "maisie21315",
+      "acat0324",
+      "mita.___u",
+      "nikita.hsu",
+      "cutewa555",
+      "pjchen0524",
+      "clara62555",
+      "natali.manikhina",
+      "jchiayu",
+      "zoeycho_",
+      "_kaiqi29_",
+      "aa0947618960",
+      "aaaicek1205",
+      "nicole___teng",
+      "becca_ting"
+    ],
+    "description": "本資料庫收錄的主要團體。"
+  },
+  {
+    "id": "dragon-beauties",
+    "name": "Dragon Beauties（小龍女）",
+    "type": "additional",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "description": "小蛙另有此團體身分；不列為 LuxyGirls 主團成員以外的 roster。"
+  }
+]
