@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -95,29 +94,19 @@
       box-shadow: 0 8px 24px rgba(0,0,0,.07);
     }
 
-    /* 封面固定區域 */
-    .media-cover-wrap {
-      position: relative;
+    .media-cover,
+    .media-cover-placeholder {
       width: 100%;
       aspect-ratio: 16 / 9;
-      overflow: hidden;
+    }
+
+    .media-cover {
+      display: block;
+      object-fit: cover;
       background: var(--surface, #f2f2f2);
     }
 
-    /* 圖片預設隱藏，載入成功後才顯示 */
-    .media-cover {
-      display: none;
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    /* 預設顯示圖片提示 */
     .media-cover-placeholder {
-      position: absolute;
-      inset: 0;
       display: grid;
       place-items: center;
       padding: 20px;
@@ -239,7 +228,7 @@
 
       <div class="media-stat">
         <strong id="member-count">0</strong>
-        <span>參與成員</span>
+        <span>涉及成員</span>
       </div>
     </section>
 
@@ -299,8 +288,10 @@
         const url = new URL(value, location.href);
 
         if (
-          url.protocol === "http:" ||
-          url.protocol === "https:"
+          (url.protocol === "http:" || url.protocol === "https:") &&
+          url.origin === location.origin ||
+          url.protocol === "https:" ||
+          url.protocol === "http:"
         ) {
           return url.href;
         }
@@ -343,79 +334,6 @@
         ).join("");
     }
 
-    // 建立封面圖片區域
-    function createCover(item, title) {
-      const imageAlt = item.imageAlt || title;
-
-      return `
-        <div class="media-cover-wrap">
-          <img
-            class="media-cover"
-            alt="${escapeHTML(imageAlt)}"
-          >
-
-          <div class="media-cover-placeholder">
-            尚未提供媒體封面
-          </div>
-        </div>
-      `;
-    }
-
-    // 圖片載入與本機備援
-    function setupCardImages() {
-      grid.querySelectorAll(".media-card").forEach(card => {
-        const image = card.querySelector(".media-cover");
-        const placeholder = card.querySelector(".media-cover-placeholder");
-
-        if (!image || !placeholder) return;
-
-        const primaryImage = card.dataset.primaryImage || "";
-        const backupImage = card.dataset.backupImage || "";
-
-        let backupAttempted = false;
-
-        // 初始狀態
-        image.style.display = "none";
-        placeholder.style.display = "grid";
-
-        // 成功載入圖片
-        image.addEventListener("load", function () {
-          image.style.display = "block";
-          placeholder.style.display = "none";
-        });
-
-        // 圖片載入失敗
-        image.addEventListener("error", function () {
-          image.style.display = "none";
-
-          if (
-            !backupAttempted &&
-            backupImage &&
-            backupImage !== primaryImage
-          ) {
-            backupAttempted = true;
-            image.src = backupImage;
-            return;
-          }
-
-          placeholder.textContent = primaryImage || backupImage
-            ? "封面圖片暫時無法顯示"
-            : "尚未提供媒體封面";
-
-          placeholder.style.display = "grid";
-        });
-
-        // 直接載入，不使用 lazy loading
-        if (primaryImage) {
-          image.src = primaryImage;
-        } else if (backupImage) {
-          image.src = backupImage;
-        } else {
-          placeholder.textContent = "尚未提供媒體封面";
-        }
-      });
-    }
-
     function renderMedia(items) {
       if (!items.length) {
         grid.innerHTML = `
@@ -435,23 +353,33 @@
         const type = getType(item);
         const date = getDate(item);
 
-        const image = safeURL(
-          item.image || item.cover || item.thumbnail
-        );
-
-        const backupImage = safeURL(item.imageBackup);
+        const image = safeURL(item.image);
+        const imageAlt = item.imageAlt || title;
 
         const detailURL =
           "media-detail.html?id=" + encodeURIComponent(id);
 
+        const imageHTML = image
+          ? `
+            <img
+              class="media-cover"
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(imageAlt)}"
+              loading="lazy"
+            >
+            <div class="media-cover-placeholder" hidden>
+              封面圖片暫時無法顯示
+            </div>
+          `
+          : `
+            <div class="media-cover-placeholder">
+              尚未提供媒體封面
+            </div>
+          `;
+
         return `
-          <a
-            class="media-card"
-            href="${detailURL}"
-            data-primary-image="${escapeHTML(image)}"
-            data-backup-image="${escapeHTML(backupImage)}"
-          >
-            ${createCover(item, title)}
+          <a class="media-card" href="${detailURL}">
+            ${imageHTML}
 
             <div class="media-card-content">
               <span class="media-type">${escapeHTML(type)}</span>
@@ -465,7 +393,18 @@
         `;
       }).join("");
 
-      setupCardImages();
+      // 圖片載入失敗時，切換成預設封面
+      grid.querySelectorAll(".media-cover").forEach(img => {
+        img.addEventListener("error", function () {
+          this.hidden = true;
+
+          const fallback = this.nextElementSibling;
+
+          if (fallback) {
+            fallback.hidden = false;
+          }
+        });
+      });
     }
 
     function applyFilters() {
@@ -524,7 +463,7 @@
         }
 
         mediaItems = data;
-
+        
         updateStats(mediaItems);
         buildTypeFilter(mediaItems);
         applyFilters();
