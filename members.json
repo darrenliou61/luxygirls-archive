@@ -1,3 +1,4 @@
+
 [
   {
     "handle": "shirley_01_12",
@@ -6,10 +7,10 @@
     "image": "",
     "birthday": "01-12",
     "height": "170",
-    "role": "表演者、模特兒、舞者、啦啦隊員",
+    "role": "表演者、模特兒",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "模特兒、舞者及啦啦隊表演者，曾參與《DD52》並有職業啦啦隊演出經歷，現為 LuxyGirls 成員。公開活動名稱曾使用 Adela、Snowy Shirley。",
+    "bio": "早期曾於伊林模特兒體系發展，曾參與《DD52》及豹系啦啦隊相關演出，現為 LuxyGirls 表演者。公開使用過 Adela、Sabrina 等工作名稱。",
     "experience": [
       "2020｜參與選秀節目《DD52》，所屬雪鑽石組",
       "2021–2022｜參與 Leopard Girls／電豹女相關演出"
@@ -24,31 +25,19 @@
       "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-08",
-      "role-17",
-      "role-18"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-08"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-003",
-      "source-014",
-      "source-024",
-      "source-025"
-    ]
+    "sourceIds": ["source-003", "source-014", "source-024", "source-025"]
   },
   {
     "handle": "xixi.0118",
-    "display": "幻晞 Kim Xi",
+    "display": "晞晞 Xixi",
     "status": "現役",
     "image": "",
     "birthday": "01-18",
     "height": "",
-    "role": "表演者、直播主、舞者、啦啦隊員",
+    "role": "表演者、內容創作者",
     "joinDate": "",
     "group": "LuxyGirls",
     "bio": "曾從事直播工作，並有赴韓學習經驗；現為 LuxyGirls 表演者，參與團體演出及公開活動。直播年資在不同資料中說法不一，故不列年數。",
@@ -64,21 +53,10 @@
       "https://jkforum.net/thread-15849972-1-1.html"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-23",
-      "role-17",
-      "role-18"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-03"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-017",
-      "source-005",
-      "source-004"
-    ]
+    "sourceIds": ["source-017", "source-005", "source-004"]
   },
   {
     "handle": "lenna4726",
@@ -87,7 +65,7 @@
     "image": "",
     "birthday": "01-26",
     "height": "",
-    "role": "表演者、職業舞者、啦啦隊員",
+    "role": "表演者",
     "joinDate": "",
     "group": "LuxyGirls",
     "bio": "",
@@ -97,14 +75,8 @@
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-17",
-      "role-18"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -115,7 +87,7 @@
     "image": "",
     "birthday": "01-31",
     "height": "",
-    "role": "表演者、DJ、舞者、啦啦隊表演者",
+    "role": "表演者、DJ",
     "joinDate": "",
     "group": "LuxyGirls",
     "bio": "DJ 與表演工作者，曾接受媒體專訪分享演藝工作經驗，現為 LuxyGirls 表演者。",
@@ -129,19 +101,39 @@
       "https://ctinews.com/news/items/JpnqNqVOWM"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-01",
-      "role-17",
-      "role-18"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-01"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-001"
-    ]
+    "sourceIds": ["source-001"]
+  },
+  {
+    "handle": "ivankahua",
+    "display": "艾雲 Ivanka",
+    "status": "現役",
+    "image": "",
+    "birthday": "02-01",
+    "height": "",
+    "role": "表演者、創團團長／執行長、團隊管理",
+    "joinDate": "",
+    "group": "LuxyGirls",
+    "bio": "LuxyGirls 創團團長及執行長，負責團隊管理、演出統籌與幕後製作，亦參與團體表演。",
+    "experience": [
+      "2023｜帶領 LuxyGirls 參與瓊斯盃中華男籃應援",
+      "2023｜接受媒體專訪，分享團隊應援與管理工作",
+      "2026｜參與 LuxyGirls 官方影片監製及服裝規劃"
+    ],
+    "socials": {
+      "instagram": "https://www.instagram.com/ivankahua/"
+    },
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ],
+    "updatedAt": "2026-12-09",
+    "roleIds": ["role-16", "role-04", "role-05"],
+    "groupIds": ["luxygirls"],
+    "profileStatus": "部分資料已整理；未提供欄位保留空白",
+    "sourceIds": ["source-018", "source-006"]
   },
   {
     "handle": "jie_ollie214",
@@ -168,16 +160,10 @@
       "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-008"
-    ]
+    "sourceIds": ["source-008"]
   },
   {
     "handle": "sasha.sasaya",
@@ -196,12 +182,8 @@
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -210,7 +192,7 @@
     "display": "梅希 Maisie",
     "status": "現役",
     "image": "",
-    "birthday": "03-15",
+    "birthday": "",
     "height": "",
     "role": "表演者、模特兒、內容創作者",
     "joinDate": "",
@@ -224,14 +206,8 @@
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-08",
-      "role-03"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-08", "role-03"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -242,7 +218,7 @@
     "image": "",
     "birthday": "03-24",
     "height": "",
-    "role": "表演者、歌手、創作歌手",
+    "role": "表演者、歌手",
     "joinDate": "",
     "group": "LuxyGirls",
     "bio": "歌手及表演者，參與 LuxyGirls 團體演出與音樂作品，亦主持《Luxy黑白宮》節目預告。",
@@ -257,23 +233,11 @@
       "https://ctinews.com/news/items/JpnqNqVOWM"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-09",
-      "role-21"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
-    "works": [
-      "work-vian-01",
-      "work-vian-02",
-      "work-vian-03"
-    ],
+    "roleIds": ["role-16", "role-09"],
+    "groupIds": ["luxygirls"],
+    "works": ["work-vian-01", "work-vian-02", "work-vian-03"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-001"
-    ]
+    "sourceIds": ["source-001"]
   },
   {
     "handle": "mita.___u",
@@ -297,19 +261,10 @@
       "https://www.instagram.com/reel/DeMWWq1CYVP/"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-08",
-      "role-03"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-08", "role-03"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-010",
-      "source-015"
-    ]
+    "sourceIds": ["source-010", "source-015"]
   },
   {
     "handle": "nikita.hsu",
@@ -335,24 +290,11 @@
       "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-09",
-      "role-15",
-      "role-06"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
-    "works": [
-      "work-nikita-01",
-      "work-nikita-02",
-      "work-nikita-03"
-    ],
+    "roleIds": ["role-16", "role-09", "role-15", "role-06"],
+    "groupIds": ["luxygirls"],
+    "works": ["work-nikita-01", "work-nikita-02", "work-nikita-03"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-007"
-    ]
+    "sourceIds": ["source-007"]
   },
   {
     "handle": "cutewa555",
@@ -377,19 +319,10 @@
       "https://www.nownews.com/news/6413947"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-07"
-    ],
-    "groupIds": [
-      "luxygirls",
-      "dragon-beauties"
-    ],
+    "roleIds": ["role-16", "role-07"],
+    "groupIds": ["luxygirls", "dragon-beauties"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-020",
-      "source-019"
-    ]
+    "sourceIds": ["source-020", "source-019"]
   },
   {
     "handle": "pjchen0524",
@@ -413,17 +346,10 @@
       "https://ctinews.com/news/items/vZWBBPApW7"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-09"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-09"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-002"
-    ]
+    "sourceIds": ["source-002"]
   },
   {
     "handle": "clara62555",
@@ -442,12 +368,8 @@
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -458,7 +380,7 @@
     "image": "",
     "birthday": "06-27",
     "height": "",
-    "role": "表演者、舞者、模特兒",
+    "role": "表演者",
     "joinDate": "",
     "group": "LuxyGirls",
     "bio": "來自俄羅斯，幼年開始學習舞蹈，曾於俄羅斯從事民族舞蹈演出，來台後加入 LuxyGirls。",
@@ -473,18 +395,10 @@
       "https://www.ftvnews.com.tw/news/detail/2023315W0193"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-17",
-      "role-08"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-011"
-    ]
+    "sourceIds": ["source-011"]
   },
   {
     "handle": "jchiayu",
@@ -493,12 +407,12 @@
     "image": "",
     "birthday": "07-04",
     "height": "",
-    "role": "經紀人",
+    "role": "表演者、經紀人（兼任）",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "LuxyGirls 幕後經紀人。官方舞蹈企劃公開資料將 Jasmine 標示為經紀人；目前未將其列為舞台表演者或歌手。",
+    "bio": "LuxyGirls 表演者，兼任團隊經紀工作，協助商業演出、活動及品牌合作等對外接洽。2026 年官方企劃工作人員名單列有經紀人職務。",
     "experience": [
-      "2026｜LuxyGirls 官方 Y2K 舞蹈企劃公開標示為經紀人 Jasmine"
+      "2026｜列名 LuxyGirls Y2K 舞蹈企劃官方工作人員，擔任經紀人"
     ],
     "socials": {
       "instagram": "https://www.instagram.com/jchiayu/"
@@ -507,16 +421,10 @@
       "https://www.instagram.com/jchiayu/"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-12"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-12"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-013"
-    ]
+    "sourceIds": ["source-013"]
   },
   {
     "handle": "zoeycho_",
@@ -525,12 +433,16 @@
     "image": "",
     "birthday": "08-29",
     "height": "",
-    "role": "表演者、歌手、舞蹈老師、舞蹈編舞者、直播主、啦啦隊表演者",
+    "role": "表演者、歌手、舞蹈老師、編舞",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "歌手、表演者及舞蹈老師，參與 LuxyGirls 團體演出與音樂活動。",
+    "bio": "歌手、表演者及舞蹈老師，亦參與編舞與內容創作。曾參與舞蹈教學及團體企劃，並與舒子晨、夏芝共同擔任〈Luxy Light〉主唱。",
     "experience": [
-      "2025｜接受中天新聞網專訪，分享啦啦隊與舞蹈工作經驗"
+      "2020｜參與 iDance Studio × LuxyGirls 編舞企劃",
+      "2024｜參與 iDance IVE〈Baddie〉舞蹈企劃",
+      "2026｜參與 LuxyGirls Y2K 舞蹈企劃並擔任編舞",
+      "2026｜與舒子晨、夏芝共同擔任團體單曲〈Luxy Light〉主唱",
+      "2026｜參與《練習講話》短影音系列及 Podcast 內容"
     ],
     "socials": {
       "instagram": "https://www.instagram.com/zoeycho_/"
@@ -539,24 +451,13 @@
       "https://ctinews.com/news/items/JpnqNqVOWM"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-09",
-      "role-14",
-      "role-22",
-      "role-23",
-      "role-18"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-09", "role-14"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-001"
-    ]
+    "sourceIds": ["source-001"]
   },
   {
-    "handle": "_kaiqi29_",
+    "handle": "kaiqi29",
     "display": "愷琪 Qiyana",
     "status": "現役",
     "image": "",
@@ -565,20 +466,19 @@
     "role": "表演者、舞蹈老師",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "LuxyGirls 表演者及舞蹈工作者，參與團體舞蹈企劃與公開活動；亦參與〈Luxy Light〉團體合唱。",
+    "experience": [
+      "2026｜參與 LuxyGirls Y2K 舞蹈企劃",
+      "2026｜參與 Say Peachu × KEYME TOBII〈BANANA〉舞蹈企劃",
+      "2026｜參與團體單曲〈Luxy Light〉合唱（非三位主唱）"
+    ],
     "socials": {
-      "instagram": "https://www.instagram.com/_kaiqi29_/"
+      "instagram": "https://www.instagram.com/kaiqi29/"
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-14"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-14"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -592,21 +492,19 @@
     "role": "表演者、模特兒、Show Girl",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "LuxyGirls 表演者，曾以 Gin、琳恩及金舞吉等名稱參與公開活動；早期亦有夜店及 Show Girl 相關工作紀錄。",
+    "experience": [
+      "約 2021｜曾以 Gin／琳恩／金舞吉等名稱出現在 ALTA Nightclub 活動紀錄",
+      "2024｜有 LuxyGirls 相關公開活動紀錄",
+      "2026｜參與 LuxyGirls 官方 Y2K 企劃"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/aa0947618960/"
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-08",
-      "role-02"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-08", "role-02"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -620,9 +518,10 @@
     "role": "表演者、游泳教練、模特兒、內容創作者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "游泳教練、模特兒及內容創作者，具救生及游泳教學相關資格，亦參與 LuxyGirls 演出。",
+    "bio": "舞者及表演者，亦從事游泳教學、模特兒與社群內容創作；曾以 Katrina 名義接受節目訪談，分享衝浪及水上活動經驗。",
     "experience": [
-      "參與模特兒拍攝、游泳教學及團體公開活動"
+      "2020｜以 Katrina 名義參與 Podcast《我不只是網美 more than eye candy》",
+      "2024｜出現在 LuxyGirls 相關車展報導及公開活動"
     ],
     "socials": {
       "instagram": "https://www.instagram.com/aaaicek1205/"
@@ -632,47 +531,35 @@
       "https://www.youtube.com/watch?v=qSXr70nMZcM"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-11",
-      "role-08",
-      "role-03"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-11", "role-08", "role-03"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-016",
-      "source-022"
-    ]
+    "sourceIds": ["source-016", "source-022"]
   },
   {
     "handle": "nicole___teng",
     "display": "妮摳 Nicole",
     "status": "現役",
     "image": "",
-    "birthday": "12-11",
+    "birthday": "",
     "height": "",
-    "role": "表演者、舞蹈老師、舞蹈編舞者",
+    "role": "表演者、舞蹈老師、編舞",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "LuxyGirls 表演者、舞蹈老師及編舞，參與團體舞蹈企劃、宣傳短影音與音樂作品；亦參與〈Luxy Light〉團體合唱。",
+    "experience": [
+      "2026｜參與 LuxyGirls Y2K 舞蹈企劃",
+      "2026｜參與宣傳短影音〈假台偶跳舞會噴裝+撲街〉編舞企劃",
+      "2026｜參與團體單曲〈Luxy Light〉合唱",
+      "2026｜與 Qiyana 合作 CD 開箱內容"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/nicole___teng/"
     },
     "sources": [],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-14",
-      "role-13",
-      "role-22"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-14", "role-13"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
     "sourceIds": []
   },
@@ -682,13 +569,16 @@
     "status": "現役",
     "image": "",
     "birthday": "08-11",
-    "height": "165",
+    "height": "",
     "role": "表演者、模特兒、Show Girl、活動主持",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "模特兒、Show Girl、活動主持及表演者，公開作品集列有展覽、品牌活動、產品發表與商業活動工作經歷。",
+    "bio": "舞者、啦啦隊表演者、模特兒及活動工作者，曾參與舞台演出、舞蹈企劃、車展、展覽與品牌活動。",
     "experience": [
-      "參與 WirForce、車展、展覽及品牌活動等商業工作（依公開作品集整理）"
+      "2020｜參與第二屆「粽藝大賞」及 iDance × LuxyGirls 相關企劃",
+      "2022｜有公開媒體人物介紹及活動報導",
+      "2023｜出現在 LuxyGirls 官方影片",
+      "2024｜參與車展及相關商業活動報導"
     ],
     "socials": {
       "instagram": "https://www.instagram.com/becca_ting/"
@@ -698,19 +588,9 @@
       "https://www.facebook.com/Becca0811/"
     ],
     "updatedAt": "2026-12-09",
-    "roleIds": [
-      "role-16",
-      "role-08",
-      "role-02",
-      "role-10"
-    ],
-    "groupIds": [
-      "luxygirls"
-    ],
+    "roleIds": ["role-16", "role-08", "role-02", "role-10"],
+    "groupIds": ["luxygirls"],
     "profileStatus": "部分資料已整理；未提供欄位保留空白",
-    "sourceIds": [
-      "source-012",
-      "source-009"
-    ]
+    "sourceIds": ["source-012", "source-009"]
   }
 ]
