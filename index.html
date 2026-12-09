@@ -20,7 +20,6 @@
   --card: #fff;
   --line: #e8e5df;
   --accent: #a98772;
-  --dark: #29272a;
 }
 
 * {
@@ -35,7 +34,6 @@ body {
     "Noto Sans TC", "PingFang TC", sans-serif;
 }
 
-/* 首頁主視覺 */
 .home-hero {
   max-width: 1120px;
   margin: 0 auto;
@@ -88,7 +86,6 @@ body {
   letter-spacing: .1em;
 }
 
-/* 搜尋與排序 */
 .home-toolbar {
   max-width: 1120px;
   margin: 0 auto;
@@ -114,13 +111,6 @@ body {
   min-width: 220px;
 }
 
-.home-toolbar input:focus,
-.home-toolbar select:focus {
-  outline: 1px solid var(--accent);
-  border-color: var(--accent);
-}
-
-/* 成員區 */
 .home-section {
   max-width: 1120px;
   margin: 0 auto;
@@ -185,7 +175,6 @@ body {
   place-items: center;
   font-family: Georgia, serif;
   font-size: 17px;
-  flex-shrink: 0;
 }
 
 .member-status {
@@ -225,17 +214,14 @@ body {
   white-space: nowrap;
 }
 
-.member-bottom a:hover {
-  text-decoration: underline;
+.member-bottom a:hover,
+.member-name:hover {
+  color: var(--accent);
 }
 
 .member-name {
   color: inherit;
   text-decoration: none;
-}
-
-.member-name:hover {
-  color: var(--accent);
 }
 
 .member-note {
@@ -248,7 +234,20 @@ body {
   grid-column: 1 / -1;
   color: var(--muted);
   padding: 28px 0;
-  line-height: 1.8;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.error-detail {
+  display: block;
+  margin-top: 12px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  color: #9b514b;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 
 @media(max-width:760px) {
@@ -293,12 +292,10 @@ body {
 
 <body>
 
-<!-- 共用頁首 -->
 <div id="site-header"></div>
 
 <main>
 
-  <!-- 首頁主視覺 -->
   <section class="home-hero" id="about">
 
     <div>
@@ -327,9 +324,9 @@ body {
       </div>
 
     </div>
+
   </section>
 
-  <!-- 搜尋與排序 -->
   <div class="home-toolbar">
 
     <input
@@ -341,25 +338,19 @@ body {
     >
 
     <select id="sort" aria-label="成員排序">
-
       <option value="default">預設排序</option>
       <option value="name">名稱 A–Z</option>
       <option value="handle">帳號 A–Z</option>
       <option value="birthday">生日排序</option>
-
     </select>
 
   </div>
 
-  <!-- 現役成員 -->
   <section class="home-section" id="members">
 
     <div class="home-section-head">
-
       <h2>現役成員</h2>
-
-      <span id="count">22 MEMBERS</span>
-
+      <span id="count">正在載入…</span>
     </div>
 
     <div class="member-grid" id="grid" aria-live="polite">
@@ -374,18 +365,18 @@ body {
 
 </main>
 
-<!-- 共用頁尾 -->
 <div id="site-footer"></div>
 
 <script>
 'use strict';
 
-/* =====================================
+/* ===================================
    LuxyGirls Archive
-   首頁成員資料載入與顯示
-===================================== */
+   Homepage Data Engine
+=================================== */
 
 let members = [];
+let loadError = null;
 
 const grid = document.getElementById('grid');
 const search = document.getElementById('search');
@@ -394,9 +385,8 @@ const count = document.getElementById('count');
 const total = document.getElementById('total');
 
 
-/* HTML 特殊字元處理 */
+/* HTML 安全處理 */
 function escapeHTML(value) {
-
   return String(value ?? '').replace(/[&<>"']/g, char => ({
     '&': '&amp;',
     '<': '&lt;',
@@ -404,67 +394,46 @@ function escapeHTML(value) {
     '"': '&quot;',
     "'": '&#39;'
   })[char]);
-
 }
 
 
-/* 取得 Instagram 網址 */
-function instagram(member) {
-
+/* Instagram 網址 */
+function getInstagram(member) {
   const value = member?.socials?.instagram;
 
   return typeof value === 'string'
     ? value.trim()
     : '';
-
 }
 
 
-/* 驗證 Instagram 網址 */
+/* Instagram 網址驗證 */
 function validInstagramURL(value) {
-
   if (!value) return '';
 
   try {
-
     const url = new URL(value);
 
-    const allowedHosts = [
-      'instagram.com',
-      'www.instagram.com'
-    ];
-
     if (
-      url.protocol !== 'https:' ||
-      !allowedHosts.includes(url.hostname)
+      url.protocol === 'https:' &&
+      (
+        url.hostname === 'instagram.com' ||
+        url.hostname === 'www.instagram.com'
+      )
     ) {
-      return '';
+      return url.href;
     }
-
-    return url.href;
-
-  } catch (error) {
 
     return '';
 
+  } catch (error) {
+    return '';
   }
-
 }
 
 
-/* 生日排序 */
-function birthdayValue(value) {
-
-  return /^\d{2}-\d{2}$/.test(value || '')
-    ? value
-    : '99-99';
-
-}
-
-
-/* 產生成員初始字 */
+/* 初始字 */
 function getInitial(member) {
-
   const name = String(member.display || 'L');
 
   const result = name.replace(
@@ -473,298 +442,287 @@ function getInitial(member) {
   );
 
   return result.slice(0, 1) || 'L';
-
 }
 
 
-/* 搜尋、排序與顯示 */
+/* 生日排序 */
+function birthdayValue(value) {
+  return /^\d{2}-\d{2}$/.test(value || '')
+    ? value
+    : '99-99';
+}
+
+
+/* 顯示錯誤 */
+function showError(stage, error) {
+  console.error(
+    '[LuxyGirls Archive]',
+    stage,
+    error
+  );
+
+  total.textContent = '—';
+  count.textContent = '資料載入失敗';
+
+  grid.innerHTML = `
+    <div class="empty-message">
+      <strong>人物資料載入失敗。</strong>
+      <br>
+      請將以下錯誤訊息截圖回傳：
+      <code class="error-detail">${escapeHTML(
+        stage + '：' + (error?.message || String(error))
+      )}</code>
+    </div>
+  `;
+}
+
+
+/* 成員搜尋及排序 */
 function render() {
+  try {
+    const keyword = search.value.trim().toLowerCase();
 
-  const keyword = search.value
-    .trim()
-    .toLowerCase();
+    let rows = members.filter(member => {
+      const display = String(member.display || '');
+      const handle = String(member.handle || '');
 
-  let rows = members.filter(member => {
+      return (display + ' ' + handle)
+        .toLowerCase()
+        .includes(keyword);
+    });
 
-    const display = String(member.display || '');
-    const handle = String(member.handle || '');
+    if (sort.value === 'name') {
+      rows.sort((a, b) =>
+        String(a.display || '').localeCompare(
+          String(b.display || ''),
+          'zh-Hant'
+        )
+      );
+    }
 
-    return (display + ' ' + handle)
-      .toLowerCase()
-      .includes(keyword);
+    if (sort.value === 'handle') {
+      rows.sort((a, b) =>
+        String(a.handle || '').localeCompare(
+          String(b.handle || '')
+        )
+      );
+    }
 
-  });
+    if (sort.value === 'birthday') {
+      rows.sort((a, b) =>
+        birthdayValue(a.birthday).localeCompare(
+          birthdayValue(b.birthday)
+        )
+      );
+    }
 
+    count.textContent =
+      rows.length + ' / ' + members.length + ' MEMBERS';
 
-  /* 名稱排序 */
-  if (sort.value === 'name') {
+    if (rows.length === 0) {
+      grid.innerHTML = `
+        <p class="empty-message">
+          ${members.length === 0
+            ? '目前沒有可顯示的現役成員資料。'
+            : '找不到符合條件的成員。'}
+        </p>
+      `;
+      return;
+    }
 
-    rows.sort((a, b) =>
-      String(a.display || '').localeCompare(
-        String(b.display || ''),
-        'zh-Hant'
-      )
-    );
+    grid.innerHTML = rows.map(member => {
+      const display = escapeHTML(
+        member.display || '未命名成員'
+      );
 
-  }
+      const handle = escapeHTML(
+        member.handle || ''
+      );
 
+      const status = escapeHTML(
+        member.status || '現役'
+      );
 
-  /* Instagram 帳號排序 */
-  if (sort.value === 'handle') {
+      const role = escapeHTML(
+        member.role || '人物資料持續補齊'
+      );
 
-    rows.sort((a, b) =>
-      String(a.handle || '').localeCompare(
-        String(b.handle || '')
-      )
-    );
+      const initial = escapeHTML(
+        getInitial(member)
+      );
 
-  }
+      const profileURL =
+        './member.html?handle=' +
+        encodeURIComponent(member.handle || '');
 
+      const instagramURL = validInstagramURL(
+        getInstagram(member)
+      );
 
-  /* 生日排序 */
-  if (sort.value === 'birthday') {
+      const instagramLink = instagramURL
+        ? `
+          <a
+            href="${escapeHTML(instagramURL)}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            INSTAGRAM ↗
+          </a>
+        `
+        : '';
 
-    rows.sort((a, b) =>
-      birthdayValue(a.birthday).localeCompare(
-        birthdayValue(b.birthday)
-      )
-    );
+      return `
+        <article class="member-card">
 
-  }
+          <div>
 
+            <div class="member-top">
 
-  /* 更新顯示數量 */
-  count.textContent =
-    rows.length + ' / ' +
-    members.length + ' MEMBERS';
+              <div class="member-initial">
+                ${initial}
+              </div>
 
+              <span class="member-status">
+                ${status}
+              </span>
 
-  /* 沒有搜尋結果 */
-  if (rows.length === 0) {
-
-    grid.innerHTML = `
-      <p class="empty-message">
-        ${members.length === 0
-          ? '目前沒有可顯示的現役成員資料。'
-          : '找不到符合條件的成員。'}
-      </p>
-    `;
-
-    return;
-
-  }
-
-
-  /* 產生成員卡片 */
-  grid.innerHTML = rows.map(member => {
-
-    const display = escapeHTML(
-      member.display || '未命名成員'
-    );
-
-    const handle = escapeHTML(
-      member.handle || ''
-    );
-
-    const status = escapeHTML(
-      member.status || '現役'
-    );
-
-    const role = escapeHTML(
-      member.role || '人物資料持續補齊'
-    );
-
-    const initial = escapeHTML(
-      getInitial(member)
-    );
-
-    const profileURL =
-      './member.html?handle=' +
-      encodeURIComponent(member.handle || '');
-
-
-    /* Instagram 連結 */
-    const instagramURL = validInstagramURL(
-      instagram(member)
-    );
-
-    const instagramLink = instagramURL
-      ? `
-        <a
-          href="${escapeHTML(instagramURL)}"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          INSTAGRAM ↗
-        </a>
-      `
-      : '';
-
-
-    return `
-
-      <article class="member-card">
-
-        <div>
-
-          <div class="member-top">
-
-            <div class="member-initial">
-              ${initial}
             </div>
 
-            <span class="member-status">
-              ${status}
+            <h3>
+              <a
+                class="member-name"
+                href="${profileURL}"
+              >
+                ${display}
+              </a>
+            </h3>
+
+            <div class="member-handle">
+              @${handle || 'Instagram 帳號待補'}
+            </div>
+
+          </div>
+
+          <div class="member-bottom">
+
+            <span class="member-note">
+              ${role}
             </span>
 
+            ${instagramLink}
+
           </div>
 
+        </article>
+      `;
+    }).join('');
 
-          <h3>
-
-            <a
-              class="member-name"
-              href="${profileURL}"
-            >
-              ${display}
-            </a>
-
-          </h3>
-
-
-          <div class="member-handle">
-            @${handle || 'Instagram 帳號待補'}
-          </div>
-
-        </div>
-
-
-        <div class="member-bottom">
-
-          <span class="member-note">
-            ${role}
-          </span>
-
-          ${instagramLink}
-
-        </div>
-
-      </article>
-
-    `;
-
-  }).join('');
-
+  } catch (error) {
+    showError('成員卡片顯示階段', error);
+  }
 }
 
 
-/* =====================================
-   載入 members.json
-===================================== */
-
+/* 載入資料 */
 async function loadMembers() {
+  let stage = '準備載入 members.json';
 
   try {
 
-    const response = await fetch(
-      new URL('./members.json', window.location.href),
-      {
-        cache: 'no-store'
-      }
-    );
+    stage = '檢查首頁必要元素';
 
-
-    /* HTTP 狀態檢查 */
-    if (!response.ok) {
-
-      throw new Error(
-        'members.json 載入失敗，HTTP ' +
-        response.status
-      );
-
+    if (!grid || !search || !sort || !count || !total) {
+      throw new Error('首頁必要 HTML 元素不存在。');
     }
 
 
-    /* JSON 解析 */
+    stage = '取得 members.json 網址';
+
+    const dataURL = new URL(
+      './members.json',
+      window.location.href
+    );
+
+
+    stage = '下載 members.json';
+
+    const response = await fetch(dataURL.href, {
+      cache: 'no-store'
+    });
+
+    if (!response.ok) {
+      throw new Error(
+        'HTTP ' + response.status +
+        '：' + response.statusText
+      );
+    }
+
+
+    stage = '解析 JSON 資料';
+
     const data = await response.json();
 
 
-    /* 檢查資料格式 */
+    stage = '檢查 JSON 資料格式';
+
     if (!Array.isArray(data)) {
-
       throw new Error(
-        'members.json 格式錯誤：最外層必須是陣列。'
+        'members.json 最外層不是陣列。'
       );
-
     }
 
 
-    /* 只保留有效的現役成員 */
-    members = data.filter(member => {
+    stage = '檢查成員資料';
 
-      return (
-        member &&
-        typeof member === 'object' &&
-        member.status === '現役'
+    const validRecords = data.filter(member =>
+      member &&
+      typeof member === 'object' &&
+      !Array.isArray(member)
+    );
+
+    if (validRecords.length === 0) {
+      throw new Error(
+        'JSON 中沒有有效的成員物件。'
       );
+    }
 
-    });
+
+    stage = '篩選現役成員';
+
+    members = validRecords.filter(member =>
+      member.status === '現役'
+    );
 
 
-    /* 更新首頁總人數 */
+    stage = '更新首頁統計';
+
     total.textContent = members.length;
 
 
-    /* 顯示成員 */
+    stage = '顯示成員卡片';
+
     render();
 
-
     console.info(
-      'LuxyGirls Archive：成功載入 ' +
-      members.length +
-      ' 位現役成員。'
+      'LuxyGirls Archive 載入完成：',
+      members.length,
+      '位現役成員；原始資料：',
+      data.length,
+      '筆。'
     );
-
 
   } catch (error) {
-
-    console.error(
-      'LuxyGirls Archive 載入錯誤：',
-      error
-    );
-
-    total.textContent = '—';
-
-    count.textContent = '資料載入失敗';
-
-    grid.innerHTML = `
-      <p class="empty-message">
-        人物資料載入失敗。
-        <br>
-        請確認 members.json 網址、JSON 格式及資料內容。
-        <br>
-        詳細錯誤請查看瀏覽器主控台。
-      </p>
-    `;
-
+    showError(stage, error);
   }
-
 }
 
 
-/* =====================================
-   搜尋及排序事件
-===================================== */
+/* 搜尋事件 */
+search.addEventListener('input', render);
 
-search.addEventListener(
-  'input',
-  render
-);
 
-sort.addEventListener(
-  'change',
-  render
-);
+/* 排序事件 */
+sort.addEventListener('change', render);
 
 
 /* 啟動首頁 */
