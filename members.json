@@ -6,34 +6,41 @@
     "image": "",
     "birthday": "01-12",
     "height": "",
-    "role": "",
+    "role": "表演者／模特兒／舞者／啦啦隊員",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "模特兒、舞者及啦啦隊表演者，曾參與選秀節目與職業球隊應援活動，現為 LuxyGirls 成員。",
+    "experience": [
+      "2020｜參與選秀節目 DD52，以 Adela 名義活動",
+      "2021–2022｜參與桃園雲豹電豹女應援活動",
+      "2026｜參與 LuxyGirls 團體單曲〈Luxy Light〉"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/shirley_01_12/"
     },
     "sources": [],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-09"
   },
   {
     "handle": "xixi.0118",
-    "display": "幻晞 Kim Xi",
+    "display": "晞晞 Kim Xi",
     "status": "現役",
     "image": "",
     "birthday": "01-18",
     "height": "",
-    "role": "",
+    "role": "表演者／直播主／舞者／啦啦隊員",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "直播主、舞者及啦啦隊表演者，曾從事直播工作，現為 LuxyGirls 成員。",
+    "experience": [
+      "2019–2026｜從事 17LIVE 直播活動",
+      "2026｜參與 LuxyGirls 舞蹈企劃與團體單曲相關活動"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/xixi.0118/"
     },
     "sources": [],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-09"
   },
   {
     "handle": "lenna4726",
@@ -42,16 +49,20 @@
     "image": "",
     "birthday": "01-26",
     "height": "",
-    "role": "",
+    "role": "表演者／職業舞者／啦啦隊員",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "職業舞者及啦啦隊表演者，曾參與職業籃球啦啦隊與團體演出，現為 LuxyGirls 成員。",
+    "experience": [
+      "2021｜接受 ALBA 阿路巴高爾夫雜誌人物介紹",
+      "2023｜參與 SBL 彰化柏力力啦啦隊及團體演出",
+      "2026｜參與 LuxyGirls 團體單曲〈Luxy Light〉"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/lenna4726/"
     },
     "sources": [],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-09"
   },
   {
     "handle": "djbubbletw",
@@ -60,16 +71,19 @@
     "image": "",
     "birthday": "01-31",
     "height": "",
-    "role": "",
+    "role": "表演者／DJ／舞者／啦啦隊表演者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "",
-    "experience": [],
+    "bio": "DJ、舞者及表演者，參與音樂派對、親子活動與公益活動演出，並為 LuxyGirls 成員。",
+    "experience": [
+      "約 2010 年起｜依公開訪談內容，長期參與 LuxyGirls 活動；確切加入日期未確認",
+      "2025–2026｜參與 DJ 演出及跨界活動"
+    ],
     "socials": {
       "instagram": "https://www.instagram.com/djbubbletw/"
     },
     "sources": [],
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-09"
   },
   {
     "handle": "ivankahua",
@@ -78,19 +92,5 @@
     "image": "",
     "birthday": "02-01",
     "height": "",
-    "role": "創團團長／執行長",
+    "role": "表演者／創團團長／執行長／團隊管理／製作監製／服裝企劃",
     "joinDate": "",
-    "group": "LuxyGirls",
-    "bio": "LuxyGirls 創團團長及執行長，負責團隊管理、演出統籌與幕後製作，曾帶領團隊參與大型籃球賽事應援。",
-    "experience": [
-      "2023｜帶領 LuxyGirls 參與瓊斯盃中華男籃應援",
-      "2023｜接受媒體專訪，分享團隊應援與管理工作",
-      "2026｜參與 LuxyGirls 官方影片監製及服裝規劃"
-    ],
-    "socials": {
-      "instagram": "https://www.instagram.com/ivankahua/"
-    },
-    "sources": [
-      "https://www.nownews.com/news/6228525",
-      "https://news.tvbs.com.tw/entertainment/2088226"
-    ],
