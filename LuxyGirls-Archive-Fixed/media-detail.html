@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxyGirls Archive 媒體資料庫，整理公開影音、新聞、專訪與社群內容。">
+  <title>媒體資料庫｜LuxyGirls Archive</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .media-page {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+      padding: 42px 0 72px;
+    }
+
+    .media-heading {
+      margin-bottom: 28px;
+    }
+
+    .media-heading h1 {
+      margin-bottom: 10px;
+    }
+
+    .media-heading p {
+      color: var(--muted, #777);
+      line-height: 1.8;
+    }
+
+    .media-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 26px 0;
+    }
+
+    .media-stat {
+      padding: 20px;
+      border: 1px solid var(--border, #e8e8e8);
+      border-radius: 14px;
+      background: var(--card, #fff);
+    }
+
+    .media-stat strong {
+      display: block;
+      font-size: 26px;
+      margin-bottom: 5px;
+    }
+
+    .media-stat span {
+      color: var(--muted, #777);
+      font-size: 13px;
+    }
+
+    .media-controls {
+      display: grid;
+      grid-template-columns: 1fr 190px 160px;
+      gap: 12px;
+      margin: 26px 0;
+    }
+
+    .media-controls input,
+    .media-controls select {
+      width: 100%;
+      min-width: 0;
+      padding: 12px 14px;
+      border: 1px solid var(--border, #ddd);
+      border-radius: 10px;
+      background: var(--card, #fff);
+      color: inherit;
+      font: inherit;
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .media-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--border, #e8e8e8);
+      border-radius: 14px;
+      background: var(--card, #fff);
+      color: inherit;
+      text-decoration: none;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .media-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(0,0,0,.07);
+    }
+
+    /* 封面固定區域 */
+    .media-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--surface, #f2f2f2);
+    }
+
+    .media-cover {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .media-cover-placeholder {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      background: var(--surface, #f2f2f2);
+      color: var(--muted, #888);
+      font-size: 14px;
+      text-align: center;
+    }
+
+    /* 重要：hidden 狀態一定要真正隱藏 */
+    .media-cover[hidden],
+    .media-cover-placeholder[hidden] {
+      display: none !important;
+    }
+
+    .media-card-content {
+      padding: 17px;
+    }
+
+    .media-type {
+      display: inline-block;
+      margin-bottom: 9px;
+      padding: 4px 9px;
+      border-radius: 20px;
+      background: var(--surface, #f2f2f2);
+      font-size: 12px;
+    }
+
+    .media-card h2 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    .media-card p {
+      margin: 0 0 12px;
+      color: var(--muted, #777);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .media-date {
+      color: var(--muted, #888);
+      font-size: 12px;
+    }
+
+    .media-empty,
+    .media-error {
+      padding: 55px 20px;
+      text-align: center;
+      border: 1px dashed var(--border, #ddd);
+      border-radius: 14px;
+      color: var(--muted, #777);
+      line-height: 1.8;
+    }
+
+    .media-error {
+      color: #a33;
+    }
+
+    @media (max-width: 760px) {
+      .media-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .media-controls {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .media-controls input {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .media-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .media-stats {
+        gap: 8px;
+      }
+
+      .media-stat {
+        padding: 14px 10px;
+      }
+
+      .media-stat strong {
+        font-size: 22px;
+      }
+
+      .media-controls {
+        grid-template-columns: 1fr;
+      }
+
+      .media-controls input {
+        grid-column: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="site-header"></div>
+
+  <main class="media-page">
+
+    <section class="media-heading">
+      <h1>媒體資料庫</h1>
+      <p>整理 LuxyGirls 相關公開影音、新聞報導、人物專訪及社群內容。</p>
+    </section>
+
+    <section class="media-stats" aria-label="媒體統計">
+      <div class="media-stat">
+        <strong id="total-count">0</strong>
+        <span>媒體總筆數</span>
+      </div>
+
+      <div class="media-stat">
+        <strong id="type-count">0</strong>
+        <span>媒體類型</span>
+      </div>
+
+      <div class="media-stat">
+        <strong id="member-count">0</strong>
+        <span>涉及成員</span>
+      </div>
+    </section>
+
+    <section class="media-controls" aria-label="媒體搜尋與篩選">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="搜尋媒體標題或內容..."
+        aria-label="搜尋媒體"
+      >
+
+      <select id="type-filter" aria-label="媒體類型">
+        <option value="">全部媒體類型</option>
+      </select>
+
+      <select id="sort-select" aria-label="排序方式">
+        <option value="newest">日期：新到舊</option>
+        <option value="oldest">日期：舊到新</option>
+        <option value="title">標題排序</option>
+      </select>
+    </section>
+
+    <section id="media-grid" class="media-grid" aria-live="polite">
+      <div class="media-empty">媒體資料載入中...</div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/common.js"></script>
+
+  <script>
+    const DATA_URL = "media.json";
+
+    const grid = document.getElementById("media-grid");
+    const searchInput = document.getElementById("search-input");
+    const typeFilter = document.getElementById("type-filter");
+    const sortSelect = document.getElementById("sort-select");
+
+    let mediaItems = [];
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[char]);
+    }
+
+    function safeURL(value) {
+      if (!value || typeof value !== "string") return "";
+
+      try {
+        const url = new URL(value, location.href);
+
+        if (
+          url.protocol === "http:" ||
+          url.protocol === "https:"
+        ) {
+          return url.href;
+        }
+      } catch (error) {}
+
+      return "";
+    }
+
+    function getDate(item) {
+      const value = item.date || item.publishedAt || "";
+      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : "";
+    }
+
+    function getType(item) {
+      return item.type || "未分類";
+    }
+
+    function getMemberIds(item) {
+      return Array.isArray(item.memberIds) ? item.memberIds : [];
+    }
+
+    function updateStats(items) {
+      const types = new Set(items.map(getType));
+      const members = new Set(items.flatMap(getMemberIds));
+
+      document.getElementById("total-count").textContent = items.length;
+      document.getElementById("type-count").textContent = types.size;
+      document.getElementById("member-count").textContent = members.size;
+    }
+
+    function buildTypeFilter(items) {
+      const types = [...new Set(items.map(getType))].sort((a, b) =>
+        a.localeCompare(b, "zh-Hant")
+      );
+
+      typeFilter.innerHTML =
+        '<option value="">全部媒體類型</option>' +
+        types.map(type =>
+          `<option value="${escapeHTML(type)}">${escapeHTML(type)}</option>`
+        ).join("");
+    }
+
+    // 建立封面圖片及備援功能
+    function createCover(item, title) {
+      const primaryImage = safeURL(
+        item.image || item.cover || item.thumbnail
+      );
+
+      const backupImage = safeURL(item.imageBackup);
+      const imageAlt = item.imageAlt || title;
+
+      const placeholderText = primaryImage || backupImage
+        ? "封面圖片暫時無法顯示"
+        : "尚未提供媒體封面";
+
+      return `
+        <div class="media-cover-wrap">
+          <img
+            class="media-cover"
+            alt="${escapeHTML(imageAlt)}"
+            loading="lazy"
+            hidden
+          >
+
+          <div class="media-cover-placeholder">
+            ${placeholderText}
+          </div>
+        </div>
+      `;
+    }
+
+    // 設定每張卡片的圖片載入順序
+    function setupCardImages() {
+      grid.querySelectorAll(".media-card").forEach(card => {
+        const image = card.querySelector(".media-cover");
+        const placeholder = card.querySelector(".media-cover-placeholder");
+
+        if (!image || !placeholder) return;
+
+        const primaryImage = card.dataset.primaryImage || "";
+        const backupImage = card.dataset.backupImage || "";
+
+        let backupAttempted = false;
+
+        image.addEventListener("load", function () {
+          image.hidden = false;
+          placeholder.hidden = true;
+        });
+
+        image.addEventListener("error", function () {
+          image.hidden = true;
+
+          if (
+            !backupAttempted &&
+            backupImage &&
+            backupImage !== primaryImage
+          ) {
+            backupAttempted = true;
+            image.src = backupImage;
+            return;
+          }
+
+          placeholder.hidden = false;
+        });
+
+        if (primaryImage) {
+          image.src = primaryImage;
+        } else if (backupImage) {
+          image.src = backupImage;
+        } else {
+          image.hidden = true;
+          placeholder.hidden = false;
+        }
+      });
+    }
+
+    function renderMedia(items) {
+      if (!items.length) {
+        grid.innerHTML = `
+          <div class="media-empty" style="grid-column:1/-1">
+            <strong>目前沒有符合條件的媒體資料</strong>
+            <br>
+            媒體資料將於後續逐步整理與新增。
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items.map(item => {
+        const id = String(item.id || "");
+        const title = item.title || "未命名媒體";
+        const description = item.description || "尚無內容介紹。";
+        const type = getType(item);
+        const date = getDate(item);
+
+        const image = safeURL(
+          item.image || item.cover || item.thumbnail
+        );
+
+        const backupImage = safeURL(item.imageBackup);
+
+        const detailURL =
+          "media-detail.html?id=" + encodeURIComponent(id);
+
+        return `
+          <a
+            class="media-card"
+            href="${detailURL}"
+            data-primary-image="${escapeHTML(image)}"
+            data-backup-image="${escapeHTML(backupImage)}"
+          >
+            ${createCover(item, title)}
+
+            <div class="media-card-content">
+              <span class="media-type">${escapeHTML(type)}</span>
+              <h2>${escapeHTML(title)}</h2>
+              <p>${escapeHTML(description)}</p>
+              <div class="media-date">
+                ${date ? escapeHTML(date) : "日期未提供"}
+              </div>
+            </div>
+          </a>
+        `;
+      }).join("");
+
+      setupCardImages();
+    }
+
+    function applyFilters() {
+      const keyword = searchInput.value.trim().toLowerCase();
+      const selectedType = typeFilter.value;
+      const sort = sortSelect.value;
+
+      let result = mediaItems.filter(item => {
+        const text = [
+          item.title,
+          item.description,
+          item.type,
+          item.platform
+        ].filter(Boolean).join(" ").toLowerCase();
+
+        const matchesKeyword =
+          !keyword || text.includes(keyword);
+
+        const matchesType =
+          !selectedType || getType(item) === selectedType;
+
+        return matchesKeyword && matchesType;
+      });
+
+      if (sort === "newest") {
+        result.sort((a, b) => getDate(b).localeCompare(getDate(a)));
+      } else if (sort === "oldest") {
+        result.sort((a, b) => getDate(a).localeCompare(getDate(b)));
+      } else if (sort === "title") {
+        result.sort((a, b) =>
+          String(a.title || "").localeCompare(
+            String(b.title || ""),
+            "zh-Hant"
+          )
+        );
+      }
+
+      renderMedia(result);
+    }
+
+    async function loadMedia() {
+      try {
+        const response = await fetch(
+          DATA_URL + "?t=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("HTTP " + response.status);
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+          throw new Error("media.json 格式必須是陣列");
+        }
+
+        mediaItems = data;
+
+        updateStats(mediaItems);
+        buildTypeFilter(mediaItems);
+        applyFilters();
+
+      } catch (error) {
+        console.error("媒體資料載入失敗：", error);
+
+        grid.innerHTML = `
+          <div class="media-error" style="grid-column:1/-1">
+            媒體資料載入失敗，請確認 media.json 是否存在且格式正確。
+          </div>
+        `;
+      }
+    }
+
+    searchInput.addEventListener("input", applyFilters);
+    typeFilter.addEventListener("change", applyFilters);
+    sortSelect.addEventListener("change", applyFilters);
+
+    loadMedia();
+  </script>
+
+</body>
+</html>

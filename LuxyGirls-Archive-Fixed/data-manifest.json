@@ -1,0 +1,34 @@
+{
+  "version": "2.1",
+  "updatedAt": "2026-12-09",
+  "rosterCount": 21,
+  "activeRosterOnly": true,
+  "files": [
+    "members.json",
+    "roles.json",
+    "experiences.json",
+    "groups.json",
+    "works.json",
+    "media.json",
+    "sources.json",
+    "podcasts.json",
+    "podcast-groups.json"
+  ],
+  "rules": {
+    "realName": "禁止收錄真實姓名欄位；本檔案不含真實姓名",
+    "joinDate": "未確認留白",
+    "conflicts": "衝突資料留白並待確認",
+    "memberIds": "僅使用現役 LuxyGirls roster handle；非成員來賓放 guestNames 或 nonRosterHosts",
+    "eventData": "保留 GitHub 現有 events.json，不以空檔覆蓋。",
+    "rosterCount": "21 個人現役成員；@luxygirlcrew 為官方團體帳號，獨立列示，不計入個人名單。"
+  },
+  "retainedFiles": [
+    "events.json"
+  ],
+  "accountCount": 22,
+  "officialGroupAccount": {
+    "handle": "luxygirlcrew",
+    "url": "https://www.instagram.com/luxygirlcrew/",
+    "countedAsMember": false
+  }
+}

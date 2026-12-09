@@ -1,0 +1,105 @@
+[
+  {
+    "id": "media-20250921-cti-interview",
+    "title": "專訪｜LuxyGirls秀健康性感 化質疑為流量「邀酸民多多進場」",
+    "type": "新聞專訪",
+    "date": "2025-09-21",
+    "platform": "中天新聞網",
+    "url": "https://ctinews.com/news/items/JpnqNqVOWM",
+    "description": "中天新聞網對 LuxyGirls 成員的專訪。",
+    "memberIds": [
+      "djbubbletw",
+      "zoeycho_",
+      "acat0324"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "media-20260709-mirror-xixi",
+    "title": "5年很難休一天假 晞晞披露直播主悽慘生活",
+    "type": "新聞專訪",
+    "date": "2026-07-09",
+    "platform": "鏡週刊",
+    "url": "https://www.mirrormedia.mg/story/amp/20260702ent003",
+    "description": "鏡週刊對幻晞的專訪；本文僅整理其公開工作經歷，不收錄私人或敏感細節。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.mirrormedia.mg/story/amp/20260702ent003"
+    ]
+  },
+  {
+    "id": "media-20260216-y2k-party",
+    "title": "LuxyGirls｜Y2K 舞池派對",
+    "type": "官方影音",
+    "date": "2026-02-16",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
+    "description": "LuxyGirls 官方舞蹈／派對影音。",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=s6ar12AcnhU"
+    ],
+    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg"
+  },
+  {
+    "id": "media-20260222-behind-scenes",
+    "title": "公主們私底下的樣子原來是...｜幕後花絮",
+    "type": "官方影音",
+    "date": "2026-02-22",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
+    "description": "LuxyGirls 官方幕後花絮。",
+    "memberIds": [
+      "zoeycho_",
+      "jchiayu"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=BhWMWCCcoWw"
+    ],
+    "image": "https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg"
+  },
+  {
+    "id": "media-xixi-jkf-01",
+    "title": "幻晞寫真資料（標題待補）",
+    "type": "寫真／圖文",
+    "date": "",
+    "platform": "JKF",
+    "url": "https://jkforum.net/thread-15858907-1-1.html",
+    "description": "已提供連結，尚未核對原始標題及日期。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://jkforum.net/thread-15858907-1-1.html"
+    ],
+    "verificationStatus": "待核對"
+  },
+  {
+    "id": "media-xixi-jkf-02",
+    "title": "幻晞寫真資料（標題待補）",
+    "type": "寫真／圖文",
+    "date": "",
+    "platform": "JKF",
+    "url": "https://jkforum.net/thread-15849972-1-1.html",
+    "description": "已提供連結，尚未核對原始標題及日期。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://jkforum.net/thread-15849972-1-1.html"
+    ],
+    "verificationStatus": "待核對"
+  }
+]
