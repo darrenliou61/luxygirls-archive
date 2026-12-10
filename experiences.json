@@ -2,190 +2,1129 @@
   {
     "id": "exp-shirley_01_12-01",
     "memberId": "shirley_01_12",
-    "description": "2020｜參與選秀節目《DD52》，所屬雪鑽石組",
-    "date": "2020",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2020",
+    "title": "參與《DD52》",
+    "description": "以 Adela 名稱參與選秀節目《DD52》，所屬雪鑽石組。",
+    "certainty": "已整理",
+    "sources": [
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
+    ]
   },
   {
     "id": "exp-shirley_01_12-02",
     "memberId": "shirley_01_12",
-    "description": "2021–2022｜參與 Leopard Girls／電豹女相關演出",
-    "date": "2021–2022",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2021–2022",
+    "title": "桃園雲豹電豹女",
+    "description": "曾參與 Leopard Girls／電豹女相關演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
+    ]
+  },
+  {
+    "id": "exp-shirley_01_12-03",
+    "memberId": "shirley_01_12",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "平面拍攝及商業模特兒工作",
+    "description": "曾從事平面拍攝及商業模特兒工作。",
+    "certainty": "已整理",
+    "sources": [
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
+    ]
+  },
+  {
+    "id": "exp-shirley_01_12-04",
+    "memberId": "shirley_01_12",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "LuxyGirls 團體活動",
+    "description": "參與 LuxyGirls 團體活動；正式加入日期尚待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
+    ]
+  },
+  {
+    "id": "exp-shirley_01_12-05",
+    "memberId": "shirley_01_12",
+    "category": "group",
+    "period": "2026",
+    "title": "《Luxy黑白宮》及〈Luxy Light〉",
+    "description": "參與團體 Podcast《Luxy黑白宮》及團體單曲〈Luxy Light〉相關活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://events.ettoday.net/dd52/s1/player.php7?player_id=57",
+      "https://www.instagram.com/p/CY_BjJ6rzmD/",
+      "https://www.furuke.com/snowflake_",
+      "https://www.jvid.com/%E7%84%A6%E7%B3%96%E9%9B%AA%E8%8A%B1%E5%86%B0/album"
+    ]
   },
   {
     "id": "exp-xixi.0118-01",
     "memberId": "xixi.0118",
-    "description": "2024｜以練習生身分參與台灣運動文化展相關活動",
-    "date": "2024",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "17LIVE 直播工作",
+    "description": "曾從事 17LIVE 直播工作；直播年資未列確切年數。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.mirrormedia.mg/story/amp/20260702ent003",
+      "https://jkforum.net/thread-15858907-1-1.html",
+      "https://jkforum.net/thread-15849972-1-1.html"
+    ]
+  },
+  {
+    "id": "exp-xixi.0118-02",
+    "memberId": "xixi.0118",
+    "category": "personal",
+    "period": "2026",
+    "title": "媒體專訪",
+    "description": "媒體專訪分享直播工作經驗。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.mirrormedia.mg/story/amp/20260702ent003",
+      "https://jkforum.net/thread-15858907-1-1.html",
+      "https://jkforum.net/thread-15849972-1-1.html"
+    ]
+  },
+  {
+    "id": "exp-xixi.0118-03",
+    "memberId": "xixi.0118",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "LuxyGirls 舞蹈企劃及團體活動",
+    "description": "參與團體舞蹈企劃及公開活動；正式加入日期待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://www.mirrormedia.mg/story/amp/20260702ent003",
+      "https://jkforum.net/thread-15858907-1-1.html",
+      "https://jkforum.net/thread-15849972-1-1.html"
+    ]
+  },
+  {
+    "id": "exp-xixi.0118-04",
+    "memberId": "xixi.0118",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "團體舞蹈翻跳及影音內容",
+    "description": "參與舞蹈翻跳及團體影音內容。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.mirrormedia.mg/story/amp/20260702ent003",
+      "https://jkforum.net/thread-15858907-1-1.html",
+      "https://jkforum.net/thread-15849972-1-1.html"
+    ]
+  },
+  {
+    "id": "exp-lenna4726-01",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "高爾夫球相關媒體拍攝",
+    "description": "曾參與高爾夫球相關媒體拍攝及人物介紹。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-lenna4726-02",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "SBL 彰化柏力力啦啦隊",
+    "description": "曾參與 SBL 彰化柏力力啦啦隊相關活動。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-lenna4726-03",
+    "memberId": "lenna4726",
+    "category": "group",
+    "period": "2023",
+    "title": "LuxyGirls 公開活動",
+    "description": "2023 年已有 LuxyGirls 公開活動紀錄。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-lenna4726-04",
+    "memberId": "lenna4726",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "團體商業演出及影音活動",
+    "description": "參與 LuxyGirls 團體商業演出及影音活動；正式加入年份待確認。",
+    "certainty": "入團年份待確認",
+    "sources": []
   },
   {
     "id": "exp-djbubbletw-01",
     "memberId": "djbubbletw",
-    "description": "2025｜接受中天新聞網專訪",
-    "date": "2025",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "DJ 及音樂活動",
+    "description": "參與音樂派對及 DJ 相關演出；DJ 活動起始時間待確認。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-djbubbletw-02",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "period": "2026",
+    "title": "DJ 聯合演出及親子活動",
+    "description": "參與 DJ 聯合演出及親子活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-djbubbletw-03",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "LuxyGirls 團體活動",
+    "description": "長期參與 LuxyGirls 團體活動；正式加入日期待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-djbubbletw-04",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "period": "2025–2026",
+    "title": "媒體及 Podcast 活動",
+    "description": "2025 年媒體專訪介紹其團體工作經驗；亦參與 Podcast《Luxy黑白宮》。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-djbubbletw-05",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "公益及親子活動",
+    "description": "參與團體相關公益活動及親子活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-ivankahua-01",
+    "memberId": "ivankahua",
+    "category": "personal",
+    "period": "2017",
+    "title": "IVANKA 雲雲公開表演",
+    "description": "以 IVANKA 雲雲名稱參與公開表演。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
+  },
+  {
+    "id": "exp-ivankahua-02",
+    "memberId": "ivankahua",
+    "category": "group",
+    "period": "2016",
+    "title": "媒體介紹 LuxyGirls 成員身分",
+    "description": "2016 年已有媒體資料介紹其 LuxyGirls 成員身分。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
+  },
+  {
+    "id": "exp-ivankahua-03",
+    "memberId": "ivankahua",
+    "category": "group",
+    "period": "2020",
+    "title": "第二屆走鐘獎團體演出",
+    "description": "參與第二屆走鐘獎 LuxyGirls 團體演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
+  },
+  {
+    "id": "exp-ivankahua-04",
+    "memberId": "ivankahua",
+    "category": "group",
+    "period": "2023",
+    "title": "瓊斯盃相關活動及媒體訪問",
+    "description": "參與瓊斯盃相關活動及媒體訪問。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
+  },
+  {
+    "id": "exp-ivankahua-05",
+    "memberId": "ivankahua",
+    "category": "group",
+    "period": "2026",
+    "title": "Y2K 舞蹈企劃及團體製作",
+    "description": "參與團體舞蹈企劃、服裝及製作工作。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.nownews.com/news/6228525",
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
   },
   {
     "id": "exp-jie_ollie214-01",
     "memberId": "jie_ollie214",
-    "description": "2015｜參與 AKB48 台灣徵選",
-    "date": "2015",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2015",
+    "title": "AKB48 台灣徵選",
+    "description": "參與 AKB48 台灣徵選。",
+    "certainty": "已整理",
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ]
   },
   {
     "id": "exp-jie_ollie214-02",
     "memberId": "jie_ollie214",
-    "description": "2018｜加入 TPE48，後隨團體更名為 AKB48 Team TP",
-    "date": "2018",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2018",
+    "title": "TPE48／AKB48 Team TP",
+    "description": "加入 TPE48，後隨團體更名為 AKB48 Team TP，並以一期生身分出道。",
+    "certainty": "已整理",
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ]
   },
   {
     "id": "exp-jie_ollie214-03",
     "memberId": "jie_ollie214",
-    "description": "2018｜以 AKB48 Team TP 一期生身分正式出道",
-    "date": "2018",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2019–2023",
+    "title": "AKB48 Team TP 歌曲及演出",
+    "description": "參與多首團體歌曲及舞台演出，曾參與 Unit TIC TAC TOE。",
+    "certainty": "已整理",
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ]
   },
   {
     "id": "exp-jie_ollie214-04",
     "memberId": "jie_ollie214",
-    "description": "2019｜首次入選 AKB48 Team TP 選拔，參與〈看見夕陽了嗎？〉",
-    "date": "2019",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2023",
+    "title": "AKB48 Team TP 畢業",
+    "description": "宣布畢業，並於同年舉行最終演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ]
   },
   {
     "id": "exp-jie_ollie214-05",
     "memberId": "jie_ollie214",
-    "description": "2023｜於「手牽手」舞台宣布畢業",
-    "date": "2023",
-    "sourceIds": []
+    "category": "group",
+    "period": "2023 年後",
+    "title": "LuxyGirls 團體活動",
+    "description": "2023 年後參與 LuxyGirls 團體活動；正式加入日期待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
+    ]
   },
   {
     "id": "exp-maisie21315-01",
     "memberId": "maisie21315",
-    "description": "參與 LuxyGirls 單曲〈Luxy Light〉及團體公開演出",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "模特兒及社群內容創作",
+    "description": "曾從事模特兒、平面拍攝及社群內容創作。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-maisie21315-02",
+    "memberId": "maisie21315",
+    "category": "group",
+    "period": "2025",
+    "title": "瓊斯盃相關活動",
+    "description": "參與瓊斯盃相關活動。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-maisie21315-03",
+    "memberId": "maisie21315",
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃",
+    "description": "參與 LuxyGirls 官方 Y2K 舞蹈企劃。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-maisie21315-04",
+    "memberId": "maisie21315",
+    "category": "group",
+    "period": "2026",
+    "title": "雲林公益棒球活動",
+    "description": "參與雲林公益棒球活動。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-maisie21315-05",
+    "memberId": "maisie21315",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈Luxy Light〉",
+    "description": "參與團體單曲〈Luxy Light〉錄製及宣傳活動。",
+    "certainty": "已整理",
+    "sources": []
   },
   {
     "id": "exp-acat0324-01",
     "memberId": "acat0324",
-    "description": "參與音樂作品〈想你的一到九遍〉、〈溝通不良〉、〈知道嗎〉",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2020",
+    "title": "參與《DD52》",
+    "description": "以易芝名稱參與選秀節目《DD52》。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
   },
   {
     "id": "exp-acat0324-02",
     "memberId": "acat0324",
-    "description": "2025｜主持《Luxy黑白宮》EP0 節目預告",
-    "date": "2025",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "個人及合作音樂作品",
+    "description": "作品包括〈想你的一到九遍〉、〈Pretty Day〉、〈溝通不良〉、〈知道嗎〉及〈吹不散的溫柔〉。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-acat0324-03",
+    "memberId": "acat0324",
+    "category": "personal",
+    "period": "2026",
+    "title": "個人作品〈公主病〉",
+    "description": "發行個人作品〈公主病〉。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-acat0324-04",
+    "memberId": "acat0324",
+    "category": "group",
+    "period": "2023 年後",
+    "title": "LuxyGirls 團體活動",
+    "description": "2023 年後參與 LuxyGirls 團體活動；正式加入日期待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-acat0324-05",
+    "memberId": "acat0324",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈Luxy Light〉",
+    "description": "與舒子晨、Zoey 共同擔任團體單曲主唱。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
   },
   {
     "id": "exp-mita.___u-01",
     "memberId": "mita.___u",
-    "description": "參與 LuxyGirls 團體歌曲及公開演出相關內容",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "直播及舞蹈相關活動",
+    "description": "曾參與直播及舞蹈相關活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.facebook.com/MitaElfin/",
+      "https://www.instagram.com/reel/DeMWWq1CYVP/"
+    ]
+  },
+  {
+    "id": "exp-mita.___u-02",
+    "memberId": "mita.___u",
+    "category": "personal",
+    "period": "2018",
+    "title": "第二屆華人直播金羽獎",
+    "description": "曾參與第二屆華人直播金羽獎相關演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.facebook.com/MitaElfin/",
+      "https://www.instagram.com/reel/DeMWWq1CYVP/"
+    ]
+  },
+  {
+    "id": "exp-mita.___u-03",
+    "memberId": "mita.___u",
+    "category": "group",
+    "period": "2023",
+    "title": "LuxyGirls 公開舞蹈影片",
+    "description": "2023 年已有 LuxyGirls 公開舞蹈影片紀錄。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.facebook.com/MitaElfin/",
+      "https://www.instagram.com/reel/DeMWWq1CYVP/"
+    ]
+  },
+  {
+    "id": "exp-mita.___u-04",
+    "memberId": "mita.___u",
+    "category": "group",
+    "period": "2026",
+    "title": "車展、Y2K 企劃及團體音樂活動",
+    "description": "參與車展、Y2K 舞蹈企劃及團體音樂作品相關活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.facebook.com/MitaElfin/",
+      "https://www.instagram.com/reel/DeMWWq1CYVP/"
+    ]
   },
   {
     "id": "exp-nikita.hsu-01",
     "memberId": "nikita.hsu",
-    "description": "曾參與《大學生了沒》及《超級模王大道2》",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "電視節目演出",
+    "description": "曾參與《大學生了沒》及《超級模王大道2》。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
   },
   {
     "id": "exp-nikita.hsu-02",
     "memberId": "nikita.hsu",
-    "description": "2015｜推出單曲〈鐵血公主〉",
-    "date": "2015",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2015",
+    "title": "個人單曲〈鐵血公主〉",
+    "description": "發行個人單曲〈鐵血公主〉。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
   },
   {
     "id": "exp-nikita.hsu-03",
     "memberId": "nikita.hsu",
-    "description": "2016｜與夏語心、茵茵組成「犯規小姐」",
-    "date": "2016",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2016",
+    "title": "組成犯規小姐",
+    "description": "與夏語心、茵茵組成犯規小姐。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
   },
   {
     "id": "exp-nikita.hsu-04",
     "memberId": "nikita.hsu",
-    "description": "2023｜回歸 LuxyGirls 並擔任隊長",
-    "date": "2023",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2019",
+    "title": "EP〈RED ANGEL〉",
+    "description": "發行 EP〈RED ANGEL〉。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
+  },
+  {
+    "id": "exp-nikita.hsu-05",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "period": "2023 起",
+    "title": "LuxyGirls 團隊隊長",
+    "description": "自 2023 年起擔任 LuxyGirls 團隊隊長。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
+  },
+  {
+    "id": "exp-nikita.hsu-06",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "period": "2026",
+    "title": "團體音樂及宣傳活動",
+    "description": "參與團體音樂、媒體及宣傳活動；〈Luxy Light〉擔任主唱及共同製作相關工作。",
+    "certainty": "已整理",
+    "sources": [
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ]
   },
   {
     "id": "exp-cutewa555-01",
     "memberId": "cutewa555",
-    "description": "2022｜加入 Dragon Beauties 培訓體系",
-    "date": "2022",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2020",
+    "title": "參與《DD52》",
+    "description": "參與選秀節目《DD52》。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ]
   },
   {
     "id": "exp-cutewa555-02",
     "memberId": "cutewa555",
-    "description": "2024｜擔任小龍女舞蹈總監",
-    "date": "2024",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2022",
+    "title": "Dragon Beauties 培訓生",
+    "description": "曾為 Dragon Beauties（小龍女）培訓生。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ]
+  },
+  {
+    "id": "exp-cutewa555-03",
+    "memberId": "cutewa555",
+    "category": "personal",
+    "period": "2023",
+    "title": "Dragon Beauties 正式成員",
+    "description": "成為 Dragon Beauties（小龍女）正式成員。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ]
+  },
+  {
+    "id": "exp-cutewa555-04",
+    "memberId": "cutewa555",
+    "category": "personal",
+    "period": "2024 起",
+    "title": "小龍女舞蹈總監",
+    "description": "自 2024 年起擔任小龍女舞蹈總監。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ]
+  },
+  {
+    "id": "exp-cutewa555-05",
+    "memberId": "cutewa555",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "LuxyGirls 團體演出及企劃",
+    "description": "參與 LuxyGirls 團體演出、舞蹈企劃及音樂活動；正式入團日期待確認。",
+    "certainty": "入團日期待確認",
+    "sources": [
+      "https://www.wdragons.com/beauty/%E5%B0%8F%E8%9B%99/",
+      "https://www.nownews.com/news/6413947"
+    ]
   },
   {
     "id": "exp-pjchen0524-01",
     "memberId": "pjchen0524",
-    "description": "2012｜參與《超級偶像7》並獲亞軍",
-    "date": "2012",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2012–2013",
+    "title": "《超級偶像7》",
+    "description": "參與《超級偶像7》，獲得亞軍。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ]
   },
   {
     "id": "exp-pjchen0524-02",
     "memberId": "pjchen0524",
-    "description": "2020｜加入 HOt SHOCk，擔任第五代主唱",
-    "date": "2020",
-    "sourceIds": []
+    "category": "personal",
+    "period": "2014",
+    "title": "《里約大冒險2》台灣中文版",
+    "description": "參與動畫電影台灣中文版配音及歌曲演唱。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ]
+  },
+  {
+    "id": "exp-pjchen0524-03",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "period": "2020",
+    "title": "HOt SHOCk",
+    "description": "加入 HOt SHOCk，擔任第五代主唱。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ]
+  },
+  {
+    "id": "exp-pjchen0524-04",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "現場樂團演出",
+    "description": "曾參與 !SO BAND、Power Band 等現場演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ]
+  },
+  {
+    "id": "exp-pjchen0524-05",
+    "memberId": "pjchen0524",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "LuxyGirls 現役成員",
+    "description": "目前列入 LuxyGirls 現役成員名單；正式加入年份及首次演出待確認。",
+    "certainty": "入團年份待確認",
+    "sources": [
+      "https://ctinews.com/news/items/vZWBBPApW7"
+    ]
+  },
+  {
+    "id": "exp-clara62555-01",
+    "memberId": "clara62555",
+    "category": "personal",
+    "period": "2015–2017",
+    "title": "商業舞者及活動表演",
+    "description": "有商業舞者、展場及活動表演紀錄。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-clara62555-02",
+    "memberId": "clara62555",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "運動賽事及商業活動",
+    "description": "參與運動賽事、車展、品牌活動及企業活動。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-clara62555-03",
+    "memberId": "clara62555",
+    "category": "group",
+    "period": "2023",
+    "title": "LuxyGirls 官方影片",
+    "description": "2023 年已有 LuxyGirls 官方影片紀錄。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-clara62555-04",
+    "memberId": "clara62555",
+    "category": "group",
+    "period": "2024",
+    "title": "車展及棒球賽事活動",
+    "description": "參與車展及棒球賽事相關活動。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-clara62555-05",
+    "memberId": "clara62555",
+    "category": "group",
+    "period": "2026",
+    "title": "HYROX 及團體單曲活動",
+    "description": "參與 HYROX 及團體單曲相關活動。",
+    "certainty": "已整理",
+    "sources": []
   },
   {
     "id": "exp-natali.manikhina-01",
     "memberId": "natali.manikhina",
-    "description": "曾於俄羅斯從事民族舞蹈演出逾兩年",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "俄羅斯民俗舞蹈",
+    "description": "來自俄羅斯，曾接受舞蹈訓練及參與俄羅斯民俗舞蹈演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.ftvnews.com.tw/news/detail/2023315W0193"
+    ]
   },
   {
     "id": "exp-natali.manikhina-02",
     "memberId": "natali.manikhina",
-    "description": "2023｜接受民視新聞相關報導",
-    "date": "2023",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "台灣工作經歷",
+    "description": "曾在花蓮及高雄工作。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.ftvnews.com.tw/news/detail/2023315W0193"
+    ]
+  },
+  {
+    "id": "exp-natali.manikhina-03",
+    "memberId": "natali.manikhina",
+    "category": "group",
+    "period": "2023",
+    "title": "LuxyGirls 及職業運動賽事活動",
+    "description": "2023 年已有 LuxyGirls 及職業運動賽事相關活動紀錄。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.ftvnews.com.tw/news/detail/2023315W0193"
+    ]
+  },
+  {
+    "id": "exp-natali.manikhina-04",
+    "memberId": "natali.manikhina",
+    "category": "group",
+    "period": "未標示年份",
+    "title": "車展、舞蹈企劃及團體音樂活動",
+    "description": "參與車展、舞蹈企劃及團體音樂活動。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.ftvnews.com.tw/news/detail/2023315W0193"
+    ]
   },
   {
     "id": "exp-jchiayu-01",
     "memberId": "jchiayu",
-    "description": "參與 LuxyGirls 官方幕後花絮及《Luxy黑白宮》相關內容",
-    "date": "",
-    "sourceIds": []
-  },
-  {
-    "id": "exp-zoeycho_-01",
-    "memberId": "zoeycho_",
-    "description": "2025｜接受中天新聞網專訪，分享啦啦隊與舞蹈工作經驗",
-    "date": "2025",
-    "sourceIds": []
-  },
-  {
-    "id": "exp-aaaicek1205-01",
-    "memberId": "aaaicek1205",
-    "description": "參與模特兒拍攝、游泳教學及團體公開活動",
-    "date": "",
-    "sourceIds": []
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃經紀工作",
+    "description": "官方 Y2K 舞蹈企劃說明列出經紀人 Jasmine；參與團體影音企劃及幕後執行。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.instagram.com/jchiayu/"
+    ]
   },
   {
     "id": "exp-becca_ting-01",
     "memberId": "becca_ting",
-    "description": "參與 WirForce、車展、展覽及品牌活動等商業工作（依公開作品集整理）",
-    "date": "",
-    "sourceIds": []
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "專業舞者及商業模特兒工作",
+    "description": "早期媒體介紹其專業舞者身分，亦曾以 JKF 女郎身分參與平面拍攝。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.instagram.com/becca_ting/",
+      "https://www.facebook.com/Becca0811/"
+    ]
+  },
+  {
+    "id": "exp-becca_ting-02",
+    "memberId": "becca_ting",
+    "category": "personal",
+    "period": "待確認",
+    "title": "啦啦隊相關活動",
+    "description": "曾有台啤啦啦隊及 T1 Shiny Girls 相關活動紀錄，正式任職及起訖時間仍待確認。",
+    "certainty": "待正式資料確認",
+    "sources": [
+      "https://www.instagram.com/becca_ting/",
+      "https://www.facebook.com/Becca0811/"
+    ]
+  },
+  {
+    "id": "exp-becca_ting-03",
+    "memberId": "becca_ting",
+    "category": "group",
+    "period": "2020",
+    "title": "第二屆走鐘獎 LuxyGirls 團體演出",
+    "description": "參與第二屆走鐘獎 LuxyGirls 團體演出。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.instagram.com/becca_ting/",
+      "https://www.facebook.com/Becca0811/"
+    ]
+  },
+  {
+    "id": "exp-becca_ting-04",
+    "memberId": "becca_ting",
+    "category": "group",
+    "period": "2020/05/30",
+    "title": "iDance Studio × LuxyGirls 舞蹈合作",
+    "description": "參與 iDance Studio × LuxyGirls 舞蹈合作影片。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.instagram.com/becca_ting/",
+      "https://www.facebook.com/Becca0811/"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-01",
+    "memberId": "zoeycho_",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "17LIVE 直播及舞蹈教學",
+    "description": "曾從事 17LIVE 直播及舞蹈教學。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-02",
+    "memberId": "zoeycho_",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "Podcast《心靈加油站》",
+    "description": "參與 Podcast《心靈加油站》訪談。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-03",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "period": "2020",
+    "title": "舞蹈編排及 LuxyGirls 合作影片",
+    "description": "已有舞蹈編排及 LuxyGirls 合作影片紀錄。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-04",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "period": "2024",
+    "title": "媒體介紹 LuxyGirls 成員身分",
+    "description": "2024 年媒體介紹其 LuxyGirls 成員身分。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-05",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃",
+    "description": "負責團體 Y2K 舞蹈企劃編排。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-zoeycho_-06",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈Luxy Light〉",
+    "description": "與舒子晨、夏芝共同擔任團體單曲主唱。",
+    "certainty": "已整理",
+    "sources": [
+      "https://ctinews.com/news/items/JpnqNqVOWM"
+    ]
+  },
+  {
+    "id": "exp-_kaiqi29_-01",
+    "memberId": "_kaiqi29_",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "合作舞蹈企劃及翻跳",
+    "description": "參與 Say Peachu × KEYME 合作舞蹈企劃及 TOBII〈BANANA〉舞蹈翻跳。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-_kaiqi29_-02",
+    "memberId": "_kaiqi29_",
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃",
+    "description": "參與 LuxyGirls 官方 Y2K 舞蹈企劃。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-_kaiqi29_-03",
+    "memberId": "_kaiqi29_",
+    "category": "group",
+    "period": "2026/05/18",
+    "title": "Say Peachu × KEYME〈BANANA〉",
+    "description": "參與合作舞蹈企劃及舞蹈翻跳。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-_kaiqi29_-04",
+    "memberId": "_kaiqi29_",
+    "category": "group",
+    "period": "2026/10/08",
+    "title": "〈Luxy Light〉實體單曲開箱",
+    "description": "與 Nicole 合作「妮琪師徒組」實體單曲開箱。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-_kaiqi29_-05",
+    "memberId": "_kaiqi29_",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈Luxy Light〉",
+    "description": "列入團體 15 位演唱成員名單。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-aa0947618960-01",
+    "memberId": "aa0947618960",
+    "category": "personal",
+    "period": "2021 前後",
+    "title": "公開活動名稱紀錄",
+    "description": "公開活動資料曾出現「Gin 琳恩577 金舞吉」名稱。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-aa0947618960-02",
+    "memberId": "aa0947618960",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "ALTA Nightclub 舞團活動",
+    "description": "曾有 ALTA Nightclub 的 Luxy Girls Dancers Crew 活動紀錄。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-aa0947618960-03",
+    "memberId": "aa0947618960",
+    "category": "group",
+    "period": "2024",
+    "title": "瓊斯盃相關影片",
+    "description": "2024 年 LuxyGirls 瓊斯盃相關影片列出 Ginny。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-aa0947618960-04",
+    "memberId": "aa0947618960",
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃",
+    "description": "參與 LuxyGirls 官方 Y2K 舞蹈企劃。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-aaaicek1205-01",
+    "memberId": "aaaicek1205",
+    "category": "personal",
+    "period": "2020",
+    "title": "Podcast《我不只是網美 more than eye candy》",
+    "description": "接受以「衝浪女神 Katrina」為主題的 Podcast 專訪。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.justmake.tw/case/katrina/",
+      "https://www.youtube.com/watch?v=qSXr70nMZcM"
+    ]
+  },
+  {
+    "id": "exp-aaaicek1205-02",
+    "memberId": "aaaicek1205",
+    "category": "personal",
+    "period": "未標示年份",
+    "title": "水上運動及救生訓練",
+    "description": "公開介紹提及救生員相關證照及秀姑巒溪急流救生訓練。",
+    "certainty": "已整理",
+    "sources": [
+      "https://www.justmake.tw/case/katrina/",
+      "https://www.youtube.com/watch?v=qSXr70nMZcM"
+    ]
+  },
+  {
+    "id": "exp-aaaicek1205-03",
+    "memberId": "aaaicek1205",
+    "category": "group",
+    "period": "2024",
+    "title": "LuxyGirls 台北新車展相關報導",
+    "description": "出現在 LuxyGirls 台北新車展相關介紹報導；此紀錄不直接視為正式入團證明。",
+    "certainty": "公開活動關聯；非正式入團證明",
+    "sources": [
+      "https://www.justmake.tw/case/katrina/",
+      "https://www.youtube.com/watch?v=qSXr70nMZcM"
+    ]
+  },
+  {
+    "id": "exp-nicole___teng-01",
+    "memberId": "nicole___teng",
+    "category": "personal",
+    "period": "2025",
+    "title": "個人外拍工作",
+    "description": "有個人外拍工作紀錄。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-nicole___teng-02",
+    "memberId": "nicole___teng",
+    "category": "group",
+    "period": "2026/02/16",
+    "title": "Y2K 舞蹈企劃",
+    "description": "參與 LuxyGirls 官方 Y2K 舞蹈企劃。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-nicole___teng-03",
+    "memberId": "nicole___teng",
+    "category": "group",
+    "period": "2026/10/08",
+    "title": "〈Luxy Light〉實體單曲開箱",
+    "description": "與愷琪合作「妮琪師徒組」實體單曲開箱。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-nicole___teng-04",
+    "memberId": "nicole___teng",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈Luxy Light〉",
+    "description": "列入團體 15 位演唱成員名單。",
+    "certainty": "已整理",
+    "sources": []
+  },
+  {
+    "id": "exp-nicole___teng-05",
+    "memberId": "nicole___teng",
+    "category": "group",
+    "period": "2026/10/09",
+    "title": "〈假台偶跳舞會噴裝+撲街〉",
+    "description": "擔任團體宣傳短片舞蹈編排。",
+    "certainty": "已整理",
+    "sources": []
   }
 ]
