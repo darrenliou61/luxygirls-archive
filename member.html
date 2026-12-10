@@ -17,6 +17,8 @@ h1{font-family:Georgia,"Noto Serif TC",serif;font-size:clamp(36px,6vw,58px);font
 .handle{font-size:13px;color:var(--muted)}.status{display:inline-block;margin-top:18px;border:1px solid #dbe5dc;color:#657b69;padding:6px 10px;font-size:11px}
 .bio{font-size:15px;line-height:2;margin:30px 0;color:#555}
 h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:500;font-size:24px;margin:34px 0 14px}
+h3{font-size:15px;font-weight:600;margin:24px 0 8px;color:var(--accent);letter-spacing:.04em}
+.works-list li{margin-bottom:16px}.work-date{display:inline-block;margin-left:10px;color:var(--muted);font-size:12px}.work-meta{font-size:12px;color:var(--muted);line-height:1.8;margin-top:3px}.work-meta a{margin-right:8px}
 dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px;margin:0}
 dl div{padding:14px 0;border-bottom:1px solid var(--line)}dt{font-size:11px;color:var(--muted);margin-bottom:6px}dd{margin:0;font-size:14px}
 ul{padding-left:20px;line-height:2;font-size:14px} .links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
@@ -45,13 +47,27 @@ function show(m, worksList=[]){
   ['所屬團體',m.group||'LuxyGirls'],
   ['資料更新',m.updatedAt||'']
  ];
- const exp=(m.experience||[]).length?`<ul>${m.experience.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`:'<p class="empty">目前尚無已核實的公開經歷資料。</p>';
- const works=(m.works||[]).length?`<ul>${m.works.map(id=>{const w=worksList.find(x=>x.id===id);return '<li>'+esc(w?.title||id)+'</li>';}).join('')}</ul>`:'<p class="empty">目前尚無已整理的作品資料。</p>';
+ const memberExperiences=(window.memberExperiences||[]).filter(x=>x.memberId===m.handle&&['personal','group'].includes(x.category));
+ const sortByDate=(a,b)=>{const da=a.date||'9999',db=b.date||'9999';return da.localeCompare(db,'zh-Hant');};
+ const personalExp=memberExperiences.filter(x=>x.category==='personal').sort(sortByDate);
+ const groupExp=memberExperiences.filter(x=>x.category==='group').sort(sortByDate);
+ const renderExp=items=>items.length?`<ul>${items.map(x=>`<li>${esc(x.description)}</li>`).join('')}</ul>`:'<p class="empty">目前尚無已核實的公開經歷資料。</p>';
+ const memberWorks=(m.works||[]).map(id=>worksList.find(x=>x.id===id)).filter(Boolean).sort(sortByDate);
+ const works=memberWorks.length?`<ul class="works-list">${memberWorks.map(w=>`<li><strong>${esc(w.title)}</strong>${w.date?`<span class="work-date">${esc(w.date)}</span>`:''}${w.album?`<div class="work-meta">收錄專輯：${esc(w.album)}</div>`:''}${w.label?`<div class="work-meta">發行：${esc(w.label)}</div>`:''}${w.creditStatus?`<div class="work-meta">${esc(w.creditStatus)}</div>`:''}${Array.isArray(w.sources)&&w.sources.length?`<div class="work-meta">${w.sources.map((s,i)=>`<a href="${esc(s)}" target="_blank" rel="noopener">來源 ${i+1} ↗</a>`).join('　')}</div>`:''}</li>`).join('')}</ul>`:'<p class="empty">目前尚無已整理的作品資料。</p>';
  const groups=(m.groupIds||[]).length?`<div class="links">${m.groupIds.map(id=>'<a href="groups.html#'+encodeURIComponent(id)+'">'+esc(id==='luxygirls'?'LuxyGirls':id==='dragon-beauties'?'Dragon Beauties（小龍女）':id)+'</a>').join('')}</div>`:'<p class="empty">尚未建立團體關聯。</p>';
  const sources=(m.sources||[]).length?`<div class="source-list">${m.sources.map((s,i)=>`<div><a href="${esc(s)}" target="_blank" rel="noopener">參考來源 ${i+1} ↗</a></div>`).join('')}</div>`:'<p class="empty">尚未整理可列示的公開資料來源。</p>';
- profile.innerHTML=`<div class="eyebrow">CURRENT MEMBER · LUXYGIRLS</div><h1>${esc(m.display)}</h1><div class="handle">@${esc(m.handle)}</div><span class="status">${esc(m.status||'現役')}</span><p class="bio">${m.bio?esc(m.bio):'人物介紹資料持續整理中，後續將依本人或官方公開資訊補充。'}</p><h2>基本資料</h2><dl>${fields.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><h2>公開經歷</h2>${exp}<h2>所屬團體</h2>${groups}<h2>公開作品</h2>${works}<h2>社群連結</h2><div class="links">${instagram?`<a href="${esc(instagram)}" target="_blank" rel="noopener">Instagram ↗</a>`:'<span class="empty">Instagram 帳號尚未提供</span>'}</div><h2>資料來源</h2>${sources}`;
+ profile.innerHTML=`<div class="eyebrow">CURRENT MEMBER · LUXYGIRLS</div><h1>${esc(m.display)}</h1><div class="handle">@${esc(m.handle)}</div><span class="status">${esc(m.status||'現役')}</span><p class="bio">${m.bio?esc(m.bio):'人物介紹資料持續整理中，後續將依本人或官方公開資訊補充。'}</p><h2>基本資料</h2><dl>${fields.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><h2>經歷</h2><h3>個人經歷</h3>${renderExp(personalExp)}<h3>團體經歷</h3>${renderExp(groupExp)}<h2>所屬團體</h2>${groups}<h2>作品</h2>${works}<h2>社群連結</h2><div class="links">${instagram?`<a href="${esc(instagram)}" target="_blank" rel="noopener">Instagram ↗</a>`:'<span class="empty">Instagram 帳號尚未提供</span>'}</div><h2>資料來源</h2>${sources}`;
 }
 if(!handle){profile.innerHTML='<p class="empty">缺少人物帳號參數，請從成員總覽進入個人頁。</p>';}
-else Promise.all([fetch('./members.json').then(r=>{if(!r.ok)throw new Error();return r.json()}),fetch('./works.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([list,works])=>{const m=list.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位現役成員的資料。<a href="./index.html">返回成員總覽</a></p>';return;}show(m,works);}).catch(()=>{profile.innerHTML='<p class="empty">無法載入人物資料，請確認 members.json 與 member.html 位於同一資料夾。</p>';});
+else Promise.all([
+ fetch('./members.json').then(r=>{if(!r.ok)throw new Error('members');return r.json()}),
+ fetch('./works.json').then(r=>r.ok?r.json():[]).catch(()=>[]),
+ fetch('./experiences.json').then(r=>r.ok?r.json():[]).catch(()=>[])
+]).then(([list,works,experiences])=>{
+ const m=list.find(x=>x.handle===handle&&x.status==='現役');
+ if(!m){profile.innerHTML='<p class="empty">找不到這位現役成員的資料。<a href="./index.html">返回成員總覽</a></p>';return;}
+ window.memberExperiences=experiences;
+ show(m,works);
+}).catch(()=>{profile.innerHTML='<p class="empty">無法載入人物資料，請確認 members.json、works.json 與 experiences.json 位於同一資料夾。</p>';});
 </script>
 </body></html>

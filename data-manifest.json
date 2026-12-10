@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "updatedAt": "2026-12-10",
   "rosterCount": 22,
   "activeRosterOnly": true,
@@ -21,7 +21,9 @@
     "conflicts": "衝突資料保留待確認註記，不自行合併為確定事實",
     "memberIds": "保留網站既有 handle 作為穩定識別碼；LuxyGirls roster 為使用者確認的 22 位現役名單",
     "workCredits": "作品參與及主唱職務分開記錄；未取得完整名單者不推定全員參與",
-    "eventData": "保留原網站 events.json，不以空資料覆蓋"
+    "eventData": "保留原網站 events.json，不以空資料覆蓋",
+    "memberExperienceDisplay": "member.html reads experiences.json and renders separate personal/group sections; members.json no longer duplicates experience arrays",
+    "worksDisplay": "works.json is the sole source for works; work-only milestones are not repeated in experiences.json"
   },
   "retainedFiles": [
     "events.json"
@@ -31,5 +33,7 @@
     "handle": "luxygirlcrew",
     "url": "https://www.instagram.com/luxygirlcrew/",
     "countedAsMember": false
-  }
+  },
+  "experienceCount": 103,
+  "workCount": 23
 }

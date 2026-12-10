@@ -1,1 +1,23 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>公開經歷索引｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css"></head><body><div id="site-header"></div><main class="page"><h1>公開經歷</h1><p class="page-intro">整理成員公開可追溯的活動、演出與職涯紀錄。未確認日期或內容不補猜。</p><div id="list" class="data-card">載入中…</div></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));Promise.all([fetch('experiences.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]).then(([items,members])=>{let rows=items.map(x=>{let m=members.find(y=>y.handle===x.memberId);return `<article class="data-card" style="margin-bottom:10px"><h3>${esc(x.description)}</h3><p><a href="member.html?handle=${encodeURIComponent(x.memberId)}">${esc(m?.display||x.memberId)}</a></p></article>`}).join('');document.getElementById('list').innerHTML=rows||'<div class="empty">目前沒有已整理的公開經歷。</div>'}).catch(()=>document.getElementById('list').innerHTML='<div class="empty">經歷資料載入失敗。</div>');</script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>經歷｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css">
+<style>
+.experience-section{margin:28px 0}.experience-section h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:500;font-size:22px;border-bottom:1px solid var(--line,#e8e5df);padding-bottom:10px}
+.experience-row{background:#fff;border:1px solid var(--line,#e8e5df);padding:16px 18px;margin:10px 0}
+.experience-row p{margin:8px 0 0;color:var(--muted,#777)}
+</style></head>
+<body><div id="site-header"></div>
+<main class="page"><h1>經歷</h1><p class="page-intro">整理成員公開可追溯的個人職涯與團體活動紀錄；作品另列於作品資料庫。</p>
+<section class="experience-section"><h2>個人經歷</h2><div id="personal" class="data-card">載入中…</div></section>
+<section class="experience-section"><h2>團體經歷</h2><div id="group" class="data-card">載入中…</div></section>
+</main><div id="site-footer"></div><script src="assets/js/common.js"></script>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+Promise.all([fetch('experiences.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]).then(([items,members])=>{
+ const render=category=>{const rows=items.filter(x=>x.category===category).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999')).map(x=>{let m=members.find(y=>y.handle===x.memberId);return `<article class="experience-row"><div>${esc(x.description)}</div><p><a href="member.html?handle=${encodeURIComponent(x.memberId)}">${esc(m?.display||x.memberId)}</a></p></article>`}).join('');return rows||'<div class="empty">目前沒有已整理的經歷。</div>';};
+ document.getElementById('personal').innerHTML=render('personal');
+ document.getElementById('group').innerHTML=render('group');
+}).catch(()=>{document.getElementById('personal').innerHTML=document.getElementById('group').innerHTML='<div class="empty">經歷資料載入失敗。</div>';});
+</script></body></html>

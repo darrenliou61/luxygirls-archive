@@ -171,15 +171,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-lenna4726-05",
-    "memberId": "lenna4726",
-    "category": "group",
-    "description": "2026：參與 LuxyGirls 團體單曲〈Luxy Light〉相關活動；個人分工待確認。",
-    "date": "2026",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-djbubbletw-01",
     "memberId": "djbubbletw",
     "category": "personal",
@@ -239,17 +230,6 @@
     "memberId": "djbubbletw",
     "category": "personal",
     "description": "2026：參與 ALTA DJ 合作演出、親子 fun 水藝動派對及毛孩夕陽瑜伽 × DJ 星空沙灘派對。",
-    "date": "2026",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-djbubbletw-07",
-    "memberId": "djbubbletw",
-    "category": "group",
-    "description": "2026：參與〈Luxy Light〉團體單曲相關演唱名單；主唱職務未列為其個人分工。",
     "date": "2026",
     "sourceIds": [
       "source-001"
@@ -374,43 +354,10 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-jie_ollie214-04",
-    "memberId": "jie_ollie214",
-    "category": "personal",
-    "description": "2019：參與〈綠草地上的奇蹟〉及〈看見夕陽了嗎？〉。",
-    "date": "2019",
-    "sourceIds": [
-      "source-008"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-jie_ollie214-05",
-    "memberId": "jie_ollie214",
-    "category": "personal",
-    "description": "2020：參與〈嗚吼嗚吼吼〉及 Unit Bellflower〈奔跑吧！企鵝〉。",
-    "date": "2020",
-    "sourceIds": [
-      "source-008"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-jie_ollie214-06",
-    "memberId": "jie_ollie214",
-    "category": "personal",
-    "description": "2022：參與〈無根無據 Rumor〉，並隸屬 Unit TIC TAC TOE 時期。",
-    "date": "2022",
-    "sourceIds": [
-      "source-008"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-jie_ollie214-07",
     "memberId": "jie_ollie214",
     "category": "personal",
-    "description": "2023：參與〈11月的腳鍊〉、〈夢之路〉及〈Go Now〉；5 月 14 日公告畢業，8 月 20 日完成最後公演。",
+    "description": "2023：5 月 14 日公告畢業，8 月 20 日完成 AKB48 Team TP 最後公演。",
     "date": "2023",
     "sourceIds": [
       "source-008"
@@ -434,17 +381,6 @@
     "category": "group",
     "description": "2024：出現在 LuxyGirls 官方團體影音及成員介紹資料。",
     "date": "2024",
-    "sourceIds": [
-      "source-008"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-jie_ollie214-10",
-    "memberId": "jie_ollie214",
-    "category": "group",
-    "description": "2026：參與 Y2K 舞蹈影片及〈Luxy Light〉團體音樂作品。",
-    "date": "2026",
     "sourceIds": [
       "source-008"
     ],
@@ -505,15 +441,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-maisie21315-05",
-    "memberId": "maisie21315",
-    "category": "group",
-    "description": "2026-10-09：列入 LuxyGirls〈Luxy Light〉團體單曲演唱成員名單。",
-    "date": "2026-10-09",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-maisie21315-06",
     "memberId": "maisie21315",
     "category": "personal",
@@ -534,77 +461,11 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-acat0324-02",
-    "memberId": "acat0324",
-    "category": "personal",
-    "description": "2022：以易芝 Vian 名義發表個人音樂作品；各曲發行資訊依作品條目分別記錄。",
-    "date": "2022",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-acat0324-03",
-    "memberId": "acat0324",
-    "category": "personal",
-    "description": "2023-02-14：〈Pretty Day〉Official MV 公開。",
-    "date": "2023-02-14",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-acat0324-04",
-    "memberId": "acat0324",
-    "category": "personal",
-    "description": "2024-03-29：參與 EVE + The Lab 作品〈知道嗎 (feat. 夏芝)〉，收錄於《Lost but Found》。",
-    "date": "2024-03-29",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-acat0324-05",
-    "memberId": "acat0324",
-    "category": "personal",
-    "description": "2024-11-03：〈吹不散的溫柔〉MV 公開；完整製作及演唱分工待核對。",
-    "date": "2024-11-03",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-acat0324-06",
-    "memberId": "acat0324",
-    "category": "personal",
-    "description": "2026-04-02：個人作品〈公主病〉公開發行。",
-    "date": "2026-04-02",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-acat0324-07",
     "memberId": "acat0324",
     "category": "group",
     "description": "約 2022 年底起：有 LuxyGirls 活動紀錄；正式加入日期待官方資料確認。",
     "date": "2022",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-acat0324-08",
-    "memberId": "acat0324",
-    "category": "group",
-    "description": "2026-10-09：LuxyGirls〈Luxy Light〉公開，與舒子晨、Zoey 共同擔任主唱。",
-    "date": "2026-10-09",
     "sourceIds": [
       "source-001"
     ],
@@ -682,34 +543,11 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-mita.___u-06",
-    "memberId": "mita.___u",
-    "category": "group",
-    "description": "2026-10-09：列入〈Luxy Light〉團體演唱成員名單。",
-    "date": "2026-10-09",
-    "sourceIds": [
-      "source-010",
-      "source-015"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-nikita.hsu-01",
     "memberId": "nikita.hsu",
     "category": "personal",
     "description": "曾參與《大學生了沒》及《超級模王大道2》等節目；各節目年份待逐項核對。",
     "date": "",
-    "sourceIds": [
-      "source-007"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-nikita.hsu-02",
-    "memberId": "nikita.hsu",
-    "category": "personal",
-    "description": "2015：推出單曲〈鐵血公主〉。",
-    "date": "2015",
     "sourceIds": [
       "source-007"
     ],
@@ -743,17 +581,6 @@
     "category": "group",
     "description": "2024–至今：參與團體宣傳、公開演出、公益活動及影音企劃。",
     "date": "2024",
-    "sourceIds": [
-      "source-007"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-nikita.hsu-06",
-    "memberId": "nikita.hsu",
-    "category": "group",
-    "description": "2026-10-09：參與〈Luxy Light〉團體單曲，擔任主唱之一及共同製作。",
-    "date": "2026-10-09",
     "sourceIds": [
       "source-007"
     ],
@@ -931,15 +758,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-clara62555-06",
-    "memberId": "clara62555",
-    "category": "group",
-    "description": "2026-10-09：列入〈Luxy Light〉15 位演唱成員名單；不另推定主唱身分。",
-    "date": "2026-10-09",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-clara62555-07",
     "memberId": "clara62555",
     "category": "personal",
@@ -987,17 +805,6 @@
     "category": "group",
     "description": "2026-02-16：出現在 LuxyGirls 官方 Y2K 舞蹈企劃名單。",
     "date": "2026-02-16",
-    "sourceIds": [
-      "source-011"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-natali.manikhina-05",
-    "memberId": "natali.manikhina",
-    "category": "group",
-    "description": "2026-10-09：列入〈Luxy Light〉15 位演唱成員名單。",
-    "date": "2026-10-09",
     "sourceIds": [
       "source-011"
     ],
@@ -1081,28 +888,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-zoeycho_-05",
-    "memberId": "zoeycho_",
-    "category": "group",
-    "description": "2026-02-16：負責 LuxyGirls 官方 Y2K 舞蹈企劃編舞。",
-    "date": "2026-02-16",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-zoeycho_-06",
-    "memberId": "zoeycho_",
-    "category": "group",
-    "description": "2026-10-09：與舒子晨、夏芝共同擔任〈Luxy Light〉主唱。",
-    "date": "2026-10-09",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-zoeycho_-07",
     "memberId": "zoeycho_",
     "category": "personal",
@@ -1139,33 +924,6 @@
     "category": "personal",
     "description": "2026-04：參與 Say Peachu × KEYME 舞蹈企劃排練。",
     "date": "2026-04",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-kaiqi29-03",
-    "memberId": "kaiqi29",
-    "category": "personal",
-    "description": "2026-05-18：Say Peachu 官方發布 TOBII〈BANANA〉舞蹈翻跳作品。",
-    "date": "2026-05-18",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-kaiqi29-04",
-    "memberId": "kaiqi29",
-    "category": "group",
-    "description": "2026-10-08：與 Nicole 合作〈Luxy Light〉實體單曲開箱內容。",
-    "date": "2026-10-08",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-kaiqi29-05",
-    "memberId": "kaiqi29",
-    "category": "group",
-    "description": "2026-10-09：列入〈Luxy Light〉15 位演唱成員名單；官方主唱為舒子晨、夏芝及 Zoey。",
-    "date": "2026-10-09",
     "sourceIds": [],
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
@@ -1289,33 +1047,6 @@
     "category": "group",
     "description": "2026-02-16：出現在 LuxyGirls 官方 Y2K 舞蹈企劃。",
     "date": "2026-02-16",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-nicole___teng-03",
-    "memberId": "nicole___teng",
-    "category": "group",
-    "description": "2026-10-08：與愷琪共同拍攝〈Luxy Light〉實體單曲開箱內容。",
-    "date": "2026-10-08",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-nicole___teng-04",
-    "memberId": "nicole___teng",
-    "category": "group",
-    "description": "2026-10-09：列入〈Luxy Light〉15 位演唱成員名單；主唱為舒子晨、夏芝及 Zoey。",
-    "date": "2026-10-09",
-    "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
-    "id": "exp-nicole___teng-05",
-    "memberId": "nicole___teng",
-    "category": "group",
-    "description": "2026-10-09：擔任宣傳短片〈假台偶跳舞會噴裝+撲街〉舞蹈編排。",
-    "date": "2026-10-09",
     "sourceIds": [],
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
