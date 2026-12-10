@@ -18,6 +18,7 @@
     "id": "role-03",
     "name": "內容創作者",
     "memberIds": [
+      "xixi.0118",
       "maisie21315",
       "mita.___u",
       "aaaicek1205"
@@ -44,7 +45,6 @@
       "shirley_01_12",
       "maisie21315",
       "mita.___u",
-      "natali.manikhina",
       "aa0947618960",
       "aaaicek1205",
       "becca_ting"
@@ -85,7 +85,6 @@
     "id": "role-13",
     "name": "舞蹈編舞者",
     "memberIds": [
-      "zoeycho_",
       "nicole___teng"
     ]
   },
@@ -94,7 +93,7 @@
     "name": "舞蹈老師",
     "memberIds": [
       "zoeycho_",
-      "_kaiqi29_",
+      "kaiqi29",
       "nicole___teng"
     ]
   },
@@ -113,6 +112,7 @@
       "xixi.0118",
       "lenna4726",
       "djbubbletw",
+      "ivankahua",
       "jie_ollie214",
       "sasha.sasaya",
       "maisie21315",
@@ -123,8 +123,9 @@
       "pjchen0524",
       "clara62555",
       "natali.manikhina",
+      "jchiayu",
       "zoeycho_",
-      "_kaiqi29_",
+      "kaiqi29",
       "aa0947618960",
       "aaaicek1205",
       "nicole___teng",
@@ -174,6 +175,20 @@
     "memberIds": [
       "xixi.0118",
       "zoeycho_"
+    ]
+  },
+  {
+    "id": "role-04",
+    "name": "創團團長／執行長",
+    "memberIds": [
+      "ivankahua"
+    ]
+  },
+  {
+    "id": "role-05",
+    "name": "團隊管理",
+    "memberIds": [
+      "ivankahua"
     ]
   }
 ]

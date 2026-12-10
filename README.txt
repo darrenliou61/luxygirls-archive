@@ -2,14 +2,14 @@ LuxyGirls Archive｜網站初版
 
 檔案：
 - index.html：響應式人物總覽頁
-- members.json：21 位現役人物帳號資料
+- members.json：22 位現役人物帳號資料
 
 預覽：
 將 index.html 與 members.json 放在同一資料夾，以瀏覽器開啟 index.html。
 若瀏覽器因本機安全限制不載入 JSON，請用本機簡易伺服器或部署到 GitHub Pages。
 
 目前版本：
-- 已依使用者確認，21 個個人帳號全部標示為現役。
+- 已依使用者確認，22 個個人帳號全部標示為現役。
 - @luxygirlcrew 作為官方團體帳號，暫未放入個人卡片。
 - 未經核實的姓名、職務、生日、身高及經歷不填入，避免錯誤資訊。
 - 網站明確標示為非官方資料庫。
