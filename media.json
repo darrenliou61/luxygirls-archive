@@ -260,5 +260,51 @@
     "sources": [
       "https://news.tvbs.com.tw/entertainment/2815300"
     ]
+  },
+  {
+    "id": "media-20231229-ftv-car-show",
+    "title": "台北車展嗨爆！超人氣美式啦啦隊當一日大使　與車模勁歌熱舞比人氣",
+    "type": "新聞",
+    "date": "2023-12-29",
+    "platform": "民視新聞網",
+    "url": "https://sport.ftvnews.com.tw/news/detail/2023C29F07M1",
+    "description": "民視報導 LuxyGirls 擔任台北新車暨新能源車特展一日大使的演出活動。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://sport.ftvnews.com.tw/news/detail/2023C29F07M1"
+    ]
+  },
+  {
+    "id": "media-20240723-ftv-nikita-dance",
+    "title": "舒子晨辣跳「89妹三振舞」炸出流量…竟遭酸淪落了！本尊直嗆：啦啦隊賺得多",
+    "type": "新聞",
+    "date": "2024-07-23",
+    "platform": "民視運動網",
+    "url": "https://sport.ftvnews.com.tw/news/detail/2024723W0026",
+    "description": "民視運動網報導舒子晨與 LuxyGirls 隊友公開跳舞影片及網路回應。",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://sport.ftvnews.com.tw/news/detail/2024723W0026"
+    ]
+  },
+  {
+    "id": "media-20240821-ftv-cute-wa",
+    "title": "童顏女神遭轟「沒身材拖垮啦啦隊」！LuxyGirls回擊2句嗆爆酸民",
+    "type": "新聞",
+    "date": "2024-08-21",
+    "platform": "民視財經網",
+    "url": "https://finance.ftvnews.com.tw/news/detail/2024821w0056",
+    "description": "民視報導 LuxyGirls 官方帳號回應針對成員小蛙的網路攻擊。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://finance.ftvnews.com.tw/news/detail/2024821w0056"
+    ]
   }
 ]
