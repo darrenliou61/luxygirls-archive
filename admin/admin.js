@@ -15,16 +15,44 @@ let current="members",rows=[],editing=null,user=null,adminRole=null;
 const say=t=>$("notice").textContent=t;
 function mapToDb(table,obj){
  const x={...obj};
- if(table==="members"){x.id=x.handle;x.join_date=x.joinDate??x.join_date;x.group_name=x.group??x.group_name;x.role_ids=x.roleIds??x.role_ids;x.group_ids=x.groupIds??x.group_ids;x.profile_status=x.profileStatus??x.profile_status;x.source_ids=x.sourceIds??x.source_ids;["joinDate","group","roleIds","groupIds","profileStatus","sourceIds","experience","works"].forEach(k=>delete x[k]);}
- if(table==="experiences"){x.member_id=x.memberId??x.member_id;["memberId"].forEach(k=>delete x[k]);}
- if(table==="works"){x.member_ids=x.memberIds??x.member_ids;x.credit_status=x.creditStatus??x.credit_status;["memberIds","creditStatus"].forEach(k=>delete x[k]);}
+ const legacy={...(x.legacy_data||{})};
+ delete x.legacy_data;
+ const move=(from,to)=>{if(Object.prototype.hasOwnProperty.call(x,from)){if(!Object.prototype.hasOwnProperty.call(x,to))x[to]=x[from];delete x[from];}};
+ if(table==="members"){
+  x.id=x.id||x.handle;
+  move("joinDate","join_date");move("group","group_name");move("roleIds","role_ids");move("groupIds","group_ids");move("profileStatus","profile_status");move("sourceIds","source_ids");
+ }
+ if(table==="experiences")move("memberId","member_id");
+ if(table==="works"){move("memberIds","member_ids");move("creditStatus","credit_status");}
+ if(table==="events"){move("memberIds","member_ids");move("sourceIds","source_ids");}
+ if(table==="media"){move("mediaType","media_type");move("memberIds","member_ids");move("sourceIds","source_ids");}
+ if(table==="sources"){move("sourceType","source_type");move("publishedAt","published_at");if(x.type&&!x.source_type){x.source_type=x.type;delete x.type;}}
+ if(table==="groups"){move("startDate","start_date");move("endDate","end_date");}
+ const allowed={
+  members:["id","handle","display","status","image","birthday","height","role","join_date","group_name","bio","socials","role_ids","group_ids","profile_status","source_ids"],
+  experiences:["id","member_id","category","date","description","source_ids"],
+  works:["id","title","member_ids","type","date","artist","album","label","credit_status","sources"],
+  sources:["id","title","url","source_type","publisher","published_at","notes"],
+  groups:["id","name","description","start_date","end_date"],
+  events:["id","title","date","location","description","member_ids","source_ids"],
+  media:["id","title","media_type","date","url","image","description","member_ids","source_ids"]
+ }[table]||[];
+ for(const key of Object.keys(x)){
+  if(!allowed.includes(key)){legacy[key]=x[key];delete x[key];}
+ }
+ x.legacy_data=legacy;
  return x;
 }
 function mapFromDb(table,obj){
- const x={...obj};
+ const x={...(obj?.legacy_data||{}),...obj};
+ delete x.legacy_data;
  if(table==="members"){x.handle=x.handle||x.id;x.joinDate=x.join_date;x.group=x.group_name;x.roleIds=x.role_ids;x.groupIds=x.group_ids;x.profileStatus=x.profile_status;x.sourceIds=x.source_ids;}
  if(table==="experiences")x.memberId=x.member_id;
  if(table==="works"){x.memberIds=x.member_ids;x.creditStatus=x.credit_status;}
+ if(table==="events"){x.memberIds=x.member_ids;x.sourceIds=x.source_ids;}
+ if(table==="media"){x.mediaType=x.media_type;x.memberIds=x.member_ids;x.sourceIds=x.source_ids;}
+ if(table==="sources"){x.sourceType=x.source_type;x.publishedAt=x.published_at;}
+ if(table==="groups"){x.startDate=x.start_date;x.endDate=x.end_date;}
  return x;
 }
 async function load(){
