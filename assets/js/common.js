@@ -1,4 +1,4 @@
-/* Shared navigation for the LuxyGirls Archive */
+/* Shared top navigation for the LuxyGirls Archive */
 (function(){
  const navItems=[
   {label:'首頁',href:'index.html'},
@@ -10,16 +10,31 @@
   {label:'新聞',href:'news.html'}
  ];
  const path=location.pathname.split('/').pop()||'index.html';
- const aliases={'member.html':'members.html','podcast-detail.html':'podcasts.html','media-detail.html':'news.html','media.html':'news.html'};
+ const aliases={'member.html':'members.html','podcast-detail.html':'podcasts.html','media-detail.html':'news.html','media.html':'news.html','works.html':'film-tv.html','experiences.html':'members.html','event.html':'events.html'};
  const current=aliases[path]||path;
  const links=navItems.map(item=>'<a href="'+item.href+'"'+(current===item.href?' aria-current="page"':'')+'>'+item.label+'</a>').join('');
- const sidebar='<aside class="archive-sidebar"><a class="archive-side-brand" href="index.html" aria-label="LuxyGirls Archive 首頁"><div class="archive-brand-mark"><svg viewBox="0 0 64 76" fill="none" aria-hidden="true"><path d="M36 5v43.5a13.5 13.5 0 1 1-6-11.2V15.5L50 7v31" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="46" r="3.2" fill="currentColor"/><circle cx="51" cy="56" r="3.2" fill="currentColor"/><circle cx="51" cy="66" r="3.2" fill="currentColor"/></svg></div><h1 class="archive-brand-title">LuxyGirls Archive</h1><p class="archive-brand-subtitle">記錄團體與成員的公開資料</p></a><nav class="archive-side-nav" aria-label="主要導覽">'+links+'</nav><div class="archive-side-note">UNOFFICIAL PUBLIC ARCHIVE<br><a href="site-map.html">網站導覽</a></div></aside>';
+ const style=`
+ .lga-topbar{position:sticky;top:0;z-index:1000;width:100%;min-height:76px;padding:0 clamp(22px,5vw,64px);display:flex;align-items:center;justify-content:space-between;gap:28px;background:#080808;color:#f3f1ee;border-bottom:1px solid #383532}
+ .lga-top-brand{flex:0 0 auto;display:flex;flex-direction:column;gap:4px;text-decoration:none!important;color:#f3f1ee!important;font:600 13px/1.2 "DM Sans","Noto Sans TC",sans-serif;letter-spacing:.18em}
+ .lga-top-brand small{font:500 8px/1.4 "DM Sans","Noto Sans TC",sans-serif;letter-spacing:.2em;color:#928b83}
+ .lga-top-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,2.2vw,30px);min-width:0}
+ .lga-top-nav a{white-space:nowrap;color:#d1ccc5!important;text-decoration:none!important;font:500 13px/1.4 "Noto Sans TC",sans-serif;padding:27px 0 24px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+ .lga-top-nav a:hover,.lga-top-nav a[aria-current="page"]{color:#e58b55!important;border-bottom-color:#e58b55}
+ .archive-sidebar{display:none!important}
+ body:has(.lga-topbar) .archive-main,body:has(.lga-topbar) main,body:has(.lga-topbar) .page,body:has(.lga-topbar) .archive-page{margin-left:0!important}
+ body:has(.lga-topbar) .site-header{display:none!important}
+ body:has(.lga-topbar) .lga-site-footer{margin-left:0!important}
+ @media(max-width:850px){.lga-topbar{align-items:flex-start;flex-direction:column;gap:10px;padding:15px 20px 0}.lga-top-nav{width:100%;justify-content:flex-start;overflow-x:auto;gap:22px}.lga-top-nav a{padding:10px 0 12px;font-size:12px}.lga-top-brand{font-size:12px}.lga-top-brand small{font-size:7px}}
+ `;
+ if(!document.getElementById('lga-topnav-style')){const st=document.createElement('style');st.id='lga-topnav-style';st.textContent=style;document.head.appendChild(st);}
+ const header='<header class="lga-topbar"><a class="lga-top-brand" href="index.html">LUXYGIRLS ARCHIVE<small>UNOFFICIAL PUBLIC INFORMATION ARCHIVE</small></a><nav class="lga-top-nav" aria-label="主要導覽">'+links+'</nav></header>';
+ document.querySelectorAll('.archive-sidebar').forEach(x=>x.remove());
  const headerSlot=document.getElementById('site-header');
- if(headerSlot)headerSlot.outerHTML=sidebar;
- else if(!document.querySelector('.archive-sidebar')){
+ if(headerSlot)headerSlot.outerHTML=header;
+ else{
   const oldHeader=document.querySelector('header.site-header,.site-header');
-  if(oldHeader)oldHeader.outerHTML=sidebar;
-  else document.body.insertAdjacentHTML('afterbegin',sidebar);
+  if(oldHeader)oldHeader.outerHTML=header;
+  else document.body.insertAdjacentHTML('afterbegin',header);
  }
  const footer='<div class="lga-footer-inner"><div><a class="lga-footer-brand" href="index.html">LUXYGIRLS ARCHIVE</a><p>非官方人物百科與粉絲資料庫</p><small>本網站與 LuxyGirls、經紀公司及節目製作單位無隸屬或合作關係。</small></div><nav aria-label="網站輔助連結"><a href="site-map.html">網站導覽</a><a href="sources.html">資料來源</a><a href="about.html">關於本站</a><a href="admin/">管理員入口 ↗</a></nav><div class="lga-footer-bottom">僅整理公開資訊；如有錯誤、更新或撤下需求，歡迎提供可核實來源。</div></div>';
  const footerSlot=document.getElementById('site-footer');
