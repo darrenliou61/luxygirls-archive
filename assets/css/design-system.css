@@ -1,0 +1,65 @@
+/* LuxyGirls Archive — unified visual system */
+:root{
+ --lga-ink:#252a2d;--lga-navy:#334d5d;--lga-muted:#71808a;
+ --lga-paper:#f7f6f2;--lga-white:#fff;--lga-blue:#e8eef0;
+ --lga-blue-soft:#eff3f3;--lga-line:#d9dedf;--lga-accent:#6c8492;
+ --lga-shadow:0 12px 34px rgba(37,42,45,.055);
+ --lga-font:"DM Sans","Noto Sans TC","PingFang TC",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:var(--lga-paper)!important;color:var(--lga-ink)!important;font-family:var(--lga-font)!important;font-size:16px}
+a{color:var(--lga-navy)}
+.site-header{background:rgba(255,255,255,.97)!important;border-bottom:1px solid var(--lga-line)!important;color:var(--lga-ink)!important}
+.site-header-inner,.header-inner{max-width:1180px;margin-inline:auto}
+.brand-name,.brand,.brand small,.brand-tag,.site-logo{color:var(--lga-ink)!important}
+.brand-tag,.brand small{color:var(--lga-muted)!important}
+.nav a,.site-nav a,.header-link{color:var(--lga-navy)!important;font-size:12px!important}
+.nav a:hover,.site-nav a:hover,.header-link:hover{color:var(--lga-accent)!important}
+.hero{background:var(--lga-blue)!important;color:var(--lga-ink)!important}
+.hero h1,.hero h2,.hero-subtitle{color:var(--lga-ink)!important}
+.hero p,.hero-copy,.page-intro{color:var(--lga-muted)!important}
+.eyebrow,.section-label,.section-head span,.section-heading span{color:var(--lga-accent)!important}
+.stat strong,.timeline-year,.timeline-date,.work-date{color:var(--lga-navy)!important}
+.stat span{color:var(--lga-muted)!important}
+main,.page,.content,.section{color:var(--lga-ink)!important}
+.page h1,.section-head h2,.section-heading h2,.about h2,.timeline-heading h2,.roster-heading h2{color:var(--lga-ink)!important}
+.data-card,.work-card,.experience-row,.media-card,.media-stat,.podcast-card,.episode-card,.detail-card,.profile-hero,.intro{background:var(--lga-white)!important;color:var(--lga-ink)!important;border-color:var(--lga-line)!important;box-shadow:none}
+.data-card h2,.data-card h3,.work-card h3,.work-title,.media-card h2,.experience-row h3,.podcast-card h2,.podcast-card h3{color:var(--lga-ink)!important}
+.data-card p,.work-meta,.media-card p,.experience-row p,.about-copy,.timeline-copy p,.roster-heading p{color:var(--lga-muted)!important}
+.toolbar input,.toolbar select,.media-controls input,.media-controls select{background:var(--lga-white)!important;color:var(--lga-ink)!important;border:1px solid var(--lga-line)!important;border-radius:3px!important}
+.toolbar input::placeholder,.media-controls input::placeholder{color:#929da3!important}
+.member-visual,.portrait{background:var(--lga-blue-soft)!important;border-color:var(--lga-line)!important}
+.photo-placeholder,.portrait-placeholder{background:linear-gradient(145deg,#e8eef0,#dce5e7)!important;color:var(--lga-navy)!important}
+.member-number{background:rgba(37,42,45,.72)!important}
+.member-info h3,.member-info p{color:var(--lga-ink)!important}
+.member-info p{color:var(--lga-muted)!important}
+.member-status{color:var(--lga-navy)!important;border-color:var(--lga-line)!important}
+.profile-hero{border:1px solid var(--lga-line)!important}
+.intro h1{color:var(--lga-ink)!important}
+.english-name,.handle,.bio,.hero-foot{color:var(--lga-muted)!important}
+.quick-links a{color:var(--lga-navy)!important;border-color:var(--lga-line)!important}
+.quick-links a:hover{color:var(--lga-accent)!important}
+.signature{color:transparent!important;-webkit-text-stroke:1px #9eafb6!important}
+.content-section{border-color:var(--lga-line)!important}
+.fact{border-color:var(--lga-line)!important}
+.fact dt{color:var(--lga-muted)!important}
+.fact dd,.timeline-description,.work-title{color:var(--lga-ink)!important}
+.timeline-item{border-color:var(--lga-line)!important}
+.timeline:before{background:var(--lga-line)!important}
+.timeline-item:before{background:var(--lga-accent)!important;border-color:var(--lga-paper)!important;box-shadow:0 0 0 1px var(--lga-line)!important}
+.item-sources a,.source-list a,.work-meta a{color:var(--lga-accent)!important}
+.group-links a,.pill-links a{border-color:var(--lga-line)!important;color:var(--lga-navy)!important}
+.group-links a:hover,.pill-links a:hover{background:var(--lga-blue)!important}
+.roster{background:var(--lga-white)!important;border-color:var(--lga-line)!important}
+.roster-card{border-color:var(--lga-line)!important;color:var(--lga-ink)!important}
+.roster-card:hover{color:var(--lga-accent)!important}
+.official{background:var(--lga-blue-soft)!important;color:var(--lga-ink)!important}
+.official p{color:var(--lga-muted)!important}
+.media-type,.tag{background:var(--lga-blue-soft)!important;color:var(--lga-navy)!important}
+.media-cover-placeholder{background:var(--lga-blue-soft)!important;color:var(--lga-muted)!important}
+.media-empty,.media-error,.empty{background:transparent!important;border-color:var(--lga-line)!important;color:var(--lga-muted)!important}
+.site-footer,.footer{background:var(--lga-blue)!important;color:var(--lga-muted)!important;border-color:var(--lga-line)!important}
+button,.button{font-family:var(--lga-font)}
+@media(max-width:800px){.site-header{position:relative}.site-header-inner,.header-inner{gap:14px}}
+@media(max-width:560px){body{font-size:15px}.page-intro,.hero p{font-size:14px}.site-nav a,.nav a{font-size:11px!important}}
