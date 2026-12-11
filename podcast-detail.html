@@ -537,6 +537,8 @@
               ? "成員團外主持節目"
               : "Podcast";
 
+      const returnURL = podcast.category === "group" ? "podcast-series.html?id=series-luxy-black-white" : "podcasts.html";
+
       const episodeText = [
         podcast.episode,
         podcast.part
@@ -682,8 +684,8 @@
           <section class="podcast-detail-section">
             <a
               class="podcast-action-link"
-              href="podcasts.html">
-              ← 返回 Podcast 首頁
+              href="${returnURL}">
+              ← 返回節目列表
             </a>
           </section>
 
