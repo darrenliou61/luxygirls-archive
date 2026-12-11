@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="LuxyGirls 團體 Podcast 節目介紹與單集列表">
-<title>團體節目｜LuxyGirls Archive</title>
+<meta name="description" content="LuxyGirls Podcast 節目介紹與單集列表">
+<title>Podcast 節目｜LuxyGirls Archive</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,9 +34,9 @@
 <div id="site-header"></div>
 <main class="archive-page">
 <a class="archive-back" href="podcasts.html">← 返回 Podcast 分類</a>
-<p class="eyebrow">GROUP PODCAST / SERIES</p>
+<p class="eyebrow" id="series-eyebrow">PODCAST / SERIES</p>
 <section id="series" class="series-hero"><p>正在載入節目資訊…</p></section>
-<h2 class="episode-heading">節目單集</h2>
+<h2 class="episode-heading" id="episode-heading">節目單集</h2>
 <div id="episode-count" class="episode-meta" aria-live="polite">載入中…</div>
 <section id="episodes" class="episode-grid" aria-label="節目單集列表"><div class="episode-empty">正在載入單集…</div></section>
 </main>
@@ -52,19 +52,23 @@ async function load(){
  const id = new URLSearchParams(location.search).get('id');
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="podcasts.html">返回 Podcast 分類</a></div>'; return; }
  try{
-  const [sr,pr]=await Promise.all([fetch('podcast-groups.json?v=5',{cache:'no-store'}),fetch('podcasts.json?v=5',{cache:'no-store'})]);
-  if(!sr.ok||!pr.ok) throw new Error('節目資料讀取失敗');
-  const [seriesList,podcasts]=await Promise.all([sr.json(),pr.json()]);
-  const series=seriesList.find(x=>x.id===id && x.category==='group');
-  if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個團體節目。</div>'; return; }
-  const episodes=podcasts.filter(x=>x.category==='group' && (x.seriesId===series.id || x.series===series.title)).sort((a,b)=>String(a.episode||'').localeCompare(String(b.episode||''),undefined,{numeric:true}) || String(a.part||'').localeCompare(String(b.part||'')));
-  $('series').innerHTML='<div class="episode-meta">團體自製節目</div><h1>'+esc(series.title||'未命名節目')+(series.titleEn?' '+esc(series.titleEn):'')+'</h1><p class="series-description">'+esc(series.description||'')+'</p><div class="podcast-links">'+(safe(series.youtubePlaylist)?'<a href="'+esc(safe(series.youtubePlaylist))+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(safe(series.appleShow)?'<a href="'+esc(safe(series.appleShow))+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
-  $('episode-count').textContent='目前收錄 '+episodes.length+' 集';
+  const [sr,pr,mr]=await Promise.all([fetch('podcast-groups.json?v=6',{cache:'no-store'}),fetch('podcasts.json?v=6',{cache:'no-store'}),fetch('members.json?v=6',{cache:'no-store'})]);
+  if(!sr.ok||!pr.ok||!mr.ok) throw new Error('節目資料讀取失敗');
+  const [seriesList,podcasts,members]=await Promise.all([sr.json(),pr.json(),mr.json()]);
+  const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
+  if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
+  const categoryLabel=series.category==='group'?'團體自製節目':'成員團外主持節目';
+  const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目').sort((a,b)=>String(a.episode||'').localeCompare(String(b.episode||''),undefined,{numeric:true}) || String(a.part||'').localeCompare(String(b.part||'')));
+  const hosts=(series.memberIds||[]).map(id=>members.find(m=>m.handle===id)).filter(Boolean);
+  $('series-eyebrow').textContent=series.category==='group'?'GROUP PODCAST / SERIES':'MEMBER HOSTED / SERIES';
+  $('series').innerHTML='<div class="episode-meta">'+categoryLabel+'</div><h1>'+esc(series.title||'未命名節目')+(series.titleEn?' '+esc(series.titleEn):'')+'</h1><p class="series-description">'+esc(series.description||'')+'</p>'+(hosts.length?'<p class="series-description">主持成員：'+hosts.map(m=>esc(m.display||m.handle)).join('、')+'</p>':'')+'<div class="podcast-links">'+(safe(series.youtubePlaylist)?'<a href="'+esc(safe(series.youtubePlaylist))+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(safe(series.appleShow)?'<a href="'+esc(safe(series.appleShow))+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
+  $('episode-heading').textContent=series.category==='group'?'節目單集':'單集紀錄';
+  $('episode-count').textContent=episodes.length?'目前收錄 '+episodes.length+' 集':'目前尚未整理單集資料';
   $('episodes').innerHTML=episodes.length?episodes.map(ep=>{
    const title=ep.title||ep.audioTitle||'未命名單集';
    const meta=[ep.episode,ep.part,ep.date||'日期待確認'].filter(Boolean).join(' · ');
    return '<a class="episode-card" href="podcast-detail.html?id='+encodeURIComponent(ep.id)+'"><div class="episode-meta">'+esc(meta)+'</div><h2>'+esc(title)+'</h2></a>';
-  }).join(''):'<div class="episode-empty">目前尚無單集資料。</div>';
+  }).join('') : '<div class="episode-empty">目前尚未整理單集資料。可先透過上方平台連結收聽完整節目。</div>';
   document.title=(series.title||'團體節目')+'｜LuxyGirls Archive';
  }catch(e){$('episode-count').textContent='資料無法載入';$('episodes').innerHTML='<div class="episode-error">'+esc(e.message||'發生錯誤')+'</div>';}
 }
