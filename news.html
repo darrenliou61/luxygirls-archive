@@ -27,7 +27,30 @@
  .podcast-empty,.archive-empty{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;background:transparent!important;border-radius:0!important;font-size:13px;line-height:2}
  @media(max-width:850px){.archive-page{width:calc(100% - 40px);padding-top:48px}.podcast-grid,.archive-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}}
  @media(max-width:520px){.archive-page{width:calc(100% - 30px);padding:34px 0 70px}.podcast-grid,.archive-grid{grid-template-columns:1fr;gap:16px}.podcast-card,.archive-card{aspect-ratio:1.8/1}.archive-page h1{font-size:32px}.archive-intro{font-size:13px}.podcast-tabs,.archive-tabs{gap:13px}}
- </style><link rel="stylesheet" href="assets/css/archive-layout.css">
+ 
+/* News archive: fixed three-column gallery, centered and responsive */
+main.archive-page{width:min(1180px,calc(100% - 64px))!important;max-width:1180px!important;margin:0 auto!important;padding:58px 0 110px!important}
+main.archive-page .archive-intro{max-width:760px!important;font-size:16px!important;line-height:1.9!important}
+main.archive-page .archive-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:28px 24px!important;width:100%!important}
+main.archive-page .archive-card{width:100%!important;min-width:0!important;aspect-ratio:1.25/1!important}
+main.archive-page .gallery-overlay h2{font-size:16px!important;line-height:1.55!important}
+main.archive-page .gallery-overlay small{font-size:13px!important}
+main.archive-page .archive-tabs button{font-size:15px!important}
+main.archive-page .archive-count{font-size:13px!important}
+@media(max-width:900px){
+ main.archive-page{width:calc(100% - 44px)!important}
+ main.archive-page .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important}
+}
+@media(max-width:560px){
+ main.archive-page{width:calc(100% - 36px)!important;padding:38px 0 72px!important}
+ main.archive-page .archive-grid{grid-template-columns:1fr!important;gap:20px!important}
+ main.archive-page .archive-card{aspect-ratio:1.55/1!important}
+ main.archive-page h1{font-size:34px!important}
+ main.archive-page .archive-intro{font-size:16px!important}
+ main.archive-page .gallery-overlay h2{font-size:16px!important}
+}
+
+</style><link rel="stylesheet" href="assets/css/archive-layout.css">
 </head><body><div id="site-header"></div><main class="archive-page"><p class="eyebrow">新聞 / ARCHIVE</p><h1>新聞</h1><p class="archive-intro">整理 LuxyGirls 團體與成員相關的公開新聞、人物專訪及圖文紀錄。每筆資料保留原始媒體、日期及可追溯連結。</p><div class="archive-tabs" id="tabs"><button data-filter="all" aria-pressed="true">全部新聞</button><button data-filter="新聞專訪" aria-pressed="false">新聞／專訪</button><button data-filter="新聞" aria-pressed="false">新聞報導</button><button data-filter="寫真／圖文" aria-pressed="false">圖文紀錄</button></div><div class="archive-count" id="count">載入資料中…</div><section class="archive-grid" id="grid"><div class="archive-empty">正在載入新聞資料…</div></section></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let entries=[],filter='all',members=[];
