@@ -678,5 +678,135 @@
     "guestNames": [
       "哆啦女神"
     ]
+  },
+  {
+    "id": "podcast-guest-good-teacher-friends-ep07",
+    "category": "guest",
+    "series": "良師律友",
+    "seriesEn": "",
+    "episode": "EP07",
+    "part": "",
+    "title": "Luxy Girls「食」力超堅強？！從台上往下看有這種大場面？！啦啦隊收入居然只有 X 位數？！",
+    "audioTitle": "EP07 Luxy Girls「食」力超堅強？！",
+    "date": "2026-10-27",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/au/podcast/ep07luxy-girls-%E9%A3%9F-%E5%8A%9B%E8%B6%85%E5%A0%85%E5%BC%B7-%E5%BE%9E%E5%8F%B0%E4%B8%8A%E5%BE%80%E4%B8%8B%E7%9C%8B%E6%9C%89%E9%80%99%E7%A8%AE%E5%A4%A7%E5%A0%B4%E9%9D%A2-%E5%95%A6%E5%95%A6%E9%9A%8A%E6%94%B6%E5%85%A5%E5%B1%85%E7%84%B6%E5%8F%AA%E6%9C%89x%E4%BD%8D%E6%95%B8-%E6%9D%8E%E9%80%B2%E8%89%AF%E9%86%AB%E5%B8%AB/id6807307076?i=1000798336814",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "良師律友 EP07 LuxyGirls 來賓單集",
+    "description": "節目說明明確列出 LuxyGirls 團長 Ivanka、隊長舒子晨為來賓，訪談團體起源、表演與團隊運作。",
+    "hostIds": [],
+    "memberIds": [
+      "ivankahua",
+      "nikita.hsu"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://podcasts.apple.com/au/podcast/ep07luxy-girls-%E9%A3%9F-%E5%8A%9B%E8%B6%85%E5%A0%85%E5%BC%B7-%E5%BE%9E%E5%8F%B0%E4%B8%8A%E5%BE%80%E4%B8%8B%E7%9C%8B%E6%9C%89%E9%80%99%E7%A8%AE%E5%A4%A7%E5%A0%B4%E9%9D%A2-%E5%95%A6%E5%95%A6%E9%9A%8A%E6%94%B6%E5%85%A5%E5%B1%85%E7%84%B6%E5%8F%AA%E6%9C%89x%E4%BD%8D%E6%95%B8-%E6%9D%8E%E9%80%B2%E8%89%AF%E9%86%AB%E5%B8%AB/id6807307076?i=1000798336814"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 單集說明及來賓名單",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
+  },
+  {
+    "id": "podcast-guest-heart-station-s5ep03",
+    "category": "guest",
+    "series": "心靈加油站",
+    "seriesEn": "",
+    "episode": "S5EP3",
+    "part": "",
+    "title": "那些因為表演而產生的連結 feat. Zoey卓穎",
+    "audioTitle": "S5EP3：那些因為表演而產生的連結 feat. Zoey卓穎",
+    "date": "2026-10-27",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/s5ep3-%E9%82%A3%E4%BA%9B%E5%9B%A0%E7%82%BA%E8%A1%A8%E6%BC%94%E8%80%8C%E7%94%A2%E7%94%9F%E7%9A%84%E9%80%A3%E7%B5%90-feat-zoey%E5%8D%93%E7%A9%8E/id1863297468?i=1000798429544",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "心靈加油站 S5EP3 Zoey 訪談單集",
+    "description": "節目單集標題及說明明確標示邀請 Luxy Girls 成員 Zoey 卓穎，訪談舞蹈、編舞、駐唱與團隊經驗。",
+    "hostIds": [],
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://podcasts.apple.com/tw/podcast/s5ep3-%E9%82%A3%E4%BA%9B%E5%9B%A0%E7%82%BA%E8%A1%A8%E6%BC%94%E8%80%8C%E7%94%A2%E7%94%9F%E7%9A%84%E9%80%A3%E7%B5%90-feat-zoey%E5%8D%93%E7%A9%8E/id1863297468?i=1000798429544"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 標題、日期及節目說明",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
+  },
+  {
+    "id": "podcast-guest-lala-news-ep73",
+    "category": "guest",
+    "series": "啦啦_NEWS",
+    "seriesEn": "",
+    "episode": "EP73",
+    "part": "",
+    "title": "啦啦隊跳2年就買房！／Wing Stars 震撼換血／領航猿啦啦隊迎3新血",
+    "audioTitle": "EP73｜啦啦隊跳2年就買房！／Wing Stars 震撼換血／領航猿啦啦隊迎3新血",
+    "date": "2026-10-12",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/ep73-%E5%95%A6%E5%95%A6%E9%9A%8A%E8%B7%B32%E5%B9%B4%E5%B0%B1%E8%B2%B7%E6%88%BF-wing-stars%E9%9C%87%E6%92%BC%E6%8F%9B%E8%A1%80-%E9%A0%98%E8%88%AA%E7%8C%BF%E5%95%A6%E5%95%A6%E9%9A%8A%E8%BF%8E3%E6%96%B0%E8%A1%80/id1816439682?i=1000795951225",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "啦啦_NEWS EP73 雪莉受邀訪談",
+    "description": "節目說明明確表示本集特別企劃邀請 Luxy Girls 成員雪莉，聊個人反差魅力及團體單曲《Luxy Light》幕後。",
+    "hostIds": [],
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://podcasts.apple.com/tw/podcast/ep73-%E5%95%A6%E5%95%A6%E9%9A%8A%E8%B7%B32%E5%B9%B4%E5%B0%B1%E8%B2%B7%E6%88%BF-wing-stars%E9%9C%87%E6%8F%9B%E8%A1%80-%E9%A0%98%E8%88%AA%E7%8C%BF%E5%95%A6%E5%95%A6%E9%9A%8A%E8%BF%8E3%E6%96%B0%E8%A1%80/id1816439682?i=1000795951225"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 單集說明及受邀來賓資訊",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
+  },
+  {
+    "id": "podcast-guest-more-than-eye-candy-ep07",
+    "category": "guest",
+    "series": "我不只是網美 more than eye candy",
+    "seriesEn": "",
+    "episode": "EP7",
+    "part": "",
+    "title": "衝浪女神 Katrina 來囉！小麥色肌膚＋陽光笑容的她，以前竟然是邊緣人？",
+    "audioTitle": "衝浪女神Katrina來囉！",
+    "date": "2020-09-09",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=qSXr70nMZcM",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/qSXr70nMZcM/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "待確認",
+    "imageAlt": "我不只是網美 EP7 Katrina 訪談單集",
+    "description": "單集介紹以冰淇淋 Katrina 的 Instagram 帳號及個人經歷介紹受訪者，內容談衝浪、潛水、游泳及救生訓練。",
+    "hostIds": [],
+    "memberIds": [
+      "aaaicek1205"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=qSXr70nMZcM",
+      "https://www.radioguide.fm/podcast/wo-bu-zhi-shi-wang-mei-more-than-eye-candy"
+    ],
+    "verificationStatus": "已核對單集標題、發布日期及節目說明；影音原始連結已記錄",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
   }
 ]
