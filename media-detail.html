@@ -1,20 +1,31 @@
 <!doctype html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LuxyGirls Archive 媒體單筆資料。"><title>媒體詳細資料｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/design-system.css"><style>
 .media-detail-wrap{max-width:960px;margin:auto;padding:42px 24px 80px}.media-detail-back{display:inline-block;margin-bottom:24px;color:var(--lga-muted);font-size:13px}.media-detail-card{background:#fff;border:1px solid var(--lga-line);padding:clamp(22px,4vw,42px)}.media-detail-card h1{font-size:clamp(26px,4vw,42px);line-height:1.5;margin:16px 0}.media-detail-meta{display:flex;gap:10px 18px;flex-wrap:wrap;color:var(--lga-muted);font-size:13px}.media-detail-desc{font-size:16px;line-height:2;margin:24px 0;white-space:pre-wrap}.media-detail-links{display:grid;gap:10px;margin-top:22px}.media-detail-links a,.media-detail-members a{color:var(--lga-navy);text-decoration:underline;text-underline-offset:4px}.media-detail-members{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.media-detail-cover{width:100%;max-height:480px;object-fit:contain;background:var(--lga-blue-soft);margin:18px 0}.media-detail-empty{padding:26px;background:#fff;border:1px solid var(--lga-line);line-height:1.9}
+
+/* News item detail page — match the archive's dark palette and readable type */
+.media-detail-wrap{width:min(900px,calc(100% - 48px))!important;max-width:900px!important;margin:0 auto!important;padding:54px 0 90px!important}
+.media-detail-card{background:#101010!important;color:#f3f1ee!important;border:1px solid #45413d!important;padding:clamp(24px,4vw,44px)!important}
+.media-detail-card h1{font-size:clamp(30px,3.5vw,40px)!important;line-height:1.5!important;color:#f3f1ee!important}
+.media-detail-meta,.media-detail-desc{color:#c8c5c0!important;font-size:16px!important;line-height:1.95!important}
+.media-detail-back,.media-detail-links a,.media-detail-members a{color:#e58b55!important;font-size:15px!important}
+.media-detail-card h2{font-size:22px!important;color:#f3f1ee!important}
+.media-detail-empty{background:#101010!important;color:#f3f1ee!important;border-color:#45413d!important}
+@media(max-width:560px){.media-detail-wrap{width:calc(100% - 36px)!important;padding:38px 0 70px!important}.media-detail-card h1{font-size:28px!important}.media-detail-meta,.media-detail-desc{font-size:16px!important}}
+
 </style><link rel="stylesheet" href="assets/css/archive-layout.css">
-</head><body><div id="site-header"></div><main class="media-detail-wrap"><a class="media-detail-back" href="media.html">← 返回媒體資料庫</a><article id="detail" class="media-detail-card"><p>正在載入媒體資料…</p></article></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
+</head><body><div id="site-header"></div><main class="media-detail-wrap"><a class="media-detail-back" href="news.html">← 返回新聞資料庫</a><article id="detail" class="media-detail-card"><p>正在載入媒體資料…</p></article></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validURL=s=>{try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const id=new URLSearchParams(location.search).get('id');
 const root=document.getElementById('detail');
-if(!id){root.innerHTML='<div class="media-detail-empty"><h1>尚未指定媒體資料</h1><p>請從媒體資料庫選擇一筆內容。</p><a href="media.html">返回媒體資料庫</a></div>';}
+if(!id){root.innerHTML='<div class="media-detail-empty"><h1>尚未指定媒體資料</h1><p>請從媒體資料庫選擇一筆內容。</p><a href="news.html">返回新聞資料庫</a></div>';}
 else Promise.all([fetch('media.json').then(r=>{if(!r.ok)throw Error('media');return r.json()}),fetch('members.json').then(r=>r.ok?r.json():[])]).then(([items,members])=>{
  const item=items.find(x=>String(x.id)===id);
- if(!item){root.innerHTML='<div class="media-detail-empty"><h1>找不到這筆媒體資料</h1><p>請確認資料連結是否正確。</p><a href="media.html">返回媒體資料庫</a></div>';return;}
+ if(!item){root.innerHTML='<div class="media-detail-empty"><h1>找不到這筆媒體資料</h1><p>請確認資料連結是否正確。</p><a href="news.html">返回新聞資料庫</a></div>';return;}
  const membersHTML=(item.memberIds||[]).map(handle=>{const m=members.find(x=>x.handle===handle);return m?'<a href="member.html?handle='+encodeURIComponent(handle)+'">'+esc(m.display)+'</a>':''}).filter(Boolean).join('');
  const sources=(item.sources||[]).map((url,i)=>{const href=validURL(url);return href?'<a href="'+esc(href)+'" target="_blank" rel="noopener">參考來源 '+(i+1)+' ↗</a>':''}).join('');
  const target=validURL(item.url);
  root.innerHTML='<span class="eyebrow">'+esc(item.type||'媒體資料')+'</span><h1>'+esc(item.title||'未命名媒體')+'</h1><div class="media-detail-meta"><span>'+esc(item.date||'日期未提供')+'</span><span>'+esc(item.platform||'平台未註明')+'</span></div>'+(item.image?'<img class="media-detail-cover" src="'+esc(validURL(item.image))+'" alt="'+esc(item.title||'媒體封面')+'" onerror="this.remove()">':'')+'<p class="media-detail-desc">'+esc(item.description||'目前尚無詳細說明。')+'</p>'+(membersHTML?'<section><h2>相關成員</h2><div class="media-detail-members">'+membersHTML+'</div></section>':'')+'<section class="media-detail-links"><h2>原始內容與來源</h2>'+(target?'<a href="'+esc(target)+'" target="_blank" rel="noopener">開啟原始內容 ↗</a>':'')+sources+'</section>';
  document.title=(item.title||'媒體詳細資料')+'｜LuxyGirls Archive';
-}).catch(()=>root.innerHTML='<div class="media-detail-empty"><h1>媒體資料載入失敗</h1><p>請稍後再試，或返回媒體資料庫。</p><a href="media.html">返回媒體資料庫</a></div>');
+}).catch(()=>root.innerHTML='<div class="media-detail-empty"><h1>媒體資料載入失敗</h1><p>請稍後再試，或返回新聞資料庫。</p><a href="news.html">返回新聞資料庫</a></div>');
 </script></body></html>
