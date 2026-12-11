@@ -532,8 +532,10 @@
         : podcast.category === "subgroup"
           ? "LuxyGirls 小組節目"
           : podcast.category === "guest"
-            ? "外部節目受訪"
-            : "Podcast";
+            ? "成員受邀節目"
+            : podcast.category === "member"
+              ? "成員參與節目"
+              : "Podcast";
 
       const episodeText = [
         podcast.episode,
