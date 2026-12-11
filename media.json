@@ -221,13 +221,13 @@
     "title": "首度曝光！最火辣啦啦隊Luxy Girls穿新戰袍登場　她見性感舞姿羞喊：不敢看",
     "type": "新聞",
     "date": "2024-07-21",
-    "platform": "民視新聞網／全民話燒",
-    "url": "https://www.youtube.com/watch?v=wCpdk6XJWYI",
-    "description": "影音報導訪問 LuxyGirls 並公開新戰袍；目前可追溯到的原始影音發布頁。",
+    "platform": "民視新聞網",
+    "url": "https://www.ftvnews.com.tw/news/detail/2024721W0114",
+    "description": "民視原始報導 Luxy Girls 於瓊斯盃亮相新戰袍，並記錄成員與採訪者的現場互動；以原始新聞頁取代影音平台連結。",
     "memberIds": [],
     "eventIds": [],
     "sources": [
-      "https://www.youtube.com/watch?v=wCpdk6XJWYI"
+      "https://www.ftvnews.com.tw/news/detail/2024721W0114"
     ],
     "image": "https://img.youtube.com/vi/wCpdk6XJWYI/hqdefault.jpg"
   },
@@ -339,31 +339,17 @@
     ]
   },
   {
-    "id": "media-20200321-ibeauty-zhongjiang-awards",
-    "title": "第2屆走鐘獎頒獎典禮表演節目－Luxy Girls",
-    "type": "新聞",
-    "date": "2020-03-21",
-    "platform": "iBeauty Media",
-    "url": "https://ibeauty.media/archives/108215",
-    "description": "整理 Luxy Girls 參與第二屆走鐘獎表演的節目內容，列出當時團員名單及官方社群、影音入口。",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [
-      "https://ibeauty.media/archives/108215"
-    ]
-  },
-  {
     "id": "media-20211206-4gtv-traffic-code",
     "title": "這片香爆！女團露蠻腰大跳《流量密碼》　性感MV上線5天觀看飆破百萬",
     "type": "新聞",
     "date": "2021-12-06",
-    "platform": "四季線上 4gTV",
-    "url": "https://www.4gtv.tv/article/2021120603000005",
-    "description": "報導 Luxy Girls 參與第二屆走鐘獎演出《流量密碼》，以及後續推出純舞蹈版本 MV 的情況。",
+    "platform": "民視新聞網",
+    "url": "https://www.ftvnews.com.tw/news/detail/2021C06W0157",
+    "description": "民視原始報導 Luxy Girls 參與第二屆走鐘獎演出《流量密碼》，以及後續推出純舞蹈版本 MV 的情況；以民視原始刊載頁取代同日轉載頁。",
     "memberIds": [],
     "eventIds": [],
     "sources": [
-      "https://www.4gtv.tv/article/2021120603000005"
+      "https://www.ftvnews.com.tw/news/detail/2021C06W0157"
     ]
   },
   {
@@ -392,6 +378,20 @@
     "eventIds": [],
     "sources": [
       "https://www.roomie.tw/posts/72588"
+    ]
+  },
+  {
+    "id": "media-20211105-ftv-star-wish-pool",
+    "title": "《明星許願池》「Alizabeth 娘娘」駕到當評審！看到Luxy Girs氣得大罵「穿這麼少我分數給最低啦」",
+    "type": "新聞",
+    "date": "2021-11-05",
+    "platform": "民視財經網",
+    "url": "https://finance.ftvnews.com.tw/news/detail/2021B05W0187",
+    "description": "民視報導 Luxy Girls 參與《明星許願池》「台妹不夠看，泰味才對味」單元，記錄團體與節目來賓的舞蹈演出及現場互動。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://finance.ftvnews.com.tw/news/detail/2021B05W0187"
     ]
   }
 ]
