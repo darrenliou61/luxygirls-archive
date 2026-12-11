@@ -25,7 +25,7 @@
     "memberExperienceDisplay": "member.html reads experiences.json and renders separate personal/group sections; members.json no longer duplicates experience arrays",
     "worksDisplay": "works.json is the sole source for works; work-only milestones are not repeated in experiences.json",
     "guestPodcasts": "僅收錄可由節目標題、單集說明或官方影音來源確認成員受邀參與的外部 Podcast；角色未明確時不推定主持或來賓職稱。",
-    "memberPodcasts": "成員以主持或明確參與身分出現在節目層級或單集來源時，收錄於成員參與節目；節目層級紀錄與單集紀錄須清楚區分，不推定未核實的出演集數。"
+    "memberPodcasts": "僅收錄成員在 LuxyGirls 團體節目及小組節目以外，經來源明確確認擔任主持的節目；不包含 LuxyGirls 團體節目或小組節目，也不把受邀來賓或一般參與者列入。節目層級紀錄與單集紀錄須清楚區分，不推定未核實的主持身分或出演集數。"
   },
   "retainedFiles": [
     "events.json"
