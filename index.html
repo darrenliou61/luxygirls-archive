@@ -7,82 +7,75 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#111;--panel:#191919;--panel2:#202020;--ink:#f3f1ed;--muted:#a5a29d;--line:#383633;--accent:#c8b39a;--side:270px}
+:root{--bg:#050505;--ink:#f3f1ee;--muted:#b9b7b3;--soft:#85817c;--line:#45413d;--accent:#e58b55;--side:258px;--content:790px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans","Noto Sans TC",sans-serif}a{color:inherit;text-decoration:none}
-#site-header,#site-footer{display:none}
-.archive-shell{min-height:100vh}
-.archive-sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);padding:48px 30px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;background:#111;z-index:10}
-.brand{font:600 14px "DM Sans",sans-serif;letter-spacing:.2em;line-height:1.8}.brand span{display:block}.brand small{display:block;color:#77736e;font-size:8px;letter-spacing:.18em;margin-top:7px;font-weight:400}
-.sidebar-intro{font-size:11px;line-height:2;color:#aaa6a0;margin:46px 0 38px;max-width:190px}
-.sidebar-label{font-size:9px;letter-spacing:.2em;color:#77736e;margin-bottom:16px}
-.side-nav{display:grid;gap:0}.side-nav a{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #292725;font-size:13px;color:#d5d1ca;transition:color .2s,padding .2s}.side-nav a:hover{color:var(--accent);padding-left:5px}.side-nav em{font:10px "DM Sans",sans-serif;color:#77736e;font-style:normal;letter-spacing:.08em}
-.sidebar-bottom{margin-top:auto;color:#77736e;font-size:9px;line-height:2;letter-spacing:.06em}.sidebar-bottom a{color:#c8b39a;text-decoration:underline;text-underline-offset:4px}
-.archive-main{margin-left:var(--side);padding:48px clamp(28px,5vw,76px) 36px;max-width:1700px}
-.main-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:19px;margin-bottom:44px}.main-top span{font-size:9px;letter-spacing:.2em;color:#8f8a83}.main-top a{font-size:10px;color:#c8b39a;letter-spacing:.12em}
-.intro-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,.48fr);gap:35px;align-items:end;margin-bottom:38px}
-.kicker{font-size:9px;letter-spacing:.24em;color:var(--accent);text-transform:uppercase}
-.intro-block h1{font:500 clamp(42px,6vw,76px)/1.02 "Playfair Display","Noto Sans TC",serif;letter-spacing:-.035em;margin:16px 0 0}
-.intro-block h1 span{color:#9d958b;font-style:italic}
-.intro-copy{font-size:12px;line-height:2.1;color:#a5a19b;margin:0 0 4px;max-width:360px}
-.collection-head{display:flex;justify-content:space-between;align-items:end;padding:0 0 14px;border-bottom:1px solid var(--line);margin-bottom:20px}
-.collection-head h2{font:500 19px "Playfair Display","Noto Sans TC",serif;margin:0;letter-spacing:.04em}
-.collection-head span{font-size:9px;color:#827d76;letter-spacing:.15em}
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 18px}
-.portfolio-card{display:block;min-width:0}.portfolio-visual{position:relative;aspect-ratio:1.28/1;overflow:hidden;background:#242321;border:1px solid #34312e}
-.portfolio-visual img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s,opacity .4s;opacity:.88}.portfolio-card:hover .portfolio-visual img{transform:scale(1.035);opacity:1}
-.visual-no-image{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:20px;background:linear-gradient(135deg,#282725,#171717)}
-.visual-no-image:after{content:"";width:54%;height:1px;background:#655b50;display:block}
-.visual-no-image .big-mark{font:italic 56px/.95 "Playfair Display",serif;color:#786b5e}
-.visual-no-image .small-mark{font-size:9px;letter-spacing:.2em;color:#aaa197}
-.portfolio-meta{display:flex;justify-content:space-between;align-items:start;gap:12px;padding-top:12px}
-.portfolio-meta h3{font-size:15px;font-weight:500;letter-spacing:.08em;margin:0 0 5px}
-.portfolio-meta p{font-size:10px;color:#8f8a83;margin:0;line-height:1.7}
-.portfolio-meta em{font:10px "DM Sans",sans-serif;color:#8f8a83;font-style:normal;white-space:nowrap}
-.archive-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:46px;padding-top:18px;color:#817c75;font-size:9px;letter-spacing:.12em}
-.archive-stats strong{font:500 18px "Playfair Display",serif;color:#eee8df;margin-right:5px}
-.main-footer{display:flex;justify-content:space-between;gap:18px;margin-top:56px;padding-top:16px;border-top:1px solid #292725;color:#6f6b65;font-size:9px;letter-spacing:.06em}
-@media(max-width:1000px){:root{--side:230px}.archive-sidebar{padding-inline:24px}.archive-main{padding-inline:30px}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){:root{--side:0px}.archive-sidebar{position:relative;width:auto;padding:22px 20px 16px;border-right:0;border-bottom:1px solid var(--line)}.brand{font-size:13px}.sidebar-intro{display:none}.sidebar-label{display:none}.side-nav{display:flex;overflow-x:auto;gap:18px;margin-top:20px}.side-nav a{white-space:nowrap;padding:5px 0;border:0;font-size:11px}.side-nav em{display:none}.sidebar-bottom{display:none}.archive-main{margin-left:0;padding:28px 20px 24px}.main-top{margin-bottom:30px}.intro-block{grid-template-columns:1fr;gap:15px;margin-bottom:30px}.intro-block h1{font-size:clamp(42px,12vw,64px)}.intro-copy{max-width:560px}.portfolio-grid{gap:20px 12px}.portfolio-visual{aspect-ratio:1/1}.visual-no-image{padding:13px}.visual-no-image .big-mark{font-size:42px}.portfolio-meta h3{font-size:13px}.portfolio-meta p{font-size:9px}.portfolio-meta em{font-size:9px}.archive-stats{gap:16px;margin-top:34px}.main-footer{flex-direction:column;margin-top:38px}}
-@media(max-width:420px){.portfolio-grid{grid-template-columns:1fr}.portfolio-visual{aspect-ratio:1.45/1}.portfolio-meta h3{font-size:15px}}
+.archive-sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);border-right:1px solid #383838;padding:28px 25px 34px;display:flex;flex-direction:column;align-items:center;background:#050505;z-index:10}
+.brand-mark{width:58px;height:70px;display:grid;place-items:center;color:var(--accent);margin:0 auto 12px}
+.brand-mark svg{width:56px;height:66px}
+.brand-title{font-size:16px;font-weight:600;letter-spacing:.04em;text-align:center;margin:0}
+.brand-subtitle{font-size:12px;color:#ddd;text-align:center;line-height:1.8;margin:8px 0 0}
+.side-nav{display:grid;gap:0;width:100%;margin:auto 0}
+.side-nav a{display:block;text-align:center;padding:12px 8px;color:#d0ceca;font-size:14px;transition:color .2s}
+.side-nav a:hover,.side-nav a[aria-current=page]{color:var(--accent)}
+.side-note{font-size:10px;line-height:1.8;color:#777;text-align:center}
+.side-note a{color:#b9a08b;text-decoration:underline;text-underline-offset:3px}
+.archive-main{margin-left:var(--side);min-height:100vh;padding:48px 34px 60px}
+.main-inner{max-width:var(--content);margin:0 auto}
+.page-heading{font-size:32px;font-weight:700;line-height:1.45;letter-spacing:.03em;margin:0 0 5px}
+.heading-rule{width:59px;height:2px;background:var(--accent);margin:6px 0 12px}
+.page-intro{font-size:14px;line-height:1.95;color:#d0ceca;margin:0 0 26px}
+.collection-list{border-top:1px solid #56524e}
+.collection-item{display:grid;grid-template-columns:238px minmax(0,1fr);gap:30px;align-items:start;padding:34px 0 36px;border-bottom:0}
+.collection-image{width:100%;aspect-ratio:1.43/1;overflow:hidden;background:#1c1b1a;display:block}
+.collection-image img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.68);transition:filter .3s,transform .45s}
+.collection-item:hover .collection-image img{filter:saturate(1);transform:scale(1.025)}
+.image-placeholder{width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#262321,#101010);border:1px solid #302c28}
+.image-placeholder .symbol{font:italic 45px/.95 "Playfair Display",serif;color:#b17b58}
+.image-placeholder .caption{font-size:9px;letter-spacing:.2em;color:#a69b90}
+.collection-copy h2{font-size:20px;line-height:1.55;font-weight:700;margin:-3px 0 3px}
+.collection-copy .date{font:italic 12px "DM Sans",sans-serif;color:#99948d;margin:0 0 9px}
+.collection-copy p{font-size:13px;line-height:1.95;color:#d0ceca;margin:0}
+.collection-copy .more{display:inline-block;margin-top:11px;color:var(--accent);font-size:11px;letter-spacing:.08em}
+.main-footer{border-top:1px solid #34312e;margin-top:16px;padding-top:18px;display:flex;justify-content:space-between;gap:15px;color:#77716a;font-size:9px;letter-spacing:.08em}
+@media(max-width:760px){:root{--side:0px}.archive-sidebar{position:relative;width:100%;height:auto;min-height:0;padding:17px 18px 12px;border-right:0;border-bottom:1px solid #383838;align-items:center}.brand-mark{width:40px;height:45px;margin-bottom:4px}.brand-mark svg{width:36px;height:42px}.brand-title{font-size:14px}.brand-subtitle{font-size:10px;margin-top:3px}.side-nav{display:flex;justify-content:center;gap:8px;overflow-x:auto;margin:13px 0 0}.side-nav a{white-space:nowrap;font-size:11px;padding:7px 5px}.side-note{display:none}.archive-main{margin-left:0;padding:30px 20px 38px}.page-heading{font-size:27px}.collection-item{grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:17px;padding:25px 0}.collection-copy h2{font-size:16px}.collection-copy p{font-size:12px;line-height:1.8}.collection-copy .date{font-size:11px}}
+@media(max-width:480px){.archive-main{padding-inline:17px}.page-intro{font-size:13px}.collection-item{grid-template-columns:1fr;gap:13px;padding:23px 0}.collection-image{aspect-ratio:1.65/1}.collection-copy h2{font-size:17px}.collection-copy p{font-size:13px}.main-footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="archive-shell">
 <aside class="archive-sidebar">
- <a class="brand" href="index.html"><span>LUXYGIRLS</span><span>ARCHIVE</span><small>UNOFFICIAL PUBLIC INFORMATION ARCHIVE</small></a>
- <p class="sidebar-intro">從團體起源、成員資料到影像與公開活動，依來源整理 LuxyGirls 的紀錄。</p>
- <div class="sidebar-label">COLLECTIONS / 資料分類</div>
+ <a href="index.html" aria-label="LuxyGirls Archive 首頁">
+  <div class="brand-mark"><svg viewBox="0 0 64 76" fill="none" aria-hidden="true"><path d="M36 5v43.5a13.5 13.5 0 1 1-6-11.2V15.5L50 7v31" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="46" r="3.2" fill="currentColor"/><circle cx="51" cy="56" r="3.2" fill="currentColor"/><circle cx="51" cy="66" r="3.2" fill="currentColor"/></svg></div>
+  <h1 class="brand-title">LuxyGirls Archive</h1>
+  <p class="brand-subtitle">記錄團體與成員的公開資料</p>
+ </a>
  <nav class="side-nav" aria-label="六大資料分類">
-  <a href="groups.html"><span>團體</span><em>01</em></a>
-  <a href="members.html"><span>成員</span><em>02</em></a>
-  <a href="podcasts.html"><span>Podcast</span><em>03</em></a>
-  <a href="film-tv.html"><span>影視</span><em>04</em></a>
-  <a href="events.html"><span>活動紀錄</span><em>05</em></a>
-  <a href="news.html"><span>新聞</span><em>06</em></a>
+  <a href="index.html" aria-current="page">首頁</a>
+  <a href="groups.html">團體</a>
+  <a href="members.html">成員</a>
+  <a href="podcasts.html">Podcast</a>
+  <a href="film-tv.html">影視</a>
+  <a href="events.html">活動紀錄</a>
+  <a href="news.html">新聞</a>
  </nav>
- <div class="sidebar-bottom">INDEPENDENT ARCHIVE<br>僅整理公開資訊<br><a href="site-map.html">網站導覽 ↗</a></div>
+ <div class="side-note">UNOFFICIAL PUBLIC ARCHIVE<br><a href="site-map.html">網站導覽</a></div>
 </aside>
 <main class="archive-main">
- <div class="main-top"><span>TAIWAN · DANCE · PERFORMANCE · CULTURE</span><a href="about.html">ABOUT THE ARCHIVE ↗</a></div>
- <section class="intro-block">
-  <div><div class="kicker">A PUBLIC RECORD OF LUXYGIRLS</div><h1>Stories in<br><span>Motion.</span></h1></div>
-  <p class="intro-copy">以公開資料記錄 LuxyGirls 的團體沿革、現役成員，以及不同時期留下的影音、作品、活動與媒體報導。每一筆資料保留可追溯來源。</p>
- </section>
- <div class="collection-head"><h2>Selected Collections</h2><span>01 — 06 / ARCHIVE INDEX</span></div>
- <section class="portfolio-grid" aria-label="六大資料分類">
-  <a class="portfolio-card" href="groups.html"><div class="portfolio-visual"><img src="assets/images/media/custom/IMG_8287.jpeg" alt="LuxyGirls 團體資料" loading="eager"></div><div class="portfolio-meta"><div><h3>團體</h3><p>歷史沿革・團體資訊</p></div><em>01 / GROUP</em></div></a>
-  <a class="portfolio-card" href="members.html"><div class="portfolio-visual"><div class="visual-no-image"><span class="small-mark">MEMBER DIRECTORY</span><span class="big-mark">22<br>Faces</span></div></div><div class="portfolio-meta"><div><h3>成員</h3><p>現役成員・個人檔案</p></div><em>02 / PEOPLE</em></div></a>
-  <a class="portfolio-card" href="podcasts.html"><div class="portfolio-visual"><div class="visual-no-image"><span class="small-mark">VOICE & CONVERSATION</span><span class="big-mark">On<br>Air.</span></div></div><div class="portfolio-meta"><div><h3>Podcast</h3><p>節目・主持・參與紀錄</p></div><em>03 / AUDIO</em></div></a>
-  <a class="portfolio-card" href="film-tv.html"><div class="portfolio-visual"><img src="https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg" alt="LuxyGirls 官方影音" loading="lazy"></div><div class="portfolio-meta"><div><h3>影視</h3><p>官方影音・舞蹈・MV</p></div><em>04 / FILM</em></div></a>
-  <a class="portfolio-card" href="events.html"><div class="portfolio-visual"><div class="visual-no-image"><span class="small-mark">STAGE & APPEARANCES</span><span class="big-mark">Live<br>Scenes.</span></div></div><div class="portfolio-meta"><div><h3>活動紀錄</h3><p>球賽・商演・舞台</p></div><em>05 / EVENTS</em></div></a>
-  <a class="portfolio-card" href="news.html"><div class="portfolio-visual"><img src="https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg" alt="LuxyGirls 媒體與幕後紀錄" loading="lazy"></div><div class="portfolio-meta"><div><h3>新聞</h3><p>新聞・專訪・圖文紀錄</p></div><em>06 / PRESS</em></div></a>
- </section>
- <div class="archive-stats"><span><strong id="members">22</strong> MEMBERS</span><span><strong id="podcasts">20</strong> PODCASTS</span><span><strong id="works">23</strong> WORKS</span><span>PUBLIC SOURCES FIRST</span></div>
- <footer class="main-footer"><span>© LUXYGIRLS ARCHIVE</span><span>UNOFFICIAL · INDEPENDENT · SOURCE-BASED</span></footer>
+ <div class="main-inner">
+  <header>
+   <h2 class="page-heading">LuxyGirls Archive</h2>
+   <div class="heading-rule"></div>
+   <p class="page-intro">以公開資料整理 LuxyGirls 的團體沿革、現役成員與相關影音、作品、活動及新聞紀錄。從團體起源到不同時期的舞台足跡，保留可追溯的來源，逐步建立完整的資料檔案。</p>
+  </header>
+  <section class="collection-list" aria-label="六大資料分類">
+   <a class="collection-item" href="groups.html"><div class="collection-image"><img src="assets/images/media/custom/IMG_8287.jpeg" alt="LuxyGirls 團體資料" loading="eager"></div><div class="collection-copy"><h2>LuxyGirls 團體沿革與歷史</h2><div class="date">GROUP HISTORY / 01</div><p>從台北 LUXY 夜店文化的起源開始，整理團體發展、歷代活動、重要轉變與官方資訊。</p><span class="more">閱讀團體資料　↗</span></div></a>
+   <a class="collection-item" href="members.html"><div class="collection-image"><div class="image-placeholder"><span class="caption">MEMBER DIRECTORY</span><span class="symbol">22<br>Members</span></div></div><div class="collection-copy"><h2>現役成員人物資料</h2><div class="date">MEMBER PROFILES / 02</div><p>收錄現役成員的公開介紹、個人經歷、團體經歷與作品，依人物建立獨立檔案。</p><span class="more">瀏覽成員名錄　↗</span></div></a>
+   <a class="collection-item" href="podcasts.html"><div class="collection-image"><div class="image-placeholder"><span class="caption">PODCAST & AUDIO</span><span class="symbol">On<br>Air.</span></div></div><div class="collection-copy"><h2>Podcast 節目與單集紀錄</h2><div class="date">PODCAST / 03</div><p>整理團體節目、成員主持、參與及受邀內容，保留節目與單集的原始資訊。</p><span class="more">進入 Podcast　↗</span></div></a>
+   <a class="collection-item" href="film-tv.html"><div class="collection-image"><img src="https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg" alt="LuxyGirls 官方影音" loading="lazy"></div><div class="collection-copy"><h2>影視作品與影音紀錄</h2><div class="date">FILM & VIDEO / 04</div><p>收錄官方影音、舞蹈影片、音樂影像、MV 與公開節目片段。</p><span class="more">瀏覽影視資料　↗</span></div></a>
+   <a class="collection-item" href="events.html"><div class="collection-image"><div class="image-placeholder"><span class="caption">STAGE & APPEARANCES</span><span class="symbol">Live<br>Scenes.</span></div></div><div class="collection-copy"><h2>公開活動與演出紀錄</h2><div class="date">EVENTS / 05</div><p>依球賽、商演、舞台及其他活動分類，僅收錄能核對日期、活動名稱與來源的紀錄。</p><span class="more">查看活動紀錄　↗</span></div></a>
+   <a class="collection-item" href="news.html"><div class="collection-image"><img src="https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg" alt="LuxyGirls 媒體與幕後紀錄" loading="lazy"></div><div class="collection-copy"><h2>新聞報導與人物專訪</h2><div class="date">NEWS & PRESS / 06</div><p>整理團體與成員的公開新聞、媒體專訪及圖文紀錄，保留原始媒體與連結。</p><span class="more">閱讀新聞資料　↗</span></div></a>
+  </section>
+  <footer class="main-footer"><span>© LUXYGIRLS ARCHIVE</span><span>UNOFFICIAL · PUBLIC SOURCES FIRST</span></footer>
+ </div>
 </main>
-</div>
-<script>
-Promise.all([fetch('members.json').then(r=>r.json()),fetch('podcasts.json').then(r=>r.json()),fetch('works.json').then(r=>r.json())]).then(([m,p,w])=>{document.getElementById('members').textContent=m.filter(x=>x.status==='現役').length;document.getElementById('podcasts').textContent=p.length;document.getElementById('works').textContent=w.length}).catch(()=>{});
-</script>
 </body></html>
