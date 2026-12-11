@@ -27,20 +27,8 @@
     }
 
     .podcast-detail-hero {
-      display: grid;
-      grid-template-columns: minmax(0, 360px) 1fr;
-      gap: 32px;
-      align-items: start;
-      margin-bottom: 36px;
-    }
-
-    .podcast-detail-cover {
       display: block;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-      border-radius: 16px;
-      background: #eee;
+      margin-bottom: 30px;
     }
 
     .podcast-detail-category {
@@ -232,16 +220,6 @@
     }
 
     @media (max-width: 700px) {
-      .podcast-detail-hero {
-        grid-template-columns: 1fr;
-        gap: 22px;
-      }
-
-      .podcast-detail-cover {
-        max-width: 420px;
-        margin: 0 auto;
-      }
-
       .podcast-detail-meta {
         grid-template-columns: 1fr 1fr;
       }
@@ -324,25 +302,6 @@
           return match ? match[1] : "";
         }
       } catch (error) {}
-
-      return "";
-    }
-
-    // 取得封面圖片
-    function getImageURL(podcast) {
-      const image = safeURL(podcast.image);
-
-      if (image) return image;
-
-      const backup = safeURL(podcast.imageBackup);
-
-      if (backup) return backup;
-
-      const videoId = getYouTubeId(podcast.videoUrl);
-
-      if (videoId) {
-        return `https://img.youtube.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
-      }
 
       return "";
     }
@@ -550,7 +509,6 @@
 
     // 顯示 Podcast 單集
     function renderPodcast(podcast, members) {
-      const imageURL = getImageURL(podcast);
       const videoURL = safeURL(podcast.videoUrl);
       const audioURL = safeURL(podcast.audioUrl);
       const videoId = getYouTubeId(videoURL);
@@ -648,55 +606,36 @@
 
           <div class="podcast-detail-hero">
 
-            <div>
-              ${imageURL
-                ? `
-                  <img
-                    class="podcast-detail-cover"
-                    src="${escapeHTML(imageURL)}"
-                    alt="${escapeHTML(podcast.imageAlt || title)}"
-                    onerror="this.style.display='none'">
-                `
-                : `
-                  <div class="podcast-detail-cover"></div>
-                `
+            <span class="podcast-detail-category">
+              ${escapeHTML(categoryName)}
+            </span>
+
+            <div class="podcast-detail-series">
+              ${escapeHTML(podcast.series || "LuxyGirls Podcast")}
+              ${podcast.seriesEn
+                ? `｜${escapeHTML(podcast.seriesEn)}`
+                : ""
               }
             </div>
 
-            <div>
+            <h1 class="podcast-detail-title">
+              ${escapeHTML(title)}
+            </h1>
 
-              <span class="podcast-detail-category">
-                ${escapeHTML(categoryName)}
-              </span>
+            ${episodeText
+              ? `
+                <div class="podcast-detail-series">
+                  ${escapeHTML(episodeText)}
+                </div>
+              `
+              : ""
+            }
 
-              <div class="podcast-detail-series">
-                ${escapeHTML(podcast.series || "LuxyGirls Podcast")}
-                ${podcast.seriesEn
-                  ? `｜${escapeHTML(podcast.seriesEn)}`
-                  : ""
-                }
-              </div>
-
-              <h1 class="podcast-detail-title">
-                ${escapeHTML(title)}
-              </h1>
-
-              ${episodeText
-                ? `
-                  <div class="podcast-detail-series">
-                    ${escapeHTML(episodeText)}
-                  </div>
-                `
-                : ""
-              }
-
-              <div class="podcast-detail-meta">
-                ${renderMeta("發布日期", podcast.date)}
-                ${renderMeta("播放平台", podcast.platform)}
-                ${renderMeta("節目集數", podcast.episode)}
-                ${renderMeta("資料狀態", podcast.verificationStatus)}
-              </div>
-
+            <div class="podcast-detail-meta">
+              ${renderMeta("發布日期", podcast.date)}
+              ${renderMeta("播放平台", podcast.platform)}
+              ${renderMeta("節目集數", podcast.episode)}
+              ${renderMeta("資料狀態", podcast.verificationStatus)}
             </div>
           </div>
 
