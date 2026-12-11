@@ -103,6 +103,38 @@ html,body{background:#050505!important;color:#f3f1ee!important}
 .collection-copy .more{color:#e58b55!important}
 .main-footer{background:#050505!important;color:#85817c!important;border-color:#45413d!important}
 
+
+/* Final responsive typography scale — keep the dark palette unchanged */
+.page-heading{font-size:clamp(34px,3.2vw,42px)!important;line-height:1.25!important}
+.page-intro{font-size:17px!important;line-height:2!important}
+.collection-copy h2{font-size:25px!important;line-height:1.45!important}
+.collection-copy .date{font-size:15px!important;line-height:1.6!important}
+.collection-copy p{font-size:17px!important;line-height:2!important}
+.collection-copy .more{font-size:15px!important;line-height:1.7!important}
+.side-nav a{font-size:16px!important}
+@media(max-width:760px){
+ .archive-main{padding:34px 22px 48px!important}
+ .page-heading{font-size:34px!important;line-height:1.3!important}
+ .page-intro{font-size:17px!important;line-height:2!important;margin-bottom:28px!important}
+ .side-nav{gap:10px!important}
+ .side-nav a{font-size:15px!important;padding:9px 5px!important}
+ .collection-item{grid-template-columns:1fr!important;gap:16px!important;padding:28px 0 32px!important}
+ .collection-image{aspect-ratio:1.55/1!important}
+ .collection-copy h2{font-size:24px!important;line-height:1.5!important}
+ .collection-copy .date{font-size:14px!important;margin-bottom:10px!important}
+ .collection-copy p{font-size:17px!important;line-height:2!important}
+ .collection-copy .more{font-size:15px!important;margin-top:14px!important}
+ .main-footer{font-size:12px!important;line-height:1.8!important}
+}
+@media(max-width:390px){
+ .archive-main{padding-inline:18px!important}
+ .page-heading{font-size:31px!important}
+ .page-intro,.collection-copy p{font-size:16px!important}
+ .collection-copy h2{font-size:22px!important}
+ .side-nav{gap:6px!important}
+ .side-nav a{font-size:14px!important;padding-inline:4px!important}
+}
+
 </style>
 </head>
 <body>
