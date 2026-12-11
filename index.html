@@ -1,1 +1,87 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LuxyGirls Archive｜團體歷史、現役成員、Podcast、影視、活動紀錄與新聞的非官方公開資料庫。"><title>LuxyGirls Archive｜首頁</title><link rel="stylesheet" href="assets/css/style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/design-system.css"><style>.home-hero{background:var(--lga-blue);padding:76px 24px}.home-hero-inner{max-width:1180px;margin:auto}.home-hero h1{font:500 clamp(54px,8vw,100px)/1 "Playfair Display",serif;margin:20px 0}.home-hero p{max-width:680px;color:var(--lga-muted);font-size:16px;line-height:2}.home-stats{display:flex;gap:45px;margin-top:36px;flex-wrap:wrap}.home-stats strong{display:block;font:500 28px "Playfair Display",serif;color:var(--lga-navy)}.home-stats span{font-size:10px;color:var(--lga-muted);letter-spacing:.12em}.home-categories{max-width:1180px;margin:auto;padding:58px 24px 80px}.home-categories h2{font-size:27px;font-weight:500;margin:0 0 24px}.home-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.home-card{background:#fff;border:1px solid var(--lga-line);padding:25px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;transition:background .2s}.home-card:hover{background:var(--lga-blue-soft)}.home-card span{font-size:11px;color:var(--lga-accent);letter-spacing:.14em}.home-card h3{font-size:22px;font-weight:500;margin:14px 0 8px}.home-card p{font-size:13px;line-height:1.8;color:var(--lga-muted);margin:0}.home-card b{font-size:13px;font-weight:500;color:var(--lga-navy);margin-top:18px}@media(max-width:700px){.home-hero{padding:55px 18px}.home-categories{padding:42px 18px 60px}.home-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.home-grid{grid-template-columns:1fr}.home-card{min-height:145px}.home-hero p{font-size:14px}}</style></head><body><div id="site-header"></div><main><section class="home-hero"><div class="home-hero-inner"><p class="eyebrow">TAIWAN · DANCE · PERFORMANCE · CULTURE</p><h1>LUXYGIRLS<br>ARCHIVE</h1><p>以公開資料為基礎，整理 LuxyGirls 團體沿革與現役成員，以及 Podcast、影視、活動紀錄與新聞。每筆資料盡可能保留來源，並清楚區分已確認與待核實內容。</p><div class="home-stats"><div><strong id="members">22</strong><span>現役成員</span></div><div><strong id="podcasts">20</strong><span>PODCAST 單集</span></div><div><strong id="works">23</strong><span>作品紀錄</span></div><div><strong id="news">2</strong><span>新聞專訪</span></div></div></div></section><section class="home-categories"><p class="eyebrow">EXPLORE THE ARCHIVE</p><h2>六大資料分類</h2><div class="home-grid"><a class="home-card" href="groups.html"><span>01 / GROUP</span><div><h3>團體</h3><p>團體歷史、年度沿革與官方資訊。</p></div><b>進入團體資料 →</b></a><a class="home-card" href="members.html"><span>02 / MEMBERS</span><div><h3>成員</h3><p>22 位現役成員個人介紹、經歷及作品。</p></div><b>瀏覽成員 →</b></a><a class="home-card" href="podcasts.html"><span>03 / PODCAST</span><div><h3>Podcast</h3><p>團體節目、成員主持參與及受邀紀錄。</p></div><b>瀏覽 Podcast →</b></a><a class="home-card" href="film-tv.html"><span>04 / FILM & TV</span><div><h3>影視</h3><p>官方影音、節目片段、舞蹈影片及音樂影像。</p></div><b>瀏覽影視 →</b></a><a class="home-card" href="events.html"><span>05 / EVENTS</span><div><h3>活動紀錄</h3><p>球賽、商演、舞台及其他公開活動。</p></div><b>瀏覽活動 →</b></a><a class="home-card" href="news.html"><span>06 / NEWS</span><div><h3>新聞</h3><p>團體與成員新聞、人物專訪及圖文紀錄。</p></div><b>瀏覽新聞 →</b></a></div></section></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>Promise.all([fetch('members.json').then(r=>r.json()),fetch('podcasts.json').then(r=>r.json()),fetch('works.json').then(r=>r.json()),fetch('media.json').then(r=>r.json())]).then(([m,p,w,media])=>{document.getElementById('members').textContent=m.filter(x=>x.status==='現役').length;document.getElementById('podcasts').textContent=p.length;document.getElementById('works').textContent=w.length;document.getElementById('news').textContent=media.filter(x=>x.type==='新聞專訪').length}).catch(()=>{});</script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxyGirls Archive｜以公開資料整理團體歷史、現役成員與相關影音、活動及新聞紀錄。">
+<title>LuxyGirls Archive｜首頁</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/design-system.css">
+<style>
+:root{--home-ink:#202326;--home-muted:#777b7d;--home-paper:#f8f7f4;--home-line:#deded9;--home-accent:#9c7b69}
+body{background:var(--home-paper);color:var(--home-ink)}
+.lga-site-header{background:rgba(248,247,244,.96)!important;border-color:var(--home-line)!important}
+.lga-brand{letter-spacing:.2em}
+.home-hero{max-width:1440px;margin:0 auto;padding:54px clamp(20px,5vw,76px) 76px}
+.home-hero-grid{display:grid;grid-template-columns:minmax(300px,.82fr) minmax(0,1.18fr);align-items:center;gap:clamp(28px,5vw,76px)}
+.home-copy{padding:24px 0}
+.home-eyebrow{font:500 10px "DM Sans",sans-serif;letter-spacing:.24em;color:var(--home-accent);text-transform:uppercase}
+.home-title{font:500 clamp(56px,8.3vw,116px)/.92 "Playfair Display",serif;letter-spacing:-.055em;margin:27px 0 25px;color:var(--home-ink)}
+.home-title em{font-weight:500}
+.home-lead{max-width:440px;font-size:14px;line-height:2.1;color:#666b6c;letter-spacing:.035em}
+.home-hero-meta{display:flex;align-items:center;gap:18px;margin-top:38px}
+.home-enter{display:inline-flex;align-items:center;gap:22px;padding:13px 0;border-bottom:1px solid var(--home-ink);font-size:12px;letter-spacing:.08em;color:var(--home-ink);text-decoration:none}
+.home-enter span{font-size:18px;transition:transform .2s}.home-enter:hover span{transform:translateX(5px)}
+.home-note{font-size:10px;color:#929492;letter-spacing:.08em}
+.home-image-wrap{position:relative;min-height:570px;height:min(66vw,760px);background:#e7e4df;overflow:hidden}
+.home-image-wrap img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center}
+.home-image-caption{position:absolute;left:20px;bottom:18px;color:#fff;text-shadow:0 1px 12px #0008;font:10px "DM Sans",sans-serif;letter-spacing:.18em}
+.home-index{max-width:1440px;margin:0 auto;padding:24px clamp(20px,5vw,76px) 90px}
+.home-index-head{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:20px 0 22px;border-bottom:1px solid var(--home-line)}
+.home-index-head h2{font:500 clamp(26px,3vw,38px) "Playfair Display","Noto Sans TC",serif;margin:0}
+.home-index-head p{font-size:11px;letter-spacing:.1em;color:#858987;margin:0}
+.home-category-grid{display:grid;grid-template-columns:repeat(3,1fr);border-left:1px solid var(--home-line)}
+.home-category{min-height:184px;padding:24px 25px 22px;border-right:1px solid var(--home-line);border-bottom:1px solid var(--home-line);display:flex;flex-direction:column;justify-content:space-between;color:var(--home-ink);text-decoration:none;transition:background .2s}
+.home-category:hover{background:#eeece7}
+.home-category-top{display:flex;justify-content:space-between;align-items:center}
+.home-category-no{font:11px "DM Sans",sans-serif;letter-spacing:.12em;color:var(--home-accent)}
+.home-category-arrow{font-size:17px;color:#858987}
+.home-category h3{font-size:23px;font-weight:500;letter-spacing:.08em;margin:22px 0 7px}
+.home-category p{font-size:12px;line-height:1.8;color:#818584;margin:0}
+.home-bottom{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:25px 0 0;color:#929492;font-size:10px;letter-spacing:.06em}
+.home-stats{display:flex;gap:26px;flex-wrap:wrap}
+.home-stats strong{font:500 17px "Playfair Display",serif;color:var(--home-ink);margin-right:5px}
+.home-stats span{font-size:9px;letter-spacing:.1em}
+.lga-site-footer{background:#f0efeb!important;border-color:var(--home-line)!important}
+@media(max-width:800px){.home-hero{padding-top:34px}.home-hero-grid{grid-template-columns:1fr;gap:26px}.home-copy{padding:12px 0 0}.home-title{font-size:clamp(62px,13vw,100px);margin:20px 0}.home-image-wrap{height:68vw;min-height:340px;max-height:600px}.home-category{min-height:160px;padding:19px}.home-category h3{font-size:20px}}
+@media(max-width:560px){.home-hero{padding:26px 17px 42px}.home-image-wrap{min-height:310px;height:95vw}.home-index{padding:10px 17px 58px}.home-index-head{align-items:start;flex-direction:column;gap:8px}.home-category-grid{grid-template-columns:repeat(2,1fr)}.home-category{min-height:150px;padding:16px}.home-category h3{font-size:18px;margin:18px 0 6px}.home-category p{font-size:11px}.home-bottom{align-items:start;flex-direction:column}.home-stats{gap:16px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<section class="home-hero">
+ <div class="home-hero-grid">
+  <div class="home-copy">
+   <div class="home-eyebrow">Taiwan · Dance · Performance · Culture</div>
+   <h1 class="home-title">LUXY<br><em>GIRLS</em><br>ARCHIVE.</h1>
+   <p class="home-lead">從舞池文化到不同舞台，以公開資料整理 LuxyGirls 的團體沿革、現役成員，以及每一段值得留下的影像、活動與故事。</p>
+   <div class="home-hero-meta"><a class="home-enter" href="groups.html">探索資料庫 <span>↗</span></a><span class="home-note">AN UNOFFICIAL ARCHIVE</span></div>
+  </div>
+  <div class="home-image-wrap">
+   <img src="assets/images/media/custom/IMG_8287.jpeg" alt="LuxyGirls Archive 首頁形象照片" fetchpriority="high" onerror="this.parentElement.style.display='none'">
+   <div class="home-image-caption">LUXYGIRLS · ARCHIVE COLLECTION</div>
+  </div>
+ </div>
+</section>
+<section class="home-index" aria-labelledby="archive-index-title">
+ <div class="home-index-head"><h2 id="archive-index-title">Archive Index</h2><p>EXPLORE THE SIX COLLECTIONS</p></div>
+ <div class="home-category-grid">
+  <a class="home-category" href="groups.html"><div class="home-category-top"><span class="home-category-no">01 / GROUP</span><span class="home-category-arrow">↗</span></div><div><h3>團體</h3><p>團體歷史、年度沿革與官方資訊。</p></div></a>
+  <a class="home-category" href="members.html"><div class="home-category-top"><span class="home-category-no">02 / MEMBERS</span><span class="home-category-arrow">↗</span></div><div><h3>成員</h3><p>現役成員介紹、個人經歷、團體經歷與作品。</p></div></a>
+  <a class="home-category" href="podcasts.html"><div class="home-category-top"><span class="home-category-no">03 / PODCAST</span><span class="home-category-arrow">↗</span></div><div><h3>Podcast</h3><p>團體節目、成員主持、參與及受邀紀錄。</p></div></a>
+  <a class="home-category" href="film-tv.html"><div class="home-category-top"><span class="home-category-no">04 / FILM & TV</span><span class="home-category-arrow">↗</span></div><div><h3>影視</h3><p>官方影音、節目片段、舞蹈影片及 MV。</p></div></a>
+  <a class="home-category" href="events.html"><div class="home-category-top"><span class="home-category-no">05 / EVENTS</span><span class="home-category-arrow">↗</span></div><div><h3>活動紀錄</h3><p>球賽、商演、舞台與其他公開活動。</p></div></a>
+  <a class="home-category" href="news.html"><div class="home-category-top"><span class="home-category-no">06 / NEWS</span><span class="home-category-arrow">↗</span></div><div><h3>新聞</h3><p>團體與成員新聞、人物專訪及圖文紀錄。</p></div></a>
+ </div>
+ <div class="home-bottom"><div class="home-stats"><span><strong id="members">22</strong> MEMBERS</span><span><strong id="podcasts">20</strong> PODCASTS</span><span><strong id="works">23</strong> WORKS</span></div><span>PUBLIC INFORMATION · SOURCES FIRST</span></div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/common.js"></script>
+<script>
+Promise.all([fetch('members.json').then(r=>r.json()),fetch('podcasts.json').then(r=>r.json()),fetch('works.json').then(r=>r.json())]).then(([m,p,w])=>{document.getElementById('members').textContent=m.filter(x=>x.status==='現役').length;document.getElementById('podcasts').textContent=p.length;document.getElementById('works').textContent=w.length}).catch(()=>{});
+</script>
+</body></html>
