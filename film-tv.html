@@ -2,7 +2,7 @@
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="整理 LuxyGirls 團體與成員參與的公開影視內容，包括官方影音、節目片段、舞蹈影片及音樂影像。作品依原始資料類型呈現，不把未確認的演出或參與關係當成事實。"><title>影視｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/design-system.css"><style>
  :root{--gallery-ink:#25282b;--gallery-muted:#7a8286;--gallery-line:#dedfdf}
  body{background:#fff!important;color:var(--gallery-ink)!important}
- .archive-page{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:76px 0 150px}
+ .archive-page{width:min(1440px,calc(100% - clamp(36px,8vw,120px)));max-width:none;margin:0 auto;padding:76px 0 150px}
  .eyebrow{font-size:10px;letter-spacing:.22em;color:#8a969b!important;margin:0 0 12px}
  .archive-page h1{font:400 clamp(30px,3.4vw,42px) "Playfair Display","Noto Sans TC",serif;margin:0 0 12px;color:#303336}
  .archive-intro{max-width:760px;font-size:14px;line-height:2;color:#7c8589!important;margin:0 0 32px}
@@ -14,7 +14,7 @@
  .podcast-tabs button,.archive-tabs button{border:0;border-bottom:1px solid transparent;background:transparent;color:#7b858a;padding:8px 0;font:12px "Noto Sans TC",sans-serif;cursor:pointer}
  .podcast-tabs button[aria-pressed=true],.archive-tabs button[aria-pressed=true]{color:#30383b;border-bottom-color:#7d929b}
  .archive-count{font-size:10px;letter-spacing:.12em;color:#9aa1a4;margin:12px 0 18px}
- .podcast-grid,.archive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}
+ .podcast-grid,.archive-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 26px;width:100%;align-items:stretch}
  .podcast-card,.archive-card{position:relative;display:block;min-width:0;aspect-ratio:1.65/1;padding:0!important;overflow:hidden;border:0!important;border-radius:0!important;background:#e9edef!important;box-shadow:none!important}
  .gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72);transition:transform .45s,filter .3s}
  .gallery-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#dfe6e8,#bfcbd0 55%,#899ba3);color:#33444b}
@@ -25,7 +25,7 @@
  .gallery-card-link{position:absolute;inset:0;z-index:2;text-indent:-9999px}
  .podcast-card:hover .gallery-image,.archive-card:hover .gallery-image{transform:scale(1.045);filter:saturate(1)}
  .podcast-empty,.archive-empty{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;background:transparent!important;border-radius:0!important;font-size:13px;line-height:2}
- @media(max-width:850px){.archive-page{width:min(100% - 36px,720px);padding-top:48px}.podcast-grid,.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+ @media(max-width:850px){.archive-page{width:calc(100% - 40px);padding-top:48px}.podcast-grid,.archive-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}}
  @media(max-width:520px){.archive-page{width:calc(100% - 30px);padding:34px 0 70px}.podcast-grid,.archive-grid{grid-template-columns:1fr;gap:16px}.podcast-card,.archive-card{aspect-ratio:1.8/1}.archive-page h1{font-size:32px}.archive-intro{font-size:13px}.podcast-tabs,.archive-tabs{gap:13px}}
  </style><link rel="stylesheet" href="assets/css/archive-layout.css">
 </head><body><div id="site-header"></div><main class="archive-page"><p class="eyebrow">影視 / ARCHIVE</p><h1>影視</h1><p class="archive-intro">整理 LuxyGirls 團體與成員參與的公開影視內容，包括官方影音、節目片段、舞蹈影片及音樂影像。作品依原始資料類型呈現，不把未確認的演出或參與關係當成事實。</p><div class="archive-tabs" id="tabs"><button data-filter="all" aria-pressed="true">全部影視</button><button data-filter="video" aria-pressed="false">官方影音／節目</button><button data-filter="dance" aria-pressed="false">舞蹈影片</button><button data-filter="music" aria-pressed="false">音樂影像／MV</button></div><div class="archive-count" id="count">載入資料中…</div><section class="archive-grid" id="grid"><div class="archive-empty">正在整理影視資料…</div></section></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
