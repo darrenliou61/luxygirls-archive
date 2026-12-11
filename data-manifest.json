@@ -1,6 +1,6 @@
 {
-  "version": "2.2",
-  "updatedAt": "2026-12-10",
+  "version": "2.3",
+  "updatedAt": "2026-12-11",
   "rosterCount": 22,
   "activeRosterOnly": true,
   "files": [
@@ -21,7 +21,7 @@
     "conflicts": "衝突資料保留待確認註記，不自行合併為確定事實",
     "memberIds": "保留網站既有 handle 作為穩定識別碼；LuxyGirls roster 為使用者確認的 22 位現役名單",
     "workCredits": "作品參與及主唱職務分開記錄；未取得完整名單者不推定全員參與",
-    "eventData": "保留原網站 events.json，不以空資料覆蓋",
+    "eventData": "目前 events.json 為空陣列（0 筆）；未取得可核對的舊版活動資料前，不視為已保留或已完成整理，不自行補造活動紀錄。",
     "memberExperienceDisplay": "member.html reads experiences.json and renders separate personal/group sections; members.json no longer duplicates experience arrays",
     "worksDisplay": "works.json is the sole source for works; work-only milestones are not repeated in experiences.json"
   },
@@ -35,5 +35,6 @@
     "countedAsMember": false
   },
   "experienceCount": 103,
-  "workCount": 23
+  "workCount": 23,
+  "eventCount": 0
 }
