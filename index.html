@@ -19,7 +19,7 @@
 .side-nav a:hover,.side-nav a[aria-current=page]{color:var(--accent)}
 .side-note{font-size:10px;line-height:1.8;color:#777;text-align:center}
 .side-note a{color:#b9a08b;text-decoration:underline;text-underline-offset:3px}
-.archive-main{margin-left:var(--side);min-height:100vh;padding:48px 34px 60px}
+.archive-main{margin-left:0;min-height:100vh;padding:48px 34px 60px}
 .main-inner{max-width:var(--content);margin:0 auto}
 .page-heading{font-size:32px;font-weight:700;line-height:1.45;letter-spacing:.03em;margin:0 0 5px}
 .heading-rule{width:59px;height:2px;background:var(--accent);margin:6px 0 12px}
@@ -49,7 +49,7 @@
  .brand-subtitle{font-size:14px;margin-top:9px}
  .side-nav a{font-size:16.5px;padding:14px 9px}
  .side-note{font-size:12px}
- .archive-main{padding:56px 40px 70px}
+ .archive-main{margin-left:0;padding:56px 40px 70px}
  .page-heading{font-size:38px;margin-bottom:6px}
  .heading-rule{width:69px;height:2px;margin:7px 0 14px}
  .page-intro{font-size:16.5px;line-height:1.95;margin-bottom:31px}
@@ -67,23 +67,6 @@
 </style>
 </head>
 <body>
-<aside class="archive-sidebar">
- <a href="index.html" aria-label="LuxyGirls Archive 首頁">
-  <div class="brand-mark"><svg viewBox="0 0 64 76" fill="none" aria-hidden="true"><path d="M36 5v43.5a13.5 13.5 0 1 1-6-11.2V15.5L50 7v31" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="51" cy="46" r="3.2" fill="currentColor"/><circle cx="51" cy="56" r="3.2" fill="currentColor"/><circle cx="51" cy="66" r="3.2" fill="currentColor"/></svg></div>
-  <h1 class="brand-title">LuxyGirls Archive</h1>
-  <p class="brand-subtitle">記錄團體與成員的公開資料</p>
- </a>
- <nav class="side-nav" aria-label="六大資料分類">
-  <a href="index.html" aria-current="page">首頁</a>
-  <a href="groups.html">團體</a>
-  <a href="members.html">成員</a>
-  <a href="podcasts.html">Podcast</a>
-  <a href="film-tv.html">影視</a>
-  <a href="events.html">活動紀錄</a>
-  <a href="news.html">新聞</a>
- </nav>
- <div class="side-note">UNOFFICIAL PUBLIC ARCHIVE<br><a href="site-map.html">網站導覽</a></div>
-</aside>
 <main class="archive-main">
  <div class="main-inner">
   <header>
@@ -102,4 +85,5 @@
   <footer class="main-footer"><span>© LUXYGIRLS ARCHIVE</span><span>UNOFFICIAL · PUBLIC SOURCES FIRST</span></footer>
  </div>
 </main>
+<script src="assets/js/common.js"></script>
 </body></html>
