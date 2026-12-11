@@ -83,48 +83,52 @@
 <link rel="stylesheet" href="assets/css/archive-layout.css">
 
 <style id="timeline-mobile-repair">
-/* Editorial timeline: one continuous vertical axis, full-width horizontal separators. */
-.timeline{
+/* Match the original editorial timeline. Override the shared archive card rules explicitly. */
+body:not(.home-page) .timeline{
   width:100%!important;
   max-width:960px!important;
   margin:0 auto!important;
   position:relative!important;
 }
-.timeline:before{
+body:not(.home-page) .timeline:before{
   content:""!important;
   position:absolute!important;
-  left:120px!important;
+  left:126px!important;
   top:8px!important;
   bottom:0!important;
   width:1px!important;
   background:#77716a!important;
 }
-.timeline-item{
+body:not(.home-page) .timeline-item{
   display:grid!important;
   grid-template-columns:100px minmax(0,1fr)!important;
-  column-gap:36px!important;
+  column-gap:42px!important;
   align-items:start!important;
   position:relative!important;
-  padding:0 16px 28px!important;
-  margin:0 0 26px!important;
+  padding:0 0 30px!important;
+  margin:0 0 28px!important;
   background:transparent!important;
+  background-color:transparent!important;
   border:0!important;
+  border-bottom:0!important;
   border-radius:0!important;
   box-shadow:none!important;
 }
-.timeline-item:after{
+body:not(.home-page) .timeline-item:after{
   content:""!important;
+  display:block!important;
   position:absolute!important;
-  left:16px!important;
-  right:16px!important;
+  left:0!important;
+  right:0!important;
   bottom:0!important;
   height:1px!important;
   background:#77716a!important;
 }
-.timeline-item:before{
+body:not(.home-page) .timeline-item:before{
   content:""!important;
+  display:block!important;
   position:absolute!important;
-  left:114px!important;
+  left:120px!important;
   top:7px!important;
   z-index:2!important;
   width:13px!important;
@@ -134,7 +138,7 @@
   background:#8297a1!important;
   box-shadow:0 0 0 1px #77716a!important;
 }
-.timeline-year{
+body:not(.home-page) .timeline-year{
   display:block!important;
   min-width:0!important;
   text-align:right!important;
@@ -144,54 +148,64 @@
   font:600 18px/1.5 "Playfair Display",serif!important;
   white-space:nowrap!important;
   letter-spacing:-.025em!important;
+  position:relative!important;
+  z-index:3!important;
 }
-.timeline-copy{min-width:0!important;padding:0!important;margin:0!important}
-.timeline-copy h3{
+body:not(.home-page) .timeline-copy{
+  display:block!important;
+  min-width:0!important;
+  padding:0!important;
+  margin:0!important;
+  background:transparent!important;
+}
+body:not(.home-page) .timeline-copy h3{
   margin:0 0 12px!important;
   color:#f3f1ee!important;
   font:600 22px/1.55 "Noto Sans TC",sans-serif!important;
   overflow-wrap:anywhere!important;
 }
-.timeline-copy p{
+body:not(.home-page) .timeline-copy p{
   margin:0!important;
   max-width:none!important;
   color:#c8c2bb!important;
   font:400 18px/2 "Noto Sans TC",sans-serif!important;
   overflow-wrap:anywhere!important;
 }
-.timeline-copy p+p{margin-top:10px!important}
-.timeline-source{margin-top:10px!important;font-size:16px!important}
-.timeline-source a{color:#e58b55!important;text-decoration:underline!important;text-underline-offset:4px}
+body:not(.home-page) .timeline-copy p+p{margin-top:10px!important}
+body:not(.home-page) .timeline-source{margin-top:10px!important;font-size:16px!important}
+body:not(.home-page) .timeline-source a{color:#e58b55!important;text-decoration:underline!important;text-underline-offset:4px}
 @media(max-width:560px){
-  body{padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
-  .timeline-section{padding-top:48px!important;padding-bottom:65px!important}
-  .timeline{width:100%!important;max-width:100%!important}
-  .timeline:before{left:90px!important;top:8px!important;bottom:0!important}
-  .timeline-item{
-    grid-template-columns:88px minmax(0,1fr)!important;
-    column-gap:26px!important;
+  body:not(.home-page){padding-bottom:calc(100px + env(safe-area-inset-bottom))!important}
+  body:not(.home-page) .timeline-section{padding-top:40px!important;padding-bottom:65px!important}
+  body:not(.home-page) .timeline{width:100%!important;max-width:100%!important}
+  body:not(.home-page) .timeline:before{left:90px!important;top:8px!important;bottom:0!important}
+  body:not(.home-page) .timeline-item{
+    grid-template-columns:90px minmax(0,1fr)!important;
+    column-gap:28px!important;
     padding:0 0 28px!important;
     margin:0 0 26px!important;
+    background:transparent!important;
+    background-color:transparent!important;
   }
-  .timeline-item:after{left:16px!important;right:16px!important}
-  .timeline-item:before{left:84px!important;top:7px!important}
-  .timeline-year{
-    font-size:16px!important;
+  body:not(.home-page) .timeline-item:after{left:0!important;right:0!important}
+  body:not(.home-page) .timeline-item:before{left:84px!important;top:7px!important}
+  body:not(.home-page) .timeline-year{
+    font-size:15px!important;
     line-height:1.6!important;
     padding-right:12px!important;
     white-space:nowrap!important;
   }
-  .timeline-copy h3{font-size:21px!important;line-height:1.55!important;margin-bottom:12px!important}
-  .timeline-copy p{font-size:17px!important;line-height:2!important}
-  .timeline-source{font-size:14px!important;line-height:1.9!important}
+  body:not(.home-page) .timeline-copy h3{font-size:20px!important;line-height:1.55!important;margin-bottom:12px!important}
+  body:not(.home-page) .timeline-copy p{font-size:17px!important;line-height:2!important}
+  body:not(.home-page) .timeline-source{font-size:14px!important;line-height:1.9!important}
 }
 @media(max-width:380px){
-  .timeline:before{left:86px!important}
-  .timeline-item{grid-template-columns:82px minmax(0,1fr)!important;column-gap:24px!important}
-  .timeline-item:before{left:80px!important}
-  .timeline-year{font-size:15px!important;padding-right:10px!important}
-  .timeline-copy h3{font-size:19px!important}
-  .timeline-copy p{font-size:16px!important}
+  body:not(.home-page) .timeline:before{left:84px!important}
+  body:not(.home-page) .timeline-item{grid-template-columns:84px minmax(0,1fr)!important;column-gap:26px!important}
+  body:not(.home-page) .timeline-item:before{left:78px!important}
+  body:not(.home-page) .timeline-year{font-size:14px!important;padding-right:10px!important}
+  body:not(.home-page) .timeline-copy h3{font-size:18px!important}
+  body:not(.home-page) .timeline-copy p{font-size:16px!important}
 }
 </style>
 </head>
