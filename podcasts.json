@@ -37,9 +37,9 @@
     "seriesEn": "The White House",
     "episode": "EP1",
     "part": "",
-    "title": "渣男不是病，但遇到會發病（怒）",
-    "audioTitle": "Ep1(上) 渣男不是病，但遇到會發病（怒）",
-    "date": "2025-05-29",
+    "title": "原來我一直被操控？渣男 PUA 語錄大公開",
+    "audioTitle": "Ep1（上）渣男不是病，但遇到會發病（怒）",
+    "date": "2025-08-07",
     "platform": "YouTube",
     "videoUrl": "https://www.youtube.com/watch?v=0Gbf3zRHq0Y",
     "audioUrl": "https://podcasts.apple.com/tw/podcast/ep1-%E4%B8%8A-%E6%B8%A3%E7%94%B7%E4%B8%8D%E6%98%AF%E7%97%85-%E4%BD%86%E9%81%87%E5%88%B0%E6%9C%83%E7%99%BC%E7%97%85-%E6%80%92-luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060?i=1000710421225",
@@ -49,7 +49,7 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP1 封面",
-    "description": "單一完整單集紀錄；YouTube 收錄完整影片，Apple Podcasts 音訊版本另列，不拆成兩筆網站單集。",
+    "description": "本集從渣男與 PUA 經驗談起，包含泡泡面對前任劈腿、舒子晨遇過的時間管理大師、Zoey 的 PUA 經驗，以及夏芝分享過往職場經歷。影片章節另標示各段主題。",
     "hostIds": [
       "nikita.hsu",
       "djbubbletw"
@@ -61,7 +61,7 @@
     "sources": [
       "https://podcasts.apple.com/tw/podcast/ep1-%E4%B8%8A-%E6%B8%A3%E7%94%B7%E4%B8%8D%E6%98%AF%E7%97%85-%E4%BD%86%E9%81%87%E5%88%B0%E6%9C%83%E7%99%BC%E7%97%85-%E6%80%92-luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060?i=1000710421225"
     ],
-    "verificationStatus": "已確認影片及音訊資料",
+    "verificationStatus": "已核對 YouTube 影片標題、發布日期及影片說明",
     "updatedAt": "2026-12-08",
     "audioVersions": [
       {
@@ -222,7 +222,7 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP6 封面",
-    "description": "",
+    "description": "主持人：舒子晨、泡泡。陪聊成員：小蛙、晞晞、雪莉、夏芝。聊過年親戚常見提問與回應方式。",
     "hostIds": [
       "nikita.hsu",
       "djbubbletw"
@@ -230,13 +230,14 @@
     "memberIds": [
       "cutewa555",
       "xixi.0118",
-      "shirley_01_12"
+      "shirley_01_12",
+      "acat0324"
     ],
     "sources": [
       "https://www.youtube.com/watch?v=jegKVYcs69I",
       "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
     ],
-    "verificationStatus": "已確認影片配對及部分人員",
+    "verificationStatus": "已核對 Apple Podcasts 節目說明",
     "updatedAt": "2026-12-08",
     "legacyCategory": "original"
   },
@@ -259,17 +260,25 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP7 封面",
-    "description": "",
+    "description": "本集聊曖昧與單身經驗。節目說明列出巴斯、舒子晨、泡泡、Zoey、晞晞、Ollie、克啦啦與夏芝等參與者；未明確區分主持與來賓，故不拆分角色。",
     "hostIds": [],
-    "memberIds": [],
+    "memberIds": [
+      "nikita.hsu",
+      "djbubbletw",
+      "zoeycho_",
+      "xixi.0118",
+      "clara62555",
+      "acat0324"
+    ],
     "sources": [
       "https://www.youtube.com/watch?v=U3zVQTKQh00",
       "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
     ],
-    "verificationStatus": "已確認影片及標題",
+    "verificationStatus": "已核對 Apple Podcasts 節目說明；主持角色未細分",
     "updatedAt": "2026-12-08",
     "guestNames": [
-      "巴斯"
+      "巴斯",
+      "Ollie"
     ],
     "legacyCategory": "original"
   },
@@ -502,14 +511,14 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP14 封面",
-    "description": "",
+    "description": "本集談成員在正式站上舞台前的練習與追夢歷程，也包含唱歌挑戰。YouTube 影片說明列有監製夏芝、製作人雪莉、製作助理 Ollie 林倢、社群企劃幻晞及影像製作團隊等製作資訊。",
     "hostIds": [],
     "memberIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=NllQ_TmE8kU",
       "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
     ],
-    "verificationStatus": "已確認影片連結",
+    "verificationStatus": "已核對 YouTube 影片標題、發布日期與製作名單",
     "updatedAt": "2026-12-08",
     "legacyCategory": "original"
   },
@@ -622,15 +631,18 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP18 封面",
-    "description": "邀請哆啦女神分享感情經驗，聊聊女孩們遇過的感情故事。",
+    "description": "邀請哆啦女神分享感情經驗，並聊到女孩們遇過的感情故事。",
     "hostIds": [],
     "memberIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=RSsqWjcK3_8",
       "https://podcasts.apple.com/sg/podcast/ep18-%E5%93%86%E5%95%A6%E5%A5%B3%E7%A5%9E%E9%99%8D%E8%87%A8-%E4%BB%80%E9%BA%BC%E5%8D%8A%E5%A5%97%E5%85%A8%E5%A5%97-%E5%A4%96%E8%B2%8C%E6%80%A7%E5%BC%B5%E5%8A%9B-%E6%84%9F%E6%83%85%E8%81%8A%E5%A4%A9%E5%AE%A4-luxy-%E9%BB%91%E7%99%BD%E5%AE%AE/id1817313060?i=1000804552841"
     ],
-    "verificationStatus": "已確認影片及音訊資料",
+    "verificationStatus": "已核對 Apple Podcasts 節目標題、日期及說明",
     "updatedAt": "2026-12-08",
-    "legacyCategory": "original"
+    "legacyCategory": "original",
+    "guestNames": [
+      "哆啦女神"
+    ]
   }
 ]
