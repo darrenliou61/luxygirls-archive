@@ -306,5 +306,92 @@
     "sources": [
       "https://finance.ftvnews.com.tw/news/detail/2024821w0056"
     ]
+  },
+  {
+    "id": "media-20161223-theloop-luxygirls-history",
+    "title": "〖KOR Talent系列〗從常春藤高材生到派對領頭者的精彩轉身－KOR執行董事 Elroy Tay",
+    "type": "新聞專訪",
+    "date": "2016-12-23",
+    "platform": "theLOOP Group News",
+    "url": "https://news.theloop-production.com/2016/12/23/%E5%BE%9E%E5%B8%B8%E6%98%A5%E8%97%A4%E9%AB%98%E6%9D%90%E7%94%9F%E5%88%B0%E5%8F%B0%E7%81%A3%E6%B4%BE%E5%B0%8D%E9%A0%98%E9%A0%AD%E8%80%85%E7%9A%84%E7%B2%BE%E5%BD%A9%E8%BD%89%E8%BA%AB-kor%E5%9F%B7/",
+    "description": "theLOOP 對派對策展人 Elroy Tay 的專訪，回顧 2004 年 LUXY 舞池中約 20 位 Luxy Girls，以及 FRESH 派對的發展。屬團體早期沿革的重要第一手產業訪談。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://news.theloop-production.com/2016/12/23/%E5%BE%9E%E5%B8%B8%E6%98%A5%E8%97%A4%E9%AB%98%E6%9D%90%E7%94%9F%E5%88%B0%E5%8F%B0%E7%81%A3%E6%B4%BE%E5%B0%8D%E9%A0%98%E9%A0%AD%E8%80%85%E7%9A%84%E7%B2%BE%E5%BD%A9%E8%BD%89%E8%BA%AB-kor%E5%9F%B7/"
+    ]
+  },
+  {
+    "id": "media-20180807-tvbs-luxygirls-interview",
+    "title": "肌耐力爆炸！黑人大跳鋼管舞　舒子晨笑：沙威瑪吧",
+    "type": "新聞專訪",
+    "date": "2018-08-07",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/968507",
+    "description": "TVBS《上班這黨事》相關報導，提及 Luxy Girls 受邀演出、海外巡演經歷，以及團長 Ivanka 回憶招募舒子晨入團的過程。",
+    "memberIds": [
+      "nikita.hsu",
+      "ivankahua"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/968507"
+    ]
+  },
+  {
+    "id": "media-20200321-ibeauty-zhongjiang-awards",
+    "title": "第2屆走鐘獎頒獎典禮表演節目－Luxy Girls",
+    "type": "新聞",
+    "date": "2020-03-21",
+    "platform": "iBeauty Media",
+    "url": "https://ibeauty.media/archives/108215",
+    "description": "整理 Luxy Girls 參與第二屆走鐘獎表演的節目內容，列出當時團員名單及官方社群、影音入口。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://ibeauty.media/archives/108215"
+    ]
+  },
+  {
+    "id": "media-20211206-4gtv-traffic-code",
+    "title": "這片香爆！女團露蠻腰大跳《流量密碼》　性感MV上線5天觀看飆破百萬",
+    "type": "新聞",
+    "date": "2021-12-06",
+    "platform": "四季線上 4gTV",
+    "url": "https://www.4gtv.tv/article/2021120603000005",
+    "description": "報導 Luxy Girls 參與第二屆走鐘獎演出《流量密碼》，以及後續推出純舞蹈版本 MV 的情況。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.4gtv.tv/article/2021120603000005"
+    ]
+  },
+  {
+    "id": "media-20211207-cnews-interview",
+    "title": "〖影音濕背秀〗Luxy Girls正妹深夜遭怪男「伸舌」猥褻！可妹驚爆入舞團秘辛",
+    "type": "新聞專訪",
+    "date": "2021-12-07",
+    "platform": "CNEWS匯流新聞網",
+    "url": "https://cnews.com.tw/%E3%80%90%E5%BD%B1%E9%9F%B3%E6%BF%95%E8%83%8C%E7%A7%80%E3%80%91luxy-girls%E6%AD%A3%E5%A6%B9%E6%B7%B1%E5%A4%9C%E9%81%AD%E6%80%AA%E7%94%B7%E3%80%8C%E4%BC%B8%E8%88%8C%E3%80%8D%E7%8C%A5%E8%A4%BB/",
+    "description": "CNEWS 對 Luxy Girls 的獨家影音專訪，採訪舞團成員並記錄團體商演、婚禮演出及成員加入舞團的經驗。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://cnews.com.tw/%E3%80%90%E5%BD%B1%E9%9F%B3%E6%BF%95%E8%83%8C%E7%A7%80%E3%80%91luxy-girls%E6%AD%A3%E5%A6%B9%E6%B7%B1%E5%A4%9C%E9%81%AD%E6%80%AA%E7%94%B7%E3%80%8C%E4%BC%B8%E8%88%8C%E3%80%8D%E7%8C%A5%E8%A4%BB/"
+    ]
+  },
+  {
+    "id": "media-20221229-roomie-luxy-girls-history",
+    "title": "千禧年台北的派對場景長怎樣？我幫你去問了當年2nd FLOOR的老闆——夏天倫",
+    "type": "新聞專訪",
+    "date": "2022-12-29",
+    "platform": "Roomie",
+    "url": "https://www.roomie.tw/posts/72588",
+    "description": "訪問夏天倫回顧台北夜生活與 LUXY 的發展，說明 Luxy Girls 如何從 LUXY 現場舞者文化中形成，並記錄白色派對等早期夜店文化。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.roomie.tw/posts/72588"
+    ]
   }
 ]
