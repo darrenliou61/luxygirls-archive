@@ -101,5 +101,164 @@
       "https://jkforum.net/thread-15849972-1-1.html"
     ],
     "verificationStatus": "待核對"
+  },
+  {
+    "id": "media-20230302-setn-interview",
+    "title": "獨家／干擾罰球挨轟！啦啦隊首露臉重現一字馬　30字開嗆不忍了",
+    "type": "新聞專訪",
+    "date": "2023-03-02",
+    "platform": "三立新聞網",
+    "url": "https://www.setn.com/News.aspx?NewsID=1259385",
+    "description": "三立新聞網對 LuxyGirls 的首次公開受訪報導，回應 SBL 場邊應援動作引發的討論。",
+    "memberIds": [
+      "acat0324",
+      "clara62555",
+      "zoeycho_",
+      "djbubbletw"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.setn.com/News.aspx?NewsID=1259385"
+    ]
+  },
+  {
+    "id": "media-20230304-tvbs-reaction",
+    "title": "一字馬惹議！LuxyGirls不受影響　她穿小丁秀蜜臀：讓你們多看點",
+    "type": "新聞專訪",
+    "date": "2023-03-04",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/2058370",
+    "description": "TVBS 報導 LuxyGirls 成員對一字馬應援爭議的回應。",
+    "memberIds": [
+      "clara62555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/2058370"
+    ]
+  },
+  {
+    "id": "media-20230405-tvbs-interview",
+    "title": "專訪／LuxyGirls揭場邊扭臀「敗壞風氣」真相　團員被約一夜情價碼曝",
+    "type": "新聞專訪",
+    "date": "2023-04-05",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/2088226",
+    "description": "TVBS 對 LuxyGirls 團員的專訪，談及應援風格、團隊訓練及外界關注。",
+    "memberIds": [
+      "clara62555",
+      "zoeycho_",
+      "acat0324",
+      "natali.manikhina"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/2088226"
+    ]
+  },
+  {
+    "id": "media-20230731-mirror-investment",
+    "title": "李進良投資LuxyGirls　牽線前妻小禎贊助中華隊",
+    "type": "新聞",
+    "date": "2023-07-31",
+    "platform": "鏡週刊",
+    "url": "https://www.mirrormedia.mg/story/20230731ent017",
+    "description": "報導李進良投資 LuxyGirls，以及團隊參與 2023 年瓊斯盃中華男籃應援的相關安排。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.mirrormedia.mg/story/20230731ent017"
+    ]
+  },
+  {
+    "id": "media-20230814-nownews-jonescup",
+    "title": "獨家專訪／瓊斯盃LuxyGirls火辣應援　團長Ivanka讚台灣他最帥",
+    "type": "新聞專訪",
+    "date": "2023-08-14",
+    "platform": "NOWnews今日新聞",
+    "url": "https://www.nownews.com/news/6228525",
+    "description": "NOWnews 專訪團長 Ivanka，記錄 LuxyGirls 參與瓊斯盃中華男籃應援的準備與現場經驗。",
+    "memberIds": [
+      "ivanka"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.nownews.com/news/6228525"
+    ]
+  },
+  {
+    "id": "media-20240223-nownews-nikita",
+    "title": "LuxyGirls舒子晨不怕冷！穿超短啦啦隊戰袍秀美臀　哭喊屁股好涼",
+    "type": "新聞",
+    "date": "2024-02-23",
+    "platform": "NOWnews今日新聞",
+    "url": "https://www.nownews.com/news/6369734",
+    "description": "NOWnews 報導舒子晨回歸 LuxyGirls 後的公開社群貼文與團隊服裝話題。",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.nownews.com/news/6369734"
+    ]
+  },
+  {
+    "id": "media-20240312-tvbs-broadcast",
+    "title": "LuxyGirls包圍主播台「電臀大放送」香爆！球評臉紅了：是天堂",
+    "type": "新聞",
+    "date": "2024-03-12",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/2421520",
+    "description": "TVBS 報導 LuxyGirls 在 SBL 轉播台周邊表演引發的話題。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/2421520"
+    ]
+  },
+  {
+    "id": "media-20240721-ftv-new-uniform",
+    "title": "首度曝光！最火辣啦啦隊Luxy Girls穿新戰袍登場　她見性感舞姿羞喊：不敢看",
+    "type": "新聞",
+    "date": "2024-07-21",
+    "platform": "民視新聞網／全民話燒",
+    "url": "https://www.youtube.com/watch?v=wCpdk6XJWYI",
+    "description": "影音報導訪問 LuxyGirls 並公開新戰袍；目前可追溯到的原始影音發布頁。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=wCpdk6XJWYI"
+    ],
+    "image": "https://img.youtube.com/vi/wCpdk6XJWYI/hqdefault.jpg"
+  },
+  {
+    "id": "media-20250128-mirror-controversy",
+    "title": "Luxygirls場邊壓頭「前後扭動」被酸物化女性　成員克啦啦回嗆：阿不是愛看",
+    "type": "新聞",
+    "date": "2025-01-28",
+    "platform": "鏡週刊",
+    "url": "https://www.mirrormedia.mg/story/20250128edi006",
+    "description": "鏡週刊報導 LuxyGirls 官方社群影片引發的討論及成員公開回應。",
+    "memberIds": [
+      "clara62555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.mirrormedia.mg/story/20250128edi006"
+    ]
+  },
+  {
+    "id": "media-20250321-tvbs-child-performance",
+    "title": "女童穿清涼啦啦隊服表演惹議！LuxyGirls挨轟怒反擊：不需要你管",
+    "type": "新聞",
+    "date": "2025-03-21",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/2815300",
+    "description": "TVBS 報導 LuxyGirls 官方對女童參與演出相關網路爭議的公開回應。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/2815300"
+    ]
   }
 ]
