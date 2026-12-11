@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>管理後台｜LuxyGirls Archive</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+:root{--admin-bg:#f6f5f2;--admin-line:#e7e3dc;--admin-ink:#202a35;--admin-accent:#153f78}
+body{background:var(--admin-bg);color:var(--admin-ink)}.admin-wrap{max-width:1120px;margin:40px auto;padding:0 20px}
+.panel{background:#fff;border:1px solid var(--admin-line);border-radius:14px;padding:22px;margin:16px 0}
+h1,h2{font-family:Georgia,"Noto Serif TC",serif;font-weight:500}h1{font-size:30px}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--admin-line);border-radius:8px;font:inherit;background:#fff;color:inherit}
+textarea{min-height:100px;resize:vertical}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:13px;color:#626b75}
+button{border:0;border-radius:8px;padding:10px 15px;background:var(--admin-accent);color:#fff;cursor:pointer;font:inherit}
+button.secondary{background:#edf1f6;color:var(--admin-accent)}button.danger{background:#9b3434}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{background:#e9edf2;color:#26394f}.tabs button.active{background:var(--admin-accent);color:#fff}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid var(--admin-line);font-size:14px}
+small,.muted{color:#747d87}.hidden{display:none!important}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.actions{display:flex;gap:7px}.status{padding:8px 10px;border-radius:8px;background:#edf1f6;margin:12px 0;white-space:pre-wrap}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.panel{padding:15px}.admin-wrap{margin:20px auto}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./config.js"></script>
+</head>
+<body>
+<main class="admin-wrap">
+<header class="toolbar"><div><p class="muted">LUXYGIRLS ARCHIVE / ADMIN</p><h1>管理後台</h1><p class="muted">僅限獲授權的管理員登入</p></div><a href="../index.html">返回公開網站 ↗</a></header>
+<section id="loginPanel" class="panel">
+<h2>管理員登入</h2><p class="muted">請使用已由 Supabase 邀請或建立的管理員帳號。</p>
+<div class="field"><label>電子郵件</label><input id="email" type="email" autocomplete="username"></div>
+<div class="field"><label>密碼</label><input id="password" type="password" autocomplete="current-password"></div>
+<button id="loginBtn">登入</button><p id="loginMsg" class="muted"></p>
+</section>
+<section id="appPanel" class="hidden">
+<div class="panel toolbar"><div><strong id="who"></strong><div id="roleText" class="muted"></div></div><div class="actions"><button class="secondary" id="importBtn">匯入現有 JSON 資料</button><button class="secondary" id="logoutBtn">登出</button></div></div>
+<div id="notice" class="status">登入成功。</div>
+<nav class="tabs" id="tabs">
+<button data-table="members" class="active">成員</button><button data-table="experiences">經歷</button><button data-table="works">作品</button><button data-table="sources">來源</button><button data-table="events">活動</button><button data-table="media">影音</button><button data-table="groups">團體</button><button data-table="admin_users" id="adminsTab" class="hidden">管理員</button>
+</nav>
+<section class="panel">
+<div class="toolbar"><h2 id="sectionTitle">成員管理</h2><button id="newBtn">＋ 新增資料</button></div>
+<div class="field"><label>搜尋</label><input id="search" placeholder="輸入名稱、標題或關鍵字"></div>
+<div style="overflow:auto"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+</section>
+<section id="editor" class="panel hidden">
+<div class="toolbar"><h2 id="editorTitle">編輯資料</h2><button class="secondary" id="closeEditor">關閉</button></div>
+<form id="recordForm"><div id="fields"></div><div class="actions"><button type="submit">儲存</button><button type="button" class="danger" id="deleteBtn">刪除</button></div></form>
+</section>
+</section>
+</main>
+<script src="./admin.js"></script>
+</body></html>
