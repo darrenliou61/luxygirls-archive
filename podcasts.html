@@ -26,14 +26,11 @@
 .podcast-tools{margin:14px 0}
 .podcast-tools input{width:100%;padding:13px 14px;border:1px solid #45413d;background:#101010;color:#f3f1ee}
 .archive-count{margin:12px 0 18px;color:#aaa}
-.podcast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.podcast-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #45413d;background:#101010;color:#f3f1ee;text-decoration:none}
+.podcast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.podcast-card{display:block;min-width:0;padding:17px 18px;border:1px solid #45413d;background:#101010;color:#f3f1ee;text-decoration:none;transition:border-color .2s,background .2s}
+.podcast-card:hover{border-color:#e58b55;background:#151311}
 .podcast-card:focus-visible{outline:2px solid #e58b55;outline-offset:3px}
-.podcast-card-media{position:relative;aspect-ratio:16/9;background:#1c1b1a;overflow:hidden}
-.podcast-card-media img{display:block;width:100%;height:100%;object-fit:cover}
-.podcast-card-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:linear-gradient(135deg,#252321,#111);color:#e58b55}
-.podcast-card-fallback strong{font-size:30px;font-weight:500}
-.podcast-card-copy{padding:14px 15px 16px}
+.podcast-card-copy{padding:0}
 .podcast-card-copy h2{font-size:17px!important;line-height:1.55!important;margin:0 0 8px;color:#f3f1ee!important}
 .podcast-card-meta{font-size:12px;color:#aaa;line-height:1.7}
 .podcast-card-people{font-size:12px;color:#c8c5c0;margin-top:7px}
@@ -79,14 +76,12 @@ function render() {
  $('count').textContent = '目前顯示 ' + rows.length + ' 筆符合此關係的單集紀錄';
  $('list').innerHTML = rows.length ? rows.map(item => {
   const title = item.title || item.audioTitle || '未命名單集';
-  const image = item.image || item.imageBackup || '';
+  const video = item.videoUrl || '';
+  const audio = item.audioUrl || '';
   const meta = [item.series || 'Podcast',[item.episode,item.part].filter(Boolean).join(' '),item.date || '日期待確認'].filter(Boolean).join(' · ');
   const people = peopleFor(item).map(person => escapeHTML(person.display || person.handle)).join('、');
-  const fallback = '<div class="podcast-card-fallback"><span>'+escapeHTML(item.series || 'PODCAST')+'</span><strong>'+escapeHTML(item.episode || 'ON AIR')+'</strong></div>';
-  const media = image
-   ? '<div class="podcast-card-media"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(item.imageAlt || title)+'" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="podcast-card-fallback" hidden><span>'+escapeHTML(item.series || 'PODCAST')+'</span><strong>'+escapeHTML(item.episode || 'ON AIR')+'</strong></div></div>'
-   : '<div class="podcast-card-media">'+fallback+'</div>';
-  return '<a class="podcast-card" href="podcast-detail.html?id='+encodeURIComponent(item.id)+'">'+media+'<div class="podcast-card-copy"><h2>'+escapeHTML(title)+'</h2><div class="podcast-card-meta">'+escapeHTML(meta)+'</div>'+(people?'<div class="podcast-card-people">參與：'+people+'</div>':'')+'</div></a>';
+  const platformLinks = [video ? '<span>YouTube 影音</span>' : '',audio ? '<span>Podcast 音訊</span>' : ''].filter(Boolean).join('　·　');
+  return '<a class="podcast-card" href="podcast-detail.html?id='+encodeURIComponent(item.id)+'"><div class="podcast-card-copy"><div class="podcast-card-meta">'+escapeHTML(meta)+'</div><h2>'+escapeHTML(title)+'</h2>'+(people?'<div class="podcast-card-people">參與：'+people+'</div>':'')+(platformLinks?'<div class="podcast-card-meta" style="margin-top:10px;color:#e58b55">'+platformLinks+'</div>':'')+'</div></a>';
  }).join('') : '<div class="podcast-empty">目前沒有符合此分類的紀錄。若尚未找到明確來源，相關人員資訊會先留白。</div>';
 }
 async function load() {
