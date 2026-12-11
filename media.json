@@ -228,8 +228,7 @@
     "eventIds": [],
     "sources": [
       "https://www.ftvnews.com.tw/news/detail/2024721W0114"
-    ],
-    "image": "https://img.youtube.com/vi/wCpdk6XJWYI/hqdefault.jpg"
+    ]
   },
   {
     "id": "media-20250128-mirror-controversy",
@@ -319,7 +318,8 @@
     "eventIds": [],
     "sources": [
       "https://news.theloop-production.com/2016/12/23/%E5%BE%9E%E5%B8%B8%E6%98%A5%E8%97%A4%E9%AB%98%E6%9D%90%E7%94%9F%E5%88%B0%E5%8F%B0%E7%81%A3%E6%B4%BE%E5%B0%8D%E9%A0%98%E9%A0%AD%E8%80%85%E7%9A%84%E7%B2%BE%E5%BD%A9%E8%BD%89%E8%BA%AB-kor%E5%9F%B7/"
-    ]
+    ],
+    "image": "https://news.theloop-production.com/wp-content/uploads/2016/12/1475783_10152833389225901_18515091206873831_n.jpg?w=1000"
   },
   {
     "id": "media-20180807-tvbs-luxygirls-interview",
@@ -350,7 +350,8 @@
     "eventIds": [],
     "sources": [
       "https://www.ftvnews.com.tw/news/detail/2021C06W0157"
-    ]
+    ],
+    "image": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/2551d231-ffbd-4852-aa16-47fd749fa196.jpg"
   },
   {
     "id": "media-20211207-cnews-interview",
@@ -378,7 +379,8 @@
     "eventIds": [],
     "sources": [
       "https://www.roomie.tw/posts/72588"
-    ]
+    ],
+    "image": "https://www.roomie.tw/wp-content/uploads/2025/08/aa5cf6bd-0734-4606-a324-3ad45700cb1f-768x461.jpg"
   },
   {
     "id": "media-20211105-ftv-star-wish-pool",
