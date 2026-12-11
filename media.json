@@ -121,7 +121,8 @@
     "eventIds": [],
     "sources": [
       "https://www.setn.com/News.aspx?NewsID=1259385"
-    ]
+    ],
+    "image": "https://attach.setn.com/newsimages/2023/03/02/4062077-PH.jpg"
   },
   {
     "id": "media-20230304-tvbs-reaction",
@@ -232,7 +233,8 @@
     "eventIds": [],
     "sources": [
       "https://www.ftvnews.com.tw/news/detail/2024721W0114"
-    ]
+    ],
+    "image": "https://cdn.ftvnews.com.tw/summernotefiles/News/c82bba3f-d3b1-4d9e-8683-3ad94000aafd.jpg"
   },
   {
     "id": "media-20250128-mirror-controversy",
