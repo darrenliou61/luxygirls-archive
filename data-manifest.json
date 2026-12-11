@@ -23,7 +23,8 @@
     "workCredits": "作品參與及主唱職務分開記錄；未取得完整名單者不推定全員參與",
     "eventData": "目前 events.json 為空陣列（0 筆）；未取得可核對的舊版活動資料前，不視為已保留或已完成整理，不自行補造活動紀錄。",
     "memberExperienceDisplay": "member.html reads experiences.json and renders separate personal/group sections; members.json no longer duplicates experience arrays",
-    "worksDisplay": "works.json is the sole source for works; work-only milestones are not repeated in experiences.json"
+    "worksDisplay": "works.json is the sole source for works; work-only milestones are not repeated in experiences.json",
+    "guestPodcasts": "僅收錄可由節目標題、單集說明或官方影音來源確認成員受邀參與的外部 Podcast；角色未明確時不推定主持或來賓職稱。"
   },
   "retainedFiles": [
     "events.json"
@@ -36,5 +37,6 @@
   },
   "experienceCount": 103,
   "workCount": 23,
-  "eventCount": 0
+  "eventCount": 0,
+  "podcastCount": 28
 }
