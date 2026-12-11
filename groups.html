@@ -58,11 +58,12 @@
 .timeline-source{margin-top:8px!important}
 .timeline-source a{color:var(--archive-accent,#e58b55)!important;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:560px){
+ body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
  .timeline{max-width:100%}
  .timeline:before{left:108px}
  .timeline-item{grid-template-columns:92px minmax(0,1fr);gap:34px;padding-bottom:24px;margin-bottom:24px}
  .timeline-item:before{left:102px;top:6px}
- .timeline-year{font-size:14px;line-height:1.5;padding-right:18px;white-space:nowrap;letter-spacing:-.02em}
+ .timeline-year{font-size:12.5px;line-height:1.5;padding-right:18px;white-space:nowrap;letter-spacing:-.025em}
  .timeline-copy h3{font-size:15px;line-height:1.6;margin-bottom:8px}
  .timeline-copy p{font-size:13px;line-height:1.9}
  .timeline-source{font-size:12px}
