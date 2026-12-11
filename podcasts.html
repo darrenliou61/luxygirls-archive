@@ -67,7 +67,7 @@ let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
 function matches(item) {
  if (filter === 'group') return item.category === 'group';
- if (filter === 'member') return (item.hostIds||[]).length > 0 || (item.memberIds||[]).length > 0;
+ if (filter === 'member') return (item.hostIds||[]).length > 0;
  return item.category === 'guest' || item.legacyCategory === 'guest';
 }
 function render() {
