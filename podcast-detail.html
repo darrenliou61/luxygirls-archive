@@ -538,6 +538,11 @@
               : "Podcast";
 
       const returnURL = podcast.category === "group" ? "podcast-series.html?id=series-luxy-black-white" : "podcasts.html";
+      const backLink = document.querySelector(".podcast-back");
+      if (backLink) {
+        backLink.href = returnURL;
+        backLink.textContent = podcast.category === "group" ? "← 返回團體節目單集" : "← 返回 Podcast 分類";
+      }
 
       const episodeText = [
         podcast.episode,
