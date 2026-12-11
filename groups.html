@@ -46,6 +46,36 @@
  .timeline-copy p{font-size:12px}.roster-card span:first-child{font-size:13px}
 }
 
+
+/* Timeline mobile/desktop overlap fix: reserve a dedicated year column and keep the axis outside the text. */
+.timeline{max-width:960px}
+.timeline:before{left:150px}
+.timeline-item{grid-template-columns:130px minmax(0,1fr);gap:38px;align-items:start}
+.timeline-item:before{left:144px;z-index:2}
+.timeline-year{min-width:0;padding-right:18px;font-size:18px;line-height:1.45;white-space:nowrap;position:relative;z-index:1}
+.timeline-copy{min-width:0}
+.timeline-copy h3,.timeline-copy p{overflow-wrap:anywhere}
+.timeline-source{margin-top:8px!important}
+.timeline-source a{color:var(--archive-accent,#e58b55)!important;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){
+ .timeline{max-width:100%}
+ .timeline:before{left:108px}
+ .timeline-item{grid-template-columns:92px minmax(0,1fr);gap:34px;padding-bottom:24px;margin-bottom:24px}
+ .timeline-item:before{left:102px;top:6px}
+ .timeline-year{font-size:14px;line-height:1.5;padding-right:18px;white-space:nowrap;letter-spacing:-.02em}
+ .timeline-copy h3{font-size:15px;line-height:1.6;margin-bottom:8px}
+ .timeline-copy p{font-size:13px;line-height:1.9}
+ .timeline-source{font-size:12px}
+}
+@media(max-width:380px){
+ .timeline:before{left:99px}
+ .timeline-item{grid-template-columns:84px minmax(0,1fr);gap:31px}
+ .timeline-item:before{left:93px}
+ .timeline-year{font-size:13px;padding-right:15px}
+ .timeline-copy h3{font-size:14px}
+ .timeline-copy p{font-size:12px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
@@ -62,12 +92,15 @@
 <section class="content about"><div><div class="section-label">01 / ABOUT THE ARCHIVE</div><h2>關於 LuxyGirls Archive</h2></div><div class="about-copy"><p>本網站為非官方人物百科與粉絲資料庫，整理 LuxyGirls 團體及現役成員的公開資料。內容涵蓋團體歷史、成員介紹、個人經歷、音樂與影音作品、Podcast、媒體報導及活動紀錄。</p><p>本站將團體經歷與成員個人履歷分開管理；對於尚未找到原始來源、日期或參與分工的資料，保留待核實標記，不自行補成確定事實。</p><div class="pill-links"><a href="#history">團體歷史</a><a href="./members.html">成員</a><a href="./podcasts.html">Podcast</a><a href="./film-tv.html">影視</a><a href="./events.html">活動紀錄</a><a href="./news.html">新聞</a></div></div></section>
 <section class="content timeline-section" id="history"><div class="timeline-heading"><div><div class="section-label">02 / GROUP HISTORY</div><h2>團體歷史｜年度時間軸</h2></div><p>依公開資料與既有歷史整理呈現；年份跨度或團體發展階段如未有逐年紀錄，將以區間方式標示，不代表每一年均有完整活動清單。</p></div>
 <div class="timeline">
-<article class="timeline-item"><div class="timeline-year">2003</div><div class="timeline-copy"><h3>台北 LUXY 夜店開幕</h3><p>2003 年 9 月，台北 LUXY 夜店正式開幕，作為 LuxyGirls 早期發展的夜店文化背景。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">2004</div><div class="timeline-copy"><h3>Luxy Girls 舞者團體早期活動紀錄</h3><p>現有歷史資料記載，LUXY 約有 20 位 Luxy Girls 在舞池活動，參與舞蹈排演及自由舞蹈。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">05—15</div><div class="timeline-copy"><h3>夜店舞團發展時期</h3><p>Go-Go Dance、舞池自由舞蹈、多人成舞及主題派對演出，逐步形成團體特色。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2003</div><div class="timeline-copy"><h3>台北 LUXY 夜店開幕</h3><p>2003 年 9 月，台北 LUXY 夜店正式開幕，成為 LuxyGirls 早期發展的夜店文化背景。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2004</div><div class="timeline-copy"><h3>Luxy Girls 舞者團體早期活動紀錄</h3><p>歷史訪談記載，當時 LUXY 約有 20 位 Luxy Girls 活動，參與舞蹈排演及自由舞蹈。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2005–2015</div><div class="timeline-copy"><h3>夜店舞團發展時期</h3><p>Go-Go Dance、舞池自由舞蹈、多人成舞及主題派對演出，逐步形成團體特色；此處以發展區間呈現，並非逐年活動清單。</p></div></article>
 <article class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-copy"><h3>專業舞團與媒體演出發展</h3><p>公開團體介紹及演出形式延伸至電視節目、MV、商業拍攝及藝人演出合作。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">18—21</div><div class="timeline-copy"><h3>電視節目、走鐘獎與團體影音</h3><p>包含《上班這黨事》、走鐘獎演出、《Call on me》及《流星密碼》等紀錄。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">22—24</div><div class="timeline-copy"><h3>媒體關注與運動賽事演出擴大</h3><p>團體公開活動、媒體採訪及運動賽事應援等紀錄持續累積。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2018–2021</div><div class="timeline-copy"><h3>電視節目、走鐘獎與團體影音</h3><p>包含《上班這黨事》、走鐘獎演出、《Call on me》及《流星密碼》等公開紀錄；各項活動依可查證年份分別整理。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2022–2024</div><div class="timeline-copy"><h3>媒體關注與運動賽事演出擴大</h3><p>團體公開活動、媒體採訪及運動賽事應援等紀錄持續累積。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2025</div><div class="timeline-copy"><h3>公益棒球賽與球場應援</h3><p>9 月 20 日參與雲林斗六「第七屆愛老人明星公益棒球賽」，以啦啦隊演出為公益賽事應援；10 月官方發布雨中應援短片。</p><p class="timeline-source"><a href="https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=560599&sms=9662" target="_blank" rel="noopener noreferrer">雲林縣政府活動公告 ↗</a></p></div></article>
+<article class="timeline-item"><div class="timeline-year">2026</div><div class="timeline-copy"><h3>團體影音企劃與大型展演</h3><p>1 月 3 日登上 2026 台北新車暨新能源車大展演出；2 月公開由 Zoey 編舞、Ivanka 監製與服裝企劃的 Y2K 舞池派對團體影音。</p><p class="timeline-source"><a href="https://www.autoshowtaipei.com.tw/page/14823" target="_blank" rel="noopener noreferrer">台北車展官方活動頁 ↗</a>　<a href="https://www.youtube.com/watch?v=s6ar12AcnhU" target="_blank" rel="noopener noreferrer">官方 Y2K 舞蹈影片 ↗</a></p></div></article>
+<article class="timeline-item"><div class="timeline-year">2026</div><div class="timeline-copy"><h3>首張團體單曲《Luxy Light》發行</h3><p>10 月公開團體首張單曲音源，舒子晨、夏芝與 Zoey 擔任主唱，另有 15 位成員參與錄音，呈現團體舞蹈演出以外的音樂企劃。</p><p class="timeline-source"><a href="https://cheeronair.com/zh-Hant/teams/t-tw-luxy-girls-performance" target="_blank" rel="noopener noreferrer">團體作品與演唱名單資料 ↗</a></p></div></article>
 </div></section>
 <section class="roster"><div class="content"><div class="roster-heading"><div><div class="section-label">03 / CURRENT ROSTER</div><h2>現役成員</h2></div><p>22 位個人現役成員<br>選擇成員查看個人介紹與經歷。</p></div><div class="roster-grid" id="roster"><p>正在載入成員名單…</p></div><div class="official"><div><strong>LuxyGirls 官方 Instagram</strong><p>團體官方帳號獨立列示，不計入 22 位個人現役成員。</p></div><a href="https://www.instagram.com/luxygirlcrew/" target="_blank" rel="noopener noreferrer">@luxygirlcrew ↗</a></div></div></section>
 </main>
