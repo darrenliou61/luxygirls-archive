@@ -393,5 +393,33 @@
     "sources": [
       "https://finance.ftvnews.com.tw/news/detail/2021B05W0187"
     ]
+  },
+  {
+    "id": "media-20230301-cti-split-controversy",
+    "title": "狂抖蜜桃臀！LuxyGirls啦啦隊「丁字褲一字馬」遭批干擾罰球：少管閒事",
+    "type": "新聞",
+    "date": "2023-03-01",
+    "platform": "中天新聞網",
+    "url": "https://ctinews.com/news/items/pRnYrdVEWY",
+    "description": "中天新聞網報導 2023 年 SBL 場邊一字馬應援引發的討論，並整理 LuxyGirls 官方社群的回應。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://ctinews.com/news/items/pRnYrdVEWY"
+    ]
+  },
+  {
+    "id": "media-20230303-tvbs-sponsor-response",
+    "title": "啦啦隊球場「一字馬」抖臀挨轟低俗！金主李進良回應了",
+    "type": "新聞",
+    "date": "2023-03-03",
+    "platform": "TVBS新聞網",
+    "url": "https://news.tvbs.com.tw/entertainment/2058023",
+    "description": "TVBS 報導 SBL 一字馬應援爭議及投資人李進良的公開回應。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://news.tvbs.com.tw/entertainment/2058023"
+    ]
   }
 ]
