@@ -181,3 +181,255 @@ body:not(:has(.archive-sidebar)) .content-section{
   width:calc(100% - 32px)!important;
  }
 }
+
+/* =========================================================
+   FINAL SITE-WIDE THEME NORMALIZATION
+   One dark editorial system for all inner pages.
+   Homepage's own layout and sticky navigation are preserved.
+   ========================================================= */
+:root{
+ --archive-bg:#050505;
+ --archive-ink:#f3f1ee;
+ --archive-muted:#aaa39c;
+ --archive-line:#45413d;
+ --archive-accent:#e58b55;
+ --archive-panel:#111;
+ --archive-panel-soft:#171513;
+ --archive-sidebar:258px;
+ --bg:#050505;--paper:#050505;--ink:#f3f1ee;--muted:#aaa39c;
+ --soft:#171513;--panel:#111;--line:#45413d;--accent:#e58b55;
+ --lga-ink:#f3f1ee;--lga-navy:#e5dcd4;--lga-muted:#aaa39c;
+ --lga-paper:#050505;--lga-white:#111;--lga-blue:#171513;
+ --lga-blue-soft:#211a16;--lga-line:#45413d;--lga-accent:#e58b55;
+}
+body:not(.home-page){
+ background:#050505!important;
+ color:#f3f1ee!important;
+}
+body:not(.home-page) main,
+body:not(.home-page) .page,
+body:not(.home-page) .archive-page,
+body:not(.home-page) .content,
+body:not(.home-page) .section{
+ color:#f3f1ee!important;
+}
+body:not(.home-page) h1,
+body:not(.home-page) h2,
+body:not(.home-page) h3,
+body:not(.home-page) h4,
+body:not(.home-page) .page-title,
+body:not(.home-page) .section-title{
+ color:#f3f1ee!important;
+}
+body:not(.home-page) p,
+body:not(.home-page) li,
+body:not(.home-page) dd,
+body:not(.home-page) dt,
+body:not(.home-page) label,
+body:not(.home-page) small,
+body:not(.home-page) .muted,
+body:not(.home-page) .page-intro,
+body:not(.home-page) .archive-intro,
+body:not(.home-page) .description,
+body:not(.home-page) .meta,
+body:not(.home-page) .work-meta,
+body:not(.home-page) .handle,
+body:not(.home-page) .english-name{
+ color:#c8c2bb!important;
+}
+body:not(.home-page) a{color:#e58b55}
+body:not(.home-page) a:hover{color:#f3a36e}
+body:not(.home-page) .site-header,
+body:not(.home-page) .lga-site-header,
+body:not(.home-page) .lga-header-inner{
+ background:#050505!important;
+ color:#f3f1ee!important;
+ border-color:#45413d!important;
+}
+body:not(.home-page) .site-header a,
+body:not(.home-page) .lga-nav a,
+body:not(.home-page) .site-nav a,
+body:not(.home-page) .nav a,
+body:not(.home-page) .header-link{
+ color:#d8d2cc!important;
+}
+body:not(.home-page) .site-header a:hover,
+body:not(.home-page) .lga-nav a:hover,
+body:not(.home-page) .site-nav a:hover,
+body:not(.home-page) .nav a:hover,
+body:not(.home-page) .header-link:hover,
+body:not(.home-page) .lga-nav a[aria-current=page]{
+ color:#e58b55!important;
+}
+body:not(.home-page) .hero,
+body:not(.home-page) .profile-hero,
+body:not(.home-page) .intro,
+body:not(.home-page) .roster,
+body:not(.home-page) .official,
+body:not(.home-page) .section-highlight{
+ background:#111!important;
+ color:#f3f1ee!important;
+ border-color:#45413d!important;
+}
+body:not(.home-page) .hero *,
+body:not(.home-page) .profile-hero *,
+body:not(.home-page) .intro *,
+body:not(.home-page) .roster *,
+body:not(.home-page) .official *,
+body:not(.home-page) .section-highlight *{
+ color:inherit;
+}
+body:not(.home-page) .data-card,
+body:not(.home-page) .work-card,
+body:not(.home-page) .media-card,
+body:not(.home-page) .experience-row,
+body:not(.home-page) .podcast-card,
+body:not(.home-page) .episode-card,
+body:not(.home-page) .detail-card,
+body:not(.home-page) .event-category,
+body:not(.home-page) .directory article,
+body:not(.home-page) .site-map-card,
+body:not(.home-page) .archive-card,
+body:not(.home-page) .podcast-series,
+body:not(.home-page) .podcast-meta-item,
+body:not(.home-page) .podcast-member-card,
+body:not(.home-page) .podcast-source-item,
+body:not(.home-page) .fact,
+body:not(.home-page) .timeline-item,
+body:not(.home-page) .media-stat{
+ background:#111!important;
+ color:#f3f1ee!important;
+ border-color:#45413d!important;
+ box-shadow:none!important;
+}
+body:not(.home-page) .data-card *,
+body:not(.home-page) .work-card *,
+body:not(.home-page) .media-card *,
+body:not(.home-page) .experience-row *,
+body:not(.home-page) .podcast-card *,
+body:not(.home-page) .episode-card *,
+body:not(.home-page) .detail-card *,
+body:not(.home-page) .event-category *,
+body:not(.home-page) .directory article *,
+body:not(.home-page) .site-map-card *,
+body:not(.home-page) .archive-card *,
+body:not(.home-page) .podcast-series *,
+body:not(.home-page) .podcast-meta-item *,
+body:not(.home-page) .podcast-member-card *,
+body:not(.home-page) .podcast-source-item *{
+ border-color:#45413d;
+}
+body:not(.home-page) .data-card h2,
+body:not(.home-page) .data-card h3,
+body:not(.home-page) .work-card h3,
+body:not(.home-page) .media-card h2,
+body:not(.home-page) .experience-row h3,
+body:not(.home-page) .podcast-card h2,
+body:not(.home-page) .podcast-card h3,
+body:not(.home-page) .archive-card h2,
+body:not(.home-page) .directory h2,
+body:not(.home-page) .site-map-card h2,
+body:not(.home-page) .podcast-meta-value,
+body:not(.home-page) .podcast-member-name,
+body:not(.home-page) .podcast-source-name{
+ color:#f3f1ee!important;
+}
+body:not(.home-page) .podcast-meta-label,
+body:not(.home-page) .podcast-source-note,
+body:not(.home-page) .podcast-member-handle{
+ color:#aaa39c!important;
+}
+body:not(.home-page) .podcast-detail-category,
+body:not(.home-page) .tag,
+body:not(.home-page) .media-type,
+body:not(.home-page) .event-tag,
+body:not(.home-page) .badge{
+ background:#211a16!important;
+ color:#e58b55!important;
+ border:1px solid #59402f!important;
+}
+body:not(.home-page) .podcast-action-link,
+body:not(.home-page) .podcast-source-link,
+body:not(.home-page) .quick-links a,
+body:not(.home-page) .group-links a,
+body:not(.home-page) .pill-links a,
+body:not(.home-page) .button,
+body:not(.home-page) button{
+ background:#171513!important;
+ color:#e58b55!important;
+ border-color:#59402f!important;
+}
+body:not(.home-page) .podcast-action-link:hover,
+body:not(.home-page) .button:hover,
+body:not(.home-page) button:hover{
+ background:#211a16!important;
+}
+body:not(.home-page) input,
+body:not(.home-page) select,
+body:not(.home-page) textarea,
+body:not(.home-page) .toolbar input,
+body:not(.home-page) .toolbar select,
+body:not(.home-page) .media-controls input,
+body:not(.home-page) .media-controls select,
+body:not(.home-page) .podcast-tools input{
+ background:#111!important;
+ color:#f3f1ee!important;
+ border:1px solid #45413d!important;
+}
+body:not(.home-page) input::placeholder,
+body:not(.home-page) textarea::placeholder{
+ color:#8f8982!important;
+}
+body:not(.home-page) .archive-tabs button,
+body:not(.home-page) .podcast-tabs button{
+ background:#111!important;
+ color:#c8c2bb!important;
+ border-color:#45413d!important;
+}
+body:not(.home-page) .archive-tabs button[aria-pressed=true],
+body:not(.home-page) .podcast-tabs button[aria-pressed=true]{
+ color:#e58b55!important;
+ border-color:#e58b55!important;
+}
+body:not(.home-page) .empty,
+body:not(.home-page) .archive-empty,
+body:not(.home-page) .podcast-empty,
+body:not(.home-page) .event-empty,
+body:not(.home-page) .podcast-error{
+ background:transparent!important;
+ color:#aaa39c!important;
+ border-color:#45413d!important;
+}
+body:not(.home-page) .site-footer,
+body:not(.home-page) .footer,
+body:not(.home-page) .lga-site-footer{
+ background:#090909!important;
+ color:#aaa39c!important;
+ border-color:#333!important;
+}
+body:not(.home-page) .site-footer *,
+body:not(.home-page) .footer *,
+body:not(.home-page) .lga-site-footer *{
+ color:inherit;
+}
+body:not(.home-page) .podcast-player,
+body:not(.home-page) iframe{
+ background:#111;
+}
+@media(max-width:760px){
+ body:not(.home-page) main,
+ body:not(.home-page) main.page,
+ body:not(.home-page) main.archive-page,
+ body:not(.home-page) main:not(.archive-page){
+  width:calc(100% - 32px)!important;
+ }
+ body:not(.home-page) .podcast-detail-meta{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+}
+@media(max-width:420px){
+ body:not(.home-page) .podcast-detail-meta{
+  grid-template-columns:1fr!important;
+ }
+}
+
