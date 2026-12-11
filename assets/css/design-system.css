@@ -120,3 +120,13 @@ button,.button{font-family:var(--lga-font)}
  .lga-mobile-nav{display:block}
  .lga-footer-inner nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}
 }
+
+/* Six-category navigation */
+.lga-nav{gap:clamp(13px,1.7vw,23px);flex-wrap:nowrap}
+.lga-nav>a{font-size:13px!important;white-space:nowrap;letter-spacing:.04em}
+.lga-nav>a[aria-current="page"]{color:var(--lga-accent)!important;text-decoration:underline;text-underline-offset:7px}
+.lga-mobile-menu{display:grid}
+.lga-mobile-menu>a{padding:12px 14px;border-bottom:1px solid var(--lga-line);font-size:14px}
+.lga-mobile-menu>a[aria-current="page"]{color:var(--lga-accent);font-weight:700}
+@media(max-width:900px){.lga-nav{gap:12px}.lga-nav>a{font-size:12px!important}}
+@media(max-width:760px){.lga-header-inner{min-height:70px;flex-direction:row;align-items:center}.lga-nav{display:none}.lga-mobile-nav{display:block}}
