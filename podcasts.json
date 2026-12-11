@@ -49,15 +49,15 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP1 封面",
-    "description": "本集聊到那些讓人愛得不甘心、放下又不甘願的渣系故事。Apple Podcasts 節目說明列出的出席成員為子晨、泡泡、Zoey、Ivanka、夏芝；原始說明未將五人進一步區分主持與來賓。",
-    "hostIds": [
+    "description": "本集聊到那些讓人愛得不甘心、放下又不甘願的渣系故事。Apple Podcasts 原始節目說明列出出席成員：子晨、泡泡、Zoey、Ivanka、夏芝；未明確區分主持與其他參與角色。",
+    "hostIds": [],
+    "memberIds": [
       "nikita.hsu",
       "djbubbletw",
       "zoeycho_",
       "ivankahua",
       "acat0324"
     ],
-    "memberIds": [],
     "sources": [
       "https://podcasts.apple.com/tw/podcast/ep1-%E4%B8%8A-%E6%B8%A3%E7%94%B7%E4%B8%8D%E6%98%AF%E7%97%85-%E4%BD%86%E9%81%87%E5%88%B0%E6%9C%83%E7%99%BC%E7%97%85-%E6%80%92-luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060?i=1000710421225",
       "https://www.youtube.com/watch?v=0Gbf3zRHq0Y"
@@ -365,24 +365,16 @@
     "imageSource": "YouTube",
     "imageStatus": "待確認",
     "imageAlt": "Luxy黑白宮 EP8 下集封面",
-    "description": "Apple Podcasts 節目說明列出舒子晨、泡泡、雪莉、夏芝、艾雲與巴斯等相關參與者；原始說明未完整區分主持及來賓角色。",
+    "description": "",
     "hostIds": [],
-    "memberIds": [
-      "nikita.hsu",
-      "djbubbletw",
-      "shirley_01_12",
-      "acat0324"
-    ],
+    "memberIds": [],
     "sources": [
       "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
     ],
-    "verificationStatus": "已核對 Apple Podcasts 節目說明及公開帳號連結",
+    "verificationStatus": "已確認影片及音訊集數配對；參與人員待查",
     "updatedAt": "2026-12-11",
     "legacyCategory": "original",
-    "guestNames": [
-      "艾雲 Ivanka",
-      "巴斯"
-    ]
+    "guestNames": []
   },
   {
     "id": "podcast-luxy-ep09",
