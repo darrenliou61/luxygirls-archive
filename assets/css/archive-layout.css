@@ -1,0 +1,56 @@
+/* LuxyGirls Archive — shared dark music-blog layout */
+:root{--archive-bg:#050505;--archive-ink:#f3f1ee;--archive-muted:#c8c5c0;--archive-line:#45413d;--archive-accent:#e58b55;--archive-sidebar:258px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--archive-bg)!important;color:var(--archive-ink)!important;font-family:"DM Sans","Noto Sans TC",sans-serif!important}
+a{color:inherit}
+.archive-sidebar{position:fixed;inset:0 auto 0 0;width:var(--archive-sidebar);padding:28px 25px 34px;border-right:1px solid #383838;background:#050505;display:flex;flex-direction:column;align-items:center;z-index:100}
+.archive-side-brand{display:block;text-align:center;text-decoration:none!important}
+.archive-brand-mark{width:58px;height:70px;display:grid;place-items:center;color:var(--archive-accent);margin:0 auto 12px}
+.archive-brand-mark svg{width:56px;height:66px}
+.archive-brand-title{font-size:16px;font-weight:600;letter-spacing:.04em;color:#f3f1ee;margin:0}
+.archive-brand-subtitle{font-size:12px;color:#ddd;line-height:1.8;margin:8px 0 0}
+.archive-side-nav{display:grid;gap:0;width:100%;margin:auto 0}
+.archive-side-nav a{display:block;text-align:center;padding:12px 8px;color:#d0ceca!important;font-size:14px;text-decoration:none!important;transition:color .2s}
+.archive-side-nav a:hover,.archive-side-nav a[aria-current=page]{color:var(--archive-accent)!important}
+.archive-side-note{font-size:10px;line-height:1.8;color:#777;text-align:center}
+.archive-side-note a{color:#b9a08b!important;text-decoration:underline;text-underline-offset:3px}
+body:has(.archive-sidebar) main,body:has(.archive-sidebar) .archive-main,body:has(.archive-sidebar) .page,body:has(.archive-sidebar) .archive-page{margin-left:var(--archive-sidebar)!important;margin-right:0!important;max-width:none!important}
+body:has(.archive-sidebar) main.page,body:has(.archive-sidebar) main.archive-page{padding:48px clamp(28px,4vw,58px) 70px!important}
+body:has(.archive-sidebar) .hero{margin-left:var(--archive-sidebar)!important;max-width:none!important}
+body:has(.archive-sidebar) .hero-inner{max-width:100%!important;padding-left:clamp(28px,4vw,58px)!important;padding-right:clamp(28px,4vw,58px)!important}
+body:has(.archive-sidebar) .section,body:has(.archive-sidebar) .toolbar{max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:clamp(28px,4vw,58px)!important;padding-right:clamp(28px,4vw,58px)!important}
+body:has(.archive-sidebar) .site-header{display:none!important}
+body:has(.archive-sidebar) .lga-site-footer,body:has(.archive-sidebar) .site-footer,body:has(.archive-sidebar) footer.footer{margin-left:var(--archive-sidebar)!important;background:#090909!important;color:#888!important;border-color:#333!important}
+body:has(.archive-sidebar) .lga-footer-inner{max-width:1100px}
+body:has(.archive-sidebar) .page h1,body:has(.archive-sidebar) .archive-page h1,body:has(.archive-sidebar) .hero h1{color:var(--archive-ink)!important}
+body:has(.archive-sidebar) .page-intro,body:has(.archive-sidebar) .archive-intro,body:has(.archive-sidebar) .hero p{color:#d0ceca!important}
+body:has(.archive-sidebar) .eyebrow,body:has(.archive-sidebar) .section-label,body:has(.archive-sidebar) .archive-kicker{color:var(--archive-accent)!important}
+body:has(.archive-sidebar) .data-card,body:has(.archive-sidebar) .archive-card,body:has(.archive-sidebar) .podcast-card,body:has(.archive-sidebar) .podcast-series,body:has(.archive-sidebar) .event-category,body:has(.archive-sidebar) .directory article,body:has(.archive-sidebar) .site-map-card,body:has(.archive-sidebar) .roster,body:has(.archive-sidebar) .profile-hero,body:has(.archive-sidebar) .intro{background:#111!important;color:var(--archive-ink)!important;border-color:var(--archive-line)!important;box-shadow:none!important}
+body:has(.archive-sidebar) .data-card h2,body:has(.archive-sidebar) .data-card h3,body:has(.archive-sidebar) .archive-card h2,body:has(.archive-sidebar) .podcast-card h3,body:has(.archive-sidebar) .event-category h2,body:has(.archive-sidebar) .directory h2,body:has(.archive-sidebar) .site-map-card h2{color:var(--archive-ink)!important}
+body:has(.archive-sidebar) .data-card p,body:has(.archive-sidebar) .archive-card p,body:has(.archive-sidebar) .podcast-card p,body:has(.archive-sidebar) .event-category p,body:has(.archive-sidebar) .directory p{color:#c4c0ba!important}
+body:has(.archive-sidebar) .toolbar input,body:has(.archive-sidebar) .toolbar select,body:has(.archive-sidebar) .podcast-tools input,body:has(.archive-sidebar) .archive-tabs button,body:has(.archive-sidebar) .podcast-tabs button{background:#111!important;color:#eee!important;border:1px solid var(--archive-line)!important}
+body:has(.archive-sidebar) .archive-tabs button[aria-pressed=true],body:has(.archive-sidebar) .podcast-tabs button[aria-pressed=true]{border-color:var(--archive-accent)!important;color:var(--archive-accent)!important}
+body:has(.archive-sidebar) .archive-empty,body:has(.archive-sidebar) .podcast-empty,body:has(.archive-sidebar) .event-empty,body:has(.archive-sidebar) .empty{background:transparent!important;color:#aaa!important;border-color:#555!important}
+body:has(.archive-sidebar) .archive-card a,body:has(.archive-sidebar) .podcast-card a,body:has(.archive-sidebar) .directory a,body:has(.archive-sidebar) .site-map-card a{color:var(--archive-accent)!important}
+body:has(.archive-sidebar) .member-visual,body:has(.archive-sidebar) .portrait,body:has(.archive-sidebar) .photo-placeholder,body:has(.archive-sidebar) .portrait-placeholder{background:#1d1b19!important;border-color:#45413d!important}
+body:has(.archive-sidebar) .member-info h3,body:has(.archive-sidebar) .member-info p,body:has(.archive-sidebar) .intro h1{color:var(--archive-ink)!important}
+body:has(.archive-sidebar) .content-section,body:has(.archive-sidebar) .fact,body:has(.archive-sidebar) .timeline-item{border-color:var(--archive-line)!important}
+body:has(.archive-sidebar) .fact dt,body:has(.archive-sidebar) .bio,body:has(.archive-sidebar) .timeline-copy p,body:has(.archive-sidebar) .about-copy{color:#c4c0ba!important}
+body:has(.archive-sidebar) .timeline:before{background:var(--archive-line)!important}
+body:has(.archive-sidebar) .timeline-item:before{background:var(--archive-accent)!important}
+body:has(.archive-sidebar) .site-footer{background:#090909!important}
+@media(max-width:760px){
+ :root{--archive-sidebar:0px}
+ .archive-sidebar{position:relative;width:100%;height:auto;min-height:0;padding:17px 18px 12px;border-right:0;border-bottom:1px solid #383838;align-items:center}
+ .archive-brand-mark{width:40px;height:45px;margin-bottom:4px}.archive-brand-mark svg{width:36px;height:42px}
+ .archive-brand-title{font-size:14px}.archive-brand-subtitle{font-size:10px;margin-top:3px}
+ .archive-side-nav{display:flex;justify-content:center;gap:8px;overflow-x:auto;margin:13px 0 0}
+ .archive-side-nav a{white-space:nowrap;font-size:11px;padding:7px 5px}
+ .archive-side-note{display:none}
+ body:has(.archive-sidebar) main,body:has(.archive-sidebar) .archive-main,body:has(.archive-sidebar) .page,body:has(.archive-sidebar) .archive-page{margin-left:0!important}
+ body:has(.archive-sidebar) main.page,body:has(.archive-sidebar) main.archive-page{padding:30px 20px 48px!important}
+ body:has(.archive-sidebar) .hero{margin-left:0!important}
+ body:has(.archive-sidebar) .hero-inner{padding:42px 20px!important}
+ body:has(.archive-sidebar) .section,body:has(.archive-sidebar) .toolbar{padding-left:20px!important;padding-right:20px!important}
+ body:has(.archive-sidebar) .lga-site-footer,body:has(.archive-sidebar) .site-footer,body:has(.archive-sidebar) footer.footer{margin-left:0!important}
+}
