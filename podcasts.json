@@ -907,5 +907,70 @@
     "verificationStatus": "已核對 Apple Podcasts 標題、日期及來賓身分",
     "updatedAt": "2026-12-11",
     "legacyCategory": "guest"
+  },
+  {
+    "id": "podcast-guest-heart-station-s2ep1",
+    "category": "guest",
+    "series": "心靈加油站",
+    "seriesEn": "",
+    "episode": "S2EP1",
+    "part": "",
+    "title": "那些一起走過的階段，最後帶我來到這裡 feat. 夏芝 Vian",
+    "audioTitle": "S2EP1：那些一起走過的階段，最後帶我來到這裡 feat. 夏芝 Vian",
+    "date": "2026-03-03",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/%E5%BF%83%E9%9D%88%E5%8A%A0%E6%B2%B9%E7%AB%99/id1863297468",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "心靈加油站 S2EP1 夏芝 Vian 訪談",
+    "description": "節目單集列表標示邀請夏芝 Vian，分享一路走過的階段及加入團隊的經歷。",
+    "hostIds": [],
+    "memberIds": [
+      "acat0324"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://podcasts.apple.com/tw/podcast/%E5%BF%83%E9%9D%88%E5%8A%A0%E6%B2%B9%E7%AB%99/id1863297468",
+      "https://podcastrepublic.net/podcast/1863297468"
+    ],
+    "verificationStatus": "已核對節目單集列表之季數、集數、標題、日期及來賓姓名；Apple 單集直連待補",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
+  },
+  {
+    "id": "podcast-guest-heart-station-s2ep4",
+    "category": "guest",
+    "series": "心靈加油站",
+    "seriesEn": "",
+    "episode": "S2EP4",
+    "part": "",
+    "title": "不只一種舞台，不只一種身份 feat. 小蛙",
+    "audioTitle": "S2EP4：不只一種舞台，不只一種身份 feat.小蛙",
+    "date": "2026-03-24",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "心靈加油站 S2EP4 小蛙訪談",
+    "description": "節目單集明確邀請小蛙，分享不同階段的選擇、舞台與個人經歷。",
+    "hostIds": [],
+    "memberIds": [
+      "cutewa555"
+    ],
+    "guestNames": [],
+    "sources": [
+      "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 單集標題、日期、季數及來賓姓名",
+    "updatedAt": "2026-12-11",
+    "legacyCategory": "guest"
   }
 ]
