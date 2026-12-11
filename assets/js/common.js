@@ -10,6 +10,7 @@
   {label:'新聞',href:'news.html'}
  ];
  const path=location.pathname.split('/').pop()||'index.html';
+ if(path==='index.html'||path==='')return;
  const aliases={'member.html':'members.html','podcast-detail.html':'podcasts.html','media-detail.html':'news.html','media.html':'news.html','works.html':'film-tv.html','experiences.html':'members.html','event.html':'events.html'};
  const current=aliases[path]||path;
  const links=navItems.map(item=>'<a href="'+item.href+'"'+(current===item.href?' aria-current="page"':'')+'>'+item.label+'</a>').join('');
