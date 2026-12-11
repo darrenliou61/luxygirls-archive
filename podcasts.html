@@ -47,7 +47,7 @@
 <section class="podcast-series" id="series" aria-live="polite"><p>正在載入節目資訊…</p></section>
 <div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
 <button type="button" data-filter="group" aria-pressed="true">團體節目</button>
-<button type="button" data-filter="member" aria-pressed="false">成員參與節目</button>
+<button type="button" data-filter="member" aria-pressed="false">成員團外主持節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受邀節目</button>
 </div>
 <div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題" aria-label="搜尋 Podcast"></div>
@@ -67,7 +67,7 @@ let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
 function matches(item) {
  if (filter === 'group') return item.category === 'group';
- if (filter === 'member') return (item.hostIds||[]).length > 0;
+ if (filter === 'member') return item.category === 'member';
  return item.category === 'guest' || item.legacyCategory === 'guest';
 }
 function render() {
@@ -87,9 +87,9 @@ function render() {
 async function load() {
  try {
   const [podcastResponse, seriesResponse, memberResponse] = await Promise.all([
-   fetch('./podcasts.json?v=3',{cache:'no-store'}),
-   fetch('./podcast-groups.json?v=3',{cache:'no-store'}),
-   fetch('./members.json?v=3',{cache:'no-store'})
+   fetch('./podcasts.json?v=4',{cache:'no-store'}),
+   fetch('./podcast-groups.json?v=4',{cache:'no-store'}),
+   fetch('./members.json?v=4',{cache:'no-store'})
   ]);
   for (const response of [podcastResponse,seriesResponse,memberResponse]) if (!response.ok) throw new Error('資料讀取失敗（HTTP '+response.status+'）');
   const [podcastData,seriesData,memberData] = await Promise.all([podcastResponse.json(),seriesResponse.json(),memberResponse.json()]);
