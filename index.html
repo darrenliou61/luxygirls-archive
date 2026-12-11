@@ -80,8 +80,31 @@ html,body{background:#050505!important;color:#f3f1ee!important}
 .collection-copy .more,.side-nav a:hover,.side-nav a[aria-current=page]{color:#e58b55!important}
 .main-footer{border-color:#45413d!important;color:#85817c!important}
 
+
+/* Final homepage palette lock — prevent legacy light theme leakage */
+:root{color-scheme:dark;--bg:#050505;--ink:#f3f1ee;--muted:#b9b7b3;--soft:#85817c;--line:#45413d;--accent:#e58b55}
+html,body{background:#050505!important;color:#f3f1ee!important}
+.archive-sidebar,.archive-sidebar *{background-color:transparent}
+.archive-sidebar{background:#050505!important;border-right:1px solid #45413d!important;color:#f3f1ee!important}
+.archive-sidebar .brand-mark{color:#e58b55!important}
+.archive-sidebar .brand-title{color:#f3f1ee!important}
+.archive-sidebar .brand-subtitle{color:#b9b7b3!important}
+.archive-sidebar .side-nav a{color:#d0ceca!important}
+.archive-sidebar .side-nav a:hover,.archive-sidebar .side-nav a[aria-current=page]{color:#e58b55!important}
+.archive-main,.main-inner,.archive-main header,.collection-list{background:#050505!important;color:#f3f1ee!important}
+.page-heading,.collection-copy h2{color:#f3f1ee!important}
+.page-intro,.collection-copy p{color:#c8c5c0!important}
+.collection-list{border-color:#45413d!important}
+.collection-item{background:#050505!important;border-color:#45413d!important}
+.collection-image{background:#101010!important}
+.image-placeholder{background:linear-gradient(145deg,#201e1c 0%,#101010 100%)!important;border:1px solid #45413d!important}
+.image-placeholder .symbol{color:#e58b55!important}
+.image-placeholder .caption,.collection-copy .date{color:#b9b7b3!important}
+.collection-copy .more{color:#e58b55!important}
+.main-footer{background:#050505!important;color:#85817c!important;border-color:#45413d!important}
+
 </style>
-<link rel="stylesheet" href="assets/css/archive-layout.css">\n</head>
+</head>
 <body>
 <aside class="archive-sidebar" aria-label="首頁導覽">
  <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M38 8V48.5C38 57.5 31.5 64 22.5 64C15.5 64 10 59.5 10 53C10 46.5 15.5 41 22.5 41C26 41 29 42.2 31.5 44.5V18L53 11V28" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53" cy="39" r="3.2" fill="currentColor"/><circle cx="53" cy="50" r="3.2" fill="currentColor"/></svg></div>
