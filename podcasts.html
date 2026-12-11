@@ -44,7 +44,6 @@
 <p class="eyebrow">PODCAST / AUDIO ARCHIVE</p>
 <h1>Podcast</h1>
 <p class="archive-intro">依團體與成員的參與關係整理節目及單集。只記錄公開來源明確支持的參與資訊；未確認的人員與角色保持留白。</p>
-<section class="podcast-series" id="series" aria-live="polite"><p>正在載入節目資訊…</p></section>
 <div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
 <button type="button" data-filter="group" aria-pressed="true">團體節目</button>
 <button type="button" data-filter="member" aria-pressed="false">成員團外主持節目</button>
@@ -63,6 +62,7 @@ const $ = id => document.getElementById(id);
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 let items = [];
 let members = [];
+let seriesItems = [];
 let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
 function matches(item) {
@@ -72,6 +72,15 @@ function matches(item) {
 }
 function render() {
  const query = $('search').value.trim().toLocaleLowerCase();
+ if (filter === 'group') {
+  const rows = seriesItems.filter(item => item.category === 'group').filter(item => [item.title,item.titleEn,item.description].join(' ').toLocaleLowerCase().includes(query));
+  $('count').textContent = '目前收錄 ' + rows.length + ' 個團體節目';
+  $('list').innerHTML = rows.length ? rows.map(series => {
+   const episodeCount = items.filter(item => item.category === 'group' && (item.seriesId === series.id || item.series === series.title)).length;
+   return '<a class="podcast-card" href="podcast-series.html?id='+encodeURIComponent(series.id)+'"><div class="podcast-card-copy"><div class="podcast-card-meta">團體自製節目 · '+episodeCount+' 集</div><h2>'+escapeHTML(series.title || '未命名節目')+(series.titleEn?'｜'+escapeHTML(series.titleEn):'')+'</h2>'+(series.description?'<div class="podcast-card-people">'+escapeHTML(series.description)+'</div>':'')+'</div></a>';
+  }).join('') : '<div class="podcast-empty">目前沒有符合條件的團體節目。</div>';
+  return;
+ }
  const rows = items.filter(matches).filter(item => [item.title,item.audioTitle,item.series,item.episode,item.part,item.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b) => String(b.date||'').localeCompare(String(a.date||'')));
  $('count').textContent = '目前顯示 ' + rows.length + ' 筆符合此關係的單集紀錄';
  $('list').innerHTML = rows.length ? rows.map(item => {
@@ -87,17 +96,16 @@ function render() {
 async function load() {
  try {
   const [podcastResponse, seriesResponse, memberResponse] = await Promise.all([
-   fetch('./podcasts.json?v=4',{cache:'no-store'}),
-   fetch('./podcast-groups.json?v=4',{cache:'no-store'}),
-   fetch('./members.json?v=4',{cache:'no-store'})
+   fetch('./podcasts.json?v=5',{cache:'no-store'}),
+   fetch('./podcast-groups.json?v=5',{cache:'no-store'}),
+   fetch('./members.json?v=5',{cache:'no-store'})
   ]);
   for (const response of [podcastResponse,seriesResponse,memberResponse]) if (!response.ok) throw new Error('資料讀取失敗（HTTP '+response.status+'）');
   const [podcastData,seriesData,memberData] = await Promise.all([podcastResponse.json(),seriesResponse.json(),memberResponse.json()]);
   if (!Array.isArray(podcastData) || !Array.isArray(seriesData) || !Array.isArray(memberData)) throw new Error('資料格式錯誤：JSON 最外層必須是陣列');
   items = podcastData.filter(item => item && typeof item === 'object' && item.id);
   members = memberData;
-  const series = seriesData.find(item => item.id === 'series-luxy-black-white');
-  $('series').innerHTML = '<div class="archive-kicker">團體自製節目</div><h2>'+escapeHTML(series?.title || 'Luxy黑白宮')+' '+escapeHTML(series?.titleEn || 'The White House')+'</h2><p>'+escapeHTML(series?.description || '團體 Podcast 節目資料。')+'</p><div class="podcast-links">'+(series?.youtubePlaylist?'<a href="'+escapeHTML(series.youtubePlaylist)+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(series?.appleShow?'<a href="'+escapeHTML(series.appleShow)+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
+  seriesItems = seriesData;
   render();
  } catch (error) {
   $('count').textContent = 'Podcast 資料無法載入';
