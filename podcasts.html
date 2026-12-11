@@ -1,37 +1,124 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Podcast｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/design-system.css"><style>
- :root{--gallery-ink:#25282b;--gallery-muted:#7a8286;--gallery-line:#dedfdf}
- body{background:#fff!important;color:var(--gallery-ink)!important}
- .archive-page{width:min(1440px,calc(100% - clamp(36px,8vw,120px)));max-width:none;margin:0 auto;padding:76px 0 150px}
- .eyebrow{font-size:10px;letter-spacing:.22em;color:#8a969b!important;margin:0 0 12px}
- .archive-page h1{font:400 clamp(30px,3.4vw,42px) "Playfair Display","Noto Sans TC",serif;margin:0 0 12px;color:#303336}
- .archive-intro{max-width:760px;font-size:14px;line-height:2;color:#7c8589!important;margin:0 0 32px}
- .podcast-series{padding:16px 0 18px;background:transparent!important;border:0!important;border-top:1px solid var(--gallery-line);border-bottom:1px solid var(--gallery-line);margin:24px 0 22px}
- .podcast-series h2{font-size:19px;font-weight:500;margin:5px 0;color:#34383a}.podcast-series p{font-size:12px;color:var(--gallery-muted);line-height:1.8;margin:4px 0}
- .podcast-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:9px}.podcast-links a{font-size:11px;color:#6d7f88!important;text-decoration:none;border-bottom:1px solid #aab5b9;padding-bottom:2px}
- .podcast-tools{display:flex;gap:10px;margin:18px 0}.podcast-tools input{flex:1;min-width:0;padding:11px 2px;border:0;border-bottom:1px solid var(--gallery-line);background:transparent;color:#333;font:13px "Noto Sans TC",sans-serif;outline:none}
- .podcast-tabs,.archive-tabs{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 15px}
- .podcast-tabs button,.archive-tabs button{border:0;border-bottom:1px solid transparent;background:transparent;color:#7b858a;padding:8px 0;font:12px "Noto Sans TC",sans-serif;cursor:pointer}
- .podcast-tabs button[aria-pressed=true],.archive-tabs button[aria-pressed=true]{color:#30383b;border-bottom-color:#7d929b}
- .archive-count{font-size:10px;letter-spacing:.12em;color:#9aa1a4;margin:12px 0 18px}
- .podcast-grid,.archive-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 26px;width:100%;align-items:stretch}
- .podcast-card,.archive-card{position:relative;display:block;min-width:0;aspect-ratio:1.65/1;padding:0!important;overflow:hidden;border:0!important;border-radius:0!important;background:#e9edef!important;box-shadow:none!important}
- .gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72);transition:transform .45s,filter .3s}
- .gallery-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#dfe6e8,#bfcbd0 55%,#899ba3);color:#33444b}
- .gallery-fallback .gallery-mark{font:italic 38px/.95 "Playfair Display",serif;opacity:.8}.gallery-fallback .gallery-kind{font-size:9px;letter-spacing:.2em}
- .gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:10px 13px 11px;background:rgba(9,14,17,.76);color:#fff;min-height:48px;display:flex;flex-direction:column;justify-content:center}
- .gallery-overlay h2,.gallery-overlay h3{font:500 14px/1.55 "Noto Sans TC",sans-serif;color:#fff!important;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
- .gallery-overlay small{font:10px/1.5 "DM Sans","Noto Sans TC",sans-serif;color:#d4dadd;letter-spacing:.04em;margin-top:3px}
- .gallery-card-link{position:absolute;inset:0;z-index:2;text-indent:-9999px}
- .podcast-card:hover .gallery-image,.archive-card:hover .gallery-image{transform:scale(1.045);filter:saturate(1)}
- .podcast-empty,.archive-empty{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;background:transparent!important;border-radius:0!important;font-size:13px;line-height:2}
- @media(max-width:850px){.archive-page{width:calc(100% - 40px);padding-top:48px}.podcast-grid,.archive-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}}
- @media(max-width:520px){.archive-page{width:calc(100% - 30px);padding:34px 0 70px}.podcast-grid,.archive-grid{grid-template-columns:1fr;gap:16px}.podcast-card,.archive-card{aspect-ratio:1.8/1}.archive-page h1{font-size:32px}.archive-intro{font-size:13px}.podcast-tabs,.archive-tabs{gap:13px}}
- </style><link rel="stylesheet" href="assets/css/archive-layout.css">
-</head><body><div id="site-header"></div><main class="archive-page"><p class="eyebrow">PODCAST / AUDIO ARCHIVE</p><h1>Podcast</h1><p class="archive-intro">依團體與成員的參與關係整理 Podcast 節目及單集。每筆單集只保留一份原始紀錄，依主持、參與或受邀關係建立索引；未確認的來賓身分不自行推定。</p><section class="podcast-series" id="series"><p>正在載入節目資訊…</p></section><div class="podcast-tabs" id="tabs"><button data-filter="group" aria-pressed="true">團體作品</button><button data-filter="member" aria-pressed="false">成員參與作品</button><button data-filter="guest" aria-pressed="false">成員受邀作品</button></div><div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題"></div><div id="count" class="archive-count">載入中…</div><section id="list" class="podcast-grid"><div class="podcast-empty">正在載入 Podcast…</div></section></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let items=[],members=[],filter='group';
-function matches(x){if(filter==='group')return x.category==='group';if(filter==='member')return (x.hostIds||[]).length>0||(x.memberIds||[]).length>0;return x.category==='guest'||x.legacyCategory==='guest';}
-function render(){const q=document.getElementById('search').value.trim().toLowerCase();const rows=items.filter(matches).filter(x=>[x.title,x.series,x.episode,x.part,x.description].join(' ').toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));document.getElementById('count').textContent='目前顯示 '+rows.length+' 筆符合此關係的單集紀錄';document.getElementById('list').innerHTML=rows.length?rows.map(x=>{const people=[...(x.hostIds||[]),...(x.memberIds||[])].filter((v,i,a)=>a.indexOf(v)===i).map(id=>members.find(m=>m.handle===id)).filter(Boolean).map(m=>'<a href="member.html?handle='+encodeURIComponent(m.handle)+'">'+esc(m.display)+'</a>').join('、');return '<article class="podcast-card">'+(x.image?'<img class="gallery-image" src="'+esc(x.image)+'" alt="'+esc(x.imageAlt||x.title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback"><span class="gallery-kind">'+esc(x.series||'PODCAST')+'</span><span class="gallery-mark">'+esc(x.episode||'ON AIR')+'</span></div>')+'<div class="gallery-overlay"><h3>'+esc(x.title||x.audioTitle||'未命名單集')+'</h3><small>'+esc(x.series||'Podcast')+' · '+esc([x.episode,x.part].filter(Boolean).join(' '))+' · '+esc(x.date||'日期待確認')+'</small></div><a class="gallery-card-link" href="podcast-detail.html?id='+encodeURIComponent(x.id)+'">查看單集</a></article>'}).join(''):'<div class="podcast-empty">目前沒有符合此關係的已確認資料。若未來找到成員受邀節目的公開來源，會新增原始紀錄並建立關聯，不以推測補齊。</div>';}
-Promise.all([fetch('podcasts.json').then(r=>r.json()),fetch('podcast-groups.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]).then(([p,s,m])=>{items=p;members=m;const g=s.find(x=>x.id==='series-luxy-black-white');document.getElementById('series').innerHTML='<div class="archive-kicker">團體自製節目</div><h2>'+esc(g?.title||'LuxyGirls Podcast')+' '+esc(g?.titleEn||'')+'</h2><p>'+esc(g?.description||'團體 Podcast 節目資料。')+'</p><div class="podcast-links">'+(g?.youtubePlaylist?'<a href="'+esc(g.youtubePlaylist)+'" target="_blank" rel="noopener">YouTube 播放清單 ↗</a>':'')+(g?.appleShow?'<a href="'+esc(g.appleShow)+'" target="_blank" rel="noopener">Apple Podcasts ↗</a>':'')+'</div>';render();}).catch(()=>document.getElementById('list').innerHTML='<div class="podcast-empty">Podcast 資料載入失敗。</div>');
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});document.getElementById('search').addEventListener('input',render);
-</script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxyGirls Archive Podcast 節目與單集資料庫">
+<title>Podcast｜LuxyGirls Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/design-system.css">
+<link rel="stylesheet" href="assets/css/archive-layout.css">
+<style>
+.archive-page{width:min(930px,calc(100% - 36px));margin:0 auto;padding:42px 0 80px}
+.archive-page .eyebrow{font-size:12px;letter-spacing:.16em;color:#e58b55;margin:0 0 10px}
+.archive-page h1{margin:0 0 10px}
+.archive-intro{margin:0 0 24px;color:#c8c5c0}
+.podcast-series{padding:18px 0;margin:22px 0;border-top:1px solid #45413d;border-bottom:1px solid #45413d}
+.podcast-series h2{margin:4px 0 8px}
+.podcast-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
+.podcast-links a{color:#e58b55}
+.podcast-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 14px}
+.podcast-tabs button{padding:9px 13px;border:1px solid #45413d;background:#101010;color:#c8c5c0;cursor:pointer}
+.podcast-tabs button[aria-pressed=true]{border-color:#e58b55;color:#e58b55}
+.podcast-tools{margin:14px 0}
+.podcast-tools input{width:100%;padding:13px 14px;border:1px solid #45413d;background:#101010;color:#f3f1ee}
+.archive-count{margin:12px 0 18px;color:#aaa}
+.podcast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.podcast-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #45413d;background:#101010;color:#f3f1ee;text-decoration:none}
+.podcast-card:focus-visible{outline:2px solid #e58b55;outline-offset:3px}
+.podcast-card-media{position:relative;aspect-ratio:16/9;background:#1c1b1a;overflow:hidden}
+.podcast-card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.podcast-card-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:16px;background:linear-gradient(135deg,#252321,#111);color:#e58b55}
+.podcast-card-fallback strong{font-size:30px;font-weight:500}
+.podcast-card-copy{padding:14px 15px 16px}
+.podcast-card-copy h2{font-size:17px!important;line-height:1.55!important;margin:0 0 8px;color:#f3f1ee!important}
+.podcast-card-meta{font-size:12px;color:#aaa;line-height:1.7}
+.podcast-card-people{font-size:12px;color:#c8c5c0;margin-top:7px}
+.podcast-empty,.podcast-error{grid-column:1/-1;padding:24px 0;border-top:1px solid #45413d;color:#aaa;line-height:1.9}
+@media(max-width:600px){.archive-page{padding:30px 0 58px}.podcast-grid{grid-template-columns:1fr;gap:14px}.podcast-card-copy h2{font-size:16px!important}}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main class="archive-page">
+<p class="eyebrow">PODCAST / AUDIO ARCHIVE</p>
+<h1>Podcast</h1>
+<p class="archive-intro">依團體與成員的參與關係整理節目及單集。只記錄公開來源明確支持的參與資訊；未確認的人員與角色保持留白。</p>
+<section class="podcast-series" id="series" aria-live="polite"><p>正在載入節目資訊…</p></section>
+<div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
+<button type="button" data-filter="group" aria-pressed="true">團體作品</button>
+<button type="button" data-filter="member" aria-pressed="false">成員參與作品</button>
+<button type="button" data-filter="guest" aria-pressed="false">成員受邀作品</button>
+</div>
+<div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題" aria-label="搜尋 Podcast"></div>
+<div id="count" class="archive-count" aria-live="polite">載入中…</div>
+<section id="list" class="podcast-grid" aria-label="Podcast 單集列表"><div class="podcast-empty">正在載入 Podcast…</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/common.js"></script>
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+let items = [];
+let members = [];
+let filter = 'group';
+const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
+function matches(item) {
+ if (filter === 'group') return item.category === 'group';
+ if (filter === 'member') return (item.hostIds||[]).length > 0 || (item.memberIds||[]).length > 0;
+ return item.category === 'guest' || item.legacyCategory === 'guest';
+}
+function render() {
+ const query = $('search').value.trim().toLocaleLowerCase();
+ const rows = items.filter(matches).filter(item => [item.title,item.audioTitle,item.series,item.episode,item.part,item.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b) => String(b.date||'').localeCompare(String(a.date||'')));
+ $('count').textContent = '目前顯示 ' + rows.length + ' 筆符合此關係的單集紀錄';
+ $('list').innerHTML = rows.length ? rows.map(item => {
+  const title = item.title || item.audioTitle || '未命名單集';
+  const image = item.image || item.imageBackup || '';
+  const meta = [item.series || 'Podcast',[item.episode,item.part].filter(Boolean).join(' '),item.date || '日期待確認'].filter(Boolean).join(' · ');
+  const people = peopleFor(item).map(person => escapeHTML(person.display || person.handle)).join('、');
+  const fallback = '<div class="podcast-card-fallback"><span>'+escapeHTML(item.series || 'PODCAST')+'</span><strong>'+escapeHTML(item.episode || 'ON AIR')+'</strong></div>';
+  const media = image
+   ? '<div class="podcast-card-media"><img src="'+escapeHTML(image)+'" alt="'+escapeHTML(item.imageAlt || title)+'" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="podcast-card-fallback" hidden><span>'+escapeHTML(item.series || 'PODCAST')+'</span><strong>'+escapeHTML(item.episode || 'ON AIR')+'</strong></div></div>'
+   : '<div class="podcast-card-media">'+fallback+'</div>';
+  return '<a class="podcast-card" href="podcast-detail.html?id='+encodeURIComponent(item.id)+'">'+media+'<div class="podcast-card-copy"><h2>'+escapeHTML(title)+'</h2><div class="podcast-card-meta">'+escapeHTML(meta)+'</div>'+(people?'<div class="podcast-card-people">參與：'+people+'</div>':'')+'</div></a>';
+ }).join('') : '<div class="podcast-empty">目前沒有符合此分類的紀錄。若尚未找到明確來源，相關人員資訊會先留白。</div>';
+}
+async function load() {
+ try {
+  const [podcastResponse, seriesResponse, memberResponse] = await Promise.all([
+   fetch('./podcasts.json?v=3',{cache:'no-store'}),
+   fetch('./podcast-groups.json?v=3',{cache:'no-store'}),
+   fetch('./members.json?v=3',{cache:'no-store'})
+  ]);
+  for (const response of [podcastResponse,seriesResponse,memberResponse]) if (!response.ok) throw new Error('資料讀取失敗（HTTP '+response.status+'）');
+  const [podcastData,seriesData,memberData] = await Promise.all([podcastResponse.json(),seriesResponse.json(),memberResponse.json()]);
+  if (!Array.isArray(podcastData) || !Array.isArray(seriesData) || !Array.isArray(memberData)) throw new Error('資料格式錯誤：JSON 最外層必須是陣列');
+  items = podcastData.filter(item => item && typeof item === 'object' && item.id);
+  members = memberData;
+  const series = seriesData.find(item => item.id === 'series-luxy-black-white');
+  $('series').innerHTML = '<div class="archive-kicker">團體自製節目</div><h2>'+escapeHTML(series?.title || 'Luxy黑白宮')+' '+escapeHTML(series?.titleEn || 'The White House')+'</h2><p>'+escapeHTML(series?.description || '團體 Podcast 節目資料。')+'</p><div class="podcast-links">'+(series?.youtubePlaylist?'<a href="'+escapeHTML(series.youtubePlaylist)+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(series?.appleShow?'<a href="'+escapeHTML(series.appleShow)+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
+  render();
+ } catch (error) {
+  $('count').textContent = 'Podcast 資料無法載入';
+  $('list').innerHTML = '<div class="podcast-error">'+escapeHTML(error.message || '發生未知錯誤')+'。請稍後重新整理頁面。</div>';
+ }
+}
+$('tabs').addEventListener('click', event => {
+ const button = event.target.closest('button[data-filter]');
+ if (!button) return;
+ filter = button.dataset.filter;
+ $('tabs').querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed',String(item === button)));
+ render();
+});
+$('search').addEventListener('input',render);
+load();
+})();
+</script>
+</body>
+</html>
