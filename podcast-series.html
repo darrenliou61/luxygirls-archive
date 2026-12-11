@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LuxyGirls 團體 Podcast 節目介紹與單集列表">
+<title>團體節目｜LuxyGirls Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/design-system.css">
+<link rel="stylesheet" href="assets/css/archive-layout.css">
+<style>
+.archive-page{width:min(930px,calc(100% - 36px));margin:0 auto;padding:42px 0 80px;color:#f3f1ee}
+.archive-page .eyebrow{font-size:12px;letter-spacing:.16em;color:#e58b55;margin:0 0 10px}
+.archive-back{display:inline-block;color:#e58b55;text-decoration:none;margin-bottom:28px}
+.series-hero{padding:24px 0 28px;border-top:1px solid #45413d;border-bottom:1px solid #45413d}
+.series-hero h1{margin:8px 0 14px;font-size:clamp(28px,5vw,42px)}
+.series-description{color:#c8c5c0;line-height:1.9}
+.podcast-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px}
+.podcast-links a{color:#e58b55}
+.episode-heading{margin:34px 0 16px}
+.episode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.episode-card{display:block;min-width:0;padding:17px 18px;border:1px solid #45413d;background:#101010;color:#f3f1ee;text-decoration:none}
+.episode-card:hover{border-color:#e58b55;background:#151311}
+.episode-meta{font-size:12px;color:#aaa;line-height:1.7}
+.episode-card h2{font-size:17px;line-height:1.55;margin:8px 0;color:#f3f1ee}
+.episode-empty,.episode-error{padding:24px 0;border-top:1px solid #45413d;color:#aaa;line-height:1.9}
+@media(max-width:600px){.archive-page{padding:30px 0 58px}.episode-grid{grid-template-columns:1fr}.episode-card h2{font-size:16px}}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main class="archive-page">
+<a class="archive-back" href="podcasts.html">← 返回 Podcast 分類</a>
+<p class="eyebrow">GROUP PODCAST / SERIES</p>
+<section id="series" class="series-hero"><p>正在載入節目資訊…</p></section>
+<h2 class="episode-heading">節目單集</h2>
+<div id="episode-count" class="episode-meta" aria-live="polite">載入中…</div>
+<section id="episodes" class="episode-grid" aria-label="節目單集列表"><div class="episode-empty">正在載入單集…</div></section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/common.js"></script>
+<script>
+(() => {
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe = value => { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch(e) { return ''; } };
+async function load(){
+ const id = new URLSearchParams(location.search).get('id');
+ if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="podcasts.html">返回 Podcast 分類</a></div>'; return; }
+ try{
+  const [sr,pr]=await Promise.all([fetch('podcast-groups.json?v=5',{cache:'no-store'}),fetch('podcasts.json?v=5',{cache:'no-store'})]);
+  if(!sr.ok||!pr.ok) throw new Error('節目資料讀取失敗');
+  const [seriesList,podcasts]=await Promise.all([sr.json(),pr.json()]);
+  const series=seriesList.find(x=>x.id===id && x.category==='group');
+  if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個團體節目。</div>'; return; }
+  const episodes=podcasts.filter(x=>x.category==='group' && (x.seriesId===series.id || x.series===series.title)).sort((a,b)=>String(a.episode||'').localeCompare(String(b.episode||''),undefined,{numeric:true}) || String(a.part||'').localeCompare(String(b.part||'')));
+  $('series').innerHTML='<div class="episode-meta">團體自製節目</div><h1>'+esc(series.title||'未命名節目')+(series.titleEn?' '+esc(series.titleEn):'')+'</h1><p class="series-description">'+esc(series.description||'')+'</p><div class="podcast-links">'+(safe(series.youtubePlaylist)?'<a href="'+esc(safe(series.youtubePlaylist))+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(safe(series.appleShow)?'<a href="'+esc(safe(series.appleShow))+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
+  $('episode-count').textContent='目前收錄 '+episodes.length+' 集';
+  $('episodes').innerHTML=episodes.length?episodes.map(ep=>{
+   const title=ep.title||ep.audioTitle||'未命名單集';
+   const meta=[ep.episode,ep.part,ep.date||'日期待確認'].filter(Boolean).join(' · ');
+   return '<a class="episode-card" href="podcast-detail.html?id='+encodeURIComponent(ep.id)+'"><div class="episode-meta">'+esc(meta)+'</div><h2>'+esc(title)+'</h2></a>';
+  }).join(''):'<div class="episode-empty">目前尚無單集資料。</div>';
+  document.title=(series.title||'團體節目')+'｜LuxyGirls Archive';
+ }catch(e){$('episode-count').textContent='資料無法載入';$('episodes').innerHTML='<div class="episode-error">'+esc(e.message||'發生錯誤')+'</div>';}
+}
+load();
+})();
+</script>
+</body>
+</html>
