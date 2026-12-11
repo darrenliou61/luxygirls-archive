@@ -54,3 +54,74 @@ body:has(.archive-sidebar) .site-footer{background:#090909!important}
  body:has(.archive-sidebar) .section,body:has(.archive-sidebar) .toolbar{padding-left:20px!important;padding-right:20px!important}
  body:has(.archive-sidebar) .lga-site-footer,body:has(.archive-sidebar) .site-footer,body:has(.archive-sidebar) footer.footer{margin-left:0!important}
 }
+
+
+/* =========================================================
+   LUXYGIRLS ARCHIVE — unified light editorial theme
+   Reference: clean white portfolio / gallery layout
+   ========================================================= */
+:root{
+ --bg:#f8f8f6;--paper:#f8f8f6;--ink:#303438;--muted:#778187;
+ --soft:#e9eff1;--panel:#fff;--line:#dce1e3;--accent:#708895;
+ --dark:#f1f4f4;--link:#526d7a;--side:258px;
+ --archive-bg:#f8f8f6;--archive-ink:#303438;--archive-muted:#778187;
+ --archive-line:#dce1e3;--archive-accent:#708895;
+ --lga-ink:#303438;--lga-navy:#526d7a;--lga-muted:#778187;
+ --lga-paper:#f8f8f6;--lga-white:#fff;--lga-blue:#e9eff1;
+ --lga-blue-soft:#f1f4f4;--lga-line:#dce1e3;--lga-accent:#708895;
+ --archive-sidebar:258px;
+}
+html{scroll-padding-top:100px}
+body,body:has(.archive-sidebar){background:#f8f8f6!important;color:#303438!important;font-family:"DM Sans","Noto Sans TC","PingFang TC",sans-serif!important;font-size:15px!important;line-height:1.75}
+body *{font-family:inherit}
+h1{font-size:clamp(30px,3.2vw,40px)!important;font-weight:500!important;line-height:1.25!important;color:#303438!important}
+h2{font-size:clamp(21px,2.1vw,27px)!important;font-weight:500!important;line-height:1.4!important;color:#303438!important}
+h3{font-size:17px!important;font-weight:600!important;line-height:1.5!important;color:#303438!important}
+p,li,dd,dt,label{font-size:14px;line-height:1.9;color:#657178}
+small,.eyebrow,.archive-kicker,.archive-count,.section-label{color:#849198!important}
+a{color:#526d7a}
+button,input,select,textarea{font:inherit}
+.site-header,.lga-site-header,.lga-header-inner{background:#fff!important;color:#303438!important;border-color:#dce1e3!important}
+.site-header{border-bottom:1px solid #dce1e3!important}
+.lga-nav>a,.lga-nav-more>summary,.site-nav a,.nav a,.header-link{color:#526d7a!important;font-size:13px!important}
+.lga-nav a[aria-current=page],.lga-nav a.is-current{color:#708895!important}
+.archive-sidebar{background:#fff!important;border-color:#dce1e3!important;color:#303438!important}
+.archive-sidebar .archive-brand-title,.archive-sidebar .brand-title,.archive-sidebar h1{color:#303438!important}
+.archive-sidebar .archive-brand-subtitle,.archive-sidebar .brand-subtitle,.archive-side-note{color:#849198!important}
+.archive-sidebar .archive-side-nav a,.archive-sidebar .side-nav a{color:#526d7a!important;font-size:13px!important}
+.archive-sidebar .archive-side-nav a:hover,.archive-sidebar .archive-side-nav a[aria-current=page],.archive-sidebar .side-nav a:hover,.archive-sidebar .side-nav a[aria-current=page]{color:#708895!important}
+.archive-brand-mark,.brand-mark{color:#708895!important}
+.hero,.profile-hero,.intro,.roster,.official,.section-highlight{background:#e9eff1!important;color:#303438!important;border-color:#dce1e3!important}
+.hero h1,.hero h2,.hero p,.profile-hero h1,.profile-hero h2,.intro h1,.intro h2{color:#303438!important}
+.data-card,.work-card,.media-card,.experience-row,.podcast-card,.episode-card,.detail-card,.event-category,.directory article,.site-map-card,.roster,.profile-hero,.intro,.archive-card,.podcast-series{background:#fff!important;color:#303438!important;border:1px solid #e0e4e5!important;box-shadow:none!important}
+.data-card h2,.data-card h3,.work-card h3,.media-card h2,.experience-row h3,.podcast-card h2,.podcast-card h3,.archive-card h2,.directory h2,.site-map-card h2{color:#303438!important}
+.data-card p,.work-meta,.media-card p,.experience-row p,.podcast-card p,.archive-card p,.directory p{color:#718087!important}
+.toolbar input,.toolbar select,.media-controls input,.media-controls select,.podcast-tools input{background:#fff!important;color:#303438!important;border:1px solid #dce1e3!important}
+.archive-tabs button,.podcast-tabs button{color:#657780!important}
+.archive-tabs button[aria-pressed=true],.podcast-tabs button[aria-pressed=true]{color:#526d7a!important;border-color:#708895!important}
+.archive-page{color:#303438!important}
+.archive-page .archive-intro{color:#718087!important}
+.archive-page .archive-grid,.archive-page .podcast-grid{width:100%}
+.gallery-fallback{background:linear-gradient(135deg,#e9eff1,#dce5e8 55%,#bdcbd0)!important;color:#40545e!important}
+.gallery-overlay{background:rgba(26,35,40,.78)!important}
+.gallery-overlay h2,.gallery-overlay h3{color:#fff!important}
+.gallery-overlay small{color:#e1e7e9!important}
+.member-visual,.portrait,.photo-placeholder,.portrait-placeholder{background:#e9eff1!important;border-color:#dce1e3!important}
+.member-info h3,.member-info p,.fact dd,.timeline-description,.work-title,.intro h1{color:#303438!important}
+.english-name,.handle,.bio,.hero-foot,.fact dt,.about-copy,.timeline-copy p{color:#718087!important}
+.content-section,.fact,.timeline-item{border-color:#dce1e3!important}
+.timeline:before{background:#dce1e3!important}
+.timeline-item:before{background:#708895!important}
+.quick-links a,.group-links a,.pill-links a{background:#fff!important;border-color:#dce1e3!important;color:#526d7a!important}
+.signature{color:transparent!important;-webkit-text-stroke:1px #bdcbd0!important}
+.tag,.media-type{background:#f1f4f4!important;color:#526d7a!important}
+.empty,.archive-empty,.podcast-empty,.event-empty{background:transparent!important;color:#849198!important;border-color:#dce1e3!important}
+.site-footer,.footer,.lga-site-footer{background:#eef2f2!important;color:#718087!important;border-color:#dce1e3!important}
+.site-footer a,.footer a,.lga-site-footer a{color:#526d7a!important}
+@media(max-width:760px){
+ body{font-size:14px!important}
+ h1{font-size:30px!important}h2{font-size:22px!important}h3{font-size:16px!important}
+ p,li,dd,dt,label{font-size:13px}
+ .lga-header-inner{padding:12px 16px!important;min-height:70px!important}
+ .lga-nav>a,.lga-nav-more>summary,.site-nav a,.nav a{font-size:12px!important}
+}
