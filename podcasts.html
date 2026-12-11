@@ -46,7 +46,7 @@
 <p class="archive-intro">依團體與成員的參與關係整理節目及單集。只記錄公開來源明確支持的參與資訊；未確認的人員與角色保持留白。</p>
 <div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
 <button type="button" data-filter="group" aria-pressed="true">團體節目</button>
-<button type="button" data-filter="member" aria-pressed="false">成員團外主持節目</button>
+<button type="button" data-filter="member" aria-pressed="false">團外節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受訪節目</button>
 </div>
 <div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題" aria-label="搜尋 Podcast"></div>
@@ -75,10 +75,10 @@ function render() {
  if (filter === 'group' || filter === 'member') {
   const category = filter === 'group' ? 'group' : 'member';
   const rows = seriesItems.filter(item => item.category === category).filter(item => [item.title,item.titleEn,item.description].join(' ').toLocaleLowerCase().includes(query));
-  $('count').textContent = '目前收錄 ' + rows.length + (filter === 'group' ? ' 個團體節目' : ' 個成員團外主持節目');
+  $('count').textContent = '目前收錄 ' + rows.length + (filter === 'group' ? ' 個團體節目' : ' 個團外節目');
   $('list').innerHTML = rows.length ? rows.map(series => {
    const episodeCount = items.filter(item => item.category === category && (item.seriesId === series.id || item.series === series.title) && item.episode !== '節目').length;
-   const label = filter === 'group' ? '團體自製節目' : '成員團外主持節目';
+   const label = filter === 'group' ? '團體自製節目' : '團外節目';
    const countText = episodeCount ? ' · '+episodeCount+' 集' : '';
    return '<a class="podcast-card" href="podcast-series.html?id='+encodeURIComponent(series.id)+'"><div class="podcast-card-copy"><div class="podcast-card-meta">'+label+countText+'</div><h2>'+escapeHTML(series.title || '未命名節目')+(series.titleEn?'｜'+escapeHTML(series.titleEn):'')+'</h2>'+(series.description?'<div class="podcast-card-people">'+escapeHTML(series.description)+'</div>':'')+'</div></a>';
   }).join('') : '<div class="podcast-empty">目前沒有符合條件的節目。</div>';
