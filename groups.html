@@ -274,6 +274,88 @@ body:not(.home-page) .timeline-copy p{
 }
 </style>
 
+
+<style id="timeline-typography-final">
+/* One deliberate type system for every timeline entry */
+body:not(.home-page) .timeline-year,
+body:not(.home-page) .timeline-year .year-range,
+body:not(.home-page) .timeline-year .year-range span,
+body:not(.home-page) .timeline-copy h3,
+body:not(.home-page) .timeline-copy p{
+  font-family:"Noto Sans TC","PingFang TC",sans-serif!important;
+  font-variant-numeric: lining-nums!important;
+}
+body:not(.home-page) .timeline-year{
+  color:#e58b55!important;
+  font-size:21px!important;
+  font-weight:700!important;
+  line-height:1.45!important;
+  letter-spacing:0!important;
+  white-space:normal!important;
+}
+body:not(.home-page) .timeline-year .year-range{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-end!important;
+  gap:3px!important;
+  font-size:21px!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+}
+body:not(.home-page) .timeline-year .year-range span{
+  font-size:21px!important;
+  font-weight:700!important;
+}
+body:not(.home-page) .timeline-year .year-range i{
+  display:block!important;
+  width:2px!important;
+  height:17px!important;
+  margin-right:10px!important;
+  background:#e58b55!important;
+}
+body:not(.home-page) .timeline-copy h3{
+  color:#f3f1ee!important;
+  font-size:22px!important;
+  font-weight:700!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
+  margin:0 0 12px!important;
+}
+body:not(.home-page) .timeline-copy p{
+  color:#c8c2bb!important;
+  font-size:18px!important;
+  font-weight:400!important;
+  line-height:1.95!important;
+  letter-spacing:0!important;
+  margin:0!important;
+}
+body:not(.home-page) .timeline-copy p+p{margin-top:10px!important}
+@media(max-width:560px){
+  body:not(.home-page) .timeline-item{
+    grid-template-columns:90px minmax(0,1fr)!important;
+    column-gap:28px!important;
+  }
+  body:not(.home-page) .timeline-year,
+  body:not(.home-page) .timeline-year .year-range,
+  body:not(.home-page) .timeline-year .year-range span{
+    font-size:20px!important;
+  }
+  body:not(.home-page) .timeline-copy h3{font-size:21px!important}
+  body:not(.home-page) .timeline-copy p{font-size:18px!important}
+}
+@media(max-width:380px){
+  body:not(.home-page) .timeline-item{
+    grid-template-columns:84px minmax(0,1fr)!important;
+    column-gap:26px!important;
+  }
+  body:not(.home-page) .timeline-year,
+  body:not(.home-page) .timeline-year .year-range,
+  body:not(.home-page) .timeline-year .year-range span{font-size:18px!important}
+  body:not(.home-page) .timeline-copy h3{font-size:19px!important}
+  body:not(.home-page) .timeline-copy p{font-size:17px!important}
+}
+</style>
+
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
