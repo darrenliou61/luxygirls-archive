@@ -35,7 +35,7 @@ python -m http.server 8000
 
 
 ## 管理後台
-請參閱 `ADMIN_SETUP.md`。管理員登入頁位於 `admin/index.html`，Supabase 資料庫結構位於 `supabase/schema.sql`。
+請參閱 `ADMIN_SETUP.md`。管理員登入頁位於 `admin/index.html`，Supabase 資料庫結構位於 `supabase/schema.sql`。 程式與資料檢查紀錄見 `CODE_AUDIT.md`。
 
 ## 2026-12-11 成員頁面版型更新
 - 成員總覽改為深色編輯式人物網格，支援搜尋及排序。
