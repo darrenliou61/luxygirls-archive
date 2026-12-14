@@ -86,10 +86,6 @@ function galleryCard(href,title,meta,date,image,kind) {
   '<div class="gallery-fallback"><span class="gallery-kind">'+escapeHTML(kind||'PODCAST')+'</span><span class="gallery-mark">PODCAST</span></div>')+
   '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(meta||'Podcast')+(date?' · '+escapeHTML(date):'')+'</small></div></a>';
 }
- if (filter === 'group') return item.category === 'group';
- if (filter === 'member') return item.category === 'member';
- return item.category === 'guest' || item.legacyCategory === 'guest';
-}
 function render() {
  const query = $('search').value.trim().toLocaleLowerCase();
  if (filter === 'group' || filter === 'member') {
