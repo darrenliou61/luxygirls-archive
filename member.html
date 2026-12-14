@@ -357,5 +357,5 @@ if(workFilters){
 }
 }
 if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany(['./members.json',{path:'./works.json',options:{optional:true}},{path:'./experiences.json',options:{optional:true}},{path:'./sources.json',options:{optional:true}},{path:'./podcasts.json',options:{optional:true}}]).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
-</script><script src="assets/js/common.js?v=20261215-1"></script>
+</script><script src="assets/js/common.js?v=20261215-2"></script>
 </body></html>
