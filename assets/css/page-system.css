@@ -201,19 +201,18 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.home-page .archive-sidebar .side-nav,
   body:not(.home-page) .archive-sidebar .side-nav{
     grid-column:1 / -1!important;grid-row:3!important;
-    display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;
-    align-items:center!important;justify-content:center!important;
+    display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;
+    align-items:center!important;justify-content:stretch!important;
     width:100%!important;min-width:0!important;max-width:100%!important;
     margin:10px 0 0!important;padding:0!important;
-    gap:4px clamp(8px,2.2vw,13px)!important;
-    overflow:visible!important;
+    gap:0!important;overflow:visible!important;
   }
   body.home-page .archive-sidebar .side-nav a,
   body:not(.home-page) .archive-sidebar .side-nav a{
-    display:block!important;flex:0 0 auto!important;
-    width:auto!important;min-height:0!important;
-    margin:0!important;padding:10px 7px!important;min-height:44px!important;
-    font:500 16px/1.5 "Noto Sans TC",sans-serif!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    width:100%!important;min-width:0!important;min-height:44px!important;
+    margin:0!important;padding:8px 0!important;
+    font:500 clamp(11px,3.3vw,14px)/1.35 "Noto Sans TC",sans-serif!important;
     white-space:nowrap!important;text-align:center!important;
   }
 }
@@ -223,9 +222,9 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.home-page .archive-sidebar .brand-title,
   body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(21px,6vw,25px)!important}
   body.home-page .archive-sidebar .side-nav,
-  body:not(.home-page) .archive-sidebar .side-nav{gap:3px 7px!important}
+  body:not(.home-page) .archive-sidebar .side-nav{grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:0!important}
   body.home-page .archive-sidebar .side-nav a,
-  body:not(.home-page) .archive-sidebar .side-nav a{font-size:15px!important;min-height:44px!important;padding:10px 6px!important}
+  body:not(.home-page) .archive-sidebar .side-nav a{font-size:clamp(10px,3.1vw,12px)!important;min-height:44px!important;padding:8px 0!important}
 }
 
 /* HOMEPAGE HEADER STANDARD — shared by homepage and every inner page */
