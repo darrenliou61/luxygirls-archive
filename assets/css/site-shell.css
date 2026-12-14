@@ -915,3 +915,42 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
   margin-right:3px!important;background:currentColor!important;font-style:normal!important;
  }
 }
+
+
+/* DESKTOP SIDEBAR STANDARD — use the established group/member sidebar everywhere. */
+@media(min-width:761px){
+ body:not(.home-page) .archive-sidebar{
+  width:303px!important;min-width:303px!important;max-width:303px!important;
+  padding:33px 29px 40px!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-mark{
+  width:68px!important;height:82px!important;margin:0 auto 14px!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-mark svg{width:66px!important;height:78px!important}
+ body:not(.home-page) .archive-sidebar .brand-title{
+  font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.04em!important;text-align:center!important;margin:0!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-subtitle{
+  font:400 14px/1.8 "Noto Sans TC",sans-serif!important;
+  text-align:center!important;margin:9px 0 0!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-nav{
+  display:grid!important;grid-template-columns:1fr!important;gap:0!important;
+  width:100%!important;margin:auto 0!important;overflow:visible!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-nav a{
+  display:block!important;white-space:normal!important;text-align:center!important;
+  padding:14px 9px!important;margin:0!important;
+  font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
+  text-decoration:none!important;border:0!important;background:transparent!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-note{
+  display:block!important;font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;
+  text-align:center!important;
+ }
+ body:not(.home-page) .archive-sidebar a,
+ body:not(.home-page) .archive-sidebar .side-note a{
+  text-decoration:none!important;text-decoration-line:none!important;
+ }
+}
