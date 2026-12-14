@@ -367,3 +367,13 @@ LuxyData.load('./members.json').then(items=>{const active=items.filter(m=>m.stat
 </script>
 <script src="assets/js/common.js?v=20261215-1"></script>
 </body></html>
+
+<style id="current-members-single-line-final">
+@media(max-width:760px){
+ body.archive-group-page main .hero .hero-inner .hero-stats>.stat:nth-child(2) span{
+  white-space:nowrap!important;
+  letter-spacing:.06em!important;
+  font-size:clamp(7px,1.9vw,9px)!important;
+ }
+}
+</style>
