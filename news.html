@@ -68,5 +68,20 @@ function render(){
  }).join(''):'<div class="archive-empty">目前沒有符合此分類的已確認資料。</div>';
  if(window.LuxyArticleThumbnail) window.LuxyArticleThumbnail.load(document.getElementById('grid'));
 }
-LuxyData.loadMany(['media.json','members.json']).then(([data,m])=>{entries=data.filter(x=>['新聞專訪','新聞'].includes(x.type));members=m;entries.sort((a,b)=>(b.date||'').localeCompare(a.date||''));render();}).catch(()=>document.getElementById('grid').innerHTML='<div class="archive-empty">新聞資料載入失敗。</div>');
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});</script></body></html>
+function updateNewsTabs(){
+ const buttons=[...document.querySelectorAll('#tabs button[data-filter]')];
+ buttons.forEach(button=>{
+  const count=entries.filter(item=>item.type===button.dataset.filter).length;
+  button.disabled=count===0;
+  button.setAttribute('aria-disabled',String(count===0));
+  button.title=count===0?'此分類目前沒有已整理的資料':'';
+  button.setAttribute('aria-pressed',String(!button.disabled&&button.dataset.filter===filter));
+ });
+ if(!buttons.some(button=>button.dataset.filter===filter&&!button.disabled)){
+  const first=buttons.find(button=>!button.disabled);
+  if(first)filter=first.dataset.filter;
+ }
+ buttons.forEach(button=>button.setAttribute('aria-pressed',String(!button.disabled&&button.dataset.filter===filter)));
+}
+LuxyData.loadMany(['media.json','members.json']).then(([data,m])=>{entries=data.filter(x=>['新聞專訪','新聞'].includes(x.type));members=m;entries.sort((a,b)=>(b.date||'').localeCompare(a.date||''));updateNewsTabs();render();}).catch(()=>document.getElementById('grid').innerHTML='<div class="archive-empty">新聞資料載入失敗。</div>');
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(!x.disabled&&x===b)));render();});</script></body></html>
