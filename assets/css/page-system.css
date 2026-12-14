@@ -555,65 +555,6 @@ body:not(.home-page) .archive-title-panel .hero-copy{
 
 
 /* =========================================================
-   ONE CONTENT FRAME — GROUP / MEMBER INDEX / MEMBER PROFILE
-   These pages no longer define their own main width, centering,
-   or horizontal gutters. The canonical shell above owns them.
-   Every first-level content block fills the same 930px frame.
-   ========================================================= */
-body.archive-group-page main,
-body.archive-members-page main,
-body.archive-member-page main{
-  box-sizing:border-box!important;
-  min-width:0!important;
-}
-body.archive-group-page main > .hero,
-body.archive-group-page main > .content,
-body.archive-group-page main > .timeline-section,
-body.archive-group-page main > .roster,
-body.archive-members-page main > .hero,
-body.archive-members-page main > .toolbar,
-body.archive-members-page main > .section,
-body.archive-member-page main > .back,
-body.archive-member-page main > .profile-hero,
-body.archive-member-page main > .signature,
-body.archive-member-page main > .content-section{
-  box-sizing:border-box!important;
-  width:100%!important;
-  max-width:var(--lga-content-width)!important;
-  min-width:0!important;
-  margin-left:auto!important;
-  margin-right:auto!important;
-}
-body.archive-group-page main > .hero,
-body.archive-members-page main > .hero,
-body.archive-members-page main > .toolbar,
-body.archive-members-page main > .section,
-body.archive-member-page main > .profile-hero,
-body.archive-member-page main > .signature,
-body.archive-member-page main > .content-section{
-  flex-shrink:0!important;
-}
-@media(max-width:760px){
-  body.archive-group-page main > .hero,
-  body.archive-group-page main > .content,
-  body.archive-group-page main > .timeline-section,
-  body.archive-group-page main > .roster,
-  body.archive-members-page main > .hero,
-  body.archive-members-page main > .toolbar,
-  body.archive-members-page main > .section,
-  body.archive-member-page main > .back,
-  body.archive-member-page main > .profile-hero,
-  body.archive-member-page main > .signature,
-  body.archive-member-page main > .content-section{
-    width:100%!important;
-    max-width:100%!important;
-    margin-left:0!important;
-    margin-right:0!important;
-  }
-}
-
-
-/* =========================================================
    CANONICAL GROUP / MEMBER PAGE FRAME + INTRO TYPOGRAPHY
    These pages share the homepage content frame. Unique components
    keep their own visual design; page geometry and intro text do not.
