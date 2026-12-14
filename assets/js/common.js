@@ -99,21 +99,34 @@
   document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
-  // Keep the member work-category sticky index below the complete mobile masthead.
+  // Anchor the member work index to the masthead's actual lower edge.
+  // Use the viewport-relative bottom edge, not the element's height: the header
+  // can be partially scrolled or resized on mobile Safari.
   if (page === 'member.html') {
     const masthead = document.querySelector('.archive-sidebar');
     if (masthead) {
-      const updateMastheadOffset = function () {
-        const height = masthead.getBoundingClientRect().height;
-        document.documentElement.style.setProperty('--mobile-sidebar-height', height + 'px');
+      let measureFrame = 0;
+      const updateMastheadBoundary = function () {
+        if (measureFrame) cancelAnimationFrame(measureFrame);
+        measureFrame = requestAnimationFrame(function () {
+          measureFrame = 0;
+          const bottom = masthead.getBoundingClientRect().bottom;
+          const boundary = Math.max(0, bottom);
+          document.documentElement.style.setProperty('--mobile-sidebar-bottom', boundary + 'px');
+        });
       };
-      updateMastheadOffset();
+      updateMastheadBoundary();
       if ('ResizeObserver' in window) {
-        const mastheadObserver = new ResizeObserver(updateMastheadOffset);
+        const mastheadObserver = new ResizeObserver(updateMastheadBoundary);
         mastheadObserver.observe(masthead);
       }
-      window.addEventListener('resize', updateMastheadOffset, { passive: true });
-      window.addEventListener('orientationchange', updateMastheadOffset, { passive: true });
+      window.addEventListener('scroll', updateMastheadBoundary, { passive: true });
+      window.addEventListener('resize', updateMastheadBoundary, { passive: true });
+      window.addEventListener('orientationchange', updateMastheadBoundary, { passive: true });
+      window.addEventListener('load', updateMastheadBoundary, { once: true });
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(updateMastheadBoundary).catch(function () {});
+      }
     }
   }
 
