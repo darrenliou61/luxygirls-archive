@@ -157,6 +157,8 @@ function updatePodcastTabs() {
   button.setAttribute('aria-disabled',String(count===0));
   button.title=count===0?'此分類目前沒有已整理的資料':'';
  });
+ const savedFilter=window.LuxyIndexState.get('podcasts',filter);
+ if(buttons.some(button=>button.dataset.filter===savedFilter&&!button.disabled))filter=savedFilter;
  if(!buttons.some(button=>button.dataset.filter===filter&&!button.disabled)){
   const first=buttons.find(button=>!button.disabled);
   if(first)filter=first.dataset.filter;
@@ -186,6 +188,7 @@ $('tabs').addEventListener('click', event => {
  const button = event.target.closest('button[data-filter]');
  if (!button || button.disabled) return;
  filter = button.dataset.filter;
+ window.LuxyIndexState.set('podcasts',filter);
  $('tabs').querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed',String(item === button)));
  render();
 });
