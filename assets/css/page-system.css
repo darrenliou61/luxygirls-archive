@@ -590,6 +590,30 @@ body.archive-member-page main > .signature,
 body.archive-member-page main > .content-section{
   flex-shrink:0!important;
 }
+
+/* These legacy inner wrappers used to add a second horizontal gutter.
+   The shared main frame now owns all page gutters; nested content aligns
+   to the same 930px frame instead of becoming artificially narrower. */
+body.archive-group-page .content,
+body.archive-members-page .toolbar,
+body.archive-members-page .section{
+  padding-left:0!important;
+  padding-right:0!important;
+}
+body.archive-group-page .content{
+  width:100%!important;
+  max-width:var(--lga-content-width)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.archive-members-page .toolbar,
+body.archive-members-page .section{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:var(--lga-content-width)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
 body.archive-group-page .archive-title-panel .hero-inner{
   box-sizing:border-box!important;
   width:100%!important;
