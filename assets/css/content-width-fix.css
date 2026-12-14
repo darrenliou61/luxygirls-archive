@@ -68,3 +68,72 @@
  body:not(.home-page) .lga-site-footer{width:100%!important;margin:0!important}
  body:not(.home-page) .lga-footer-inner{max-width:none!important;padding:28px 17px 18px!important}
 }
+
+/* FINAL OVERRIDE — exact homepage desktop geometry for every inner page.
+   Homepage reference: 303px sidebar, 930px content, 40px horizontal gutter. */
+@media(min-width:761px){
+ body:not(.home-page) .archive-sidebar{
+  position:fixed!important;left:0!important;right:auto!important;
+  width:303px!important;min-width:303px!important;max-width:303px!important;
+ }
+ body:not(.home-page) main.archive-page,
+ body:not(.home-page) main.page,
+ body:not(.home-page) main.media-page,
+ body:not(.home-page) main:not(.archive-main){
+  display:block!important;box-sizing:border-box!important;
+  width:calc(100% - 303px)!important;max-width:none!important;
+  margin:0 0 0 303px!important;
+  padding:56px 40px 70px!important;
+ }
+ body:not(.home-page) main.archive-page > *,
+ body:not(.home-page) main.page > *,
+ body:not(.home-page) main.media-page > *,
+ body:not(.home-page) main:not(.archive-main) > *{
+  box-sizing:border-box!important;
+  width:100%!important;max-width:930px!important;
+  margin-left:auto!important;margin-right:auto!important;
+ }
+ body:not(.home-page) main.archive-page .archive-title-panel,
+ body:not(.home-page) main.page .archive-title-panel,
+ body:not(.home-page) main.media-page .archive-title-panel,
+ body:not(.home-page) main:not(.archive-main) .archive-title-panel{
+  width:100%!important;max-width:930px!important;
+  margin-left:auto!important;margin-right:auto!important;
+ }
+ body:not(.home-page) main.archive-page .archive-grid,
+ body:not(.home-page) main.archive-page .podcast-grid,
+ body:not(.home-page) main.archive-page .event-categories,
+ body:not(.home-page) main.archive-page .event-list,
+ body:not(.home-page) main.archive-page .member-grid,
+ body:not(.home-page) main.archive-page .podcast-tools,
+ body:not(.home-page) main.archive-page .archive-tabs,
+ body:not(.home-page) main.archive-page .podcast-tabs,
+ body:not(.home-page) main.archive-page .archive-count{
+  width:100%!important;max-width:930px!important;margin-left:auto!important;margin-right:auto!important;
+ }
+ body:not(.home-page) .lga-site-footer{
+  width:calc(100% - 303px)!important;margin-left:303px!important;
+ }
+ body:not(.home-page) .lga-footer-inner{
+  width:100%!important;max-width:930px!important;margin-left:auto!important;margin-right:auto!important;
+  padding-left:40px!important;padding-right:40px!important;box-sizing:border-box!important;
+ }
+}
+@media(max-width:760px){
+ body:not(.home-page) .archive-sidebar{width:100%!important;min-width:0!important;max-width:none!important}
+ body:not(.home-page) main.archive-page,
+ body:not(.home-page) main.page,
+ body:not(.home-page) main.media-page,
+ body:not(.home-page) main:not(.archive-main){
+  width:100%!important;max-width:none!important;margin:0!important;
+  padding:30px 17px 48px!important;box-sizing:border-box!important;
+ }
+ body:not(.home-page) main.archive-page > *,
+ body:not(.home-page) main.page > *,
+ body:not(.home-page) main.media-page > *,
+ body:not(.home-page) main:not(.archive-main) > *{
+  width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;
+ }
+ body:not(.home-page) .lga-site-footer{width:100%!important;margin:0!important}
+ body:not(.home-page) .lga-footer-inner{max-width:none!important;padding:28px 17px 18px!important}
+}
