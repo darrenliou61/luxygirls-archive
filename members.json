@@ -35,8 +35,7 @@
       "source-014",
       "source-024",
       "source-025"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "xixi.0118",
@@ -73,10 +72,6 @@
       "source-017",
       "source-005",
       "source-004"
-    ],
-    "works": [
-      "work-xixi-01",
-      "work-xixi-02"
     ]
   },
   {
@@ -104,10 +99,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": [
-      "work-group-luxy-light"
-    ]
+    "sourceIds": []
   },
   {
     "handle": "djbubbletw",
@@ -139,9 +131,6 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-001"
-    ],
-    "works": [
-      "work-group-luxy-light"
     ]
   },
   {
@@ -175,8 +164,7 @@
     "sourceIds": [
       "source-018",
       "source-006"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "jie_ollie214",
@@ -206,18 +194,6 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-008"
-    ],
-    "works": [
-      "work-ollie-01",
-      "work-ollie-02",
-      "work-ollie-03",
-      "work-ollie-04",
-      "work-ollie-05",
-      "work-ollie-06",
-      "work-ollie-07",
-      "work-ollie-08",
-      "work-group-luxy-light",
-      "work-idance-ollie-y2k"
     ]
   },
   {
@@ -243,8 +219,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": []
+    "sourceIds": []
   },
   {
     "handle": "maisie21315",
@@ -272,10 +247,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": [
-      "work-group-luxy-light"
-    ]
+    "sourceIds": []
   },
   {
     "handle": "acat0324",
@@ -302,15 +274,6 @@
     ],
     "groupIds": [
       "luxygirls"
-    ],
-    "works": [
-      "work-vian-01",
-      "work-vian-02",
-      "work-vian-03",
-      "work-vian-04",
-      "work-vian-05",
-      "work-vian-06",
-      "work-group-luxy-light"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
@@ -348,9 +311,6 @@
     "sourceIds": [
       "source-010",
       "source-015"
-    ],
-    "works": [
-      "work-group-luxy-light"
     ]
   },
   {
@@ -380,12 +340,6 @@
     ],
     "groupIds": [
       "luxygirls"
-    ],
-    "works": [
-      "work-nikita-01",
-      "work-nikita-02",
-      "work-nikita-03",
-      "work-group-luxy-light"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
@@ -425,8 +379,7 @@
     "sourceIds": [
       "source-020",
       "source-019"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "pjchen0524",
@@ -456,8 +409,7 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-002"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "clara62555",
@@ -484,10 +436,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": [
-      "work-group-luxy-light"
-    ]
+    "sourceIds": []
   },
   {
     "handle": "natali.manikhina",
@@ -518,9 +467,6 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-011"
-    ],
-    "works": [
-      "work-group-luxy-light"
     ]
   },
   {
@@ -550,8 +496,7 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-013"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "zoeycho_",
@@ -585,11 +530,6 @@
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
       "source-001"
-    ],
-    "works": [
-      "work-group-luxy-light",
-      "work-zoey-y2k",
-      "work-idance-zoey-2020"
     ]
   },
   {
@@ -616,11 +556,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": [
-      "work-group-luxy-light",
-      "work-qiyana-banana"
-    ]
+    "sourceIds": []
   },
   {
     "handle": "aa0947618960",
@@ -647,8 +583,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": []
+    "sourceIds": []
   },
   {
     "handle": "aaaicek1205",
@@ -682,8 +617,7 @@
     "sourceIds": [
       "source-016",
       "source-022"
-    ],
-    "works": []
+    ]
   },
   {
     "handle": "nicole___teng",
@@ -711,11 +645,7 @@
       "luxygirls"
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": [],
-    "works": [
-      "work-group-luxy-light",
-      "work-nicole-short"
-    ]
+    "sourceIds": []
   },
   {
     "handle": "becca_ting",
@@ -750,9 +680,6 @@
     "sourceIds": [
       "source-012",
       "source-009"
-    ],
-    "works": [
-      "work-idance-zoey-2020"
     ]
   }
 ]
