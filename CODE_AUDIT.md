@@ -57,8 +57,36 @@
 - Podcast 與 Podcast 系列目前仍由 JSON 提供前台資料，尚未建立 Supabase 後台 CRUD。
 - 本次沒有 Supabase 專案連線，因此 SQL 尚未在使用者的實際資料庫執行。
 - 本次是程式碼與資料靜態檢查，沒有實際 iOS Safari／桌面瀏覽器的完整互動及視覺驗收。
-- CSS 中仍有歷次版型調整留下的多段覆蓋規則；未經實際畫面比對，不任意合併或刪除，以免破壞已確認的手機與桌面版型。
+- CSS 中仍保留部分頁面專屬的歷史樣式；共用定位與寬度已集中至 `page-system.css`，剩餘頁面專屬規則仍需配合瀏覽器畫面逐項驗收。
 - 外部新聞、YouTube、圖片及音訊網址未逐一進行即時可用性測試。
+
+## 全站共用架構清理（2026-12-15）
+
+1. 將桌面／手機側欄、內頁主內容寬度、頁尾位置集中到 `assets/css/page-system.css`。
+2. 統一桌面側欄 303px、內容最大寬度 930px、桌面留白 40px、手機留白 17px；共用斷點為 760px。
+3. 將舊版 `content-width-fix.css` 與 `archive-layout.css` 的重複規則退役，主要頁面不再引用。
+4. 從 `site-shell.css` 移除過期的 topbar 版型、重複的 258px／790px 全站幾何規則、重複桌面側欄及通用手機版型；保留色彩主題、卡片狀態與團體時間軸等頁面專屬樣式。
+5. 20 個主要 HTML 頁面統一載入 `page-system.css`；共用 JS、site-shell 與預覽字體資產統一使用 `20261215-1` 快取版本。
+6. `common.js` 動態載入的 `index-tabs.css` 同步更新為 `20261215-1`。
+
+### 架構職責
+
+| 檔案 | 唯一職責 |
+|---|---|
+| `page-system.css` | 共用側欄、主內容寬度、響應式與頁尾定位 |
+| `site-shell.css` | 色彩主題、卡片狀態、頁面專屬視覺及團體時間軸 |
+| `design-system.css` | 頁尾與網站導覽等共用結構 |
+| `index-tabs.css` | 索引與分類按鈕 |
+| `preview-typography.css` | 預覽清單字體 |
+| `common.js` | 共用導覽、頁尾與成員作品索引互動 |
+
+### 本階段靜態檢查
+
+- 20 個主要 HTML 頁面均已載入 `page-system.css`。
+- 20 個主要 HTML 頁面均已移除退役 CSS 的引用。
+- 20 個主要 HTML 頁面的共用 JS、主題 CSS 與預覽字體版本一致。
+- `page-system.css` 與 `site-shell.css` 大括號配對檢查通過。
+- 尚未完成 iOS Safari、桌面瀏覽器的實際視覺與互動驗收。
 
 ## 資料保護原則
 
