@@ -432,5 +432,50 @@
     "sources": [
       "https://news.tvbs.com.tw/entertainment/2058023"
     ]
+  },
+  {
+    "id": "media-20250807-luxy-whitehouse-ep1",
+    "title": "EP1｜原來我一直被操控？渣男 PUA 語錄大公開｜Luxy黑白宮",
+    "type": "官方影音",
+    "date": "2025-08-07",
+    "platform": "YouTube｜LuxyGirls 官方頻道",
+    "url": "https://www.youtube.com/watch?v=0Gbf3zRHq0Y",
+    "description": "《Luxy黑白宮》第一集完整影片，主題為感情關係與 PUA 經驗分享。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=0Gbf3zRHq0Y"
+    ],
+    "image": "https://img.youtube.com/vi/0Gbf3zRHq0Y/hqdefault.jpg"
+  },
+  {
+    "id": "media-20251006-luxy-whitehouse-ep3",
+    "title": "EP3｜女團內褲都不穿直接上台？最驚嚇的後台特輯｜Luxy黑白宮",
+    "type": "官方影音",
+    "date": "2025-10-06",
+    "platform": "YouTube｜LuxyGirls 官方頻道",
+    "url": "https://www.youtube.com/watch?v=myA782d_rYg",
+    "description": "《Luxy黑白宮》第三集，分享團體演出及後台發生的趣事。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=myA782d_rYg"
+    ],
+    "image": "https://img.youtube.com/vi/myA782d_rYg/hqdefault.jpg"
+  },
+  {
+    "id": "media-20260919-luxy-whitehouse-ep4",
+    "title": "練習生？啦啦隊真實情況｜誰是最強女高音？｜Luxy黑白宮",
+    "type": "官方影音",
+    "date": "2026-09-19",
+    "platform": "YouTube｜LuxyGirls 官方頻道",
+    "url": "https://www.youtube.com/watch?v=NllQ_TmE8kU",
+    "description": "《Luxy黑白宮》節目影片，內容包含成員練習生經驗、歌唱與團體工作分享。",
+    "memberIds": [],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=NllQ_TmE8kU"
+    ],
+    "image": "https://img.youtube.com/vi/NllQ_TmE8kU/hqdefault.jpg"
   }
 ]
