@@ -125,7 +125,7 @@ main > .back:hover{color:#f3ad7f!important}
   letter-spacing:.04em!important;color:#d4dadd!important;
 }
 .work-category-filters{
-  display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr))!important;
+  display:grid!important;grid-template-columns:repeat(9,minmax(0,1fr))!important;
   align-items:stretch!important;gap:8px!important;width:100%!important;
   margin:0 0 24px!important;padding:10px 0!important;
   border-top:1px solid #393633!important;border-bottom:1px solid #393633!important;
@@ -263,7 +263,7 @@ if(workFilters){
   emptyNotice=document.createElement("p");
   emptyNotice.id="work-filter-empty";
   emptyNotice.className="empty";
-  emptyNotice.textContent="目前尚無已整理的此分類作品。";
+  emptyNotice.textContent="目前尚無已整理的作品紀錄。";
   emptyNotice.hidden=true;
   gallery.insertAdjacentElement("afterend",emptyNotice);
  }
