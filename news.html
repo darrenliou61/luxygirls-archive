@@ -58,7 +58,7 @@ function render(){
  const rows=entries.filter(x=>filter==='all'||x.type===filter);
  document.getElementById('count').textContent='目前收錄 '+rows.length+' 筆新聞與圖文紀錄';
  document.getElementById('grid').innerHTML=rows.length?rows.map(x=>{
-  const articleURL=x.url||(x.sources||[]).find(u=>/^https?:\\/\\//i.test(u))||'';
+  const articleURL=x.url||(x.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';
   const cover=x.image||'';
   const fallback='<div class="gallery-fallback"><span class="gallery-kind">'+esc(x.platform||x.type)+'</span><span class="gallery-mark">'+(x.type==='新聞專訪'?'PRESS':'NEWS')+'</span></div>';
   const image=cover?'<img class="gallery-image" src="'+esc(cover)+'" alt="'+esc(x.title)+'" loading="lazy" onerror="this.remove()">':fallback;
