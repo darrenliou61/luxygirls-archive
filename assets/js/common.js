@@ -11,6 +11,18 @@
     document.head.appendChild(indexStyles);
   }
 
+  // Persist the active category index across refreshes, independently per page.
+  window.LuxyIndexState = {
+    get: function (key, fallback) {
+      try { return window.localStorage.getItem('lga:index:' + key) || fallback; }
+      catch (error) { return fallback; }
+    },
+    set: function (key, value) {
+      try { window.localStorage.setItem('lga:index:' + key, String(value)); }
+      catch (error) {}
+    }
+  };
+
   const page = window.location.pathname.split('/').pop() || 'index.html';
   if (page === 'index.html') return;
 
