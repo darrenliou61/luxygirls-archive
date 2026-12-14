@@ -72,7 +72,13 @@ let members = [];
 let seriesItems = [];
 let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
-function thumbFor(item) {\n const direct = item.image || item.imageBackup || '';\n if (direct) return direct;\n const url = item.videoUrl || '';\n const match = url.match(/(?:youtube\\.com\\/(?:watch\\?.*v=|embed\\/)|youtu\\.be\\/)([A-Za-z0-9_-]{11})/);\n return match ? 'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg' : '';\n}\nfunction galleryCard(href,title,kind,date,image,mark) {\n return '<a class="podcast-card" href="'+href+'">'+(image?'<img class="gallery-image" src="'+escapeHTML(image)+'" alt="'+escapeHTML(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback"><span class="gallery-kind">'+escapeHTML(kind)+'</span><span class="gallery-mark">'+escapeHTML(mark)+'</span></div>')+'<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(kind)+' · '+escapeHTML(date||'日期未提供')+'</small></div></a>';\n}\nfunction matches(item) {
+function thumbFor(item) {
+ const direct = item.image || item.imageBackup || '';
+ if (direct) return direct;
+ const url = item.videoUrl || '';
+ const match = url.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+ return match ? 'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg' : '';
+}
  if (filter === 'group') return item.category === 'group';
  if (filter === 'member') return item.category === 'member';
  return item.category === 'guest' || item.legacyCategory === 'guest';
