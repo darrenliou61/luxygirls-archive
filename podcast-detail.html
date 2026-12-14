@@ -536,14 +536,14 @@
           : podcast.category === "guest"
             ? "成員受訪節目"
             : podcast.category === "member"
-              ? "成員團外主持節目"
+              ? "團員節目"
               : "Podcast";
 
-      const returnURL = podcast.category === "group" ? "podcast-series.html?id=series-luxy-black-white" : "podcasts.html";
+      const returnURL = podcast.category === "group" ? "podcast-series.html?id=series-luxy-black-white" : podcast.category === "member" ? "podcast-series.html?id=series-guozili" : "podcasts.html";
       const backLink = document.querySelector(".podcast-back");
       if (backLink) {
         backLink.href = returnURL;
-        backLink.textContent = podcast.category === "group" ? "← 返回團體節目單集" : "← 返回 Podcast 分類";
+        backLink.textContent = podcast.category === "group" ? "← 返回團體節目單集" : podcast.category === "member" ? "← 返回果子貍單集列表" : "← 返回 Podcast 分類";
       }
 
       const episodeText = [
@@ -595,7 +595,7 @@
             href="${escapeHTML(audioURL)}"
             target="_blank"
             rel="noopener noreferrer">
-            收聽 Podcast 音訊 ↗
+            ${podcast.category === "member" ? "單集資訊與收聽 ↗" : "收聽 Podcast 音訊 ↗"}
           </a>
         `);
       }
