@@ -31,7 +31,7 @@ async function load(){
  const id=new URLSearchParams(location.search).get('id');
  if(!id){document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視</a><div class="film-notice">請先從影視列表選擇一筆作品。</div>';return}
  try{
-  const [works,media,members]=await Promise.all([fetch('works.json').then(r=>r.json()),fetch('media.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]);
+  const [works,media,members]=await Promise.all(['works.json','media.json','members.json'].map(async path=>{const response=await fetch('./'+path+'?v=film-embed-2',{cache:'no-store'});if(!response.ok)throw new Error(path+' HTTP '+response.status);return response.json();}));
   const raw=works.find(x=>x.id===id)||media.find(x=>x.id===id);
   if(!raw){document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視</a><div class="film-notice">找不到這筆影視資料。</div>';return}
   const title=raw.title||'未命名作品', urls=[...new Set([raw.url,...(raw.sources||[])].map(safeUrl).filter(Boolean))];
