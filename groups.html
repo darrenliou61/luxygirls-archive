@@ -77,6 +77,34 @@
  .timeline-copy p{font-size:12px}
 }
 
+
+/* Mobile layout correction: full-width content and readable member links */
+@media(max-width:560px){
+  html,body{width:100%;overflow-x:hidden}
+  main{width:100%;max-width:none;margin:0}
+  .hero{width:100%;max-width:none;margin:0}
+  .hero-inner{width:100%;max-width:none;margin:0;padding:48px 22px 42px}
+  .content{width:100%;max-width:none;margin:0;padding-left:22px;padding-right:22px}
+  .about{grid-template-columns:minmax(0,1fr);gap:18px}
+  .timeline-section{padding-top:42px;padding-bottom:52px}
+  .timeline-heading{grid-template-columns:minmax(0,1fr);gap:14px}
+  .timeline{width:100%;max-width:none}
+  .roster{width:100%;padding:42px 0 52px}
+  .roster .content{padding-left:22px;padding-right:22px}
+  .roster-grid{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+  .roster-card{display:flex!important;min-width:0;align-items:center;justify-content:space-between;gap:6px;padding:14px 2px;border-bottom:1px solid #45413d;color:#f3f1ee!important;text-decoration:none!important}
+  .roster-card span:first-child{min-width:0;font-size:14px;line-height:1.5;overflow-wrap:anywhere;color:#f3f1ee!important}
+  .roster-card small{display:inline-block!important;flex:0 0 auto;color:#e58b55!important;font-size:16px}
+  .official{margin-top:22px;padding:18px;display:flex;flex-direction:column;align-items:flex-start}
+  .official a{display:inline-block!important;color:#e58b55!important;text-decoration:underline;text-underline-offset:4px}
+}
+@media(max-width:380px){
+  .hero-inner,.content,.roster .content{padding-left:18px;padding-right:18px}
+  .timeline-item{grid-template-columns:76px minmax(0,1fr);column-gap:22px}
+  .timeline:before{left:84px}
+  .timeline-item:before{left:78px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
