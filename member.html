@@ -155,6 +155,42 @@ main > .back:hover{color:#f3ad7f!important}
  .work-gallery-overlay h3{font-size:16px!important;line-height:1.55!important}
  .work-gallery-overlay small{font-size:13px!important}
 }
+
+/* Category index: 8 equal-width desktop tabs, four columns on mobile */
+.work-category-filters{
+  position:-webkit-sticky!important;position:sticky!important;top:0!important;
+  z-index:500!important;align-self:stretch!important;overflow:visible!important;
+  display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr))!important;
+  gap:8px!important;width:100%!important;
+  margin:0 0 24px!important;padding:10px 0!important;
+  border-top:1px solid #393633!important;border-bottom:1px solid #393633!important;
+  background:rgba(5,5,5,.98)!important;
+  -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
+}
+.work-category-filters button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;height:48px!important;
+  margin:0!important;padding:6px 5px!important;border:1px solid #45413d!important;
+  border-radius:0!important;background:#101010!important;color:#c8c5c0!important;
+  font:500 14px/1.35 "Noto Sans TC",sans-serif!important;letter-spacing:0!important;
+  text-align:center!important;white-space:normal!important;
+}
+.work-category-filters button[aria-pressed="true"]{
+  color:#e58b55!important;border-color:#e58b55!important;background:#1a1714!important;
+}
+@media(max-width:900px){
+ .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+}
+@media(max-width:560px){
+ main,.content-section{overflow:visible!important}
+ .work-category-filters{
+  position:-webkit-sticky!important;position:sticky!important;top:0!important;
+  z-index:999!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:6px!important;padding:8px 0!important;margin-bottom:20px!important;
+  background:#050505!important;
+ }
+ .work-category-filters button{height:44px!important;font-size:13px!important}
+}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-3"><link rel="stylesheet" href="assets/css/page-system.css">
@@ -177,8 +213,8 @@ profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`
 <section class="content-section"><div class="section-heading"><h2>基本資料</h2><span>PROFILE DETAILS</span></div><dl class="facts">${facts.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
 <section class="content-section"><div class="section-heading"><h2>個人經歷</h2><span>PERSONAL EXPERIENCE</span></div>${expList(personal,sources,false)}</section>
 <section class="content-section"><div class="section-heading"><h2>團體經歷</h2><span>GROUP EXPERIENCE</span></div>${expList(group,sources,false)}</section>${notes.length?`<section class="content-section"><div class="section-heading"><h2>資料備註</h2><span>EDITORIAL NOTES</span></div>${expList(notes,sources,false)}</section>`:''}
-<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="全部" aria-pressed="true">全部</button><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const media=w.image?'<img class="work-gallery-image" src="'+esc(w.image)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
-const workFilters=profile.querySelector(".work-category-filters");if(workFilters){workFilters.addEventListener("click",e=>{const btn=e.target.closest("button[data-work-filter]");if(!btn)return;const selected=btn.dataset.workFilter;workFilters.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));profile.querySelectorAll(".work-gallery-card").forEach(card=>{card.hidden=selected!=="全部"&&card.dataset.workCategory!==selected;});});}
+<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視" aria-pressed="true">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const media=w.image?'<img class="work-gallery-image" src="'+esc(w.image)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
+const workFilters=profile.querySelector(".work-category-filters");if(workFilters){const workCards=[...profile.querySelectorAll(".work-gallery-card")];const applyWorkFilter=selected=>{workFilters.querySelectorAll("button[data-work-filter]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.workFilter===selected)));workCards.forEach(card=>{card.hidden=card.dataset.workCategory!==selected;});};applyWorkFilter("影視");workFilters.addEventListener("click",e=>{const btn=e.target.closest("button[data-work-filter]");if(!btn)return;applyWorkFilter(btn.dataset.workFilter);});}
 `;}
 if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany(['./members.json',{path:'./works.json',options:{optional:true}},{path:'./experiences.json',options:{optional:true}},{path:'./sources.json',options:{optional:true}},{path:'./podcasts.json',options:{optional:true}}]).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
 </script><script src="assets/js/common.js"></script>
