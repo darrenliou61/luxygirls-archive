@@ -229,11 +229,42 @@
       color: #f3f1ee;
     }
 
-    @media (max-width: 700px) {
-      .podcast-detail-meta {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
+    /* Podcast 單集頁統一採用 Luxy黑白宮的黑底、細線與銅金文字系統 */
+    .podcast-detail{width:min(930px,calc(100% - 36px));max-width:930px;margin:0 auto;padding:42px 0 80px;color:#f3f1ee}
+    .podcast-back{display:inline-block;margin:0 0 28px;color:#e58b55;font-size:14px;text-decoration:none}
+    .podcast-back:hover{color:#f3a36e}
+    .podcast-detail-hero{display:block;margin:0 0 34px;padding:24px 0 30px;border-top:1px solid #45413d;border-bottom:1px solid #45413d}
+    .podcast-detail-category{display:inline-block;padding:0;margin:0 0 14px;border:0;border-radius:0;background:transparent;color:#e58b55;font-size:12px;letter-spacing:.14em}
+    .podcast-detail-title{margin:8px 0 18px;font:600 clamp(28px,4.5vw,40px)/1.4 "Noto Sans TC",sans-serif;color:#f3f1ee}
+    .podcast-detail-series{margin:0 0 12px;color:#c8c5c0;font-size:16px;line-height:1.8}
+    .podcast-detail-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:24px;border-top:1px solid #45413d}
+    .podcast-meta-item{padding:14px 0;border:0;border-bottom:1px solid #45413d;border-radius:0;background:transparent}
+    .podcast-meta-label{display:block;margin:0 0 5px;color:#e58b55;font-size:12px;letter-spacing:.08em}
+    .podcast-meta-value{display:block;color:#f3f1ee;font-size:15px;line-height:1.7;overflow-wrap:anywhere}
+    .podcast-detail-section{margin-top:38px;padding-top:24px;border-top:1px solid #45413d}
+    .podcast-detail-section h2{margin:0 0 18px;color:#f3f1ee;font:600 24px/1.45 "Noto Sans TC",sans-serif}
+    .podcast-description{color:#c8c5c0;font-size:16px;line-height:1.95;white-space:pre-wrap}
+    .podcast-player{display:block;width:100%;aspect-ratio:16/9;border:1px solid #45413d;border-radius:0;background:#101010}
+    .podcast-link-list{display:flex;flex-wrap:wrap;gap:12px 24px}
+    .podcast-action-link{display:inline-block;padding:0 0 5px;border:0;border-bottom:1px solid #e58b55;border-radius:0;background:transparent;color:#e58b55;font-size:15px;text-decoration:none;transition:color .2s,border-color .2s}
+    .podcast-action-link:hover{background:transparent;color:#f3a36e;border-color:#f3a36e}
+    .podcast-member-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:0 24px}
+    .podcast-member-card{display:block;padding:14px 0;border:0;border-bottom:1px solid #45413d;border-radius:0;background:transparent;color:#f3f1ee;text-decoration:none;transition:color .2s}
+    .podcast-member-card:hover{transform:none;box-shadow:none;color:#e58b55}
+    .podcast-member-name{font-size:16px;font-weight:500}
+    .podcast-member-handle{margin-top:5px;color:#a9a39c;font-size:13px;overflow-wrap:anywhere}
+    .podcast-source-list{display:grid;gap:0}
+    .podcast-source-item{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px 0;border:0;border-bottom:1px solid #45413d;border-radius:0;background:transparent}
+    .podcast-source-info{display:flex;align-items:center;gap:14px;min-width:0}
+    .podcast-source-icon{display:flex;align-items:center;justify-content:center;width:34px;height:34px;flex-shrink:0;border:1px solid #59402f;border-radius:0;background:transparent;color:#e58b55;font-size:17px}
+    .podcast-source-name{color:#f3f1ee;font-size:15px;font-weight:500;line-height:1.6}
+    .podcast-source-note{margin-top:3px;color:#a9a39c;font-size:13px}
+    .podcast-source-link{color:#e58b55;text-decoration:none;font-size:13px;white-space:nowrap}
+    .podcast-source-link:hover{text-decoration:underline}
+    .podcast-empty,.podcast-error{padding:48px 0;text-align:left;color:#aaa;border-top:1px solid #45413d;line-height:1.9}
+    .podcast-error h2{color:#f3f1ee}
+    @media(max-width:700px){.podcast-detail{padding:38px 0 72px}.podcast-detail-meta{grid-template-columns:1fr}.podcast-detail-section h2{font-size:22px}.podcast-description{font-size:15px}.podcast-source-item{align-items:flex-start}}
+
   </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
