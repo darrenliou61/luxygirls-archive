@@ -716,27 +716,10 @@
       }
 
       try {
-        const [podcastResponse, memberResponse] =
-          await Promise.all([
-            fetch("podcasts.json", { cache: "no-store" }),
-            fetch("members.json", { cache: "no-store" })
-          ]);
-
-        if (!podcastResponse.ok || !memberResponse.ok) {
-          throw new Error("資料檔案讀取失敗");
-        }
-
-        const [podcasts, members] = await Promise.all([
-          podcastResponse.json(),
-          memberResponse.json()
+        const [podcasts, members] = await LuxyData.loadMany([
+          "podcasts.json",
+          "members.json"
         ]);
-
-        if (
-          !Array.isArray(podcasts) ||
-          !Array.isArray(members)
-        ) {
-          throw new Error("資料格式不正確");
-        }
 
         const podcast = podcasts.find(
           item => item.id === id
