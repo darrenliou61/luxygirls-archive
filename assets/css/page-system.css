@@ -303,3 +303,21 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     font-size:14px!important;line-height:1.5!important;
   }
 }
+
+/* NAV ACTIVE STATE — only the current page is highlighted. */
+body .archive-sidebar .side-nav a{
+  color:#d0ceca!important;
+}
+body .archive-sidebar .side-nav a[aria-current="page"]{
+  color:#e58b55!important;
+}
+@media(hover:hover){
+  body .archive-sidebar .side-nav a:hover:not([aria-current="page"]){
+    color:#d0ceca!important;
+  }
+}
+@media(hover:none){
+  body .archive-sidebar .side-nav a:hover:not([aria-current="page"]){
+    color:#d0ceca!important;
+  }
+}
