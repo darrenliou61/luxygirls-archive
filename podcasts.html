@@ -47,10 +47,10 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 <main class="archive-page">
 <p class="eyebrow">PODCAST / AUDIO ARCHIVE</p>
 <h1>Podcast</h1>
-<p class="archive-intro">整理 LuxyGirls 團體節目、團員節目及成員受訪節目。以節目封面、標題與日期呈現，點選卡片即可查看節目介紹及單集資料。</p>
+<p class="archive-intro">整理 LuxyGirls 團體節目、成員節目及成員受訪節目。以節目封面、標題與日期呈現，點選卡片即可查看節目介紹及單集資料。</p>
 <div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
 <button type="button" data-filter="group" aria-pressed="true">團體節目</button>
-<button type="button" data-filter="member" aria-pressed="false">團員節目</button>
+<button type="button" data-filter="member" aria-pressed="false">成員節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受訪節目</button>
 </div>
 <div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題" aria-label="搜尋 Podcast"></div>
@@ -90,10 +90,10 @@ function render() {
  if (filter === 'group' || filter === 'member') {
   const category = filter === 'group' ? 'group' : 'member';
   const rows = seriesItems.filter(item => item.category === category).filter(item => [item.title,item.titleEn,item.description].join(' ').toLocaleLowerCase().includes(query));
-  $('count').textContent = '目前收錄 ' + rows.length + (filter === 'group' ? ' 個團體節目' : ' 個團員節目');
+  $('count').textContent = '目前收錄 ' + rows.length + (filter === 'group' ? ' 個團體節目' : ' 個成員節目');
   $('list').innerHTML = rows.length ? rows.map(series => {
    const episodeCount = items.filter(item => item.category === category && (item.seriesId === series.id || item.series === series.title) && item.episode !== '節目').length;
-   const label = filter === 'group' ? '團體自製節目' : '團員節目';
+   const label = filter === 'group' ? '團體自製節目' : '成員節目';
    const countText = episodeCount ? ' · '+episodeCount+' 集' : '';
    const related = items.filter(ep => ep.category === category && (ep.seriesId === series.id || ep.series === series.title)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
    const cover = related.map(thumbFor).find(Boolean) || '';
