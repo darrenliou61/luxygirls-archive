@@ -80,7 +80,7 @@
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-4">
+<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-1">
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261215-1">
 <style id="group-typography-unified">
 /* Group page typography aligned to the homepage/site type system */
@@ -335,7 +335,7 @@ body.archive-group-page .timeline .year-range>span{
  }
 }
 </style>
-<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261214-1"></head>
+<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"></head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="./index.html">LUXYGIRLS ARCHIVE<small>UNOFFICIAL PUBLIC INFORMATION ARCHIVE</small></a>
@@ -365,5 +365,5 @@ body.archive-group-page .timeline .year-range>span{
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 LuxyData.load('./members.json').then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
 </script>
-<script src="assets/js/common.js?v=20261214-2"></script>
+<script src="assets/js/common.js?v=20261215-1"></script>
 </body></html>
