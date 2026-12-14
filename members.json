@@ -57,7 +57,7 @@
       "https://jkforum.net/thread-15858907-1-1.html",
       "https://jkforum.net/thread-15849972-1-1.html"
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-14",
     "roleIds": [
       "role-16",
       "role-03",
@@ -74,7 +74,10 @@
       "source-005",
       "source-004"
     ],
-    "works": []
+    "works": [
+      "work-xixi-01",
+      "work-xixi-02"
+    ]
   },
   {
     "handle": "lenna4726",
