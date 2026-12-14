@@ -249,7 +249,12 @@
     "type": "dance-video",
     "creditStatus": "iDance Studio 官方合作影片；Becca 列為 Dancer，Zoey 擔任編舞",
     "date": "2020-05-30",
-    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg"
+    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+    "sources": [
+      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
+    ],
+    "category": "舞蹈／影片"
   },
   {
     "id": "work-xixi-01",
@@ -671,6 +676,856 @@
       "https://jhuphotographer.smugmug.com/Personal-photo/20250909"
     ],
     "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--VRBo0AvRi7E",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=VRBo0AvRi7E",
+    "sources": [
+      "https://www.youtube.com/watch?v=VRBo0AvRi7E"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--JdYHRSS6cE4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=JdYHRSS6cE4",
+    "sources": [
+      "https://www.youtube.com/watch?v=JdYHRSS6cE4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--hyN-3uea4zQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=hyN-3uea4zQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=hyN-3uea4zQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--YLLkU2d3BBQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=YLLkU2d3BBQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=YLLkU2d3BBQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A6_UAkk1Hpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=A6_UAkk1Hpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=A6_UAkk1Hpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--ezBj1ZjYMHM",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ezBj1ZjYMHM",
+    "sources": [
+      "https://www.youtube.com/watch?v=ezBj1ZjYMHM"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--c-3AaQtOuDc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=c-3AaQtOuDc",
+    "sources": [
+      "https://www.youtube.com/watch?v=c-3AaQtOuDc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--KieLRgRY0L0",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=KieLRgRY0L0",
+    "sources": [
+      "https://www.youtube.com/watch?v=KieLRgRY0L0"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--e72K4u-ZEJg",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+    "sources": [
+      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A8iv9ZxDnrA",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=A8iv9ZxDnrA",
+    "sources": [
+      "https://www.youtube.com/watch?v=A8iv9ZxDnrA"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--pBAIB3mo7eI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=pBAIB3mo7eI",
+    "sources": [
+      "https://www.youtube.com/watch?v=pBAIB3mo7eI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--qy5ycpBKrSI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=qy5ycpBKrSI",
+    "sources": [
+      "https://www.youtube.com/watch?v=qy5ycpBKrSI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--Pr6C7vOp4uk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=Pr6C7vOp4uk",
+    "sources": [
+      "https://www.youtube.com/watch?v=Pr6C7vOp4uk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--NvqH8Y4DY6I",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=NvqH8Y4DY6I",
+    "sources": [
+      "https://www.youtube.com/watch?v=NvqH8Y4DY6I"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--0lDzkuw9SmQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=0lDzkuw9SmQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=0lDzkuw9SmQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--ufW3OXH1ZgQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ufW3OXH1ZgQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=ufW3OXH1ZgQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--jsPpTCQYt5o",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=jsPpTCQYt5o",
+    "sources": [
+      "https://www.youtube.com/watch?v=jsPpTCQYt5o"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--s-Et2fFIIKQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=s-Et2fFIIKQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=s-Et2fFIIKQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--lrQ4wN1LF7k",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=lrQ4wN1LF7k",
+    "sources": [
+      "https://www.youtube.com/watch?v=lrQ4wN1LF7k"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--naP_qZ-ZO3M",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=naP_qZ-ZO3M",
+    "sources": [
+      "https://www.youtube.com/watch?v=naP_qZ-ZO3M"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--FCQQCTagaSs",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=FCQQCTagaSs",
+    "sources": [
+      "https://www.youtube.com/watch?v=FCQQCTagaSs"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--QNg4PMi9r0k",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=QNg4PMi9r0k",
+    "sources": [
+      "https://www.youtube.com/watch?v=QNg4PMi9r0k"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--jV_zrRPogs4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=jV_zrRPogs4",
+    "sources": [
+      "https://www.youtube.com/watch?v=jV_zrRPogs4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--fTgdreGdsrs",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=fTgdreGdsrs",
+    "sources": [
+      "https://www.youtube.com/watch?v=fTgdreGdsrs"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--GiqHuahPAgk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=GiqHuahPAgk",
+    "sources": [
+      "https://www.youtube.com/watch?v=GiqHuahPAgk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--4o6hxNGTQGg",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=4o6hxNGTQGg",
+    "sources": [
+      "https://www.youtube.com/watch?v=4o6hxNGTQGg"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--mMySiyKhdx8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=mMySiyKhdx8",
+    "sources": [
+      "https://www.youtube.com/watch?v=mMySiyKhdx8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--p9IF9j45TVc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=p9IF9j45TVc",
+    "sources": [
+      "https://www.youtube.com/watch?v=p9IF9j45TVc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--UyBDd2pVbpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=UyBDd2pVbpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=UyBDd2pVbpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--E3lGGGRz3z8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=E3lGGGRz3z8",
+    "sources": [
+      "https://www.youtube.com/watch?v=E3lGGGRz3z8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--EbexVsX7LJo",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=EbexVsX7LJo",
+    "sources": [
+      "https://www.youtube.com/watch?v=EbexVsX7LJo"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--cKgK57LlVt0",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=cKgK57LlVt0",
+    "sources": [
+      "https://www.youtube.com/watch?v=cKgK57LlVt0"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--t6T1py7eUpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=t6T1py7eUpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=t6T1py7eUpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--F5iJQxozDJo",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=F5iJQxozDJo",
+    "sources": [
+      "https://www.youtube.com/watch?v=F5iJQxozDJo"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--SXitSE9DLyY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=SXitSE9DLyY",
+    "sources": [
+      "https://www.youtube.com/watch?v=SXitSE9DLyY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--oFfpHfA3ZYY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=oFfpHfA3ZYY",
+    "sources": [
+      "https://www.youtube.com/watch?v=oFfpHfA3ZYY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A4FA-qdbOSA",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=A4FA-qdbOSA",
+    "sources": [
+      "https://www.youtube.com/watch?v=A4FA-qdbOSA"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--a1LPyWEM8Ns",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=a1LPyWEM8Ns",
+    "sources": [
+      "https://www.youtube.com/watch?v=a1LPyWEM8Ns"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--x3lrNJb2Ae4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=x3lrNJb2Ae4",
+    "sources": [
+      "https://www.youtube.com/watch?v=x3lrNJb2Ae4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--bhzMtkl9lnM",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=bhzMtkl9lnM",
+    "sources": [
+      "https://www.youtube.com/watch?v=bhzMtkl9lnM"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--JQmmWIJLcY8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=JQmmWIJLcY8",
+    "sources": [
+      "https://www.youtube.com/watch?v=JQmmWIJLcY8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--C_fudI6LinI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=C_fudI6LinI",
+    "sources": [
+      "https://www.youtube.com/watch?v=C_fudI6LinI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-yIwPEP4Yd6s",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=yIwPEP4Yd6s",
+    "sources": [
+      "https://www.youtube.com/watch?v=yIwPEP4Yd6s"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-OuOKGCbgEuU",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=OuOKGCbgEuU",
+    "sources": [
+      "https://www.youtube.com/watch?v=OuOKGCbgEuU"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-XsWbds9su_o",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=XsWbds9su_o",
+    "sources": [
+      "https://www.youtube.com/watch?v=XsWbds9su_o"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-lOplkyhiWUE",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=lOplkyhiWUE",
+    "sources": [
+      "https://www.youtube.com/watch?v=lOplkyhiWUE"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-4q8DrPogZxc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=4q8DrPogZxc",
+    "sources": [
+      "https://www.youtube.com/watch?v=4q8DrPogZxc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-VfnfGIN1FIA",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=VfnfGIN1FIA",
+    "sources": [
+      "https://www.youtube.com/watch?v=VfnfGIN1FIA"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-8QNAsMtnKd8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=8QNAsMtnKd8",
+    "sources": [
+      "https://www.youtube.com/watch?v=8QNAsMtnKd8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-AZPABaP6kPY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈／影片",
+    "programName": "iDance Studio",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=AZPABaP6kPY",
+    "sources": [
+      "https://www.youtube.com/watch?v=AZPABaP6kPY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
     "updatedAt": "2026-12-14"
   }
 ]
