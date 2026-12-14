@@ -616,3 +616,75 @@ body.archive-member-page .site-footer{
   body.archive-members-page .member-grid{grid-template-columns:1fr!important}
   body.archive-member-page .facts{grid-template-columns:1fr 1fr!important}
 }
+
+
+/* FINAL MOBILE WIDTH ALIGNMENT — match homepage's 17px side gutter */
+@media(max-width:760px){
+  body.archive-group-page main,
+  body.archive-members-page main,
+  body.archive-member-page main{
+    width:auto!important;
+    max-width:none!important;
+    margin:0!important;
+    padding:30px 17px 48px!important;
+  }
+  body.archive-group-page main > .hero,
+  body.archive-members-page main > .hero,
+  body.archive-members-page main > .toolbar,
+  body.archive-members-page main > .section,
+  body.archive-member-page main > .profile-hero{
+    width:100%!important;
+    max-width:none!important;
+    margin-left:0!important;
+    margin-right:0!important;
+  }
+  body.archive-group-page .hero-inner{
+    width:100%!important;
+    max-width:none!important;
+    padding:38px 0 34px!important;
+  }
+  body.archive-group-page .content{
+    width:100%!important;
+    max-width:none!important;
+    padding-left:0!important;
+    padding-right:0!important;
+  }
+  body.archive-members-page .hero{
+    padding:42px 0 32px!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:24px!important;
+  }
+  body.archive-members-page .toolbar{
+    padding:0 0 24px!important;
+    margin:0!important;
+  }
+  body.archive-members-page .section{
+    padding:8px 0 60px!important;
+  }
+  body.archive-members-page .member-grid{
+    width:100%!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+  body.archive-member-page .profile-hero{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+@media(max-width:390px){
+  body.archive-group-page main,
+  body.archive-members-page main,
+  body.archive-member-page main{
+    padding-left:17px!important;
+    padding-right:17px!important;
+  }
+}
+/* Prevent the oversized decorative group monogram from forcing horizontal overflow */
+body.archive-group-page .hero-mark{
+  max-width:100%;
+  overflow:hidden;
+  right:0!important;
+}
+body.archive-group-page,
+body.archive-members-page,
+body.archive-member-page{
+  overflow-x:hidden;
+}
