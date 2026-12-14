@@ -411,7 +411,7 @@ body:not(.home-page) .archive-title-panel{
   align-items:flex-start;
   justify-content:flex-start;
   width:100%;
-  max-width:800px;
+  max-width:var(--lga-content-width);
   min-height:320px;
   margin:0 auto 30px;
   padding:38px 40px;
@@ -511,5 +511,47 @@ body:not(.home-page) .archive-title-panel .hero-copy{
     min-width:0!important;
     margin-left:auto!important;
     margin-right:auto!important;
+  }
+}
+
+/* Final shared navigation and introduction typography rules. */
+body .archive-sidebar .side-nav a,
+body .archive-sidebar .side-nav a:link,
+body .archive-sidebar .side-nav a:visited,
+body .archive-sidebar .side-nav a:hover,
+body .archive-sidebar .side-nav a:focus,
+body .archive-sidebar .side-nav a[aria-current="page"]{
+  text-decoration:none!important;
+  text-decoration-line:none!important;
+}
+body:not(.home-page) .archive-title-panel{
+  width:100%!important;
+  max-width:var(--lga-content-width)!important;
+  box-sizing:border-box!important;
+}
+body:not(.home-page) .archive-title-panel > p:not(.eyebrow),
+body:not(.home-page) .archive-title-panel .archive-intro,
+body:not(.home-page) .archive-title-panel .page-intro,
+body:not(.home-page) .archive-title-panel .hero-copy{
+  width:100%!important;
+  max-width:700px!important;
+  margin:0!important;
+  color:var(--lga-body)!important;
+  font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
+  text-align:left!important;
+  letter-spacing:0!important;
+}
+@media(max-width:760px){
+  body:not(.home-page) .archive-title-panel{
+    width:100%!important;
+    max-width:100%!important;
+    padding:26px 22px!important;
+  }
+  body:not(.home-page) .archive-title-panel > p:not(.eyebrow),
+  body:not(.home-page) .archive-title-panel .archive-intro,
+  body:not(.home-page) .archive-title-panel .page-intro,
+  body:not(.home-page) .archive-title-panel .hero-copy{
+    font-size:15px!important;
+    line-height:1.9!important;
   }
 }
