@@ -1,0 +1,28 @@
+/* Definitive content frame alignment: mirror homepage .main-inner */
+:root{--lga-frame-width:790px;--lga-sidebar-width:258px}
+@media(min-width:761px){
+ body.archive-group-page main,body.archive-members-page main,body:not(.home-page) main.archive-page{
+  width:calc(100% - var(--lga-sidebar-width))!important;max-width:none!important;
+  margin:0 0 0 var(--lga-sidebar-width)!important;padding:40px 34px 60px!important;
+ }
+ body.archive-group-page main>.hero,body.archive-group-page main>.content,body.archive-group-page main>.roster,
+ body.archive-members-page main>.hero,body.archive-members-page main>.toolbar,body.archive-members-page main>.section,
+ body:not(.home-page) main.archive-page>*{
+  display:block;box-sizing:border-box!important;width:100%!important;max-width:var(--lga-frame-width)!important;
+  margin-left:auto!important;margin-right:auto!important;
+ }
+ body.archive-group-page main>.hero .hero-inner,body.archive-group-page main>.content,body.archive-group-page main>.roster .content{
+  width:100%!important;max-width:100%!important;
+ }
+ body.archive-group-page main>.roster .content{padding-left:0!important;padding-right:0!important}
+ body.archive-members-page main>.hero{margin-bottom:30px!important}
+ body.archive-members-page main>.toolbar,body.archive-members-page main>.section{margin-top:0!important}
+}
+@media(max-width:760px){
+ body.archive-group-page main,body.archive-members-page main,body:not(.home-page) main.archive-page{
+  width:100%!important;max-width:none!important;margin:0!important;padding:30px 17px 48px!important;
+ }
+ body.archive-group-page main>*,body.archive-members-page main>*,body:not(.home-page) main.archive-page>*{
+  box-sizing:border-box!important;width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;
+ }
+}
