@@ -53,7 +53,7 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 <button type="button" data-filter="member" aria-pressed="false">成員節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受訪節目</button>
 </div>
-<div class="podcast-tools"><input id="search" type="search" placeholder="搜尋節目、集數或標題" aria-label="搜尋 Podcast"></div>
+
 <div id="count" class="archive-count" aria-live="polite">載入中…</div>
 <section id="list" class="podcast-grid" aria-label="Podcast 單集列表"><div class="podcast-empty">正在載入 Podcast…</div></section>
 </main>
@@ -86,7 +86,7 @@ function galleryCard(href,title,meta,date,image,kind) {
   '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(meta||'Podcast')+(date?' · '+escapeHTML(date):'')+'</small></div></a>';
 }
 function render() {
- const query = $('search').value.trim().toLocaleLowerCase();
+ const query = '';
  if (filter === 'group' || filter === 'member') {
   const category = filter === 'group' ? 'group' : 'member';
   const rows = seriesItems.filter(item => item.category === category).filter(item => [item.title,item.titleEn,item.description].join(' ').toLocaleLowerCase().includes(query));
@@ -117,7 +117,7 @@ function render() {
 async function load() {
  try {
   const [podcastData,seriesData,memberData] = await LuxyData.loadMany([
-   './podcasts.json?v=6',
+   './podcasts.json?v=7',
    './podcast-groups.json?v=6',
    './members.json?v=5'
   ]);
