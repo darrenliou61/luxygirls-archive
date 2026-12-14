@@ -725,9 +725,9 @@ body:has(.lga-topbar) .archive-title-panel .archive-intro{
    Page-specific content structures remain intact.
    ========================================================= */
 body:not(.home-page){
-  --lga-side:303px;
-  --lga-content:930px;
-  --lga-gutter:40px;
+  --lga-side:258px;
+  --lga-content:790px;
+  --lga-gutter:34px;
   background:#050505!important;
   color:#f3f1ee!important;
 }
@@ -738,7 +738,7 @@ body:not(.home-page) .archive-sidebar{
   width:var(--lga-side)!important;
   height:100vh!important;
   min-height:100vh!important;
-  padding:33px 29px 40px!important;
+  padding:28px 25px 34px!important;
   flex-direction:column!important;
   align-items:center!important;
   justify-content:flex-start!important;
@@ -747,12 +747,12 @@ body:not(.home-page) .archive-sidebar{
   border-bottom:0!important;
   z-index:1000!important;
 }
-body:not(.home-page) .archive-sidebar .brand-mark{width:68px!important;height:82px!important;margin:0 auto 14px!important;color:#e58b55!important}
-body:not(.home-page) .archive-sidebar .brand-mark svg{width:66px!important;height:78px!important}
-body:not(.home-page) .archive-sidebar .brand-title{font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;color:#f3f1ee!important;text-align:center!important;margin:0!important}
-body:not(.home-page) .archive-sidebar .brand-subtitle{font:400 14px/1.8 "Noto Sans TC",sans-serif!important;color:#b9b7b3!important;text-align:center!important;margin:9px 0 0!important}
+body:not(.home-page) .archive-sidebar .brand-mark{width:58px!important;height:70px!important;margin:0 auto 12px!important;color:#e58b55!important}
+body:not(.home-page) .archive-sidebar .brand-mark svg{width:56px!important;height:66px!important}
+body:not(.home-page) .archive-sidebar .brand-title{font:600 16px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;color:#f3f1ee!important;text-align:center!important;margin:0!important}
+body:not(.home-page) .archive-sidebar .brand-subtitle{font:400 12px/1.8 "Noto Sans TC",sans-serif!important;color:#b9b7b3!important;text-align:center!important;margin:9px 0 0!important}
 body:not(.home-page) .archive-sidebar .side-nav{display:grid!important;grid-template-columns:1fr!important;gap:0!important;width:100%!important;margin:auto 0!important;overflow:visible!important}
-body:not(.home-page) .archive-sidebar .side-nav a{display:block!important;text-align:center!important;white-space:normal!important;padding:14px 9px!important;color:#d0ceca!important;font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;border:0!important;background:transparent!important}
+body:not(.home-page) .archive-sidebar .side-nav a{display:block!important;text-align:center!important;white-space:normal!important;padding:14px 9px!important;color:#d0ceca!important;font:400 14px/1.6 "Noto Sans TC",sans-serif!important;border:0!important;background:transparent!important}
 body:not(.home-page) .archive-sidebar .side-nav a:hover,
 body:not(.home-page) .archive-sidebar .side-nav a[aria-current=page]{color:#e58b55!important}
 body:not(.home-page) .archive-sidebar .side-note{display:block!important;font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;color:#85817c!important;text-align:center!important}
@@ -765,7 +765,7 @@ body:not(.home-page) .media-detail-wrap{
   width:calc(100% - var(--lga-side))!important;
   max-width:none!important;
   margin:0 0 0 var(--lga-side)!important;
-  padding:56px var(--lga-gutter) 70px!important;
+  padding:48px var(--lga-gutter) 60px!important;
   background:#050505!important;
   color:#f3f1ee!important;
 }
@@ -804,7 +804,7 @@ body:not(.home-page) .lga-site-footer{
   background:#090909!important;color:#85817c!important;
   border-top:1px solid #45413d!important;
 }
-body:not(.home-page) .lga-footer-inner{max-width:930px!important;padding:30px 40px 20px!important}
+body:not(.home-page) .lga-footer-inner{max-width:790px!important;padding:30px 34px 20px!important}
 body:not(.home-page) .lga-footer-inner p{color:#b9b7b3!important}
 body:not(.home-page) .lga-footer-inner small{color:#85817c!important}
 body:not(.home-page) .lga-footer-inner nav a{color:#b9b7b3!important}
