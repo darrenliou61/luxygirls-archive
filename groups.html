@@ -82,6 +82,28 @@
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css"><link rel="stylesheet" href="assets/css/page-system.css?v=20261214">
 <link rel="stylesheet" href="assets/css/content-width-fix.css?v=20261214-3">
+<style id="group-timeline-final-fix">
+@media (min-width:761px){
+ body.archive-group-page .timeline{width:100%!important;max-width:930px!important;margin:0 auto!important;position:relative!important}
+ body.archive-group-page .timeline:before{left:148px!important}
+ body.archive-group-page .timeline-item{display:grid!important;grid-template-columns:120px minmax(0,1fr)!important;column-gap:58px!important;align-items:start!important}
+ body.archive-group-page .timeline-item:before{left:142px!important}
+ body.archive-group-page .timeline-year{width:120px!important;display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;gap:2px!important;padding:0 24px 0 0!important;white-space:normal!important;line-height:1.3!important;font-size:18px!important;text-align:right!important}
+ body.archive-group-page .year-range{display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:1px!important;white-space:nowrap!important;line-height:1.15!important}
+ body.archive-group-page .year-range>span{display:block!important}
+ body.archive-group-page .year-range>i{display:block!important;width:1px!important;height:8px!important;margin-right:4px!important;background:currentColor!important;font-style:normal!important}
+}
+@media(max-width:760px){
+ body.archive-group-page .timeline{max-width:100%!important}
+ body.archive-group-page .timeline:before{left:96px!important}
+ body.archive-group-page .timeline-item{grid-template-columns:78px minmax(0,1fr)!important;column-gap:36px!important}
+ body.archive-group-page .timeline-item:before{left:90px!important}
+ body.archive-group-page .timeline-year{display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:2px!important;padding-right:16px!important;white-space:normal!important;font-size:13px!important;line-height:1.3!important}
+ body.archive-group-page .year-range{display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:1px!important;white-space:nowrap!important}
+ body.archive-group-page .year-range>span{display:block!important}
+ body.archive-group-page .year-range>i{display:block!important;width:1px!important;height:7px!important;margin-right:3px!important;background:currentColor!important;font-style:normal!important}
+}
+</style>
 
 </head>
 <body class="archive-group-page">
