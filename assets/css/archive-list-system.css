@@ -38,6 +38,15 @@
 .archive-page .archive-index button[aria-pressed=true]{
   color:var(--lga-list-accent)!important;border-bottom-color:var(--lga-list-accent)!important;
 }
+.archive-page .archive-tabs button:disabled,
+.archive-page .podcast-tabs button:disabled,
+.archive-page .archive-index button:disabled,
+.archive-page .archive-tabs button[aria-disabled=true],
+.archive-page .podcast-tabs button[aria-disabled=true],
+.archive-page .archive-index button[aria-disabled=true]{
+  color:#666!important;border-bottom-color:transparent!important;
+  opacity:.48!important;cursor:not-allowed!important;
+}
 .archive-page .archive-count,
 .archive-page .episode-meta,
 .archive-page .episode-count{
