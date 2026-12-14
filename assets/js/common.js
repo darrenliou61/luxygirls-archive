@@ -12,19 +12,24 @@
   }[page];
   if (pageClass) document.body.classList.add(pageClass);
 
-  // Give every standard archive page the same title-panel treatment.
+  // Use one title-panel treatment where pages have a title and intro pair.
   const archiveMain = document.querySelector('main.archive-page');
   if (archiveMain) {
-    const first = archiveMain.children[0];
-    const second = archiveMain.children[1];
-    const third = archiveMain.children[2];
+    const first = archiveMain.children[0], second = archiveMain.children[1], third = archiveMain.children[2];
     if (first && first.classList.contains('eyebrow') && second && second.tagName === 'H1' && third && third.classList.contains('archive-intro')) {
-      const titlePanel = document.createElement('section');
-      titlePanel.className = 'archive-title-panel';
-      archiveMain.insertBefore(titlePanel, first);
-      titlePanel.append(first, second, third);
+      const panel = document.createElement('section'); panel.className = 'archive-title-panel';
+      archiveMain.insertBefore(panel, first); panel.append(first, second, third);
     }
   }
+  document.querySelectorAll('main.page').forEach(function(main) {
+    const first = main.children[0], second = main.children[1];
+    if (first && first.tagName === 'H1' && second && second.classList.contains('page-intro')) {
+      const panel = document.createElement('section'); panel.className = 'archive-title-panel';
+      main.insertBefore(panel, first); panel.append(first, second);
+    }
+  });
+  const mediaHeading = document.querySelector('main.media-page > .media-heading');
+  if (mediaHeading) mediaHeading.classList.add('archive-title-panel');
 
   const navItems = [
     ['首頁', 'index.html'],
