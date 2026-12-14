@@ -405,3 +405,80 @@ body:not(.home-page).archive-members-page main > .hero.archive-title-panel .stat
  body:not(.home-page) .archive-title-panel h1{font-size:29px!important}
  body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-mark{right:-20px!important;top:0!important;font-size:130px!important}
 }
+
+
+/* =========================================================
+   SIDEBAR TYPOGRAPHY — exact index.html reference.
+   Keep desktop and mobile typography identical on every page.
+   Homepage values:
+   Desktop: title 19px, subtitle 14px, nav 16.5px, note 12px.
+   Mobile: title 14px, subtitle 10px, nav 11px.
+   ========================================================= */
+body:not(.home-page) .archive-sidebar,
+body:not(.home-page) .archive-sidebar *{
+  font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+}
+@media(min-width:761px){
+  body:not(.home-page) .archive-sidebar .brand-title{
+    font-size:19px!important;font-weight:600!important;line-height:normal!important;
+    letter-spacing:.04em!important;text-align:center!important;margin:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-subtitle{
+    font-size:14px!important;font-weight:400!important;line-height:1.8!important;
+    letter-spacing:normal!important;text-align:center!important;margin:9px 0 0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-nav{
+    display:grid!important;grid-template-columns:1fr!important;gap:0!important;
+    align-items:stretch!important;justify-content:initial!important;
+    width:100%!important;margin:auto 0!important;padding:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-nav a{
+    display:block!important;white-space:normal!important;
+    font-size:16.5px!important;font-weight:400!important;line-height:normal!important;
+    letter-spacing:normal!important;text-align:center!important;
+    padding:14px 9px!important;margin:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-note{
+    display:block!important;font-size:12px!important;font-weight:400!important;
+    line-height:1.8!important;letter-spacing:normal!important;
+    text-align:center!important;margin:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-note a{
+    font:inherit!important;color:#b9a08b!important;
+    text-decoration:underline!important;text-underline-offset:3px!important;
+  }
+}
+@media(max-width:760px){
+  body:not(.home-page) .archive-sidebar{
+    padding:17px 18px 12px!important;
+    align-items:center!important;text-align:center!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-mark{
+    width:40px!important;height:45px!important;margin:0 auto 4px!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-mark svg{
+    width:36px!important;height:42px!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-title{
+    font-size:14px!important;font-weight:600!important;line-height:normal!important;
+    letter-spacing:.04em!important;text-align:center!important;margin:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-subtitle{
+    font-size:10px!important;font-weight:400!important;line-height:1.8!important;
+    letter-spacing:normal!important;text-align:center!important;margin:3px 0 0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-nav{
+    display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
+    justify-content:center!important;align-items:center!important;
+    gap:8px!important;width:100%!important;max-width:100%!important;
+    margin:13px 0 0!important;padding:0!important;
+    overflow-x:auto!important;overflow-y:hidden!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-nav a{
+    display:block!important;flex:0 0 auto!important;white-space:nowrap!important;
+    font-size:11px!important;font-weight:400!important;line-height:normal!important;
+    letter-spacing:normal!important;text-align:center!important;
+    padding:7px 5px!important;margin:0!important;
+  }
+  body:not(.home-page) .archive-sidebar .side-note{display:none!important}
+}
