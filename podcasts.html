@@ -57,6 +57,7 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 </main>
 <div id="site-footer"></div>
 <script src="assets/js/common.js"></script>
+<script src="assets/js/youtube-thumbnail.js?v=1"></script>
 <script>
 (() => {
 'use strict';
@@ -68,11 +69,7 @@ let seriesItems = [];
 let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
 function thumbFor(item) {
- const direct = item.image || item.imageBackup || '';
- if (direct) return direct;
- const url = item.videoUrl || '';
- const match = url.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
- return match ? 'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg' : '';
+ return window.LuxyYouTubeThumbnail.thumbnail(item.videoUrl,item.url,item.sources||[]) || item.image || item.imageBackup || '';
 }
 function matches(item) {
  if (filter === 'group') return item.category === 'group' || item.category === 'subgroup' || item.category === 'original';
