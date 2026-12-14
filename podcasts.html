@@ -26,16 +26,23 @@
 .podcast-tools{margin:14px 0}
 .podcast-tools input{width:100%;padding:13px 14px;border:1px solid #45413d;background:#101010;color:#f3f1ee}
 .archive-count{margin:12px 0 18px;color:#aaa}
-.podcast-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.podcast-card{display:block;min-width:0;padding:17px 18px;border:1px solid #45413d;background:#101010;color:#f3f1ee;text-decoration:none;transition:border-color .2s,background .2s}
-.podcast-card:hover{border-color:#e58b55;background:#151311}
+.podcast-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;width:100%;align-items:stretch}
+.podcast-card{position:relative;display:block;min-width:0;aspect-ratio:1.25/1;padding:0!important;overflow:hidden;border:1px solid #45413d!important;background:#101010;color:#f3f1ee;text-decoration:none;transition:border-color .2s}
+.podcast-card:hover{border-color:#e58b55!important}
 .podcast-card:focus-visible{outline:2px solid #e58b55;outline-offset:3px}
-.podcast-card-copy{padding:0}
-.podcast-card-copy h2{font-size:17px!important;line-height:1.55!important;margin:0 0 8px;color:#f3f1ee!important}
+.podcast-card .gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.78);transition:transform .45s,filter .3s}
+.podcast-card .gallery-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#262321,#101010 60%,#1c1b1a);color:#e58b55}
+.podcast-card .gallery-fallback .gallery-mark{font:italic 38px/.95 "Playfair Display",serif;opacity:.9}
+.podcast-card .gallery-fallback .gallery-kind{font-size:11px;letter-spacing:.18em;color:#b9b7b3}
+.podcast-card .gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;background:rgba(5,5,5,.82);color:#fff;min-height:68px;display:flex;flex-direction:column;justify-content:center}
+.podcast-card .gallery-overlay h2{font-size:16px!important;line-height:1.55!important;margin:0;color:#fff!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.podcast-card .gallery-overlay small{font-size:13px;color:#d0ceca;margin-top:4px}
+.podcast-card:hover .gallery-image{transform:scale(1.045);filter:saturate(1)}
 .podcast-card-meta{font-size:12px;color:#aaa;line-height:1.7}
 .podcast-card-people{font-size:12px;color:#c8c5c0;margin-top:7px}
 .podcast-empty,.podcast-error{grid-column:1/-1;padding:24px 0;border-top:1px solid #45413d;color:#aaa;line-height:1.9}
-@media(max-width:600px){.archive-page{padding:30px 0 58px}.podcast-grid{grid-template-columns:1fr;gap:14px}.podcast-card-copy h2{font-size:16px!important}}
+@media(max-width:900px){.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media(max-width:560px){.archive-page{padding:38px 0 72px}.podcast-grid{grid-template-columns:1fr;gap:20px}.podcast-card{aspect-ratio:1.55/1}}
 </style>
 </head>
 <body>
@@ -65,7 +72,7 @@ let members = [];
 let seriesItems = [];
 let filter = 'group';
 const peopleFor = item => [...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id => members.find(member => member.handle === id)).filter(Boolean);
-function matches(item) {
+function thumbFor(item) {\n const direct = item.image || item.imageBackup || '';\n if (direct) return direct;\n const url = item.videoUrl || '';\n const match = url.match(/(?:youtube\\.com\\/(?:watch\\?.*v=|embed\\/)|youtu\\.be\\/)([A-Za-z0-9_-]{11})/);\n return match ? 'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg' : '';\n}\nfunction galleryCard(href,title,kind,date,image,mark) {\n return '<a class="podcast-card" href="'+href+'">'+(image?'<img class="gallery-image" src="'+escapeHTML(image)+'" alt="'+escapeHTML(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback"><span class="gallery-kind">'+escapeHTML(kind)+'</span><span class="gallery-mark">'+escapeHTML(mark)+'</span></div>')+'<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(kind)+' · '+escapeHTML(date||'日期未提供')+'</small></div></a>';\n}\nfunction matches(item) {
  if (filter === 'group') return item.category === 'group';
  if (filter === 'member') return item.category === 'member';
  return item.category === 'guest' || item.legacyCategory === 'guest';
@@ -80,7 +87,10 @@ function render() {
    const episodeCount = items.filter(item => item.category === category && (item.seriesId === series.id || item.series === series.title) && item.episode !== '節目').length;
    const label = filter === 'group' ? '團體自製節目' : '團外節目';
    const countText = episodeCount ? ' · '+episodeCount+' 集' : '';
-   return '<a class="podcast-card" href="podcast-series.html?id='+encodeURIComponent(series.id)+'"><div class="podcast-card-copy"><div class="podcast-card-meta">'+label+countText+'</div><h2>'+escapeHTML(series.title || '未命名節目')+(series.titleEn?'｜'+escapeHTML(series.titleEn):'')+'</h2>'+(series.description?'<div class="podcast-card-people">'+escapeHTML(series.description)+'</div>':'')+'</div></a>';
+   const related = items.filter(ep => ep.category === category && (ep.seriesId === series.id || ep.series === series.title)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+   const cover = related.map(thumbFor).find(Boolean) || '';
+   const date = related.find(ep=>ep.date)?.date || '';
+   return galleryCard('podcast-series.html?id='+encodeURIComponent(series.id),(series.title || '未命名節目')+(series.titleEn?'｜'+series.titleEn:''),label+countText,date,cover,'PODCAST');
   }).join('') : '<div class="podcast-empty">目前沒有符合條件的節目。</div>';
   return;
  }
@@ -93,7 +103,7 @@ function render() {
   const meta = [item.series || 'Podcast',[item.episode,item.part].filter(Boolean).join(' '),item.date || '日期待確認'].filter(Boolean).join(' · ');
   const people = peopleFor(item).map(person => escapeHTML(person.display || person.handle)).join('、');
   const platformLinks = [video ? '<span>YouTube 影音</span>' : '',audio ? '<span>Podcast 音訊</span>' : ''].filter(Boolean).join('　·　');
-  return '<a class="podcast-card" href="podcast-detail.html?id='+encodeURIComponent(item.id)+'"><div class="podcast-card-copy"><div class="podcast-card-meta">'+escapeHTML(meta)+'</div><h2>'+escapeHTML(title)+'</h2>'+(people?'<div class="podcast-card-people">參與：'+people+'</div>':'')+(platformLinks?'<div class="podcast-card-meta" style="margin-top:10px;color:#e58b55">'+platformLinks+'</div>':'')+'</div></a>';
+  return galleryCard('podcast-detail.html?id='+encodeURIComponent(item.id),title,meta,item.date,thumbFor(item),'PODCAST');
  }).join('') : '<div class="podcast-empty">目前沒有符合此分類的紀錄。若尚未找到明確來源，相關人員資訊會先留白。</div>';
 }
 async function load() {
