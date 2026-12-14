@@ -507,4 +507,5 @@ body:not(.home-page) .archive-sidebar *{
  body:not(.home-page) .archive-sidebar .side-note a{
   text-decoration:none!important;text-decoration-line:none!important;
  }
+ body:not(.home-page) .archive-sidebar .side-note{line-height:1.8!important}
 }
