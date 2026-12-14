@@ -978,6 +978,29 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
    Keep desktop and homepage layouts unchanged.
    ========================================================= */
 @media(max-width:760px){
+  /* 手機版所有頁首／導覽索引一律不顯示文字底線 */
+  body:not(.home-page) header a,
+  body:not(.home-page) header nav a,
+  body:not(.home-page) .lga-topbar a,
+  body:not(.home-page) .lga-top-nav a,
+  body:not(.home-page) .archive-sidebar .side-nav a,
+  body:not(.home-page) .site-header a,
+  body:not(.home-page) .site-nav a,
+  body:not(.home-page) .lga-nav a,
+  body:not(.home-page) .nav a{
+    text-decoration:none!important;
+    text-decoration-line:none!important;
+    text-decoration-thickness:0!important;
+    text-underline-offset:0!important;
+  }
+  body:not(.home-page) header a::after,
+  body:not(.home-page) header nav a::after,
+  body:not(.home-page) .lga-top-nav a::after,
+  body:not(.home-page) .archive-sidebar .side-nav a::after{
+    text-decoration:none!important;
+    border-bottom:0!important;
+  }
+
   html,body{
     width:100%!important;
     max-width:100%!important;
