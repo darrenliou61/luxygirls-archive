@@ -386,7 +386,7 @@ body:not(.home-page) .timeline-copy p+p{margin-top:10px!important}
 <footer class="footer">LuxyGirls Archive｜非官方人物百科與粉絲資料庫<br>本網站與 LuxyGirls、經紀公司及節目製作單位無隸屬或合作關係。僅整理公開資訊。</footer>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('./members.json').then(r=>{if(!r.ok)throw Error('members');return r.json()}).then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
+LuxyData.load('./members.json').then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
 </script>
 <script src="assets/js/common.js"></script><script src="assets/js/data.js"></script>
 </body></html>
