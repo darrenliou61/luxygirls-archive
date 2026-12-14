@@ -206,7 +206,8 @@
     ],
     "type": "video",
     "creditStatus": "LuxyGirls 官方企劃；Zoey 負責編舞",
-    "date": "2026-02-16"
+    "date": "2026-02-16",
+    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg"
   },
   {
     "id": "work-qiyana-banana",
@@ -247,6 +248,7 @@
     ],
     "type": "dance-video",
     "creditStatus": "iDance Studio 官方合作影片；Becca 列為 Dancer，Zoey 擔任編舞",
-    "date": "2020-05-30"
+    "date": "2020-05-30",
+    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg"
   }
 ]
