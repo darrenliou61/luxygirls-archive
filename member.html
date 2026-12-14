@@ -36,6 +36,71 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
  .work-title{font-size:16px}.work-meta{font-size:12px}
 }
 
+
+/* Member profile information hierarchy refresh */
+main > .back{
+  font-size:14px!important;font-weight:600!important;letter-spacing:.04em!important;
+  color:#e58b55!important;padding:9px 0!important;margin:5px 0 28px!important;
+}
+main > .back:hover{color:#f3ad7f!important}
+.content-section{padding:48px 0!important}
+.section-heading{
+  padding-bottom:15px!important;margin-bottom:28px!important;
+  border-bottom:1px solid #51483f!important;
+}
+.section-heading h2{
+  font:600 30px/1.35 "Noto Sans TC",sans-serif!important;
+  color:#f3eee7!important;letter-spacing:.02em!important;
+}
+.section-heading span{
+  font:500 11px/1.4 "DM Sans",sans-serif!important;
+  color:#d99a6d!important;letter-spacing:.18em!important;
+}
+.facts{gap:14px!important}
+.facts .fact{
+  min-height:112px!important;padding:18px 18px 20px!important;
+  background:linear-gradient(145deg,#1c1b19,#141414)!important;
+  border:1px solid #494039!important;border-top:2px solid #b8794f!important;
+}
+.facts .fact dt{
+  font:600 13px/1.5 "Noto Sans TC",sans-serif!important;
+  color:#d99a6d!important;letter-spacing:.06em!important;margin-bottom:12px!important;
+}
+.facts .fact dd{
+  font:500 17px/1.75 "Noto Sans TC",sans-serif!important;
+  color:#f2eee8!important;overflow-wrap:anywhere;
+}
+.timeline{gap:14px 18px!important}
+.timeline-item{
+  grid-template-columns:84px minmax(0,1fr)!important;gap:14px!important;
+  align-items:start!important;padding:18px!important;
+  background:#171717!important;border:1px solid #393633!important;
+  border-left:3px solid #b8794f!important;
+}
+.timeline-date{
+  font:600 18px/1.5 "DM Sans","Noto Sans TC",sans-serif!important;
+  color:#e58b55!important;letter-spacing:.02em!important;
+}
+.timeline-description{
+  font:400 15px/1.95 "Noto Sans TC",sans-serif!important;
+  color:#e5e0d8!important;
+}
+.item-sources a{font-size:12px!important;color:#d99a6d!important}
+@media(max-width:560px){
+  main > .back{font-size:13px!important}
+  .content-section{padding:34px 0!important}
+  .section-heading h2{font-size:25px!important}
+  .section-heading span{font-size:9px!important}
+  .facts{gap:10px!important}
+  .facts .fact{min-height:100px!important;padding:14px!important}
+  .facts .fact dt{font-size:12px!important;margin-bottom:8px!important}
+  .facts .fact dd{font-size:15px!important}
+  .timeline{grid-template-columns:1fr!important;gap:10px!important}
+  .timeline-item{grid-template-columns:72px minmax(0,1fr)!important;padding:14px!important;gap:10px!important}
+  .timeline-date{font-size:16px!important}
+  .timeline-description{font-size:14px!important}
+}
+
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-3"><link rel="stylesheet" href="assets/css/page-system.css">
