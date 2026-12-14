@@ -731,6 +731,7 @@ body:not(.home-page){
   background:#050505!important;
   color:#f3f1ee!important;
 }
+@media(min-width:761px){
 body:not(.home-page) .archive-sidebar{
   display:flex!important;
   position:fixed!important;
@@ -757,6 +758,7 @@ body:not(.home-page) .archive-sidebar .side-nav a:hover,
 body:not(.home-page) .archive-sidebar .side-nav a[aria-current=page]{color:#e58b55!important}
 body:not(.home-page) .archive-sidebar .side-note{display:block!important;font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;color:#85817c!important;text-align:center!important}
 body:not(.home-page) .archive-sidebar .side-note a{color:#b9a08b!important;text-decoration:underline!important;text-underline-offset:3px}
+}
 body:not(.home-page) main,
 body:not(.home-page) main.page,
 body:not(.home-page) main.archive-page,
