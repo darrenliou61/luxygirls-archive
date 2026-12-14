@@ -45,5 +45,8 @@
   "eventCount": 0,
   "podcastCount": 82,
   "mediaCount": 30,
-  "podcastSeriesCount": 2
+  "podcastSeriesCount": 2,
+  "sourceCount": 27,
+  "roleCount": 21,
+  "groupCount": 2
 }
