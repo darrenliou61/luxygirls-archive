@@ -12,6 +12,14 @@
   }[page];
   if (pageClass) document.body.classList.add(pageClass);
 
+
+  // The group and member landing heroes are title panels too.
+  // Apply the same shared heading frame used by the archive subpages.
+  if (document.body.classList.contains('archive-group-page') || document.body.classList.contains('archive-members-page')) {
+    const landingHero = document.querySelector('main > .hero');
+    if (landingHero) landingHero.classList.add('archive-title-panel');
+  }
+
   // Use one title-panel treatment where pages have a title and intro pair.
   const archiveMain = document.querySelector('main.archive-page');
   if (archiveMain) {

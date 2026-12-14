@@ -240,3 +240,168 @@
   font-size:14px!important;padding-left:4px!important;padding-right:4px!important;
  }
 }
+
+
+/* =========================================================
+   UNIFIED INNER-PAGE HEADING SYSTEM
+   One shared title panel: same width, height, alignment,
+   typography rhythm and whitespace across all archive pages.
+   ========================================================= */
+body:not(.home-page) .archive-title-panel{
+  width:100%!important;
+  max-width:800px!important;
+  min-height:320px!important;
+  margin:0 auto 30px!important;
+  padding:38px 40px!important;
+  box-sizing:border-box!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:flex-start!important;
+  text-align:left!important;
+  background:#101010!important;
+  color:#f3f1ee!important;
+  border:1px solid #45413d!important;
+}
+body:not(.home-page) .archive-title-panel > .eyebrow,
+body:not(.home-page) .archive-title-panel .eyebrow{
+  display:block!important;
+  width:100%!important;
+  margin:0 0 14px!important;
+  padding:0!important;
+  color:#b9b7b3!important;
+  font:500 11px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.16em!important;
+  text-align:left!important;
+}
+body:not(.home-page) .archive-title-panel h1{
+  display:block!important;
+  width:100%!important;
+  margin:0 0 14px!important;
+  padding:0!important;
+  color:#f3f1ee!important;
+  font:600 40px/1.28 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;
+  text-align:left!important;
+}
+body:not(.home-page) .archive-title-panel > .archive-intro,
+body:not(.home-page) .archive-title-panel > .page-intro,
+body:not(.home-page) .archive-title-panel .hero-copy,
+body:not(.home-page) .archive-title-panel > div > p:not(.hero-subtitle){
+  display:block!important;
+  width:100%!important;
+  max-width:700px!important;
+  margin:0!important;
+  padding:0!important;
+  color:#c8c5c0!important;
+  font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
+  text-align:left!important;
+}
+body:not(.home-page) .archive-title-panel .hero-subtitle{
+  display:block!important;
+  width:100%!important;
+  margin:0 0 10px!important;
+  color:#f3f1ee!important;
+  font:500 19px/1.7 "Noto Sans TC",sans-serif!important;
+  text-align:left!important;
+}
+/* Group and member hero panels use the same title-panel frame. */
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel,
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel{
+  display:block!important;
+  position:relative!important;
+  overflow:hidden!important;
+  background:#101010!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-inner{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:flex-start!important;
+  width:100%!important;
+  max-width:none!important;
+  min-height:242px!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+  text-align:left!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-mark{
+  position:absolute!important;
+  z-index:0!important;
+  right:0!important;
+  top:-22px!important;
+  font-size:clamp(140px,18vw,220px)!important;
+  line-height:1!important;
+  opacity:.16!important;
+  color:#f3f1ee!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-inner > :not(.hero-mark){
+  position:relative!important;
+  z-index:1!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-stats{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:34px!important;
+  margin:22px 0 0!important;
+  padding:0!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .stat strong{
+  color:#f3f1ee!important;
+  font:600 24px/1.2 "DM Sans","Noto Sans TC",sans-serif!important;
+}
+body:not(.home-page).archive-group-page main > .hero.archive-title-panel .stat span{
+  color:#b9b7b3!important;
+  font:500 10px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.14em!important;
+}
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel{
+  display:block!important;
+  min-height:320px!important;
+}
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel > div:first-child{
+  display:block!important;
+  width:100%!important;
+  max-width:700px!important;
+}
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel .hero-stat{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-start!important;
+  align-items:flex-start!important;
+  gap:34px!important;
+  margin:22px 0 0!important;
+  padding:0!important;
+}
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel .stat strong{
+  color:#f3f1ee!important;
+  font:600 24px/1.2 "DM Sans","Noto Sans TC",sans-serif!important;
+}
+body:not(.home-page).archive-members-page main > .hero.archive-title-panel .stat span{
+  color:#b9b7b3!important;
+  font:500 10px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.14em!important;
+}
+@media(max-width:760px){
+ body:not(.home-page) .archive-title-panel{
+  min-height:0!important;
+  margin-bottom:24px!important;
+  padding:26px 22px!important;
+ }
+ body:not(.home-page) .archive-title-panel h1{font-size:32px!important;line-height:1.3!important}
+ body:not(.home-page) .archive-title-panel > .archive-intro,
+ body:not(.home-page) .archive-title-panel > .page-intro,
+ body:not(.home-page) .archive-title-panel .hero-copy,
+ body:not(.home-page) .archive-title-panel > div > p:not(.hero-subtitle){
+  font-size:15px!important;line-height:1.9!important;
+ }
+ body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-inner{min-height:0!important}
+ body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-stats,
+ body:not(.home-page).archive-members-page main > .hero.archive-title-panel .hero-stat{gap:22px!important;margin-top:20px!important}
+}
+@media(max-width:480px){
+ body:not(.home-page) .archive-title-panel{padding:23px 18px!important}
+ body:not(.home-page) .archive-title-panel h1{font-size:29px!important}
+ body:not(.home-page).archive-group-page main > .hero.archive-title-panel .hero-mark{right:-20px!important;top:0!important;font-size:130px!important}
+}
