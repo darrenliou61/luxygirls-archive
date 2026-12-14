@@ -144,6 +144,25 @@ function render() {
   return galleryCard('podcast-detail.html?id='+encodeURIComponent(item.id),title,meta,item.date,thumbFor(item),'PODCAST');
  }).join('') : '<div class="podcast-empty">目前沒有符合此分類的紀錄。若尚未找到明確來源，相關人員資訊會先留白。</div>';
 }
+function updatePodcastTabs() {
+ const buttons=[...$('tabs').querySelectorAll('button[data-filter]')];
+ const counts={
+  group:seriesItems.filter(item=>item.category==='group').length,
+  member:seriesItems.filter(item=>item.category==='member').length,
+  guest:items.filter(item=>item.category==='guest'||item.legacyCategory==='guest').length
+ };
+ buttons.forEach(button=>{
+  const count=counts[button.dataset.filter]||0;
+  button.disabled=count===0;
+  button.setAttribute('aria-disabled',String(count===0));
+  button.title=count===0?'此分類目前沒有已整理的資料':'';
+ });
+ if(!buttons.some(button=>button.dataset.filter===filter&&!button.disabled)){
+  const first=buttons.find(button=>!button.disabled);
+  if(first)filter=first.dataset.filter;
+ }
+ buttons.forEach(button=>button.setAttribute('aria-pressed',String(!button.disabled&&button.dataset.filter===filter)));
+}
 async function load() {
  try {
   const [podcastData,seriesData,memberData] = await LuxyData.loadMany([
@@ -154,6 +173,7 @@ async function load() {
   items = podcastData.filter(item => item && typeof item === 'object' && item.id);
   members = memberData;
   seriesItems = seriesData;
+  updatePodcastTabs();
   render();
  } catch (error) {
   $('count').textContent = 'Podcast 資料無法載入';
@@ -164,7 +184,7 @@ $('search').addEventListener('input',render);
 $('guest-sort').addEventListener('change',render);
 $('tabs').addEventListener('click', event => {
  const button = event.target.closest('button[data-filter]');
- if (!button) return;
+ if (!button || button.disabled) return;
  filter = button.dataset.filter;
  $('tabs').querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed',String(item === button)));
  render();
