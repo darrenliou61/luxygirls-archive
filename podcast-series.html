@@ -50,6 +50,7 @@
 </main>
 <div id="site-footer"></div>
 <script src="assets/js/common.js"></script>
+<script src="assets/js/youtube-thumbnail.js?v=1"></script>
 <script>
 (() => {
 'use strict';
@@ -57,9 +58,7 @@ const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe = value => { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch(e) { return ''; } };
 function thumbnail(ep){
- const direct=ep.image||ep.imageBackup||''; if(direct)return direct;
- const url=ep.videoUrl||''; const match=url.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
- return match?'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg':'';
+ return window.LuxyYouTubeThumbnail.thumbnail(ep.videoUrl,ep.url,ep.sources||[]) || ep.image || ep.imageBackup || '';
 }
  const id = new URLSearchParams(location.search).get('id');
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="podcasts.html">返回 Podcast 分類</a></div>'; return; }
