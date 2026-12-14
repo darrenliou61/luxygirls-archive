@@ -53,26 +53,18 @@
     return '<a href="' + href + '"' + current + '>' + label + '</a>';
   }).join('');
 
-  const header = `
-    <header class="lga-topbar">
-      <a class="lga-top-brand" href="index.html">
-        LUXYGIRLS ARCHIVE
-        <small>UNOFFICIAL PUBLIC INFORMATION ARCHIVE</small>
-      </a>
-      <nav class="lga-top-nav" aria-label="主要導覽">${navLinks}</nav>
-    </header>
+  const sidebar = `
+    <aside class="archive-sidebar" aria-label="主要導覽">
+      <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 76" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M38 8V48.5C38 57.5 31.5 64 22.5 64C15.5 64 10 59.5 10 53C10 46.5 15.5 41 22.5 41C26 41 29 42.2 31.5 44.5V18L53 11V28" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="53" cy="39" r="3.2" fill="currentColor"/><circle cx="53" cy="50" r="3.2" fill="currentColor"/></svg></div>
+      <h1 class="brand-title">LuxyGirls Archive</h1>
+      <p class="brand-subtitle">記錄團體與成員的公開資料</p>
+      <nav class="side-nav" aria-label="主要導覽">${navLinks}</nav>
+      <div class="side-note">UNOFFICIAL PUBLIC ARCHIVE<br><a href="site-map.html">網站導覽</a></div>
+    </aside>
   `;
 
-  document.querySelectorAll('.archive-sidebar').forEach(element => element.remove());
-
-  const headerSlot = document.getElementById('site-header')
-    || document.querySelector('header.site-header, .site-header');
-
-  if (headerSlot) {
-    headerSlot.outerHTML = header;
-  } else {
-    document.body.insertAdjacentHTML('afterbegin', header);
-  }
+  document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header, .site-header').forEach(element => element.remove());
+  document.body.insertAdjacentHTML('afterbegin', sidebar);
 
   const footer = `
     <footer class="lga-site-footer">
@@ -93,6 +85,14 @@
     </footer>
   `;
 
-  const footerSlot = document.getElementById('site-footer');
-  if (footerSlot) footerSlot.innerHTML = footer;
+  const footerSlot = document.getElementById('site-footer')
+    || document.querySelector('.site-footer, .footer');
+  if (footerSlot) {
+    footerSlot.outerHTML = footer;
+  } else {
+    const main = document.querySelector('main');
+    if (main) main.insertAdjacentHTML('afterend', footer);
+    else document.body.insertAdjacentHTML('beforeend', footer);
+  }
+
 })();
