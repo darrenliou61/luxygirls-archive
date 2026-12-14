@@ -99,111 +99,133 @@
   document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
-  // Pin the member work index below the mobile masthead.
-  // A CSS sticky child cannot outlive its short .content-section parent (especially
-  // when the selected category has no cards). Use a fixed bar plus a flow spacer.
-  if (page === 'member.html') {
+  // One site-wide rule: every in-page category/section index pins
+  // immediately below the mobile masthead (or at the top on desktop).
+  // A fixed bar plus a flow spacer keeps the document from jumping and
+  // allows the index to outlive short content sections.
+  (function initSharedPinnedIndexes() {
     const masthead = document.querySelector('.archive-sidebar');
-    if (masthead) {
-      let index = null;
-      let spacer = null;
-      let originalStyle = null;
-      let frame = 0;
+    const selector = '.archive-tabs, .podcast-tabs, .work-category-filters';
+    const states = new Map();
+    let frame = 0;
 
-      const unpin = function () {
-        if (!index) return;
-        index.classList.remove('is-pinned');
-        if (originalStyle === null) index.removeAttribute('style');
-        else index.setAttribute('style', originalStyle);
-        if (spacer && spacer.parentNode) spacer.parentNode.removeChild(spacer);
-        spacer = null;
-        originalStyle = null;
-      };
+    const unpin = function (state) {
+      if (!state || !state.index) return;
+      state.index.classList.remove('is-pinned', 'lga-index-pinned');
+      if (state.originalStyle === null) state.index.removeAttribute('style');
+      else state.index.setAttribute('style', state.originalStyle);
+      if (state.spacer && state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
+      state.spacer = null;
+      state.originalStyle = null;
+    };
 
-      const bindIndex = function () {
-        const found = document.querySelector('.work-category-filters');
-        if (found === index) return;
-        unpin();
-        index = found;
-        originalStyle = null;
-      };
+    const refreshIndexes = function () {
+      const found = Array.from(document.querySelectorAll(selector));
+      states.forEach(function (state, index) {
+        if (!found.includes(index)) {
+          unpin(state);
+          states.delete(index);
+        }
+      });
+      found.forEach(function (index) {
+        if (!states.has(index)) states.set(index, { index: index, spacer: null, originalStyle: null });
+      });
+      return found.map(function (index) { return states.get(index); });
+    };
 
-      const update = function () {
-        if (frame) cancelAnimationFrame(frame);
-        frame = requestAnimationFrame(function () {
-          frame = 0;
-          bindIndex();
-          if (!index) return;
-          if (!window.matchMedia('(max-width: 760px)').matches) {
-            unpin();
-            return;
-          }
+    const pin = function (state, headerBottom) {
+      const index = state.index;
+      if (!state.spacer) {
+        const rect = index.getBoundingClientRect();
+        const style = window.getComputedStyle(index);
+        state.originalStyle = index.getAttribute('style');
+        state.spacer = document.createElement('div');
+        state.spacer.className = 'lga-index-spacer';
+        state.spacer.setAttribute('aria-hidden', 'true');
+        state.spacer.style.cssText = [
+          'display:block',
+          'box-sizing:border-box',
+          'width:' + rect.width + 'px',
+          'height:' + rect.height + 'px',
+          'margin-top:' + style.marginTop,
+          'margin-right:' + style.marginRight,
+          'margin-bottom:' + style.marginBottom,
+          'margin-left:' + style.marginLeft,
+          'visibility:hidden',
+          'pointer-events:none'
+        ].join(';');
+        index.parentNode.insertBefore(state.spacer, index);
+        index.classList.add('is-pinned', 'lga-index-pinned');
+      }
+      const rect = state.spacer.getBoundingClientRect();
+      const height = state.spacer.getBoundingClientRect().height;
+      index.style.setProperty('position', 'fixed', 'important');
+      index.style.setProperty('top', headerBottom + 'px', 'important');
+      index.style.setProperty('left', rect.left + 'px', 'important');
+      index.style.setProperty('width', rect.width + 'px', 'important');
+      index.style.setProperty('max-width', 'none', 'important');
+      index.style.setProperty('margin', '0', 'important');
+      index.style.setProperty('z-index', '1090', 'important');
+      index.style.setProperty('box-sizing', 'border-box', 'important');
+      return height;
+    };
 
-          const headerBottom = Math.max(0, masthead.getBoundingClientRect().bottom);
-          const anchor = spacer || index;
-          const anchorTop = anchor.getBoundingClientRect().top;
-          const indexHeight = spacer ? spacer.getBoundingClientRect().height : index.getBoundingClientRect().height;
-          const footer = document.querySelector('.lga-site-footer, footer.site-footer');
-          const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
-          const shouldPin = anchorTop <= headerBottom + 1 && footerTop > headerBottom + indexHeight;
+    const update = function () {
+      if (frame) cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(function () {
+        frame = 0;
+        const current = refreshIndexes();
+        if (!current.length) return;
 
-          if (shouldPin && !spacer) {
-            const rect = index.getBoundingClientRect();
-            const style = window.getComputedStyle(index);
-            originalStyle = index.getAttribute('style');
-            spacer = document.createElement('div');
-            spacer.setAttribute('aria-hidden', 'true');
-            spacer.style.cssText = [
-              'display:block',
-              'width:' + rect.width + 'px',
-              'height:' + rect.height + 'px',
-              'margin-top:' + style.marginTop,
-              'margin-right:' + style.marginRight,
-              'margin-bottom:' + style.marginBottom,
-              'margin-left:' + style.marginLeft,
-              'visibility:hidden',
-              'pointer-events:none'
-            ].join(';');
-            index.parentNode.insertBefore(spacer, index);
-            index.classList.add('is-pinned');
-            index.style.setProperty('position', 'fixed', 'important');
-            index.style.setProperty('top', headerBottom + 'px', 'important');
-            index.style.setProperty('left', rect.left + 'px', 'important');
-            index.style.setProperty('width', rect.width + 'px', 'important');
-            index.style.setProperty('margin', '0', 'important');
-            index.style.setProperty('z-index', '1090', 'important');
-          } else if (!shouldPin && spacer) {
-            unpin();
-          } else if (shouldPin && spacer) {
-            const rect = spacer.getBoundingClientRect();
-            index.style.setProperty('top', headerBottom + 'px', 'important');
-            index.style.setProperty('left', rect.left + 'px', 'important');
-            index.style.setProperty('width', rect.width + 'px', 'important');
-          }
+        const mobile = window.matchMedia('(max-width: 760px)').matches;
+        const headerBottom = mobile && masthead
+          ? Math.max(0, masthead.getBoundingClientRect().bottom)
+          : 0;
+
+        let active = null;
+        current.forEach(function (state) {
+          const anchor = state.spacer || state.index;
+          if (anchor.getBoundingClientRect().top <= headerBottom + 1) active = state;
         });
-      };
 
-      update();
-      if ('ResizeObserver' in window) {
-        const observer = new ResizeObserver(update);
-        observer.observe(masthead);
-        const watchIndex = function () {
-          bindIndex();
-          if (index) observer.observe(index);
-        };
-        watchIndex();
-      }
-      const contentObserver = new MutationObserver(update);
-      contentObserver.observe(document.body, { childList: true, subtree: true });
-      window.addEventListener('scroll', update, { passive: true });
-      window.addEventListener('resize', update, { passive: true });
-      window.addEventListener('orientationchange', update, { passive: true });
-      window.addEventListener('load', update, { once: true });
-      if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(update).catch(function () {});
-      }
+        current.forEach(function (state) {
+          if (state !== active) unpin(state);
+        });
+
+        if (!active) return;
+        const anchor = active.spacer || active.index;
+        const indexHeight = anchor.getBoundingClientRect().height;
+        const footer = document.querySelector('.lga-site-footer, footer.site-footer, footer.footer');
+        const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
+        if (footerTop <= headerBottom + indexHeight) {
+          unpin(active);
+          return;
+        }
+        pin(active, headerBottom);
+      });
+    };
+
+    update();
+    let resizeObserver = null;
+    if ('ResizeObserver' in window) {
+      resizeObserver = new ResizeObserver(update);
+      if (masthead) resizeObserver.observe(masthead);
+      refreshIndexes().forEach(function (state) { resizeObserver.observe(state.index); });
     }
-  }
+    const contentObserver = new MutationObserver(function () {
+      const current = refreshIndexes();
+      if (resizeObserver) current.forEach(function (state) { resizeObserver.observe(state.index); });
+      update();
+    });
+    contentObserver.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    window.addEventListener('orientationchange', update, { passive: true });
+    window.addEventListener('load', update, { once: true });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(update).catch(function () {});
+    }
+  })();
 
   const footer = `
     <footer class="lga-site-footer">
