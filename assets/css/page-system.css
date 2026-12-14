@@ -611,3 +611,146 @@ body.archive-member-page main > .content-section{
     margin-right:0!important;
   }
 }
+
+
+/* =========================================================
+   CANONICAL GROUP / MEMBER PAGE FRAME + INTRO TYPOGRAPHY
+   These pages share the homepage content frame. Unique components
+   keep their own visual design; page geometry and intro text do not.
+   ========================================================= */
+body.archive-group-page main,
+body.archive-members-page main,
+body.archive-member-page main{
+  display:block!important;
+  box-sizing:border-box!important;
+  width:calc(100% - var(--lga-sidebar-width))!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0 0 0 var(--lga-sidebar-width)!important;
+  padding:56px var(--lga-desktop-gutter) 70px!important;
+  background:transparent!important;
+}
+body.archive-group-page main > *,
+body.archive-members-page main > *,
+body.archive-member-page main > *{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:var(--lga-content-width)!important;
+  min-width:0!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.archive-group-page main > .hero,
+body.archive-members-page main > .hero,
+body.archive-members-page main > .toolbar,
+body.archive-members-page main > .section,
+body.archive-member-page main > .profile-hero,
+body.archive-member-page main > .signature,
+body.archive-member-page main > .content-section{
+  flex-shrink:0!important;
+}
+body.archive-group-page .archive-title-panel .hero-inner{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+  margin:0!important;
+  padding:0!important;
+}
+body.archive-members-page .archive-title-panel > div:first-child{
+  width:100%!important;
+  max-width:700px!important;
+  min-width:0!important;
+}
+body.archive-members-page .archive-title-panel > div:first-child > p,
+body.archive-group-page .archive-title-panel .hero-copy{
+  width:100%!important;
+  max-width:700px!important;
+  margin:0!important;
+  color:var(--lga-body)!important;
+  font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;
+  text-align:left!important;
+}
+body.archive-group-page .about-copy,
+body.archive-group-page .timeline-heading > p,
+body.archive-member-page .bio{
+  color:var(--lga-body)!important;
+  font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;
+}
+body.archive-group-page .about-copy p,
+body.archive-member-page .bio{
+  margin-top:0!important;
+}
+body.archive-group-page .about h2,
+body.archive-group-page .timeline-heading h2,
+body.archive-group-page .roster-heading h2,
+body.archive-members-page .section-head h2,
+body.archive-member-page .section-heading h2{
+  color:var(--lga-ink)!important;
+  font:600 26px/1.45 "Noto Sans TC",sans-serif!important;
+  letter-spacing:.02em!important;
+}
+body.archive-group-page .timeline-copy p,
+body.archive-member-page .timeline-description,
+body.archive-member-page .fact dd,
+body.archive-members-page .member-info p{
+  color:var(--lga-body)!important;
+  font:400 15px/1.9 "Noto Sans TC",sans-serif!important;
+}
+body.archive-member-page .section-heading{
+  align-items:baseline!important;
+  gap:16px!important;
+}
+body.archive-member-page .section-heading span,
+body.archive-members-page .section-head span{
+  color:var(--lga-muted)!important;
+  font:500 11px/1.5 "DM Sans",sans-serif!important;
+  letter-spacing:.16em!important;
+}
+@media(max-width:760px){
+  body.archive-group-page main,
+  body.archive-members-page main,
+  body.archive-member-page main{
+    width:100%!important;
+    max-width:100%!important;
+    margin:0!important;
+    padding:28px var(--lga-mobile-gutter) 48px!important;
+  }
+  body.archive-group-page main > *,
+  body.archive-members-page main > *,
+  body.archive-member-page main > *{
+    width:100%!important;
+    max-width:100%!important;
+    margin-left:0!important;
+    margin-right:0!important;
+  }
+  body.archive-group-page .archive-title-panel,
+  body.archive-members-page .archive-title-panel{
+    padding:26px 22px!important;
+  }
+  body.archive-group-page .archive-title-panel .hero-inner{
+    padding:0!important;
+  }
+  body.archive-members-page .archive-title-panel > div:first-child > p,
+  body.archive-group-page .archive-title-panel .hero-copy,
+  body.archive-group-page .about-copy,
+  body.archive-group-page .timeline-heading > p,
+  body.archive-member-page .bio{
+    font-size:15px!important;
+    line-height:1.9!important;
+  }
+  body.archive-group-page .about h2,
+  body.archive-group-page .timeline-heading h2,
+  body.archive-group-page .roster-heading h2,
+  body.archive-members-page .section-head h2,
+  body.archive-member-page .section-heading h2{
+    font-size:24px!important;
+  }
+}
+@media(max-width:480px){
+  body.archive-group-page .archive-title-panel,
+  body.archive-members-page .archive-title-panel{
+    padding:23px 18px!important;
+  }
+}
