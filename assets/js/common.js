@@ -43,8 +43,8 @@
  body:has(.lga-topbar) main,
  body:has(.lga-topbar) main.archive-page,
  body:has(.lga-topbar) main:not(.archive-main){
-   width:min(790px,calc(100% - 48px))!important;
-   max-width:790px!important;
+   width:min(930px,calc(100% - 48px))!important;
+   max-width:930px!important;
    margin-left:auto!important;margin-right:auto!important;
  }
  body:has(.lga-topbar) .archive-page{padding:54px 0 100px!important}
@@ -67,13 +67,28 @@
  body:has(.lga-topbar) .archive-count{font-size:12px!important;letter-spacing:.12em}
  body:has(.lga-topbar) .archive-grid,
  body:has(.lga-topbar) .podcast-grid{width:100%;margin-left:auto!important;margin-right:auto!important}
+ body:has(.lga-topbar) .content,
+ body:has(.lga-topbar) .hero-inner,
+ body:has(.lga-topbar) .media-page,
+ body:has(.lga-topbar) main > .hero,
+ body:has(.lga-topbar) main > .toolbar,
+ body:has(.lga-topbar) main > .section{
+   width:min(930px,calc(100% - 48px))!important;
+   max-width:930px!important;
+   margin-left:auto!important;margin-right:auto!important;
+ }
+ body:has(.lga-topbar) .content{padding-left:0!important;padding-right:0!important}
+ body:has(.lga-topbar) main > .hero,
+ body:has(.lga-topbar) main > .toolbar,
+ body:has(.lga-topbar) main > .section{padding-left:0!important;padding-right:0!important}
+
  body:has(.lga-topbar) .profile-hero{max-width:790px!important}
  body:has(.lga-topbar) .profile-hero h1{font-size:clamp(34px,4vw,44px)!important}
  body:has(.lga-topbar) .profile-hero p{font-size:16px!important}
  @media(max-width:850px){
    body:has(.lga-topbar) main,
    body:has(.lga-topbar) main.archive-page,
-   body:has(.lga-topbar) main:not(.archive-main){width:calc(100% - 40px)!important;max-width:790px!important}
+   body:has(.lga-topbar) main:not(.archive-main){width:calc(100% - 40px)!important;max-width:930px!important}
    body:has(.lga-topbar) .archive-page{padding:38px 0 76px!important}
    body:has(.lga-topbar) h1{font-size:34px!important}
    body:has(.lga-topbar) h2{font-size:25px!important}
