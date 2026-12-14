@@ -1,6 +1,6 @@
 {
-  "version": "2.5",
-  "updatedAt": "2026-12-14",
+  "version": "2.6",
+  "updatedAt": "2026-12-15",
   "rosterCount": 22,
   "activeRosterOnly": true,
   "files": [
@@ -13,6 +13,7 @@
     "sources.json",
     "podcasts.json",
     "podcast-groups.json",
+    "events.json",
     "data-manifest.json"
   ],
   "rules": {
@@ -27,7 +28,8 @@
     "guestPodcasts": "僅收錄可由節目標題、單集說明或官方影音來源確認成員以受訪者身分出現在外部 Podcast 的紀錄；未能確認受訪身分者不推定為受訪者，也不推定主持職稱。",
     "memberPodcasts": "僅收錄成員在 LuxyGirls 團體節目及小組節目以外，經來源明確確認擔任主持的節目；不包含 LuxyGirls 團體節目或小組節目，也不把受邀來賓或一般參與者列入。節目層級紀錄與單集紀錄須清楚區分，不推定未核實的主持身分或出演集數。",
     "youtubeThumbnails": "影視與 Podcast 列表及媒體詳細頁共用 assets/js/youtube-thumbnail.js。新增影音作品時，只要在 videoUrl、url 或 sources 填入 YouTube 單支影片連結，即自動使用 YouTube hqdefault 封面；支援 youtube.com/watch、youtu.be、shorts、live、embed 等格式。image/imageBackup 僅作為沒有可辨識 YouTube 影片連結時的備援，不必為 YouTube 影片手動上傳封面。只有播放清單連結時無法直接取得單支影片封面，需提供其中一支影片連結。",
-    "newsThumbnails": "新聞分頁的 media.json 新增資料只需填寫原文 url（或 sources）；若 image 留白，news.html 會透過 assets/js/article-thumbnail.js 呼叫 Microlink metadata API 擷取文章主圖（data.image.url）作為卡片封面，成功結果以瀏覽器 localStorage 快取，避免重複查詢。若文章未提供可辨識主圖、網站封鎖擷取或服務暫時失敗，保留 NEWS/PRESS 預設封面；已有 image 的舊資料優先沿用，不覆蓋人工指定圖片。"
+    "newsThumbnails": "新聞分頁的 media.json 新增資料只需填寫原文 url（或 sources）；若 image 留白，news.html 會透過 assets/js/article-thumbnail.js 呼叫 Microlink metadata API 擷取文章主圖（data.image.url）作為卡片封面，成功結果以瀏覽器 localStorage 快取，避免重複查詢。若文章未提供可辨識主圖、網站封鎖擷取或服務暫時失敗，保留 NEWS/PRESS 預設封面；已有 image 的舊資料優先沿用，不覆蓋人工指定圖片。",
+    "memberWorks": "works.json is the single source of truth for member works; members.json contains no duplicated work ID arrays."
   },
   "retainedFiles": [
     "events.json"
@@ -38,8 +40,10 @@
     "url": "https://www.instagram.com/luxygirlcrew/",
     "countedAsMember": false
   },
-  "experienceCount": 103,
-  "workCount": 23,
+  "experienceCount": 105,
+  "workCount": 98,
   "eventCount": 0,
-  "podcastCount": 31
+  "podcastCount": 82,
+  "mediaCount": 30,
+  "podcastSeriesCount": 2
 }
