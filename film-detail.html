@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LuxyGirls Archive 影視作品介紹與嵌入式影片播放。"><title>影視作品｜LuxyGirls Archive</title><link rel="stylesheet" href="assets/css/style.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/design-system.css"><style id="film-embed-detail-style">
+.film-detail{width:min(930px,calc(100% - 48px));margin:0 auto;padding:58px 0 100px}
+.film-back{display:inline-block;margin-bottom:28px;color:#e58b55;text-decoration:none}
+.film-kicker{font-size:12px;letter-spacing:.16em;color:#9b938b;margin:0 0 12px}
+.film-title{font-size:clamp(30px,4vw,42px);line-height:1.4;margin:0 0 18px}
+.film-meta{display:flex;flex-wrap:wrap;gap:10px 22px;color:#a9a39c;font-size:14px;margin:0 0 28px}
+.film-player{width:100%;aspect-ratio:16/9;background:#101010;border:1px solid #45413d;margin:24px 0 30px}
+.film-player iframe{width:100%;height:100%;border:0;display:block}
+.film-poster{width:100%;max-height:560px;object-fit:contain;background:#101010;display:block;margin:24px 0 30px}
+.film-section{padding:22px 0;border-top:1px solid #45413d}
+.film-section h2{font-size:21px;margin:0 0 12px}
+.film-section p{color:#c8c5c0;line-height:1.9;margin:0}
+.film-links{display:flex;flex-wrap:wrap;gap:12px}
+.film-links a{color:#e58b55;text-decoration:none;border-bottom:1px solid #e58b55;padding-bottom:3px}
+.film-notice{padding:18px;background:#101010;border:1px solid #45413d;color:#b9b7b3}
+@media(max-width:560px){.film-detail{width:calc(100% - 36px);padding:38px 0 72px}.film-title{font-size:30px}}
+</style><link rel="stylesheet" href="assets/css/archive-layout.css"></head>
+<body><div id="site-header"></div><main class="film-detail" id="content"><div class="film-notice">正在載入影視資料…</div></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function safeUrl(value){try{const u=new URL(value,location.href);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}}
+function getYouTubeId(url){const m=String(url||'').match(/(?:youtube\\.com\\/(?:watch\\?.*v=|embed\\/|shorts\\/)|youtu\\.be\\/)([A-Za-z0-9_-]{11})/);return m?m[1]:''}
+function getVimeoId(url){const m=String(url||'').match(/vimeo\\.com\\/(?:video\\/)?([0-9]+)/);return m?m[1]:''}
+function embedFor(url,title){
+ const safe=safeUrl(url),yt=getYouTubeId(safe),vm=getVimeoId(safe);
+ if(yt)return '<div class="film-player"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(yt)+'" title="'+esc(title)+'" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>';
+ if(vm)return '<div class="film-player"><iframe src="https://player.vimeo.com/video/'+encodeURIComponent(vm)+'" title="'+esc(title)+'" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>';
+ return '<div class="film-notice">此來源目前不支援站內直接播放，請使用下方原始影片連結觀看。</div>';
+}
+async function load(){
+ const id=new URLSearchParams(location.search).get('id');
+ if(!id){document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視</a><div class="film-notice">請先從影視列表選擇一筆作品。</div>';return}
+ try{
+  const [works,media,members]=await Promise.all([fetch('works.json').then(r=>r.json()),fetch('media.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]);
+  const raw=works.find(x=>x.id===id)||media.find(x=>x.id===id);
+  if(!raw){document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視</a><div class="film-notice">找不到這筆影視資料。</div>';return}
+  const title=raw.title||'未命名作品', urls=[...new Set([raw.url,...(raw.sources||[])].map(safeUrl).filter(Boolean))];
+  const primary=urls.find(u=>getYouTubeId(u)||getVimeoId(u))||urls[0]||'';
+  const type=raw.type==='dance-video'?'舞蹈影片':raw.type==='group-music'?'團體音樂作品':raw.type==='官方影音'?'官方影音':'影音作品';
+  const people=(raw.memberIds||[]).map(id=>members.find(m=>m.handle===id)).filter(Boolean);
+  const player=primary?embedFor(primary,title):'<div class="film-notice">目前資料尚未提供可嵌入播放的影片網址；原始作品資料仍保留於下方。</div>';
+  const poster=raw.image?'<img class="film-poster" src="'+esc(raw.image)+'" alt="'+esc(title)+'">':'';
+  document.title=title+'｜LuxyGirls Archive';
+  document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視列表</a><p class="film-kicker">FILM & VIDEO ARCHIVE</p><h1 class="film-title">'+esc(title)+'</h1><div class="film-meta"><span>'+esc(type)+'</span><span>'+esc(raw.date||'日期未提供')+'</span>'+(raw.platform?'<span>'+esc(raw.platform)+'</span>':'')+'</div>'+player+(!primary?poster:'')+(raw.description||raw.creditStatus||raw.album?'<section class="film-section"><h2>作品介紹</h2><p>'+esc(raw.description||raw.creditStatus||raw.album)+'</p></section>':'')+(people.length?'<section class="film-section"><h2>相關成員</h2><p>'+people.map(m=>'<a href="member.html?handle='+encodeURIComponent(m.handle)+'">'+esc(m.display)+'</a>').join('、')+'</p></section>':'')+'<section class="film-section"><h2>原始來源</h2><div class="film-links">'+(urls.length?urls.map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">來源 '+(i+1)+' ↗</a>').join(''):'<span>尚未提供原始連結</span>')+'</div></section>';
+ }catch(e){document.getElementById('content').innerHTML='<a class="film-back" href="film-tv.html">← 返回影視</a><div class="film-notice">影視資料載入失敗，請稍後再試。</div>'}
+}
+load();
+</script></body></html>
