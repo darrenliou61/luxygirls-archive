@@ -297,6 +297,45 @@ body.archive-group-page .timeline .year-range>span{
  body.archive-group-page .hero-stats .stat span{font-size:7px!important;letter-spacing:.08em!important}
 }
 </style>
+<style id="mobile-hero-stats-force-inline">
+@media screen and (max-width:760px){
+ html body.archive-group-page main .hero .hero-inner .hero-stats{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:auto!important;
+  grid-auto-flow:column!important;
+  align-items:start!important;
+  justify-content:stretch!important;
+  gap:0 14px!important;
+  width:100%!important;
+  flex-direction:unset!important;
+  flex-wrap:nowrap!important;
+ }
+ html body.archive-group-page main .hero .hero-inner .hero-stats>.stat{
+  display:block!important;
+  width:auto!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+  grid-row:1!important;
+ }
+ html body.archive-group-page main .hero .hero-inner .hero-stats>.stat strong{
+  display:block!important;
+  white-space:nowrap!important;
+  font-size:clamp(14px,4.2vw,22px)!important;
+  line-height:1.25!important;
+ }
+ html body.archive-group-page main .hero .hero-inner .hero-stats>.stat span{
+  display:block!important;
+  white-space:normal!important;
+  overflow-wrap:normal!important;
+  word-break:normal!important;
+  font-size:clamp(7px,2.2vw,10px)!important;
+  line-height:1.6!important;
+  letter-spacing:.1em!important;
+ }
+}
+</style>
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
