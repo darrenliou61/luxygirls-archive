@@ -549,29 +549,8 @@ body.archive-member-page .site-footer{
     grid-template-columns:minmax(0,1fr)!important;
     gap:24px!important;
   }
-  body.archive-members-page .toolbar{
-    padding:0 0 24px!important;
-    margin:0!important;
-  }
-  body.archive-members-page .section{
-    padding:8px 0 60px!important;
-  }
-  body.archive-members-page .member-grid{
-    width:100%!important;
-    grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  }
-  body.archive-member-page .profile-hero{
-    grid-template-columns:minmax(0,1fr)!important;
-  }
-}
-@media(max-width:390px){
-  body.archive-group-page main,
-  body.archive-members-page main,
-  body.archive-member-page main{
-    padding-left:17px!important;
-    padding-right:17px!important;
-  }
-}
+  /* Group/member page geometry is owned exclusively by page-system.css. */
+
 /* Prevent the oversized decorative group monogram from forcing horizontal overflow */
 body.archive-group-page .hero-mark{
   max-width:100%;
