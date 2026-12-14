@@ -186,6 +186,45 @@ body.archive-group-page .footer{
 }
 </style>
 
+<style id="group-timeline-continuous-axis">
+/* Keep the vertical axis visible across every event card; dots sit above the line. */
+body.archive-group-page .timeline{position:relative!important;isolation:isolate!important}
+@media(min-width:761px){
+ body.archive-group-page .timeline:before{
+  content:""!important;position:absolute!important;
+  left:148px!important;top:7px!important;bottom:0!important;
+  width:2px!important;background:#8b969b!important;
+  opacity:1!important;z-index:2!important;pointer-events:none!important;
+ }
+ body.archive-group-page .timeline-item:before{
+  left:142px!important;top:7px!important;
+  width:13px!important;height:13px!important;
+  box-sizing:border-box!important;border:3px solid #f3f1ee!important;
+  border-radius:50%!important;background:#d5e0e3!important;
+  box-shadow:0 0 0 1px #8b969b!important;
+  z-index:4!important;
+ }
+ body.archive-group-page .timeline-year,
+ body.archive-group-page .timeline-copy{position:relative!important;z-index:1!important}
+}
+@media(max-width:760px){
+ body.archive-group-page .timeline:before{
+  left:96px!important;top:7px!important;bottom:0!important;
+  width:2px!important;background:#8b969b!important;
+  opacity:1!important;z-index:2!important;pointer-events:none!important;
+ }
+ body.archive-group-page .timeline-item:before{
+  left:90px!important;top:6px!important;
+  width:13px!important;height:13px!important;
+  box-sizing:border-box!important;border:3px solid #f3f1ee!important;
+  border-radius:50%!important;background:#d5e0e3!important;
+  box-shadow:0 0 0 1px #8b969b!important;
+  z-index:4!important;
+ }
+ body.archive-group-page .timeline-year,
+ body.archive-group-page .timeline-copy{position:relative!important;z-index:1!important}
+}
+</style>
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
