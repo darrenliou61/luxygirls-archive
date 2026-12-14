@@ -149,9 +149,10 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
 @media (max-width:760px){
   body.home-page .archive-sidebar,
   body:not(.home-page) .archive-sidebar{
-    position:relative!important;
-    inset:auto!important;
-    top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    position:sticky!important;
+    top:0!important;left:auto!important;right:auto!important;bottom:auto!important;
+    z-index:1000!important;
+    background:#050505!important;
     width:100%!important;min-width:0!important;max-width:100%!important;
     height:auto!important;min-height:0!important;max-height:none!important;
     display:grid!important;
