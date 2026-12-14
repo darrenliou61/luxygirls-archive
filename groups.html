@@ -248,6 +248,45 @@ body.archive-group-page .timeline .year-range>span{
  }
 }
 </style>
+<style id="mobile-hero-stats-inline">
+@media(max-width:760px){
+ body.archive-group-page .hero-stats{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:start!important;
+  gap:12px!important;
+  width:100%!important;
+  max-width:100%!important;
+  flex-wrap:unset!important;
+ }
+ body.archive-group-page .hero-stats .stat{
+  display:block!important;
+  min-width:0!important;
+  width:100%!important;
+  max-width:100%!important;
+ }
+ body.archive-group-page .hero-stats .stat strong{
+  display:block!important;
+  white-space:nowrap!important;
+  font-size:clamp(15px,4.4vw,22px)!important;
+  line-height:1.25!important;
+  letter-spacing:-.035em!important;
+ }
+ body.archive-group-page .hero-stats .stat span{
+  display:block!important;
+  margin-top:7px!important;
+  font-size:clamp(7px,2vw,9px)!important;
+  line-height:1.5!important;
+  letter-spacing:.1em!important;
+  overflow-wrap:anywhere!important;
+ }
+}
+@media(max-width:360px){
+ body.archive-group-page .hero-stats{gap:7px!important}
+ body.archive-group-page .hero-stats .stat strong{font-size:14px!important}
+ body.archive-group-page .hero-stats .stat span{font-size:7px!important;letter-spacing:.06em!important}
+}
+</style>
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
