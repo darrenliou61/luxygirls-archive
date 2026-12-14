@@ -102,9 +102,9 @@
  small,.eyebrow,.archive-kicker,.archive-count,.section-label{font-size:12px!important}
  :root{--bg:#050505;--paper:#050505;--ink:#f3f1ee;--muted:#b9b7b3;--soft:#85817c;--line:#45413d;--accent:#e58b55;--archive-bg:#050505;--archive-ink:#f3f1ee;--archive-muted:#b9b7b3;--archive-line:#45413d;--archive-accent:#e58b55}
  body,.archive-main,main,.archive-page{background:#050505!important;color:#f3f1ee!important}
- .archive-sidebar{background:#050505!important;color:#f3f1ee!important;border-color:#45413d!important}
- .archive-sidebar .brand-title,.archive-sidebar .brand-subtitle,.archive-sidebar .side-nav a{color:#f3f1ee!important}
- .archive-sidebar .side-nav a:hover,.archive-sidebar .side-nav a[aria-current=page]{color:#e58b55!important}
+
+
+
  .archive-main{margin-left:var(--side)!important}
  .main-inner{width:min(930px,100%)!important;max-width:790px!important;margin-inline:auto!important}
  .page-heading{font-size:clamp(34px,4vw,44px)!important}
@@ -154,7 +154,7 @@
   .podcast-grid,.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important}
  }
  @media(max-width:520px){
-  .archive-sidebar{padding:18px 12px 12px!important}
+
   .brand-title{font-size:17px!important}
   .brand-subtitle{font-size:13px!important}
   .side-nav a{font-size:14px!important;padding:9px 6px!important}
@@ -811,18 +811,14 @@ body:not(.home-page) .lga-footer-inner nav a{color:#b9b7b3!important}
 body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important;border-top:1px solid #333;padding-top:14px;font-size:12px}
 @media(max-width:760px){
  body:not(.home-page){--lga-side:0px;--lga-gutter:17px}
- body:not(.home-page) .archive-sidebar{
-  position:sticky!important;top:0!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;
-  padding:17px 18px 12px!important;border-right:0!important;border-bottom:1px solid #45413d!important;
-  align-items:center!important;background:#050505!important;
- }
- body:not(.home-page) .archive-sidebar .brand-mark{width:40px!important;height:45px!important;margin:0 auto 4px!important}
- body:not(.home-page) .archive-sidebar .brand-mark svg{width:36px!important;height:42px!important}
- body:not(.home-page) .archive-sidebar .brand-title{font-size:14px!important}
- body:not(.home-page) .archive-sidebar .brand-subtitle{font-size:10px!important;margin-top:3px!important}
- body:not(.home-page) .archive-sidebar .side-nav{display:flex!important;justify-content:center!important;gap:8px!important;overflow-x:auto!important;margin:13px 0 0!important;max-width:100%!important}
- body:not(.home-page) .archive-sidebar .side-nav a{white-space:nowrap!important;font-size:11px!important;padding:7px 5px!important}
- body:not(.home-page) .archive-sidebar .side-note{display:none!important}
+
+
+
+
+
+
+
+
  body:not(.home-page) main,body:not(.home-page) main.page,body:not(.home-page) main.archive-page,
  body:not(.home-page) main:not(.archive-page),body:not(.home-page) .media-detail-wrap{
   width:100%!important;max-width:none!important;margin:0!important;padding:30px 17px 48px!important;
@@ -999,92 +995,15 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
   }
 
   /* One consistent, centered mobile masthead on every inner page. */
-  body:not(.home-page) .archive-sidebar{
-    position:sticky!important;
-    top:0!important;
-    left:0!important;
-    right:0!important;
-    width:100%!important;
-    max-width:100vw!important;
-    min-width:0!important;
-    height:auto!important;
-    min-height:0!important;
-    padding:22px 16px 14px!important;
-    display:flex!important;
-    flex-direction:column!important;
-    align-items:center!important;
-    justify-content:flex-start!important;
-    gap:0!important;
-    overflow:hidden!important;
-    background:#050505!important;
-    border:0!important;
-    border-bottom:1px solid #45413d!important;
-    z-index:1000!important;
-  }
-  body:not(.home-page) .archive-sidebar .brand-mark{
-    display:block!important;
-    width:52px!important;
-    max-width:52px!important;
-    height:auto!important;
-    min-height:0!important;
-    margin:0 auto 8px!important;
-    flex:0 0 auto!important;
-  }
-  body:not(.home-page) .archive-sidebar .brand-mark img{
-    display:block!important;
-    width:100%!important;
-    max-width:100%!important;
-    height:auto!important;
-    object-fit:contain!important;
-  }
-  body:not(.home-page) .archive-sidebar .brand-title{
-    display:block!important;
-    width:100%!important;
-    margin:0!important;
-    padding:0!important;
-    text-align:center!important;
-    font:600 18px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;
-    letter-spacing:.035em!important;
-    color:#f3f1ee!important;
-  }
-  body:not(.home-page) .archive-sidebar .brand-subtitle{
-    display:block!important;
-    width:100%!important;
-    margin:5px 0 0!important;
-    padding:0!important;
-    text-align:center!important;
-    font:400 12px/1.7 "Noto Sans TC",sans-serif!important;
-    color:#b9b7b3!important;
-  }
-  body:not(.home-page) .archive-sidebar .side-nav{
-    display:flex!important;
-    flex-direction:row!important;
-    flex-wrap:wrap!important;
-    align-items:center!important;
-    justify-content:center!important;
-    width:100%!important;
-    max-width:100%!important;
-    min-width:0!important;
-    gap:4px 15px!important;
-    margin:18px auto 0!important;
-    padding:0!important;
-    overflow:visible!important;
-  }
-  body:not(.home-page) .archive-sidebar .side-nav a{
-    display:block!important;
-    flex:0 0 auto!important;
-    min-width:0!important;
-    padding:7px 0!important;
-    margin:0!important;
-    white-space:nowrap!important;
-    text-align:center!important;
-    font:400 15px/1.5 "Noto Sans TC",sans-serif!important;
-    color:#d0ceca!important;
-  }
-  body:not(.home-page) .archive-sidebar .side-nav a[aria-current=page]{
-    color:#e58b55!important;
-  }
-  body:not(.home-page) .archive-sidebar .side-note{display:none!important}
+
+
+
+
+
+
+
+
+
 
   /* Every inner page uses the viewport width, never a desktop sidebar offset. */
   body:not(.home-page) main,
@@ -1215,8 +1134,7 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
   }
 }
 @media(max-width:390px){
-  body:not(.home-page) .archive-sidebar .side-nav{gap:3px 11px!important}
-  body:not(.home-page) .archive-sidebar .side-nav a{font-size:14px!important}
+
   body.archive-group-page .hero-stats{gap:14px 16px!important}
   body.archive-group-page .timeline-item{column-gap:14px!important}
 }
