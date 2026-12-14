@@ -48,6 +48,21 @@ main.archive-page .gallery-fallback .gallery-kind{font-size:12px!important;lette
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let entries=[],filter='all';
 function youtubeThumb(...urls){return window.LuxyYouTubeThumbnail.thumbnail(...urls);}
+function updateFilmTabs(){
+ const buttons=[...document.querySelectorAll('#tabs button[data-filter]')];
+ const counts={all:entries.length,official:entries.filter(item=>item.bucket==='official').length,dance:entries.filter(item=>item.bucket==='dance').length,music:entries.filter(item=>item.bucket==='music').length};
+ buttons.forEach(button=>{
+  const count=counts[button.dataset.filter]||0;
+  button.disabled=count===0;
+  button.setAttribute('aria-disabled',String(count===0));
+  button.title=count===0?'此分類目前沒有已整理的資料':'';
+ });
+ if(!buttons.some(button=>button.dataset.filter===filter&&!button.disabled)){
+  const first=buttons.find(button=>!button.disabled);
+  if(first)filter=first.dataset.filter;
+ }
+ buttons.forEach(button=>button.setAttribute('aria-pressed',String(!button.disabled&&button.dataset.filter===filter)));
+}
 function render(){
  const rows=entries.filter(x=>filter==='all'||x.bucket===filter);
  document.getElementById('count').textContent='目前收錄 '+rows.length+' 筆影視紀錄';
@@ -58,7 +73,7 @@ LuxyData.loadMany(['./works.json?v=film-gallery-4','./media.json?v=film-gallery-
  const fromWorks=works.filter(x=>['video','dance-video','group-music'].includes(x.type)).map(x=>{const url=[x.videoUrl,x.url,x.sources||[]];return {id:x.id,title:x.title,kind:x.type==='dance-video'?'舞蹈影片':x.type==='group-music'?'音樂作品':'影音作品',bucket:x.type==='dance-video'?'dance':x.type==='group-music'?'music':'official',date:x.date,image:youtubeThumb(url)||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:x.platform||'',members:names(x.memberIds),description:x.creditStatus||''};});
  const fromMedia=media.filter(x=>x.type==='官方影音').map(x=>({id:x.id,title:x.title,kind:'官方影音',bucket:'official',date:x.date,image:youtubeThumb(x.url,x.videoUrl,x.sources||[])||x.image||'',url:x.url||x.videoUrl||(x.sources||[])[0]||'',platform:x.platform||'影音平台',members:names(x.memberIds),description:x.description||''}));
  const all=[...fromMedia,...fromWorks];
- const seen=new Set();entries=all.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));render();
+ const seen=new Set();entries=all.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));updateFilmTabs();render();
 }).catch(error=>{console.error('Film archive load error:',error);document.getElementById('count').textContent='資料載入異常';document.getElementById('grid').innerHTML='<div class="archive-empty">影視資料載入失敗，請稍後再試。</div>';});
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});
 </script></body></html>
