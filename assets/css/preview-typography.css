@@ -1,0 +1,44 @@
+/* Site-wide preview-list typography: match News archive cards */
+:where(.gallery-overlay h2,.gallery-overlay h3,
+       .work-gallery-overlay h3,
+       .collection-copy h2,
+       .member-info h3,
+       .media-card h2,
+       .roster-card span:first-child,
+       .timeline-copy h3,
+       .event-list .archive-card h2,
+       .work-card h3,
+       .experience-row > div,
+       .directory article h2,
+       .card-grid .data-card h3,
+       .data-card > h3){
+  font-family:"Noto Sans TC",sans-serif!important;
+  font-size:16px!important;
+  font-weight:500!important;
+  line-height:1.55!important;
+  letter-spacing:0!important;
+}
+:where(.gallery-overlay small,
+       .work-gallery-overlay small,
+       .collection-copy p,
+       .collection-copy .date,
+       .member-info p,
+       .member-status,
+       .media-card p,
+       .media-card-content,
+       .roster-card small,
+       .timeline-copy p,
+       .event-list .archive-card p,
+       .event-list .archive-kicker,
+       .work-card .work-date,
+       .work-card .work-meta,
+       .experience-row > p,
+       .directory article p,
+       .directory article a,
+       .card-grid .data-card p,
+       .data-card > p){
+  font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+  font-size:13px!important;
+  font-weight:400!important;
+  line-height:1.5!important;
+}
