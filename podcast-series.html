@@ -65,11 +65,11 @@ function thumbnail(ep){
  const id = new URLSearchParams(location.search).get('id');
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="podcasts.html">返回 Podcast 分類</a></div>'; return; }
  try{
-  const [seriesList,podcasts,members]=await LuxyData.loadMany(['podcast-groups.json?v=6','podcasts.json?v=11','members.json?v=6']);
+  const [seriesList,podcasts,members]=await LuxyData.loadMany(['podcast-groups.json?v=6','podcasts.json?v=12','members.json?v=6']);
   const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
   if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
   const categoryLabel=series.category==='group'?'團體自製節目':'成員節目';
-  const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目').sort((a,b)=>String(a.episode||'').localeCompare(String(b.episode||''),undefined,{numeric:true}) || String(a.part||'').localeCompare(String(b.part||'')));
+  const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目').sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')) || String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true}) || String(b.part||'').localeCompare(String(a.part||'')));
   const memberHosts=(series.memberIds||[]).map(id=>members.find(m=>m.handle===id)).filter(Boolean).map(m=>m.display||m.handle);
   const hosts=[...(series.nonRosterHosts||[]),...memberHosts];
   $('series-eyebrow').textContent=series.category==='group'?'GROUP PODCAST / SERIES':'MEMBER PODCAST / SERIES';
