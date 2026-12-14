@@ -216,15 +216,35 @@ profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`
 <section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視" aria-pressed="true">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
 `;async function applyYouTubeTitles(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
+ const endpoints=['https://pipedapi.ducks.party','https://api.piped.private.coffee'];
+ const getVideoId=url=>{try{const u=new URL(url,location.href);if(u.hostname==='youtu.be')return u.pathname.slice(1).split('/')[0];return u.searchParams.get('v')||u.pathname.split('/').filter(Boolean)[1]||'';}catch(error){return '';}};
+ const formatUploadDate=value=>{if(!value)return '';const match=String(value).match(/^(\\d{4})-(\\d{2})-(\\d{2})/);return match?match[1]+'.'+match[2]+'.'+match[3]:String(value);};
  await Promise.all(cards.map(async card=>{
   const link=card.getAttribute('href')||'';
   let host='';try{host=new URL(link,location.href).hostname.toLowerCase();}catch(error){return;}
   if(!(host==='youtu.be'||host.endsWith('youtube.com')||host.endsWith('youtube-nocookie.com')))return;
-  const heading=card.querySelector('.work-gallery-overlay h3');if(!heading)return;
+  const heading=card.querySelector('.work-gallery-overlay h3');
+  const meta=card.querySelector('.work-gallery-overlay small');
+  if(!heading||!meta)return;
+  const videoId=getVideoId(link);if(!videoId)return;
+  for(const base of endpoints){
+   try{
+    const response=await fetch(base+'/streams/'+encodeURIComponent(videoId),{headers:{'Accept':'application/json'}});
+    if(!response.ok)continue;
+    const data=await response.json();
+    if(data.title)heading.textContent=data.title;
+    const program=data.uploader||'YouTube';
+    const date=formatUploadDate(data.uploadDate);
+    meta.textContent=program+' · '+(date||'日期未提供');
+    return;
+   }catch(error){}
+  }
   try{
-   const endpoint='https://www.youtube.com/oembed?url='+encodeURIComponent(link)+'&format=json';
-   const response=await fetch(endpoint);if(!response.ok)return;
-   const data=await response.json();if(data&&data.title)heading.textContent=data.title;
+   const response=await fetch('https://www.youtube.com/oembed?url='+encodeURIComponent(link)+'&format=json');
+   if(!response.ok)return;
+   const data=await response.json();
+   if(data.title)heading.textContent=data.title;
+   if(data.author_name)meta.textContent=data.author_name+' · 日期未提供';
   }catch(error){}
  }));
 }
