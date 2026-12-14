@@ -18,10 +18,10 @@
   const pageAliases = {
     'member.html': 'members.html',
     'podcast-detail.html': 'podcasts.html',
+    'podcast-series.html': 'podcasts.html',
     'media-detail.html': 'news.html',
     'media.html': 'news.html',
     'works.html': 'film-tv.html',
-    'film-detail.html': 'film-tv.html',
     'experiences.html': 'members.html',
     'event.html': 'events.html'
   };
