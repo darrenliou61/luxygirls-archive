@@ -72,7 +72,6 @@
       <h1 class="brand-title">LuxyGirls Archive</h1>
       <p class="brand-subtitle">記錄團體與成員的公開資料</p>
       <nav class="side-nav" aria-label="主要導覽">${navLinks}</nav>
-      <div class="side-note">UNOFFICIAL PUBLIC ARCHIVE<br><a href="site-map.html">網站導覽</a></div>
     </aside>
   `;
 
