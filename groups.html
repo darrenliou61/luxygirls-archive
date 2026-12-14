@@ -248,7 +248,7 @@ body.archive-group-page .timeline .year-range>span{
 }
 </style>
 <style id="mobile-hero-stats-inline">
-/* Mobile stats: three side-by-side columns, each number above its own wrapping label */
+/* Mobile stats: three side-by-side columns; metric labels stay on one line. */
 @media(max-width:760px){
  body.archive-group-page .hero-stats{
   display:grid!important;
@@ -326,7 +326,7 @@ body.archive-group-page .timeline .year-range>span{
  }
  html body.archive-group-page main .hero .hero-inner .hero-stats>.stat span{
   display:block!important;
-  white-space:normal!important;
+  white-space:nowrap!important;
   overflow-wrap:normal!important;
   word-break:normal!important;
   font-size:clamp(7px,2.2vw,10px)!important;
