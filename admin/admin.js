@@ -8,7 +8,7 @@ works:{title:"作品管理",pk:"id",columns:["title","type","date","artist"],fie
 sources:{title:"資料來源",pk:"id",columns:["title","source_type","publisher","url"],fields:[["id","來源 ID","text"],["title","標題","text"],["url","網址","text"],["source_type","來源類型","text"],["publisher","發布單位","text"],["published_at","發布日期","text"],["notes","備註","textarea"]]},
 events:{title:"活動管理",pk:"id",columns:["title","date","location"],fields:[["id","活動 ID","text"],["title","活動名稱","text"],["date","日期","text"],["location","地點","text"],["description","活動內容","textarea"],["member_ids","成員 handle JSON 陣列","json"],["source_ids","來源 ID JSON 陣列","json"]]},
 media:{title:"影音管理",pk:"id",columns:["title","media_type","date","url"],fields:[["id","影音 ID","text"],["title","標題","text"],["media_type","影音類型","text"],["date","日期","text"],["url","影音網址","text"],["image","封面圖片 URL","text"],["description","說明","textarea"],["member_ids","成員 handle JSON 陣列","json"],["source_ids","來源 ID JSON 陣列","json"]]},
-groups:{title:"團體管理",pk:"id",columns:["name","start_date","end_date"],fields:[["id","團體 ID","text"],["name","團體名稱","text"],["description","簡介","textarea"],["start_date","開始日期","text"],["end_date","結束日期","text"]]},
+groups:{title:"團體管理",pk:"id",columns:["name","start_date","end_date"],fields:[["id","團體 ID","text"],["name","團體名稱","text"],["description","簡介","textarea"],["start_date","開始日期","text"],["end_date","結束日期","text"],["member_ids","關聯成員 handle JSON 陣列","json"]]},
 admin_users:{title:"管理員權限",pk:"user_id",columns:["user_id","display_name","role"],fields:[["user_id","Supabase Auth 使用者 UUID","text"],["display_name","管理員名稱","text"],["role","權限角色","select","owner,admin,editor"]]}
 };
 let current="members",rows=[],editing=null,user=null,adminRole=null;
@@ -25,15 +25,15 @@ function mapToDb(table,obj){
  if(table==="experiences")move("memberId","member_id");
  if(table==="works"){move("memberIds","member_ids");move("creditStatus","credit_status");}
  if(table==="events"){move("memberIds","member_ids");move("sourceIds","source_ids");}
- if(table==="media"){move("mediaType","media_type");move("memberIds","member_ids");move("sourceIds","source_ids");}
- if(table==="sources"){move("sourceType","source_type");move("publishedAt","published_at");if(x.type&&!x.source_type){x.source_type=x.type;delete x.type;}}
- if(table==="groups"){move("startDate","start_date");move("endDate","end_date");}
+ if(table==="media"){move("mediaType","media_type");move("type","media_type");move("memberIds","member_ids");move("sourceIds","source_ids");move("eventIds","event_ids");}
+ if(table==="sources"){move("sourceType","source_type");move("publishedAt","published_at");move("date","published_at");if(x.type&&!x.source_type){x.source_type=x.type;delete x.type;}}
+ if(table==="groups"){move("startDate","start_date");move("endDate","end_date");move("memberIds","member_ids");}
  const allowed={
   members:["id","handle","display","status","image","birthday","height","role","join_date","group_name","bio","socials","role_ids","group_ids","profile_status","source_ids"],
   experiences:["id","member_id","category","date","description","source_ids"],
   works:["id","title","member_ids","type","date","artist","album","label","credit_status","sources"],
   sources:["id","title","url","source_type","publisher","published_at","notes"],
-  groups:["id","name","description","start_date","end_date"],
+  groups:["id","name","description","start_date","end_date","member_ids"],
   events:["id","title","date","location","description","member_ids","source_ids"],
   media:["id","title","media_type","date","url","image","description","member_ids","source_ids"]
  }[table]||[];
@@ -52,7 +52,7 @@ function mapFromDb(table,obj){
  if(table==="events"){x.memberIds=x.member_ids;x.sourceIds=x.source_ids;}
  if(table==="media"){x.mediaType=x.media_type;x.memberIds=x.member_ids;x.sourceIds=x.source_ids;}
  if(table==="sources"){x.sourceType=x.source_type;x.publishedAt=x.published_at;}
- if(table==="groups"){x.startDate=x.start_date;x.endDate=x.end_date;}
+ if(table==="groups"){x.startDate=x.start_date;x.endDate=x.end_date;x.memberIds=x.member_ids;}
  return x;
 }
 async function load(){
