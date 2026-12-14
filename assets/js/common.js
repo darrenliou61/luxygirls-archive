@@ -2,6 +2,15 @@
 (function () {
   'use strict';
 
+  // Load the shared equal-width index and active-state rules after page styles.
+  if (!document.querySelector('link[data-lga-index-tabs]')) {
+    const indexStyles = document.createElement('link');
+    indexStyles.rel = 'stylesheet';
+    indexStyles.href = 'assets/css/index-tabs.css?v=20261214-1';
+    indexStyles.setAttribute('data-lga-index-tabs', '');
+    document.head.appendChild(indexStyles);
+  }
+
   const page = window.location.pathname.split('/').pop() || 'index.html';
   if (page === 'index.html') return;
 
