@@ -15,7 +15,7 @@
 - `groups.json` 的 `memberIds` 及 `media.json` 的 `eventIds` 會保存在對應資料表的 JSON 欄位中。
 
 ## 尚未完成／需要 Supabase 專案資訊的部分
-1. 建立 Supabase 專案並執行 `supabase/schema.sql`。
+1. 建立 Supabase 專案並執行 `supabase/schema.sql`。若先前已執行過舊版 schema，請重新執行更新後的整份 SQL；其中新增欄位使用 `ADD COLUMN IF NOT EXISTS`，可補齊既有資料表。
 2. 在 Supabase Authentication 建立第一位使用者。
 3. 將該使用者 UUID 設為第一位 owner（SQL 見下方）。
 4. 編輯 `admin/config.js`，填入 Project URL 和 anon/public key。
