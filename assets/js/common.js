@@ -12,6 +12,20 @@
   }[page];
   if (pageClass) document.body.classList.add(pageClass);
 
+  // Give every standard archive page the same title-panel treatment.
+  const archiveMain = document.querySelector('main.archive-page');
+  if (archiveMain) {
+    const first = archiveMain.children[0];
+    const second = archiveMain.children[1];
+    const third = archiveMain.children[2];
+    if (first && first.classList.contains('eyebrow') && second && second.tagName === 'H1' && third && third.classList.contains('archive-intro')) {
+      const titlePanel = document.createElement('section');
+      titlePanel.className = 'archive-title-panel';
+      archiveMain.insertBefore(titlePanel, first);
+      titlePanel.append(first, second, third);
+    }
+  }
+
   const navItems = [
     ['首頁', 'index.html'],
     ['團體', 'groups.html'],
