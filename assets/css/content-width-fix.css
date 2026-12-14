@@ -157,12 +157,7 @@
   color:#85817c!important;text-align:center!important;
  }
 }
-@media(max-width:480px){
- body:not(.home-page) .archive-sidebar .side-nav{gap:6px!important}
- body:not(.home-page) .archive-sidebar .side-nav a{
-  font-size:14px!important;padding-left:4px!important;padding-right:4px!important;
- }
-}
+/* Mobile sidebar typography is owned exclusively by page-system.css. */
 
 
 /* =========================================================
