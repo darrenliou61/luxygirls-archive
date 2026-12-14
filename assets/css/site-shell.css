@@ -44,9 +44,6 @@
  .profile-hero h1,.profile-hero h2,.profile-content h2,.content-section h2,.hero h1,.hero h2{color:#f3f1ee!important}
  .profile-hero p,.profile-content p,.content-section p,.hero p{font-size:16px!important;color:#c8c5c0!important;line-height:1.95!important}
  a{color:#e58b55}
- .lga-topbar{background:#050505!important;color:#f3f1ee!important;border-color:#45413d!important}
- .lga-top-nav a{font-size:14px!important;color:#d0ceca!important}
- .lga-top-nav a:hover,.lga-top-nav a[aria-current=page]{color:#e58b55!important;border-color:#e58b55!important}
  .site-footer,.footer,.lga-site-footer,.main-footer{background:#090909!important;color:#85817c!important;border-color:#45413d!important}
  @media(max-width:850px){
   body{font-size:16px!important}
@@ -75,9 +72,6 @@
   .archive-page h3{font-size:19px!important}
   .archive-page p,.archive-page li{font-size:15px!important}
   .podcast-grid,.archive-grid{grid-template-columns:1fr!important;gap:16px!important}
-  .lga-topbar{padding:15px 16px 0!important}
-  .lga-top-nav{gap:18px!important}
-  .lga-top-nav a{font-size:14px!important}
  }
 
 /* Inner-page theme normalization and component states */
@@ -588,35 +582,6 @@ body.archive-group-page,
 body.archive-members-page,
 body.archive-member-page{
   overflow-x:hidden;
-}
-
-
-/* Shared title panel: consistent dark surface across all archive sections. */
-body:has(.lga-topbar) .archive-title-panel{
-  width:100%;
-  margin:0 0 30px;
-  padding:clamp(28px,4vw,42px);
-  background:#101010!important;
-  color:#f3f1ee!important;
-  border:1px solid #45413d!important;
-}
-body:has(.lga-topbar) .archive-title-panel .eyebrow{
-  color:#b9b7b3!important;
-  margin:0 0 12px;
-}
-body:has(.lga-topbar) .archive-title-panel h1{
-  color:#f3f1ee!important;
-  margin:0 0 14px;
-}
-body:has(.lga-topbar) .archive-title-panel .archive-intro{
-  color:#c8c5c0!important;
-  margin:0;
-}
-@media(max-width:760px){
-  body:has(.lga-topbar) .archive-title-panel{
-    margin-bottom:24px;
-    padding:25px 20px;
-  }
 }
 
 
