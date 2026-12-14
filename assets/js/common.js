@@ -68,7 +68,7 @@
     </aside>
   `;
 
-  document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header, .site-header').forEach(element => element.remove());
+  document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
   const footer = `
@@ -91,7 +91,7 @@
   `;
 
   const footerSlot = document.getElementById('site-footer')
-    || document.querySelector('.site-footer, .footer');
+    || document.querySelector('footer.site-footer, footer.footer');
   if (footerSlot) {
     footerSlot.outerHTML = footer;
   } else {
