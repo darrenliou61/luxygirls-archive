@@ -500,11 +500,13 @@ body:not(.home-page) .archive-sidebar *{
  }
  body:not(.home-page) .archive-sidebar .side-nav a{
   font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
-  text-align:center!important;padding:14px 9px!important;
+  line-height:1.6!important;min-height:54.4px!important;
+  text-align:center!important;padding:14px 9px!important;margin:0!important;
   text-decoration:none!important;text-decoration-line:none!important;
  }
  body:not(.home-page) .archive-sidebar a,
  body:not(.home-page) .archive-sidebar .side-note a{
   text-decoration:none!important;text-decoration-line:none!important;
  }
+ body:not(.home-page) .archive-sidebar .side-note{line-height:1.8!important}
 }

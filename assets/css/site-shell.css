@@ -943,11 +943,12 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
   display:block!important;white-space:normal!important;text-align:center!important;
   padding:14px 9px!important;margin:0!important;
   font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
+  line-height:1.6!important;min-height:54.4px!important;
   text-decoration:none!important;border:0!important;background:transparent!important;
  }
  body:not(.home-page) .archive-sidebar .side-note{
   display:block!important;font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;
-  text-align:center!important;
+  line-height:1.8!important;text-align:center!important;
  }
  body:not(.home-page) .archive-sidebar a,
  body:not(.home-page) .archive-sidebar .side-note a{
