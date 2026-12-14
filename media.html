@@ -450,22 +450,7 @@
 
     async function loadMedia() {
       try {
-        const response = await fetch(
-          DATA_URL + "?t=" + Date.now(),
-          { cache: "no-store" }
-        );
-
-        if (!response.ok) {
-          throw new Error("HTTP " + response.status);
-        }
-
-        const data = await response.json();
-
-        if (!Array.isArray(data)) {
-          throw new Error("media.json 格式必須是陣列");
-        }
-
-        mediaItems = data;
+        mediaItems = await LuxyData.load(DATA_URL);
         
         updateStats(mediaItems);
         buildTypeFilter(mediaItems);
