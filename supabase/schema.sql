@@ -20,12 +20,21 @@ $$;
 
 create or replace function public.can_manage_admins()
 returns boolean language sql stable security definer set search_path = public
-as $$
+as $
   select exists (
     select 1 from public.admin_users au
     where au.user_id = auth.uid() and au.role in ('owner','admin')
   );
-$$;
+$;
+
+create or replace function public.is_owner()
+returns boolean language sql stable security definer set search_path = public
+as $
+  select exists (
+    select 1 from public.admin_users au
+    where au.user_id = auth.uid() and au.role = 'owner'
+  );
+$;
 
 create table if not exists public.members (
   id text primary key,
@@ -153,7 +162,17 @@ alter table public.admin_users enable row level security;
 drop policy if exists admin_users_self_read on public.admin_users;
 create policy admin_users_self_read on public.admin_users for select to authenticated using (user_id = auth.uid() or public.can_manage_admins());
 drop policy if exists admin_users_manage on public.admin_users;
-create policy admin_users_manage on public.admin_users for all to authenticated using (public.can_manage_admins()) with check (public.can_manage_admins());
+drop policy if exists admin_users_manage_non_owner on public.admin_users;
+create policy admin_users_manage_non_owner on public.admin_users
+  for all to authenticated
+  using (
+    public.can_manage_admins()
+    and (public.is_owner() or role <> 'owner')
+  )
+  with check (
+    public.can_manage_admins()
+    and (public.is_owner() or role <> 'owner')
+  );
 
 alter table public.audit_logs enable row level security;
 drop policy if exists audit_logs_admin_read on public.audit_logs;
