@@ -384,9 +384,9 @@ body:not(.home-page) .timeline-copy p+p{margin-top:10px!important}
 <section class="roster"><div class="content"><div class="roster-heading"><div><div class="section-label">03 / CURRENT ROSTER</div><h2>現役成員</h2></div><p>22 位個人現役成員<br>選擇成員查看個人介紹與經歷。</p></div><div class="roster-grid" id="roster"><p>正在載入成員名單…</p></div><div class="official"><div><strong>LuxyGirls 官方 Instagram</strong><p>團體官方帳號獨立列示，不計入 22 位個人現役成員。</p></div><a href="https://www.instagram.com/luxygirlcrew/" target="_blank" rel="noopener noreferrer">@luxygirlcrew ↗</a></div></div></section>
 </main>
 <footer class="footer">LuxyGirls Archive｜非官方人物百科與粉絲資料庫<br>本網站與 LuxyGirls、經紀公司及節目製作單位無隸屬或合作關係。僅整理公開資訊。</footer>
-<script>
+<script src="assets/js/common.js"></script><script src="assets/js/data.js"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 LuxyData.load('./members.json').then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
 </script>
-<script src="assets/js/common.js"></script><script src="assets/js/data.js"></script>
+
 </body></html>
