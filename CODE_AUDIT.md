@@ -143,3 +143,15 @@
 
 - 第二輪清理再移除 `site-shell.css` 中完整的舊「Unified group and member page system」區塊（約 7,856 字元），以及 `page-system.css` 中重複的舊內容框區塊（約 2,181 字元）；團體時間軸必要的專屬排版仍保留。
 - 清理後 `site-shell.css`、`page-system.css` 的 CSS 大括號配對均通過；三個頁面已使用最新 `site-shell.css?v=20261215-2` 與 `page-system.css?v=20261215-5`。
+
+
+## 2026-12-15｜團體／成員寬度與個人作品顯示障礙排除
+- page-system.css：在既有 canonical main frame 下，移除 groups.html 的 .content、members.html 的 .toolbar／.section 第二層水平 padding；這些內層區塊統一沿用主容器提供的 40px 桌面／17px 手機 gutter。
+- groups.html、members.html、member.html 更新共用 page-system.css?v=20261215-6。
+- member.html：作品分類索引新增「全部作品」並設為每次進入個人頁的預設分類；移除舊的 localStorage 分類還原，避免先前選取的單一分類讓其他作品被隱藏。
+- 修正作品類型映射：dance-video 明確歸入「舞蹈／影片」；移除重複 video key，category 優先、type 備援的資料判斷保留。
+- 作品分類索引桌面版改為 9 等寬欄位；平板／手機仍採 4 欄響應式配置。
+- works.json、members.json 靜態核對：98 筆作品、110 個成員關聯，沒有無效 member handle；分類數為音樂作品 18、舞蹈／影片 54、寫真拍攝 9、節目 17。
+- 22 位成員中 15 位目前有作品關聯、7 位在現有 works.json 中沒有作品關聯：雪莉 Shirley、艾雲 Ivanka、沙沙 Sasha Sasaya、佩潔 PJ Chen、家伃 Jasmine、吉吉 Ginny、冰淇淋 Katrina。此七位不以經歷資料或他人作品補造作品。
+- 人物、作品、經歷、Podcast JSON 原始內容均未更動。
+- 驗證範圍：靜態 CSS／HTML／JavaScript 與 JSON 關聯檢查；尚未完成真實 iOS Safari／桌面瀏覽器視覺驗收。
