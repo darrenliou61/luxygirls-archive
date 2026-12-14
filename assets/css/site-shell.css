@@ -855,7 +855,7 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
 @media(max-width:760px){
  body:not(.home-page) main > *{box-sizing:border-box!important;width:100%!important;max-width:100%!important}
 }
-}
+
 
 
 
