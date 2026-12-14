@@ -110,3 +110,13 @@
 - 目前資料靜態盤點：`works.json` 共 98 筆、110 個成員關聯，全部 98 筆均有有效的 `memberIds`；分類為音樂作品 18、舞蹈／影片 54、寫真拍攝 9、節目 17。22 位成員中，15 位目前有已關聯作品、7 位尚無作品關聯；不將團體或他人成員作品擅自分派給這 7 位。
 - `podcasts.json` 共 82 筆：團體 21、成員 43、受訪 18；其中 25 筆單集具有明確主持人欄位，共 26 個主持人關聯，個人頁只納入這些明確主持紀錄。
 - 20 個主要 HTML 頁面均更新 `page-system.css?v=20261215-2`；靜態檢查確認全數引用新版本。尚未以實際 iOS Safari／桌面瀏覽器完成視覺驗收。
+
+
+## 2026-12-15｜團體、成員列表、成員個人頁寬度根因修正
+- 根因：`page-system.css` 舊有 `body.archive-group-page main`、`body.archive-members-page main`、`body.archive-member-page main` 將三頁的 `main` 強制設為 `width:min(930px,100%)` 並以 viewport 為基準置中；這與全站桌面版「303px 側欄之後的內容區」定位互相衝突。手機版另有三頁專用 main padding，形成第二套 gutter 來源。
+- 修正：移除三頁獨立 main 寬度／置中／padding 規則，改由全站 canonical main geometry 統一管理；三頁第一層內容區塊明確使用同一個 930px 內容框，手機全寬並沿用共用 17px 外側安全留白。
+- `members.html` 移除舊的 `width:min(930px,calc(100% - 48px)) !important` 規則，避免在共用 main 內再次縮窄。
+- 三頁舊的 `--max` 設計變數統一調整至 930px，避免殘留 1180px／1280px 的頁面寬度標準。
+- 20 個主要 HTML 頁面更新載入 `page-system.css?v=20261215-3`。
+- 這次只調整版型幾何與 CSS 引用，不更動任何人物、作品、經歷、Podcast 或團體資料。
+- 已完成程式碼靜態檢查；尚未有真實 iOS Safari／桌面瀏覽器畫面可驗證最終像素結果。
