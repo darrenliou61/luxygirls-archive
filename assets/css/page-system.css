@@ -226,3 +226,80 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.home-page .archive-sidebar .side-nav a,
   body:not(.home-page) .archive-sidebar .side-nav a{font-size:13px!important}
 }
+
+/* HOMEPAGE HEADER STANDARD — shared by homepage and every inner page */
+@media(min-width:761px){
+  body.home-page .archive-sidebar,
+  body:not(.home-page) .archive-sidebar{
+    position:fixed!important;inset:0 auto 0 0!important;
+    width:303px!important;min-width:303px!important;max-width:303px!important;
+    height:100vh!important;min-height:100vh!important;
+    display:flex!important;flex-direction:column!important;
+    align-items:center!important;justify-content:flex-start!important;
+    padding:33px 29px 40px!important;margin:0!important;
+    background:#050505!important;color:#f3f1ee!important;
+    border-right:1px solid #45413d!important;border-bottom:0!important;
+    z-index:10!important;overflow-y:auto!important;
+    box-sizing:border-box!important;
+  }
+  body.home-page .archive-sidebar .brand-mark,
+  body:not(.home-page) .archive-sidebar .brand-mark{
+    display:block!important;width:calc(303px * .6)!important;
+    max-width:100%!important;height:auto!important;min-height:0!important;
+    margin:0 auto 14px!important;padding:0!important;
+  }
+  body.home-page .archive-sidebar .brand-mark img,
+  body:not(.home-page) .archive-sidebar .brand-mark img{
+    display:block!important;width:100%!important;height:auto!important;
+    max-width:100%!important;object-fit:contain!important;
+  }
+  body.home-page .archive-sidebar .brand-title,
+  body:not(.home-page) .archive-sidebar .brand-title{
+    display:block!important;width:100%!important;margin:0!important;padding:0!important;
+    color:#f3f1ee!important;text-align:center!important;
+    font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;
+    letter-spacing:.04em!important;
+  }
+  body.home-page .archive-sidebar .brand-subtitle,
+  body:not(.home-page) .archive-sidebar .brand-subtitle{
+    display:block!important;width:100%!important;margin:9px 0 0!important;padding:0!important;
+    color:#b9b7b3!important;text-align:center!important;
+    font:400 14px/1.8 "Noto Sans TC",sans-serif!important;
+  }
+  body.home-page .archive-sidebar .side-nav,
+  body:not(.home-page) .archive-sidebar .side-nav{
+    display:grid!important;grid-template-columns:1fr!important;gap:0!important;
+    width:100%!important;margin:auto 0!important;padding:0!important;
+  }
+  body.home-page .archive-sidebar .side-nav a,
+  body:not(.home-page) .archive-sidebar .side-nav a{
+    display:block!important;width:100%!important;min-height:54.4px!important;
+    margin:0!important;padding:14px 9px!important;
+    color:#d0ceca!important;text-align:center!important;
+    font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
+    white-space:normal!important;border:0!important;background:transparent!important;
+  }
+  body.home-page .archive-sidebar .side-nav a:hover,
+  body.home-page .archive-sidebar .side-nav a[aria-current="page"],
+  body:not(.home-page) .archive-sidebar .side-nav a:hover,
+  body:not(.home-page) .archive-sidebar .side-nav a[aria-current="page"]{
+    color:#e58b55!important;
+  }
+  body.home-page .archive-main,
+  body:not(.home-page) .archive-main{margin-left:303px!important}
+}
+@media(max-width:760px){
+  body.home-page .archive-sidebar .side-nav,
+  body:not(.home-page) .archive-sidebar .side-nav{
+    flex-wrap:nowrap!important;justify-content:space-between!important;
+    gap:0!important;overflow-x:auto!important;overflow-y:hidden!important;
+    scrollbar-width:none!important;
+  }
+  body.home-page .archive-sidebar .side-nav::-webkit-scrollbar,
+  body:not(.home-page) .archive-sidebar .side-nav::-webkit-scrollbar{display:none!important}
+  body.home-page .archive-sidebar .side-nav a,
+  body:not(.home-page) .archive-sidebar .side-nav a{
+    flex:0 0 auto!important;padding:5px 0!important;
+    font-size:14px!important;line-height:1.5!important;
+  }
+}
