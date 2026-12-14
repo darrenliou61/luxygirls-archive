@@ -89,3 +89,31 @@ body .work-category-filters button:hover:not([aria-pressed="true"]){
   body .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
   body .work-category-filters button{min-height:44px!important;font-size:13px!important}
 }
+
+
+/* Empty categories are visibly muted and cannot be activated. */
+body .archive-tabs button:disabled,
+body .podcast-tabs button:disabled,
+body .work-category-filters button:disabled,
+body .archive-tabs button[aria-disabled="true"],
+body .podcast-tabs button[aria-disabled="true"],
+body .work-category-filters button[aria-disabled="true"]{
+  color:#55514d!important;
+  border-color:#292725!important;
+  background:#0b0b0b!important;
+  opacity:.58!important;
+  cursor:not-allowed!important;
+  pointer-events:none!important;
+  box-shadow:none!important;
+  filter:saturate(.35)!important;
+}
+body .archive-tabs button:disabled:hover,
+body .podcast-tabs button:disabled:hover,
+body .work-category-filters button:disabled:hover{
+  color:#55514d!important;
+  border-color:#292725!important;
+  background:#0b0b0b!important;
+}
+body .archive-tabs button:disabled::after,
+body .podcast-tabs button:disabled::after,
+body .work-category-filters button:disabled::after{content:none!important}
