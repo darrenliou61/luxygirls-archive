@@ -66,5 +66,5 @@ function render(){
  }).join(''):'<div class="archive-empty">目前沒有符合此分類的已確認資料。</div>';
  if(window.LuxyArticleThumbnail) window.LuxyArticleThumbnail.load(document.getElementById('grid'));
 }
-Promise.all([fetch('media.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]).then(([data,m])=>{entries=data.filter(x=>['新聞專訪','新聞'].includes(x.type));members=m;entries.sort((a,b)=>(b.date||'').localeCompare(a.date||''));render();}).catch(()=>document.getElementById('grid').innerHTML='<div class="archive-empty">新聞資料載入失敗。</div>');
+LuxyData.loadMany(['media.json','members.json']).then(([data,m])=>{entries=data.filter(x=>['新聞專訪','新聞'].includes(x.type));members=m;entries.sort((a,b)=>(b.date||'').localeCompare(a.date||''));render();}).catch(()=>document.getElementById('grid').innerHTML='<div class="archive-empty">新聞資料載入失敗。</div>');
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});</script></body></html>
