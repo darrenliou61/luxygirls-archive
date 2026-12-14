@@ -114,116 +114,60 @@ main > .back:hover{color:#f3ad7f!important}
 @media(max-width:900px){.work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.work-gallery{grid-template-columns:1fr;gap:20px}.work-gallery-card{aspect-ratio:1.55/1}}
 .work-category-filters{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px;padding:0 0 14px;border-bottom:1px solid #393633}.work-category-filters button{appearance:none;border:0;border-bottom:1px solid transparent;background:transparent;color:#aaa;padding:8px 0;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer}.work-category-filters button[aria-pressed="true"]{color:#e58b55;border-bottom-color:#e58b55}.work-gallery-card[aria-disabled="true"]{cursor:default}.work-gallery-card[hidden]{display:none!important}
-/* Works gallery typography and category index — match News archive */
+/* Member work-category index: one canonical visual rule.
+   Pinning is controlled by common.js so it is not constrained by the short works section. */
 .work-gallery-overlay h3{
   font:500 16px/1.55 "Noto Sans TC",sans-serif!important;
-  letter-spacing:0!important;color:#fff!important;
-  min-height:3.1em!important;
+  letter-spacing:0!important;color:#fff!important;min-height:3.1em!important;
 }
 .work-gallery-overlay small{
   font:400 13px/1.5 "DM Sans","Noto Sans TC",sans-serif!important;
   letter-spacing:.04em!important;color:#d4dadd!important;
 }
 .work-category-filters{
-  position:sticky!important;top:0!important;z-index:90!important;
-  display:grid!important;grid-template-columns:repeat(9,minmax(0,1fr))!important;
-  gap:8px!important;margin:0 0 24px!important;padding:10px 0!important;
-  border-top:1px solid #393633!important;border-bottom:1px solid #393633!important;
-  background:rgba(5,5,5,.97)!important;backdrop-filter:blur(12px)!important;
-}
-.work-category-filters button{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;height:48px!important;
-  margin:0!important;padding:6px 5px!important;
-  border:1px solid #45413d!important;border-radius:0!important;
-  background:#101010!important;color:#c8c5c0!important;
-  font:500 14px/1.35 "Noto Sans TC",sans-serif!important;
-  letter-spacing:0!important;text-align:center!important;white-space:normal!important;
-  transition:color .2s,border-color .2s,background .2s!important;
-}
-.work-category-filters button:hover,
-.work-category-filters button[aria-pressed="true"]{
-  color:#e58b55!important;border-color:#e58b55!important;background:#1a1714!important;
-}
-.work-gallery-card[hidden]{display:none!important}
-@media(max-width:900px){
- .work-category-filters{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
-}
-@media(max-width:560px){
- .work-category-filters{top:var(--mobile-sidebar-bottom,0px)!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;padding:8px 0!important}
- .work-category-filters button{height:44px!important;font-size:13px!important}
- .work-gallery-overlay h3{font-size:16px!important;line-height:1.55!important}
- .work-gallery-overlay small{font-size:13px!important}
-}
-
-/* Category index: 8 equal-width desktop tabs, four columns on mobile */
-.work-category-filters{
-  position:-webkit-sticky!important;position:sticky!important;top:0!important;
-  z-index:500!important;align-self:stretch!important;overflow:visible!important;
   display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr))!important;
-  gap:8px!important;width:100%!important;
+  align-items:stretch!important;gap:8px!important;width:100%!important;
   margin:0 0 24px!important;padding:10px 0!important;
   border-top:1px solid #393633!important;border-bottom:1px solid #393633!important;
   background:rgba(5,5,5,.98)!important;
-  -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
 }
 .work-category-filters button{
   display:flex!important;align-items:center!important;justify-content:center!important;
   width:100%!important;min-width:0!important;height:48px!important;
   margin:0!important;padding:6px 5px!important;border:1px solid #45413d!important;
   border-radius:0!important;background:#101010!important;color:#c8c5c0!important;
-  font:500 14px/1.35 "Noto Sans TC",sans-serif!important;letter-spacing:0!important;
-  text-align:center!important;white-space:normal!important;
+  font:500 14px/1.35 "Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;text-align:center!important;white-space:normal!important;
+  transition:color .2s,border-color .2s,background .2s!important;
 }
 .work-category-filters button[aria-pressed="true"]{
   color:#e58b55!important;border-color:#e58b55!important;background:#1a1714!important;
 }
+.work-category-filters button:hover:not(:disabled):not([aria-pressed="true"]){color:#e0dcd6!important}
+.work-category-filters button:disabled,
+.work-category-filters button[aria-disabled="true"]{
+  color:#55514d!important;border-color:#292725!important;background:#0b0b0b!important;
+  opacity:.58!important;cursor:not-allowed!important;pointer-events:none!important;
+}
+.work-category-filters.is-pinned{
+  position:fixed!important;z-index:1090!important;
+  margin:0!important;background:#050505!important;
+  -webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important;
+}
+.work-gallery-card[hidden]{display:none!important}
 @media(max-width:900px){
- .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
+  .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}
 }
 @media(max-width:560px){
- main,.content-section{overflow:visible!important}
- .work-category-filters{
-  position:-webkit-sticky!important;position:sticky!important;top:var(--mobile-sidebar-bottom,0px)!important;
-  z-index:1001!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
-  gap:6px!important;padding:8px 0!important;margin-bottom:20px!important;
-  background:#050505!important;
- }
- .work-category-filters button{height:44px!important;font-size:13px!important}
-}
-
-/* Match News archive card typography exactly */
-.work-gallery-overlay h3{
-  font-family:"Noto Sans TC",sans-serif!important;
-  font-size:16px!important;
-  font-weight:500!important;
-  line-height:1.55!important;
-  letter-spacing:0!important;
-  color:#fff!important;
-  margin:0!important;
-  display:-webkit-box!important;
-  -webkit-line-clamp:2!important;
-  -webkit-box-orient:vertical!important;
-  overflow:hidden!important;
-}
-.work-gallery-overlay small{
-  font-family:"DM Sans","Noto Sans TC",sans-serif!important;
-  font-size:13px!important;
-  font-weight:400!important;
-  line-height:1.5!important;
-  letter-spacing:.04em!important;
-  color:#d4dadd!important;
-  margin-top:3px!important;
-}
-@media(max-width:560px){
- .work-category-filters{
-  position:-webkit-sticky!important;position:sticky!important;
-  top:var(--mobile-sidebar-bottom, 0px)!important;
- }
+  main,.content-section{overflow:visible!important}
+  .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;padding:8px 0!important;margin-bottom:20px!important}
+  .work-category-filters button{height:44px!important;font-size:13px!important}
+  .work-gallery-overlay h3{font-size:16px!important;line-height:1.55!important}
+  .work-gallery-overlay small{font-size:13px!important}
 }
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-2">
+<link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-3">
 <link rel="stylesheet" href="assets/css/content-width-fix.css?v=20261214-7">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261214-1"></head><body class="archive-member-page">
 <header class="site-header"><a href="./index.html"><div class="brand-name">LUXYGIRLS ARCHIVE</div><div class="brand-tag">UNOFFICIAL MEMBER ENCYCLOPEDIA</div></a><a class="header-link" href="./members.html">← ALL MEMBERS</a></header>
@@ -357,5 +301,5 @@ if(workFilters){
 }
 }
 if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany(['./members.json',{path:'./works.json',options:{optional:true}},{path:'./experiences.json',options:{optional:true}},{path:'./sources.json',options:{optional:true}},{path:'./podcasts.json',options:{optional:true}}]).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
-</script><script src="assets/js/common.js?v=20261215-4"></script>
+</script><script src="assets/js/common.js?v=20261215-5"></script>
 </body></html>
