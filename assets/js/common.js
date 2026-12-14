@@ -5,6 +5,13 @@
   const page = window.location.pathname.split('/').pop() || 'index.html';
   if (page === 'index.html') return;
 
+  const pageClass = {
+    'groups.html': 'archive-group-page',
+    'members.html': 'archive-members-page',
+    'member.html': 'archive-member-page'
+  }[page];
+  if (pageClass) document.body.classList.add(pageClass);
+
   const navItems = [
     ['首頁', 'index.html'],
     ['團體', 'groups.html'],
