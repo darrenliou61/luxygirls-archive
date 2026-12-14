@@ -52,7 +52,7 @@
 <script src="assets/js/common.js"></script>
 <script src="assets/js/youtube-thumbnail.js?v=1"></script>
 <script>
-(() => {
+(async () => {
 'use strict';
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
