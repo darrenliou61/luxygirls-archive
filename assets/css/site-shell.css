@@ -955,3 +955,21 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
   text-decoration:none!important;text-decoration-line:none!important;
  }
 }
+
+
+/* Desktop sidebar logo: half of the 303px sidebar width. */
+@media(min-width:761px){
+  body:not(.home-page) .archive-sidebar .brand-mark{
+    width:151.5px!important;
+    height:auto!important;
+    margin:0 auto 14px!important;
+    display:block!important;
+  }
+  body:not(.home-page) .archive-sidebar .brand-mark img{
+    display:block!important;
+    width:100%!important;
+    height:auto!important;
+    max-width:100%!important;
+    object-fit:contain!important;
+  }
+}
