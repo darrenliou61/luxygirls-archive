@@ -290,12 +290,7 @@
       try {
         const url = new URL(value, location.href);
 
-        if (
-          (url.protocol === "http:" || url.protocol === "https:") &&
-          url.origin === location.origin ||
-          url.protocol === "https:" ||
-          url.protocol === "http:"
-        ) {
+        if (url.protocol === "http:" || url.protocol === "https:") {
           return url.href;
         }
       } catch (error) {}
