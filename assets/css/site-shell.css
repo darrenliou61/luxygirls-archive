@@ -861,3 +861,57 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
 }
 }
 
+
+
+/* GROUP HISTORY TIMELINE — separate year labels, axis and event text. */
+@media(min-width:761px){
+ body.archive-group-page .timeline{
+  width:100%!important;max-width:930px!important;margin:0 auto!important;
+ }
+ body.archive-group-page .timeline:before{
+  left:148px!important;top:8px!important;bottom:12px!important;
+ }
+ body.archive-group-page .timeline-item{
+  display:grid!important;grid-template-columns:120px minmax(0,1fr)!important;
+  column-gap:58px!important;align-items:start!important;
+ }
+ body.archive-group-page .timeline-item:before{
+  left:142px!important;top:7px!important;z-index:2!important;
+ }
+ body.archive-group-page .timeline-year{
+  display:flex!important;flex-direction:column!important;align-items:flex-end!important;
+  justify-content:flex-start!important;gap:2px!important;
+  width:120px!important;min-width:0!important;padding:0 24px 0 0!important;
+  text-align:right!important;white-space:normal!important;
+  font-size:18px!important;line-height:1.35!important;font-variant-numeric:tabular-nums!important;
+ }
+ body.archive-group-page .year-range{
+  display:flex!important;flex-direction:column!important;align-items:flex-end!important;
+  gap:1px!important;line-height:1.15!important;white-space:nowrap!important;
+ }
+ body.archive-group-page .year-range i{
+  display:block!important;width:1px!important;height:9px!important;
+  margin-right:4px!important;background:currentColor!important;font-style:normal!important;
+ }
+ body.archive-group-page .timeline-copy{min-width:0!important}
+}
+@media(max-width:760px){
+ body.archive-group-page .timeline:before{left:96px!important}
+ body.archive-group-page .timeline-item{
+  grid-template-columns:78px minmax(0,1fr)!important;column-gap:36px!important;
+ }
+ body.archive-group-page .timeline-item:before{left:90px!important}
+ body.archive-group-page .timeline-year{
+  display:flex!important;flex-direction:column!important;align-items:flex-end!important;
+  gap:2px!important;padding-right:16px!important;font-size:13px!important;
+  line-height:1.35!important;white-space:normal!important;
+ }
+ body.archive-group-page .year-range{
+  display:flex!important;flex-direction:column!important;align-items:flex-end!important;
+  gap:1px!important;white-space:nowrap!important;
+ }
+ body.archive-group-page .year-range i{
+  display:block!important;width:1px!important;height:7px!important;
+  margin-right:3px!important;background:currentColor!important;font-style:normal!important;
+ }
+}
