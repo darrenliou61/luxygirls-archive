@@ -207,7 +207,8 @@
     "type": "video",
     "creditStatus": "LuxyGirls 官方企劃；Zoey 負責編舞",
     "date": "2026-02-16",
-    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg"
+    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
+    "category": "舞蹈／影片"
   },
   {
     "id": "work-qiyana-banana",
@@ -227,7 +228,8 @@
     ],
     "type": "video",
     "creditStatus": "LuxyGirls 宣傳短片；Nicole 擔任舞蹈編排",
-    "date": "2026-10-09"
+    "date": "2026-10-09",
+    "category": "舞蹈／影片"
   },
   {
     "id": "work-idance-ollie-y2k",
@@ -237,7 +239,8 @@
     ],
     "type": "video",
     "creditStatus": "LuxyGirls 官方舞蹈影片",
-    "date": "2026-02"
+    "date": "2026-02",
+    "category": "舞蹈／影片"
   },
   {
     "id": "work-idance-zoey-2020",
