@@ -117,3 +117,14 @@ body .work-category-filters button:disabled:hover{
 body .archive-tabs button:disabled::after,
 body .podcast-tabs button:disabled::after,
 body .work-category-filters button:disabled::after{content:none!important}
+
+
+/* Shared pinned-index state: same opaque surface and edge on every page. */
+body .archive-tabs.lga-index-pinned,
+body .podcast-tabs.lga-index-pinned,
+body .work-category-filters.lga-index-pinned{
+  background:#050505!important;
+  border-bottom:1px solid var(--lga-index-line)!important;
+  box-shadow:0 10px 24px rgba(0,0,0,.42)!important;
+  isolation:isolate!important;
+}
