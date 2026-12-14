@@ -204,7 +204,7 @@
   </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/archive-layout.css">
+<link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css">
 </head>
 
 <body>
@@ -262,7 +262,7 @@
 
   <div id="site-footer"></div>
 
-  <script src="assets/js/common.js"></script>
+  <script src="assets/js/common.js"></script><script src="assets/js/data.js"></script>
 
   <script>
     const DATA_URL = "media.json";
@@ -290,12 +290,7 @@
       try {
         const url = new URL(value, location.href);
 
-        if (
-          (url.protocol === "http:" || url.protocol === "https:") &&
-          url.origin === location.origin ||
-          url.protocol === "https:" ||
-          url.protocol === "http:"
-        ) {
+        if (url.protocol === "http:" || url.protocol === "https:") {
           return url.href;
         }
       } catch (error) {}
@@ -450,22 +445,7 @@
 
     async function loadMedia() {
       try {
-        const response = await fetch(
-          DATA_URL + "?t=" + Date.now(),
-          { cache: "no-store" }
-        );
-
-        if (!response.ok) {
-          throw new Error("HTTP " + response.status);
-        }
-
-        const data = await response.json();
-
-        if (!Array.isArray(data)) {
-          throw new Error("media.json 格式必須是陣列");
-        }
-
-        mediaItems = data;
+        mediaItems = await LuxyData.load(DATA_URL);
         
         updateStats(mediaItems);
         buildTypeFilter(mediaItems);

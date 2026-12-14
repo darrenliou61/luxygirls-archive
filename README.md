@@ -42,3 +42,12 @@ python -m http.server 8000
 - `member.html` 改為 WH-1041 風格的左右雙欄人物主視覺，並以同一模板讀取 22 位成員資料。
 - 個人經歷、團體經歷、個人作品分成獨立區塊；資料仍讀取 `members.json`、`experiences.json`、`works.json`。
 - 未提供照片的成員以姓名字首作為版面佔位，不自行生成或冒用人物照片。
+
+## 前端程式結構
+- `assets/css/style.css`：通用元件與頁面結構。
+- `assets/css/design-system.css`：頁尾與網站導覽頁等共用結構。
+- `assets/css/archive-layout.css`：內容欄寬、卡片網格及斷點配置。
+- `assets/css/site-shell.css`：全站深色主題、字體、共用導覽列與頁尾外觀。
+- `assets/js/common.js`：內頁共用導覽列與頁尾，不再動態注入 CSS。
+- `assets/js/data.js`：統一 JSON 載入、HTTP 狀態與資料格式檢查；必要資料失敗時回報錯誤，選用資料可設定備援值。
+- 各頁保留自己的呈現邏輯；人物、經歷、作品及節目資料仍以 JSON 為準。

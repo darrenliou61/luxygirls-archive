@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/archive-layout.css">
+<link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css">
 <style>
 :root{--gallery-ink:#25282b;--gallery-muted:#7a8286;--gallery-line:#dedfdf}
 body{background:#fff!important;color:var(--gallery-ink)!important}
@@ -56,7 +56,7 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 <section id="list" class="podcast-grid" aria-label="Podcast 單集列表"><div class="podcast-empty">正在載入 Podcast…</div></section>
 </main>
 <div id="site-footer"></div>
-<script src="assets/js/common.js"></script>
+<script src="assets/js/common.js"></script><script src="assets/js/data.js"></script>
 <script src="assets/js/youtube-thumbnail.js?v=1"></script>
 <script>
 (() => {
@@ -114,14 +114,11 @@ function render() {
 }
 async function load() {
  try {
-  const [podcastResponse, seriesResponse, memberResponse] = await Promise.all([
-   fetch('./podcasts.json?v=6',{cache:'no-store'}),
-   fetch('./podcast-groups.json?v=6',{cache:'no-store'}),
-   fetch('./members.json?v=5',{cache:'no-store'})
+  const [podcastData,seriesData,memberData] = await LuxyData.loadMany([
+   './podcasts.json?v=6',
+   './podcast-groups.json?v=6',
+   './members.json?v=5'
   ]);
-  for (const response of [podcastResponse,seriesResponse,memberResponse]) if (!response.ok) throw new Error('資料讀取失敗（HTTP '+response.status+'）');
-  const [podcastData,seriesData,memberData] = await Promise.all([podcastResponse.json(),seriesResponse.json(),memberResponse.json()]);
-  if (!Array.isArray(podcastData) || !Array.isArray(seriesData) || !Array.isArray(memberData)) throw new Error('資料格式錯誤：JSON 最外層必須是陣列');
   items = podcastData.filter(item => item && typeof item === 'object' && item.id);
   members = memberData;
   seriesItems = seriesData;
