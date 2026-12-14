@@ -99,6 +99,24 @@
   document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
+  // Keep the member work-category sticky index below the complete mobile masthead.
+  if (page === 'member.html') {
+    const masthead = document.querySelector('.archive-sidebar');
+    if (masthead) {
+      const updateMastheadOffset = function () {
+        const height = masthead.getBoundingClientRect().height;
+        document.documentElement.style.setProperty('--mobile-sidebar-height', height + 'px');
+      };
+      updateMastheadOffset();
+      if ('ResizeObserver' in window) {
+        const mastheadObserver = new ResizeObserver(updateMastheadOffset);
+        mastheadObserver.observe(masthead);
+      }
+      window.addEventListener('resize', updateMastheadOffset, { passive: true });
+      window.addEventListener('orientationchange', updateMastheadOffset, { passive: true });
+    }
+  }
+
   const footer = `
     <footer class="lga-site-footer">
       <div class="lga-footer-inner">
