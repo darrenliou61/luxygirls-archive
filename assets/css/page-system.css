@@ -151,7 +151,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body:not(.home-page) .archive-sidebar{
     position:sticky!important;
     top:0!important;left:auto!important;right:auto!important;bottom:auto!important;
-    z-index:1000!important;
+    z-index:1100!important;
     background:#050505!important;
     width:100%!important;min-width:0!important;max-width:100%!important;
     height:auto!important;min-height:0!important;max-height:none!important;
