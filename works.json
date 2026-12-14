@@ -280,259 +280,397 @@
     "image": "https://www.mymypic.net/data/attachment/forum/202211/21/1716446liitti1t08q58cs.jpeg"
   },
   {
-    "id": "work-xixi-video-01",
-    "title": "待篩選影片 01",
+    "id": "work-xixi-program-01",
+    "title": "綜藝大集合",
     "memberIds": [
       "xixi.0118"
     ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=cLghIj3Q-ZA",
-    "sources": [
-      "https://www.youtube.com/watch?v=cLghIj3Q-ZA"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-02",
-    "title": "待篩選影片 02",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=I1sIOOFNU_M",
-    "sources": [
-      "https://www.youtube.com/watch?v=I1sIOOFNU_M"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-03",
-    "title": "待篩選影片 03",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=-VbQyxUR9PU",
-    "sources": [
-      "https://www.youtube.com/watch?v=-VbQyxUR9PU"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-04",
-    "title": "待篩選影片 04",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=CloipOlWZGo",
-    "sources": [
-      "https://www.youtube.com/watch?v=CloipOlWZGo"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-05",
-    "title": "待篩選影片 05",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=qfYUSKy4Xv4",
-    "sources": [
-      "https://www.youtube.com/watch?v=qfYUSKy4Xv4"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-06",
-    "title": "待篩選影片 06",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=qjMHJjwiDXc",
-    "sources": [
-      "https://www.youtube.com/watch?v=qjMHJjwiDXc"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-07",
-    "title": "待篩選影片 07",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=fCmPQVyHBvg",
-    "sources": [
-      "https://www.youtube.com/watch?v=fCmPQVyHBvg"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-08",
-    "title": "待篩選影片 08",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=4LpGtJ23wLE",
-    "sources": [
-      "https://www.youtube.com/watch?v=4LpGtJ23wLE"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-09",
-    "title": "待篩選影片 09",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=fR84bga-Jhw",
-    "sources": [
-      "https://www.youtube.com/watch?v=fR84bga-Jhw"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-10",
-    "title": "待篩選影片 10",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=PkRvFXPiSmU",
-    "sources": [
-      "https://www.youtube.com/watch?v=PkRvFXPiSmU"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-11",
-    "title": "待篩選影片 11",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=26d1VtlNmXg",
-    "sources": [
-      "https://www.youtube.com/watch?v=26d1VtlNmXg"
-    ],
-    "verificationStatus": "待使用者篩選",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-xixi-video-12",
-    "title": "待篩選影片 12",
-    "memberIds": [
-      "xixi.0118"
-    ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
+    "type": "program",
+    "category": "節目",
+    "programName": "綜藝大集合",
     "date": "",
     "videoUrl": "https://www.youtube.com/watch?v=1qlQUQ_pRVI",
     "sources": [
       "https://www.youtube.com/watch?v=1qlQUQ_pRVI"
     ],
-    "verificationStatus": "待使用者篩選",
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
     "updatedAt": "2026-12-14"
   },
   {
-    "id": "work-xixi-video-13",
-    "title": "待篩選影片 13",
+    "id": "work-xixi-program-02",
+    "title": "綜藝大集合",
     "memberIds": [
       "xixi.0118"
     ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
+    "type": "program",
+    "category": "節目",
+    "programName": "綜藝大集合",
     "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=tCJOGzy4MSs",
+    "videoUrl": "https://www.youtube.com/watch?v=YrNxg8elswc",
     "sources": [
-      "https://www.youtube.com/watch?v=tCJOGzy4MSs"
+      "https://www.youtube.com/watch?v=YrNxg8elswc"
     ],
-    "verificationStatus": "待使用者篩選",
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
     "updatedAt": "2026-12-14"
   },
   {
-    "id": "work-xixi-video-14",
-    "title": "待篩選影片 14",
+    "id": "work-xixi-program-03",
+    "title": "東東隆咚鏘",
     "memberIds": [
       "xixi.0118"
     ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
     "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=46UOwRvvOLQ",
+    "videoUrl": "https://www.youtube.com/watch?v=jgH6LLJ_p2E",
     "sources": [
-      "https://www.youtube.com/watch?v=46UOwRvvOLQ"
+      "https://www.youtube.com/watch?v=jgH6LLJ_p2E"
     ],
-    "verificationStatus": "待使用者篩選",
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
     "updatedAt": "2026-12-14"
   },
   {
-    "id": "work-xixi-video-15",
-    "title": "待篩選影片 15",
+    "id": "work-xixi-program-04",
+    "title": "東東隆咚鏘",
     "memberIds": [
       "xixi.0118"
     ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=9blz59xPChk",
+    "sources": [
+      "https://www.youtube.com/watch?v=9blz59xPChk"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-05",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=cLghIj3Q-ZA",
+    "sources": [
+      "https://www.youtube.com/watch?v=cLghIj3Q-ZA"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-06",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=I1sIOOFNU_M",
+    "sources": [
+      "https://www.youtube.com/watch?v=I1sIOOFNU_M"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-07",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=rX2yY2ikAkk",
+    "sources": [
+      "https://www.youtube.com/watch?v=rX2yY2ikAkk"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-08",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=-VbQyxUR9PU",
+    "sources": [
+      "https://www.youtube.com/watch?v=-VbQyxUR9PU"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-09",
+    "title": "百變智多星",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=qfYUSKy4Xv4",
+    "sources": [
+      "https://www.youtube.com/watch?v=qfYUSKy4Xv4"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-10",
+    "title": "百變智多星",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
     "date": "",
     "videoUrl": "https://www.youtube.com/watch?v=_z6Yj7FmopU",
     "sources": [
       "https://www.youtube.com/watch?v=_z6Yj7FmopU"
     ],
-    "verificationStatus": "待使用者篩選",
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
     "updatedAt": "2026-12-14"
   },
   {
-    "id": "work-xixi-video-16",
-    "title": "待篩選影片 16",
+    "id": "work-xixi-program-11",
+    "title": "百變智多星",
     "memberIds": [
       "xixi.0118"
     ],
-    "type": "video",
-    "creditStatus": "使用者提供之 YouTube 影片；作品名稱、發布日期及幻晞參與內容待使用者篩選確認。",
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=PkRvFXPiSmU",
+    "sources": [
+      "https://www.youtube.com/watch?v=PkRvFXPiSmU"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-12",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=26d1VtlNmXg",
+    "sources": [
+      "https://www.youtube.com/watch?v=26d1VtlNmXg"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-13",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=46UOwRvvOLQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=46UOwRvvOLQ"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-14",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=4LpGtJ23wLE",
+    "sources": [
+      "https://www.youtube.com/watch?v=4LpGtJ23wLE"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-15",
+    "title": "ㄟˊ猜不到吧 !",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "ㄟˊ猜不到吧 !",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=CloipOlWZGo",
+    "sources": [
+      "https://www.youtube.com/watch?v=CloipOlWZGo"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-16",
+    "title": "GM冠名播出",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "GM冠名播出",
     "date": "",
     "videoUrl": "https://www.youtube.com/watch?v=LCaMmrB4h_M",
     "sources": [
       "https://www.youtube.com/watch?v=LCaMmrB4h_M"
     ],
-    "verificationStatus": "待使用者篩選",
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-17",
+    "title": "型男大主廚",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "型男大主廚",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=4REpcxAh3xM",
+    "sources": [
+      "https://www.youtube.com/watch?v=4REpcxAh3xM"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-01",
+    "title": "攝影寫真 01",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238507820"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-02",
+    "title": "攝影寫真 02",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/239079698"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-03",
+    "title": "攝影寫真 03",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/239176145"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-04",
+    "title": "攝影寫真 04",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238876080"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-05",
+    "title": "攝影寫真 05",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238744668"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-06",
+    "title": "攝影寫真 06",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238425459"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-photoshoot-07",
+    "title": "攝影寫真 07",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Personal-photo/20250909"
+    ],
+    "verificationStatus": "攝影寫真來源由使用者提供；作品標題及拍攝日期待補。",
     "updatedAt": "2026-12-14"
   }
 ]
