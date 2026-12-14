@@ -250,3 +250,95 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body .archive-sidebar .side-nav{gap:3px 10px!important}
   body .archive-sidebar .side-nav a{font-size:14px!important}
 }
+
+/* =========================================================
+   MOBILE HEADER RESET — one compact layout for all 7 main pages.
+   Explicitly cancel desktop fixed-height/flex sidebar behavior.
+   ========================================================= */
+@media (max-width:760px){
+  body.home-page .archive-sidebar,
+  body:not(.home-page) .archive-sidebar{
+    position:relative!important;
+    inset:auto!important;
+    top:auto!important;right:auto!important;bottom:auto!important;left:auto!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;max-height:none!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,28%) minmax(0,1fr)!important;
+    grid-template-rows:auto auto auto!important;
+    align-items:center!important;justify-items:stretch!important;
+    gap:0 13px!important;
+    margin:0!important;
+    padding:14px 17px 10px!important;
+    overflow:visible!important;
+    border-right:0!important;border-bottom:1px solid #45413d!important;
+    box-sizing:border-box!important;
+  }
+  body.home-page .archive-sidebar .brand-mark,
+  body:not(.home-page) .archive-sidebar .brand-mark{
+    grid-column:1!important;grid-row:1 / span 2!important;
+    display:block!important;position:static!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;max-height:none!important;
+    aspect-ratio:auto!important;margin:0!important;padding:0!important;
+    align-self:center!important;justify-self:stretch!important;
+  }
+  body.home-page .archive-sidebar .brand-mark img,
+  body:not(.home-page) .archive-sidebar .brand-mark img{
+    display:block!important;width:100%!important;max-width:100%!important;
+    height:auto!important;max-height:none!important;object-fit:contain!important;
+  }
+  body.home-page .archive-sidebar .brand-title,
+  body:not(.home-page) .archive-sidebar .brand-title{
+    grid-column:2!important;grid-row:1!important;
+    display:block!important;width:100%!important;min-width:0!important;
+    margin:0!important;padding:0!important;text-align:left!important;
+    align-self:end!important;justify-self:stretch!important;
+    font:700 clamp(21px,5.8vw,27px)/1.2 "DM Sans","Noto Sans TC",sans-serif!important;
+    letter-spacing:0!important;white-space:normal!important;
+  }
+  body.home-page .archive-sidebar .brand-subtitle,
+  body:not(.home-page) .archive-sidebar .brand-subtitle{
+    grid-column:2!important;grid-row:2!important;
+    display:block!important;width:100%!important;min-width:0!important;
+    margin:4px 0 0!important;padding:0!important;text-align:left!important;
+    align-self:start!important;justify-self:stretch!important;
+    font:400 clamp(12px,3.3vw,15px)/1.5 "Noto Sans TC",sans-serif!important;
+    white-space:normal!important;
+  }
+  body.home-page .archive-sidebar .side-nav,
+  body:not(.home-page) .archive-sidebar .side-nav{
+    grid-column:1 / -1!important;grid-row:3!important;
+    display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;
+    align-items:center!important;justify-content:center!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    margin:10px 0 0!important;padding:0!important;
+    gap:2px clamp(10px,2.7vw,16px)!important;
+    overflow:visible!important;
+  }
+  body.home-page .archive-sidebar .side-nav a,
+  body:not(.home-page) .archive-sidebar .side-nav a{
+    display:block!important;flex:0 0 auto!important;
+    width:auto!important;min-height:0!important;
+    margin:0!important;padding:5px 0!important;
+    font:400 14px/1.5 "Noto Sans TC",sans-serif!important;
+    white-space:nowrap!important;text-align:center!important;
+  }
+  body.home-page .archive-sidebar .side-note,
+  body:not(.home-page) .archive-sidebar .side-note{
+    grid-column:1 / -1!important;grid-row:4!important;
+    display:block!important;margin:5px 0 0!important;
+    padding:0!important;text-align:center!important;
+    font-size:10px!important;line-height:1.5!important;
+  }
+}
+@media(max-width:390px){
+  body.home-page .archive-sidebar,
+  body:not(.home-page) .archive-sidebar{grid-template-columns:minmax(0,27%) minmax(0,1fr)!important;gap:0 10px!important;padding-inline:14px!important}
+  body.home-page .archive-sidebar .brand-title,
+  body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(19px,5.5vw,22px)!important}
+  body.home-page .archive-sidebar .side-nav,
+  body:not(.home-page) .archive-sidebar .side-nav{gap:2px 9px!important}
+  body.home-page .archive-sidebar .side-nav a,
+  body:not(.home-page) .archive-sidebar .side-nav a{font-size:13px!important}
+}
