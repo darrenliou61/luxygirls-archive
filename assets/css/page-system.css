@@ -466,3 +466,50 @@ body:not(.home-page) .archive-title-panel .hero-copy{
   body:not(.home-page) .archive-title-panel{padding:23px 18px}
   body:not(.home-page) .archive-title-panel h1{font-size:29px}
 }
+
+
+/* =========================================================
+   CANONICAL CONTENT FRAME — match the homepage .main-inner
+   Every page uses the same 930px content frame and 17px mobile
+   safe gutter. Page-specific archive widths are not permitted.
+   ========================================================= */
+@media (min-width:761px){
+  body:not(.home-page) main.archive-page{
+    box-sizing:border-box!important;
+    display:block!important;
+    width:calc(100% - var(--lga-sidebar-width))!important;
+    max-width:none!important;
+    min-width:0!important;
+    margin:0 0 0 var(--lga-sidebar-width)!important;
+    padding:56px var(--lga-desktop-gutter) 70px!important;
+  }
+  body:not(.home-page) main.archive-page > *,
+  body:not(.home-page) main.archive-page .archive-page-inner{
+    box-sizing:border-box!important;
+    width:100%!important;
+    max-width:var(--lga-content-width)!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
+@media (max-width:760px){
+  body:not(.home-page) main.archive-page{
+    box-sizing:border-box!important;
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:28px var(--lga-mobile-gutter) 48px!important;
+  }
+  body:not(.home-page) main.archive-page > *,
+  body:not(.home-page) main.archive-page .archive-page-inner{
+    box-sizing:border-box!important;
+    width:100%!important;
+    max-width:var(--lga-content-width)!important;
+    min-width:0!important;
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
