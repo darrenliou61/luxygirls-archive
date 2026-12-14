@@ -46,31 +46,6 @@
   padding-left:var(--lga-home-gutter)!important;padding-right:var(--lga-home-gutter)!important;
  }
 }
-@media(max-width:760px){
- body:not(.home-page) .archive-sidebar{width:100%!important;min-width:0!important}
- body:not(.home-page) main,
- body:not(.home-page) main.page,
- body:not(.home-page) main.archive-page,
- body:not(.home-page) main:not(.archive-page),
- body:not(.home-page) .media-detail-wrap{
-  width:100%!important;max-width:none!important;margin:0!important;padding:30px 17px 48px!important;
- }
- body:not(.home-page) main>*,
- body:not(.home-page) main .hero-inner,
- body:not(.home-page) main .content,
- body:not(.home-page) main .toolbar,
- body:not(.home-page) main .section,
- body:not(.home-page) main .roster .content,
- body:not(.home-page) main .archive-title-panel{
-  box-sizing:border-box!important;width:100%!important;max-width:100%!important;
-  margin-left:0!important;margin-right:0!important;
- }
- body:not(.home-page) .lga-site-footer{width:100%!important;margin:0!important}
- body:not(.home-page) .lga-footer-inner{max-width:none!important;padding:28px 17px 18px!important}
-}
-
-/* FINAL OVERRIDE — exact homepage desktop geometry for every inner page.
-   Homepage reference: 303px sidebar, 930px content, 40px horizontal gutter. */
 @media(min-width:761px){
  body:not(.home-page) .archive-sidebar{
   position:fixed!important;left:0!important;right:auto!important;
