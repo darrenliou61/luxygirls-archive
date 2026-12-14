@@ -322,3 +322,69 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body .archive-sidebar .brand-title{font-size:22px!important}
   body .archive-sidebar .brand-subtitle{font-size:14px!important}
 }
+
+
+/* MOBILE BRAND LOCKUP — subtitle stays directly under the site name. */
+@media(max-width:760px){
+  body .archive-sidebar{
+    display:grid!important;
+    grid-template-columns:clamp(78px,22vw,96px) minmax(0,1fr)!important;
+    grid-template-rows:auto auto auto!important;
+    align-items:center!important;
+    column-gap:16px!important;
+    row-gap:0!important;
+  }
+  body .archive-sidebar .brand-mark{
+    grid-column:1!important;
+    grid-row:1 / span 2!important;
+    align-self:center!important;
+    justify-self:stretch!important;
+    width:100%!important;
+    max-width:none!important;
+    height:auto!important;
+    aspect-ratio:1 / 1!important;
+    margin:0!important;
+  }
+  body .archive-sidebar .brand-mark img{
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    object-fit:contain!important;
+  }
+  body .archive-sidebar .brand-title{
+    grid-column:2!important;
+    grid-row:1!important;
+    align-self:end!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    text-align:left!important;
+    font-size:clamp(22px,6vw,28px)!important;
+    line-height:1.2!important;
+  }
+  body .archive-sidebar .brand-subtitle{
+    grid-column:2!important;
+    grid-row:2!important;
+    align-self:start!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:5px 0 0!important;
+    text-align:left!important;
+    font-size:clamp(13px,3.6vw,16px)!important;
+    line-height:1.55!important;
+  }
+  body .archive-sidebar .side-nav{
+    grid-column:1 / -1!important;
+    grid-row:3!important;
+    width:100%!important;
+    margin:13px 0 0!important;
+  }
+}
+@media(max-width:390px){
+  body .archive-sidebar{
+    grid-template-columns:78px minmax(0,1fr)!important;
+    column-gap:13px!important;
+  }
+  body .archive-sidebar .brand-title{font-size:22px!important}
+  body .archive-sidebar .brand-subtitle{font-size:13px!important}
+}
