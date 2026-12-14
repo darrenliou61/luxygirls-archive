@@ -837,3 +837,39 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
  body:not(.home-page) .lga-footer-inner{padding:28px 17px 18px!important}
 }
 @media(prefers-reduced-motion:reduce){body:not(.home-page) *{scroll-behavior:auto!important;transition:none!important}}
+
+/* =========================================================
+   HOMEPAGE WIDTH STANDARD — ALL INNER-PAGE CONTENT BLOCKS
+   The homepage .main-inner is 790px wide. Every direct content
+   block on inner pages uses that same centered 790px frame,
+   regardless of title-panel background or component styling.
+   ========================================================= */
+:root{--lga-content:790px}
+@media(min-width:761px){
+ body:not(.home-page) main > *{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:var(--lga-content)!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+ }
+ body:not(.home-page) main > .archive-title-panel{
+  width:100%!important;
+  max-width:var(--lga-content)!important;
+ }
+ body:not(.home-page) main > .hero .hero-inner,
+ body:not(.home-page) main > .content,
+ body:not(.home-page) main > .roster .content{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+ }
+}
+@media(max-width:760px){
+ body:not(.home-page) main > *{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+ }
+}
+
