@@ -52,7 +52,7 @@
 <script src="assets/js/common.js"></script><script src="assets/js/data.js"></script>
 <script src="assets/js/youtube-thumbnail.js?v=1"></script>
 <script>
-(async () => {
+async function load() {
 'use strict';
 const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -83,7 +83,7 @@ function thumbnail(ep){
   document.title=(series.title||'團體節目')+'｜LuxyGirls Archive';
  }catch(e){$('episode-count').textContent='資料無法載入';$('episodes').innerHTML='<div class="episode-error">'+esc(e.message||'發生錯誤')+'</div>';}
 }
-})();
+load();
 </script>
 </body>
 </html>
