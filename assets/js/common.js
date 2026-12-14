@@ -68,7 +68,7 @@
 
   const sidebar = `
     <aside class="archive-sidebar" aria-label="主要導覽">
-      <div class="brand-mark" aria-hidden="true"><img src="assets/images/luxygirls-djt-league-logo.png" alt="" style="width:100%;height:100%;object-fit:contain;display:block"></div>
+      <div class="brand-mark" aria-hidden="true"><img src="/luxygirls-archive/assets/images/luxygirls-djt-league-logo.png?v=2" alt="" style="width:100%;height:100%;object-fit:contain;display:block"></div>
       <h1 class="brand-title">LuxyGirls Archive</h1>
       <p class="brand-subtitle">記錄團體與成員的公開資料</p>
       <nav class="side-nav" aria-label="主要導覽">${navLinks}</nav>
