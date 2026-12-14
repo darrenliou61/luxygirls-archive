@@ -20,21 +20,21 @@ $$;
 
 create or replace function public.can_manage_admins()
 returns boolean language sql stable security definer set search_path = public
-as $
+as $$
   select exists (
     select 1 from public.admin_users au
     where au.user_id = auth.uid() and au.role in ('owner','admin')
   );
-$;
+$$;
 
 create or replace function public.is_owner()
 returns boolean language sql stable security definer set search_path = public
-as $
+as $$
   select exists (
     select 1 from public.admin_users au
     where au.user_id = auth.uid() and au.role = 'owner'
   );
-$;
+$$;
 
 create table if not exists public.members (
   id text primary key,
@@ -101,6 +101,7 @@ create table if not exists public.groups (
   description text,
   start_date text,
   end_date text,
+  member_ids jsonb not null default '[]'::jsonb,
   legacy_data jsonb not null default '{}'::jsonb,
   updated_at timestamptz not null default now()
 );
@@ -127,9 +128,14 @@ create table if not exists public.media (
   description text,
   member_ids jsonb not null default '[]'::jsonb,
   source_ids jsonb not null default '[]'::jsonb,
+  event_ids jsonb not null default '[]'::jsonb,
   legacy_data jsonb not null default '{}'::jsonb,
   updated_at timestamptz not null default now()
 );
+
+-- Keep existing installations compatible with current JSON relationship fields.
+alter table public.groups add column if not exists member_ids jsonb not null default '[]'::jsonb;
+alter table public.media add column if not exists event_ids jsonb not null default '[]'::jsonb;
 
 create table if not exists public.audit_logs (
   id bigint generated always as identity primary key,
