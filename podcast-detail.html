@@ -403,146 +403,56 @@
       `;
     }
 
-    // 統一資料來源顯示
-    function renderSources(sourceItems) {
-      if (!Array.isArray(sourceItems) || !sourceItems.length) {
-        return "";
-      }
+    // 只呈現該筆單集實際提供的外部來源，不套用其他節目的固定連結
+    function renderSources(sourceItems, podcast) {
+      if (!Array.isArray(sourceItems) || !sourceItems.length) return "";
 
-      const youtubePlaylist = {
-        platform: "YouTube",
-        name: "Luxy黑白宮官方播放清單",
-        description: "LuxyGirls 團體節目影音",
-        icon: "▶",
-        url: "https://www.youtube.com/playlist?list=PLipMasKagMPs8r8nMCQwe9zB0oVlVn6To"
-      };
-
-      const appleProgram = {
-        platform: "Apple Podcasts",
-        name: "Luxy黑白宮",
-        description: "LuxyGirls 團體 Podcast 節目",
-        icon: "◉",
-        url: "https://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060"
-      };
-
-      const detected = [];
-
-      sourceItems.forEach(item => {
+      const detected = sourceItems.map(item => {
         const rawURL = typeof item === "string"
           ? item
-          : (
-              item.sourceUrl ||
-              item.url ||
-              item.id ||
-              ""
-            );
-
+          : (item.sourceUrl || item.url || item.id || "");
         const url = safeURL(rawURL);
+        if (!url) return null;
 
-        const textToCheck = [
-          rawURL,
-          typeof item === "object" ? item.platform : "",
-          typeof item === "object" ? item.type : "",
-          typeof item === "object" ? item.title : "",
-          typeof item === "object" ? item.name : ""
-        ].join(" ").toLowerCase();
+        let host = "";
+        try { host = new URL(url).hostname.replace(/^www\./, "").toLowerCase(); } catch (error) {}
 
-        if (
-          textToCheck.includes("youtube.com") ||
-          textToCheck.includes("youtu.be") ||
-          textToCheck.includes("youtube")
-        ) {
-          detected.push(youtubePlaylist);
+        let platform = (typeof item === "object" && item.platform) || "";
+        if (!platform) {
+          if (host.includes("youtube") || host === "youtu.be") platform = "YouTube";
+          else if (host.includes("apple.com")) platform = "Apple Podcasts";
+          else if (host.includes("spotify.com")) platform = "Spotify";
+          else if (host.includes("firstory")) platform = "Firstory";
+          else if (host.includes("soundon")) platform = "SoundOn";
+          else if (host.includes("radioguide")) platform = "Radio Guide";
+          else platform = host || "外部來源";
         }
 
-        if (
-          textToCheck.includes("podcasts.apple.com") ||
-          textToCheck.includes("apple podcasts") ||
-          textToCheck.includes("apple")
-        ) {
-          detected.push(appleProgram);
-        }
+        const name = typeof item === "object"
+          ? (item.title || item.name || item.programName || item.channelName || podcast.title || "原始節目頁面")
+          : (podcast.title || "原始節目頁面");
+        const description = typeof item === "object" ? (item.description || "") : "";
 
-        // 其他平台只顯示明確提供頻道／節目首頁的資料
-        if (
-          typeof item === "object" &&
-          item !== null &&
-          !textToCheck.includes("youtube") &&
-          !textToCheck.includes("apple")
-        ) {
-          const channelURL = safeURL(
-            item.channelUrl ||
-            item.homepageUrl ||
-            item.programUrl ||
-            item.platformUrl
-          );
+        return { platform, name, description, url };
+      }).filter(Boolean);
 
-          if (channelURL) {
-            detected.push({
-              platform: item.platform || item.type || "其他平台",
-              name: item.channelName ||
-                item.programName ||
-                item.title ||
-                item.name ||
-                "官方頻道",
-              description: item.description || "",
-              icon: "↗",
-              url: channelURL
-            });
-          }
-        }
-      });
-
-      // 去除重複平台
-      const uniqueSources = [
-        ...new Map(
-          detected.map(source => [
-            source.platform + "|" + source.name,
-            source
-          ])
-        ).values()
-      ];
-
+      const uniqueSources = [...new Map(detected.map(source => [source.url, source])).values()];
       if (!uniqueSources.length) return "";
 
       return `
         <section class="podcast-detail-section">
-          <h2>資料來源</h2>
-
+          <h2>外部節目來源</h2>
           <div class="podcast-source-list">
             ${uniqueSources.map(source => `
               <div class="podcast-source-item">
-
                 <div class="podcast-source-info">
-                  <div class="podcast-source-icon">
-                    ${escapeHTML(source.icon)}
-                  </div>
-
+                  <div class="podcast-source-icon">↗</div>
                   <div>
-                    <div class="podcast-source-name">
-                      ${escapeHTML(source.platform)}｜
-                      ${escapeHTML(source.name)}
-                    </div>
-
-                    ${source.description
-                      ? `
-                        <div class="podcast-source-note">
-                          ${escapeHTML(source.description)}
-                        </div>
-                      `
-                      : ""
-                    }
+                    <div class="podcast-source-name">${escapeHTML(source.platform)}｜${escapeHTML(source.name)}</div>
+                    ${source.description ? `<div class="podcast-source-note">${escapeHTML(source.description)}</div>` : ""}
                   </div>
                 </div>
-
-                <a
-                  class="podcast-source-link"
-                  href="${escapeHTML(source.url)}"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  前往出處 ↗
-                </a>
-
+                <a class="podcast-source-link" href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">前往原始節目 ↗</a>
               </div>
             `).join("")}
           </div>
@@ -717,7 +627,7 @@
           ${memberSection}
           ${(podcast.guestNames || []).length ? `<section class="podcast-detail-section"><h2>其他來賓</h2><p>${podcast.guestNames.map(escapeHTML).join('、')}</p></section>` : ""}
 
-          ${renderSources(podcast.sources)}
+          ${renderSources(podcast.sources, podcast)}
 
           <section class="podcast-detail-section">
             <a
