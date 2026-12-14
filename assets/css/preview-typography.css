@@ -1,42 +1,43 @@
-/* Site-wide preview-list typography: match News archive cards */
-:where(.gallery-overlay h2,.gallery-overlay h3,
-       .work-gallery-overlay h3,
-       .collection-copy h2,
-       .member-info h3,
-       .media-card h2,
-       .roster-card span:first-child,
-       .timeline-copy h3,
-       .event-list .archive-card h2,
-       .work-card h3,
-       .experience-row > div,
-       .directory article h2,
-       .card-grid .data-card h3,
-       .data-card > h3){
+/* Site-wide preview-list typography: exact News archive card scale */
+body .gallery-overlay h2,
+body .gallery-overlay h3,
+body .work-gallery-overlay h3,
+body .collection-copy h2,
+body .member-info h3,
+body .media-card h2,
+body .roster-card span:first-child,
+body .timeline-copy h3,
+body .event-list .archive-card h2,
+body .work-card h3,
+body .experience-row > div,
+body .directory article h2,
+body .card-grid .data-card h3,
+body .data-card > h3{
   font-family:"Noto Sans TC",sans-serif!important;
   font-size:16px!important;
   font-weight:500!important;
   line-height:1.55!important;
   letter-spacing:0!important;
 }
-:where(.gallery-overlay small,
-       .work-gallery-overlay small,
-       .collection-copy p,
-       .collection-copy .date,
-       .member-info p,
-       .member-status,
-       .media-card p,
-       .media-card-content,
-       .roster-card small,
-       .timeline-copy p,
-       .event-list .archive-card p,
-       .event-list .archive-kicker,
-       .work-card .work-date,
-       .work-card .work-meta,
-       .experience-row > p,
-       .directory article p,
-       .directory article a,
-       .card-grid .data-card p,
-       .data-card > p){
+body .gallery-overlay small,
+body .work-gallery-overlay small,
+body .collection-copy p,
+body .collection-copy .date,
+body .member-info p,
+body .member-status,
+body .media-card p,
+body .media-card-content,
+body .roster-card small,
+body .timeline-copy p,
+body .event-list .archive-card p,
+body .event-list .archive-kicker,
+body .work-card .work-date,
+body .work-card .work-meta,
+body .experience-row > p,
+body .directory article p,
+body .directory article a,
+body .card-grid .data-card p,
+body .data-card > p{
   font-family:"DM Sans","Noto Sans TC",sans-serif!important;
   font-size:13px!important;
   font-weight:400!important;
