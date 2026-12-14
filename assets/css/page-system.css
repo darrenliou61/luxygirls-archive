@@ -307,3 +307,95 @@ body .archive-sidebar .side-nav a[aria-current="page"]{
     color:#d0ceca!important;
   }
 }
+
+/* =========================================================
+   CANONICAL INNER-PAGE SHELL
+   Single source of truth for desktop and mobile geometry.
+   Sidebar: 303px. Content frame: 930px. Mobile gutter: 17px.
+   Page-specific components remain in site-shell.css.
+   ========================================================= */
+:root{
+  --lga-sidebar-width:303px;
+  --lga-content-width:930px;
+  --lga-desktop-gutter:40px;
+  --lga-mobile-gutter:17px;
+}
+@media (min-width:761px){
+  body:not(.home-page) main,
+  body:not(.home-page) main.page,
+  body:not(.home-page) main.archive-page,
+  body:not(.home-page) main.media-page,
+  body:not(.home-page) main:not(.archive-main),
+  body:not(.home-page) .media-detail-wrap{
+    display:block;
+    box-sizing:border-box;
+    width:calc(100% - var(--lga-sidebar-width));
+    max-width:none;
+    min-width:0;
+    margin:0 0 0 var(--lga-sidebar-width);
+    padding:56px var(--lga-desktop-gutter) 70px;
+  }
+  body:not(.home-page) main > *,
+  body:not(.home-page) main .hero-inner,
+  body:not(.home-page) main .content,
+  body:not(.home-page) main .toolbar,
+  body:not(.home-page) main .section,
+  body:not(.home-page) main .roster .content,
+  body:not(.home-page) .lga-footer-inner{
+    box-sizing:border-box;
+    width:100%;
+    max-width:var(--lga-content-width);
+    margin-left:auto;
+    margin-right:auto;
+  }
+  body:not(.home-page) .lga-site-footer{
+    box-sizing:border-box;
+    width:calc(100% - var(--lga-sidebar-width));
+    margin:0 0 0 var(--lga-sidebar-width);
+  }
+  body:not(.home-page) .lga-footer-inner{
+    padding-left:var(--lga-desktop-gutter);
+    padding-right:var(--lga-desktop-gutter);
+  }
+}
+@media (max-width:760px){
+  body:not(.home-page) main,
+  body:not(.home-page) main.page,
+  body:not(.home-page) main.archive-page,
+  body:not(.home-page) main.media-page,
+  body:not(.home-page) main:not(.archive-main),
+  body:not(.home-page) .media-detail-wrap{
+    display:block;
+    position:relative;
+    box-sizing:border-box;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    margin:0;
+    padding:28px var(--lga-mobile-gutter) 48px;
+  }
+  body:not(.home-page) main > *,
+  body:not(.home-page) main .hero,
+  body:not(.home-page) main .hero-inner,
+  body:not(.home-page) main .content,
+  body:not(.home-page) main .toolbar,
+  body:not(.home-page) main .section,
+  body:not(.home-page) .archive-title-panel{
+    box-sizing:border-box;
+    min-width:0;
+    max-width:100%;
+  }
+  body:not(.home-page) .lga-site-footer{
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    margin:0;
+  }
+  body:not(.home-page) .lga-footer-inner{
+    max-width:none;
+    padding:28px var(--lga-mobile-gutter) 18px;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  body:not(.home-page) *{scroll-behavior:auto;transition:none}
+}
