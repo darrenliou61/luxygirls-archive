@@ -13,7 +13,7 @@
 @media(max-width:560px){.media-detail-wrap{width:calc(100% - 36px)!important;padding:38px 0 70px!important}.media-detail-card h1{font-size:28px!important}.media-detail-meta,.media-detail-desc{font-size:16px!important}}
 
 </style><link rel="stylesheet" href="assets/css/archive-layout.css">
-</head><body><div id="site-header"></div><main class="media-detail-wrap"><a class="media-detail-back" href="news.html">← 返回新聞資料庫</a><article id="detail" class="media-detail-card"><p>正在載入媒體資料…</p></article></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script>
+</head><body><div id="site-header"></div><main class="media-detail-wrap"><a class="media-detail-back" href="news.html">← 返回新聞資料庫</a><article id="detail" class="media-detail-card"><p>正在載入媒體資料…</p></article></main><div id="site-footer"></div><script src="assets/js/common.js"></script><script src="assets/js/youtube-thumbnail.js?v=1"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validURL=s=>{try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}};
 const id=new URLSearchParams(location.search).get('id');
@@ -24,8 +24,8 @@ else Promise.all([fetch('media.json').then(r=>{if(!r.ok)throw Error('media');ret
  if(!item){root.innerHTML='<div class="media-detail-empty"><h1>找不到這筆媒體資料</h1><p>請確認資料連結是否正確。</p><a href="news.html">返回新聞資料庫</a></div>';return;}
  const membersHTML=(item.memberIds||[]).map(handle=>{const m=members.find(x=>x.handle===handle);return m?'<a href="member.html?handle='+encodeURIComponent(handle)+'">'+esc(m.display)+'</a>':''}).filter(Boolean).join('');
  const sources=(item.sources||[]).map((url,i)=>{const href=validURL(url);return href?'<a href="'+esc(href)+'" target="_blank" rel="noopener">參考來源 '+(i+1)+' ↗</a>':''}).join('');
- const target=validURL(item.url);
- root.innerHTML='<span class="eyebrow">'+esc(item.type||'媒體資料')+'</span><h1>'+esc(item.title||'未命名媒體')+'</h1><div class="media-detail-meta"><span>'+esc(item.date||'日期未提供')+'</span><span>'+esc(item.platform||'平台未註明')+'</span></div>'+(item.image?'<img class="media-detail-cover" src="'+esc(validURL(item.image))+'" alt="'+esc(item.title||'媒體封面')+'" onerror="this.remove()">':'')+'<p class="media-detail-desc">'+esc(item.description||'目前尚無詳細說明。')+'</p>'+(membersHTML?'<section><h2>相關成員</h2><div class="media-detail-members">'+membersHTML+'</div></section>':'')+'<section class="media-detail-links"><h2>原始內容與來源</h2>'+(target?'<a href="'+esc(target)+'" target="_blank" rel="noopener">開啟原始內容 ↗</a>':'')+sources+'</section>';
+ const target=validURL(item.url); const cover=window.LuxyYouTubeThumbnail.thumbnail(item.url,item.videoUrl,item.sources||[]) || validURL(item.image);
+ root.innerHTML='<span class="eyebrow">'+esc(item.type||'媒體資料')+'</span><h1>'+esc(item.title||'未命名媒體')+'</h1><div class="media-detail-meta"><span>'+esc(item.date||'日期未提供')+'</span><span>'+esc(item.platform||'平台未註明')+'</span></div>'+(cover?'<img class="media-detail-cover" src="'+esc(cover)+'" alt="'+esc(item.title||'媒體封面')+'" onerror="this.remove()">':'')+'<p class="media-detail-desc">'+esc(item.description||'目前尚無詳細說明。')+'</p>'+(membersHTML?'<section><h2>相關成員</h2><div class="media-detail-members">'+membersHTML+'</div></section>':'')+'<section class="media-detail-links"><h2>原始內容與來源</h2>'+(target?'<a href="'+esc(target)+'" target="_blank" rel="noopener">開啟原始內容 ↗</a>':'')+sources+'</section>';
  document.title=(item.title||'媒體詳細資料')+'｜LuxyGirls Archive';
 }).catch(()=>root.innerHTML='<div class="media-detail-empty"><h1>媒體資料載入失敗</h1><p>請稍後再試，或返回新聞資料庫。</p><a href="news.html">返回新聞資料庫</a></div>');
 </script></body></html>
