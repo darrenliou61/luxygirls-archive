@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-1">
+<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-2">
 <style>
 .archive-page{width:min(930px,calc(100% - 36px));margin:0 auto;padding:42px 0 80px;color:#f3f1ee}
 .archive-page .eyebrow{font-size:12px;letter-spacing:.16em;color:#e58b55;margin:0 0 10px}
@@ -43,7 +43,7 @@
 @media(max-width:900px){.episode-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.archive-page{padding:38px 0 72px}.episode-grid{grid-template-columns:1fr!important;gap:20px!important}.episode-card{min-height:190px!important;aspect-ratio:1.55/1!important}}
 </style>
-<link rel="stylesheet" href="assets/css/page-system.css?v=20261215-3">
+<link rel="stylesheet" href="assets/css/page-system.css?v=20261215-5">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head>
 <body>
 <div id="site-header"></div>
@@ -115,18 +115,3 @@ load();
 </script>
 </body>
 </html>
-/* Hard guarantee that every loaded episode row remains a visible card. */
-#episodes.episode-grid{display:grid!important;visibility:visible!important;overflow:visible!important}
-#episodes.episode-grid>.episode-card{
- display:block!important;position:relative!important;width:100%!important;
- min-height:210px!important;aspect-ratio:1.25/1!important;
- visibility:visible!important;opacity:1!important;overflow:hidden!important;
-}
-#episodes.episode-grid>.episode-card .gallery-overlay,
-#episodes.episode-grid>.episode-card .gallery-overlay h2,
-#episodes.episode-grid>.episode-card .gallery-overlay small{
- display:block!important;visibility:visible!important;opacity:1!important;
-}
-@media(max-width:560px){
- #episodes.episode-grid>.episode-card{min-height:190px!important;aspect-ratio:1.55/1!important}
-}
