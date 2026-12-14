@@ -335,7 +335,16 @@ body.archive-group-page .timeline .year-range>span{
  }
 }
 </style>
-<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"></head>
+<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><style id="current-members-single-line-final">
+@media(max-width:760px){
+ body.archive-group-page main .hero .hero-inner .hero-stats>.stat:nth-child(2) span{
+  white-space:nowrap!important;
+  letter-spacing:.06em!important;
+  font-size:clamp(7px,1.9vw,9px)!important;
+ }
+}
+</style>
+</head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="./index.html">LUXYGIRLS ARCHIVE<small>UNOFFICIAL PUBLIC INFORMATION ARCHIVE</small></a>
@@ -368,12 +377,4 @@ LuxyData.load('./members.json').then(items=>{const active=items.filter(m=>m.stat
 <script src="assets/js/common.js?v=20261215-1"></script>
 </body></html>
 
-<style id="current-members-single-line-final">
-@media(max-width:760px){
- body.archive-group-page main .hero .hero-inner .hero-stats>.stat:nth-child(2) span{
-  white-space:nowrap!important;
-  letter-spacing:.06em!important;
-  font-size:clamp(7px,1.9vw,9px)!important;
- }
-}
-</style>
+
