@@ -99,33 +99,38 @@
   document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
-  // Anchor the member work index to the masthead's actual lower edge.
-  // Use the viewport-relative bottom edge, not the element's height: the header
-  // can be partially scrolled or resized on mobile Safari.
+  // Keep the member work index directly below the sticky masthead.
+  // Set the sticky offset on the index itself so it cannot be lost to CSS
+  // cascade/order differences between the page stylesheet and shared styles.
   if (page === 'member.html') {
     const masthead = document.querySelector('.archive-sidebar');
     if (masthead) {
       let measureFrame = 0;
-      const updateMastheadBoundary = function () {
+      const updateMemberIndexOffset = function () {
         if (measureFrame) cancelAnimationFrame(measureFrame);
         measureFrame = requestAnimationFrame(function () {
           measureFrame = 0;
-          const bottom = masthead.getBoundingClientRect().bottom;
-          const boundary = Math.max(0, bottom);
-          document.documentElement.style.setProperty('--mobile-sidebar-bottom', boundary + 'px');
+          const height = masthead.offsetHeight;
+          document.documentElement.style.setProperty('--mobile-sidebar-bottom', height + 'px');
+          document.querySelectorAll('.work-category-filters').forEach(function (index) {
+            index.style.setProperty('top', height + 'px', 'important');
+          });
         });
       };
-      updateMastheadBoundary();
+      updateMemberIndexOffset();
       if ('ResizeObserver' in window) {
-        const mastheadObserver = new ResizeObserver(updateMastheadBoundary);
+        const mastheadObserver = new ResizeObserver(updateMemberIndexOffset);
         mastheadObserver.observe(masthead);
       }
-      window.addEventListener('scroll', updateMastheadBoundary, { passive: true });
-      window.addEventListener('resize', updateMastheadBoundary, { passive: true });
-      window.addEventListener('orientationchange', updateMastheadBoundary, { passive: true });
-      window.addEventListener('load', updateMastheadBoundary, { once: true });
+      const indexObserver = new MutationObserver(function () {
+        if (document.querySelector('.work-category-filters')) updateMemberIndexOffset();
+      });
+      indexObserver.observe(document.body, { childList: true, subtree: true });
+      window.addEventListener('resize', updateMemberIndexOffset, { passive: true });
+      window.addEventListener('orientationchange', updateMemberIndexOffset, { passive: true });
+      window.addEventListener('load', updateMemberIndexOffset, { once: true });
       if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(updateMastheadBoundary).catch(function () {});
+        document.fonts.ready.then(updateMemberIndexOffset).catch(function () {});
       }
     }
   }
