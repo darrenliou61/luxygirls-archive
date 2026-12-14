@@ -25,6 +25,22 @@
  .archive-empty{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;background:transparent!important;border-radius:0!important;font-size:13px;line-height:2}
  @media(max-width:900px){.archive-page{width:calc(100% - 44px)!important}.archive-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important}}
  @media(max-width:560px){.archive-page{width:calc(100% - 36px)!important;padding:38px 0 72px!important}.archive-grid{grid-template-columns:1fr!important;gap:20px!important}.archive-card{aspect-ratio:1.55/1!important}.archive-page h1{font-size:34px!important}.archive-page .archive-intro{font-size:16px!important}main.archive-page .gallery-overlay h2{font-size:16px!important;line-height:1.55!important;min-height:3.1em!important}main.archive-page .gallery-overlay small{font-size:13px!important}.archive-tabs{gap:13px}}
+
+/* Match News archive's readable typography scale */
+main.archive-page .archive-intro{max-width:760px!important;font-size:16px!important;line-height:1.9!important}
+main.archive-page .gallery-overlay h2{font-size:16px!important;line-height:1.55!important;min-height:3.1em!important}
+main.archive-page .gallery-overlay small{font-size:13px!important}
+main.archive-page .archive-tabs button{font-size:15px!important;font-weight:500!important;padding:10px 0!important}
+main.archive-page .archive-count{font-size:13px!important;letter-spacing:.08em!important}
+main.archive-page .gallery-fallback .gallery-kind{font-size:12px!important;letter-spacing:.16em!important}
+@media(max-width:560px){
+  main.archive-page .archive-intro{font-size:16px!important}
+  main.archive-page .archive-tabs button{font-size:15px!important}
+  main.archive-page .archive-count{font-size:13px!important}
+  main.archive-page .gallery-overlay h2{font-size:16px!important;line-height:1.55!important;min-height:3.1em!important}
+  main.archive-page .gallery-overlay small{font-size:13px!important}
+}
+
 </style><link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-4">
 <link rel="stylesheet" href="assets/css/content-width-fix.css?v=20261214-9">
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261214-6"></head>
