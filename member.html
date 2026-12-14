@@ -113,7 +113,49 @@ main > .back:hover{color:#f3ad7f!important}
 .work-gallery-card:hover .work-gallery-image{transform:scale(1.045);filter:saturate(1)}
 @media(max-width:900px){.work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.work-gallery{grid-template-columns:1fr;gap:20px}.work-gallery-card{aspect-ratio:1.55/1}}
-.work-category-filters{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px;padding:0 0 14px;border-bottom:1px solid #393633}.work-category-filters button{appearance:none;border:0;border-bottom:1px solid transparent;background:transparent;color:#aaa;padding:8px 0;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer}.work-category-filters button[aria-pressed="true"]{color:#e58b55;border-bottom-color:#e58b55}.work-gallery-card[aria-disabled="true"]{cursor:default}.work-gallery-card[hidden]{display:none!important}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+.work-category-filters{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px;padding:0 0 14px;border-bottom:1px solid #393633}.work-category-filters button{appearance:none;border:0;border-bottom:1px solid transparent;background:transparent;color:#aaa;padding:8px 0;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer}.work-category-filters button[aria-pressed="true"]{color:#e58b55;border-bottom-color:#e58b55}.work-gallery-card[aria-disabled="true"]{cursor:default}.work-gallery-card[hidden]{display:none!important}
+/* Works gallery typography and category index — match News archive */
+.work-gallery-overlay h3{
+  font:500 16px/1.55 "Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;color:#fff!important;
+  min-height:3.1em!important;
+}
+.work-gallery-overlay small{
+  font:400 13px/1.5 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.04em!important;color:#d4dadd!important;
+}
+.work-category-filters{
+  position:sticky!important;top:0!important;z-index:90!important;
+  display:grid!important;grid-template-columns:repeat(9,minmax(0,1fr))!important;
+  gap:8px!important;margin:0 0 24px!important;padding:10px 0!important;
+  border-top:1px solid #393633!important;border-bottom:1px solid #393633!important;
+  background:rgba(5,5,5,.97)!important;backdrop-filter:blur(12px)!important;
+}
+.work-category-filters button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;height:48px!important;
+  margin:0!important;padding:6px 5px!important;
+  border:1px solid #45413d!important;border-radius:0!important;
+  background:#101010!important;color:#c8c5c0!important;
+  font:500 14px/1.35 "Noto Sans TC",sans-serif!important;
+  letter-spacing:0!important;text-align:center!important;white-space:normal!important;
+  transition:color .2s,border-color .2s,background .2s!important;
+}
+.work-category-filters button:hover,
+.work-category-filters button[aria-pressed="true"]{
+  color:#e58b55!important;border-color:#e58b55!important;background:#1a1714!important;
+}
+.work-gallery-card[hidden]{display:none!important}
+@media(max-width:900px){
+ .work-category-filters{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+}
+@media(max-width:560px){
+ .work-category-filters{top:0!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;padding:8px 0!important}
+ .work-category-filters button{height:44px!important;font-size:13px!important}
+ .work-gallery-overlay h3{font-size:16px!important;line-height:1.55!important}
+ .work-gallery-overlay small{font-size:13px!important}
+}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/archive-layout.css"><link rel="stylesheet" href="assets/css/site-shell.css?v=20261214-3"><link rel="stylesheet" href="assets/css/page-system.css">
 <link rel="stylesheet" href="assets/css/content-width-fix.css?v=20261214-7">
