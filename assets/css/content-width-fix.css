@@ -189,3 +189,54 @@
   font-size:14px!important;padding-left:4px!important;padding-right:4px!important;
  }
 }
+
+
+/* DESKTOP SIDEBAR — exact homepage proportions for every inner page. */
+@media(min-width:761px){
+ body:not(.home-page){--lga-side:303px!important}
+ body:not(.home-page) .archive-sidebar{
+  position:fixed!important;inset:0 auto 0 0!important;
+  width:303px!important;min-width:303px!important;max-width:303px!important;
+  height:100vh!important;min-height:100vh!important;
+  padding:33px 29px 40px!important;
+  display:flex!important;flex-direction:column!important;
+  align-items:center!important;justify-content:flex-start!important;
+  background:#050505!important;border-right:1px solid #45413d!important;
+  border-bottom:0!important;z-index:1000!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-mark{
+  width:68px!important;height:82px!important;margin:0 auto 14px!important;
+  display:grid!important;place-items:center!important;color:#e58b55!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-mark svg{width:66px!important;height:78px!important}
+ body:not(.home-page) .archive-sidebar .brand-title{
+  display:block!important;margin:0!important;
+  font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;
+  letter-spacing:.04em!important;text-align:center!important;color:#f3f1ee!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-subtitle{
+  display:block!important;margin:9px 0 0!important;
+  font:400 14px/1.8 "Noto Sans TC",sans-serif!important;
+  text-align:center!important;color:#b9b7b3!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-nav{
+  display:grid!important;grid-template-columns:1fr!important;gap:0!important;
+  width:100%!important;margin:auto 0!important;overflow:visible!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-nav a{
+  display:block!important;white-space:normal!important;text-align:center!important;
+  padding:14px 9px!important;margin:0!important;
+  font:400 16px/1.6 "Noto Sans TC",sans-serif!important;
+  color:#d0ceca!important;border:0!important;background:transparent!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-note{
+  display:block!important;font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;
+  color:#85817c!important;text-align:center!important;
+ }
+}
+@media(max-width:480px){
+ body:not(.home-page) .archive-sidebar .side-nav{gap:6px!important}
+ body:not(.home-page) .archive-sidebar .side-nav a{
+  font-size:14px!important;padding-left:4px!important;padding-right:4px!important;
+ }
+}
