@@ -57,6 +57,8 @@ function updateFilmTabs(){
   button.setAttribute('aria-disabled',String(count===0));
   button.title=count===0?'此分類目前沒有已整理的資料':'';
  });
+ const savedFilter=window.LuxyIndexState.get('film-tv',filter);
+ if(buttons.some(button=>button.dataset.filter===savedFilter&&!button.disabled))filter=savedFilter;
  if(!buttons.some(button=>button.dataset.filter===filter&&!button.disabled)){
   const first=buttons.find(button=>!button.disabled);
   if(first)filter=first.dataset.filter;
@@ -75,5 +77,5 @@ LuxyData.loadMany(['./works.json?v=film-gallery-4','./media.json?v=film-gallery-
  const all=[...fromMedia,...fromWorks];
  const seen=new Set();entries=all.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));updateFilmTabs();render();
 }).catch(error=>{console.error('Film archive load error:',error);document.getElementById('count').textContent='資料載入異常';document.getElementById('grid').innerHTML='<div class="archive-empty">影視資料載入失敗，請稍後再試。</div>';});
-document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;filter=b.dataset.filter;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;filter=b.dataset.filter;window.LuxyIndexState.set('film-tv',filter);document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});
 </script></body></html>
