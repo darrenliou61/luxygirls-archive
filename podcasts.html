@@ -23,8 +23,13 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 .podcast-tabs{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 15px}
 .podcast-tabs button{border:0;border-bottom:1px solid transparent;background:transparent;color:#7b858a;padding:8px 0;font:15px "Noto Sans TC",sans-serif;cursor:pointer}
 .podcast-tabs button[aria-pressed=true]{color:#30383b;border-bottom-color:#7d929b}
-.podcast-tools{margin:14px 0 18px}
-.podcast-tools input{width:min(100%,520px);padding:11px 2px;border:0;border-bottom:1px solid var(--gallery-line);background:transparent;color:#333;font:15px "Noto Sans TC",sans-serif;outline:none}
+.podcast-tools{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:12px;margin:18px 0 16px;align-items:stretch}
+.podcast-tools[hidden]{display:none!important}
+.podcast-tools input,.podcast-tools select{box-sizing:border-box;width:100%;min-width:0;min-height:54px;padding:0 16px;border:1px solid #45413d;border-radius:0;background:#101010;color:#f3f1ee;font:15px "Noto Sans TC",sans-serif;outline:none}
+.podcast-tools input::placeholder{color:#8c8883}
+.podcast-tools input:focus,.podcast-tools select:focus{border-color:#e58b55}
+.podcast-tools select{cursor:pointer;white-space:nowrap}
+@media(max-width:560px){.podcast-tools{grid-template-columns:minmax(0,1fr) 150px;gap:8px}.podcast-tools input,.podcast-tools select{padding:0 10px;font-size:14px}}
 .archive-count{font-size:13px;letter-spacing:.08em;color:#9aa1a4;margin:12px 0 18px}
 .podcast-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;width:100%;align-items:stretch}
 .podcast-card{position:relative;display:block;width:100%;min-width:0;aspect-ratio:1.25/1;padding:0!important;overflow:hidden;border:0!important;border-radius:0!important;background:#e9edef!important;box-shadow:none!important;text-decoration:none;color:#fff}
@@ -53,7 +58,13 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 <button type="button" data-filter="member" aria-pressed="false">成員節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受訪節目</button>
 </div>
-<div class="podcast-tools" id="guest-search-tools" hidden><input id="search" type="search" placeholder="搜尋受訪節目、成員或標題" aria-label="搜尋成員受訪節目"></div>
+<div class="podcast-tools" id="guest-search-tools" hidden>
+ <input id="search" type="search" placeholder="搜尋受訪節目、成員或標題…" aria-label="搜尋成員受訪節目">
+ <select id="guest-sort" aria-label="受訪節目日期排序">
+  <option value="newest" selected>日期：新到舊</option>
+  <option value="oldest">日期：舊到新</option>
+ </select>
+</div>
 
 <div id="count" class="archive-count" aria-live="polite">載入中…</div>
 <section id="list" class="podcast-grid" aria-label="Podcast 單集列表"><div class="podcast-empty">正在載入 Podcast…</div></section>
@@ -104,7 +115,12 @@ function render() {
   }).join('') : '<div class="podcast-empty">目前沒有符合條件的節目。</div>';
   return;
  }
- const rows = items.filter(matches).filter(item => [item.title,item.audioTitle,item.series,item.episode,item.part,item.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b) => String(b.date||'').localeCompare(String(a.date||'')));
+ const direction = $('guest-sort').value;
+ const rows = items.filter(matches).filter(item => [item.title,item.audioTitle,item.series,item.episode,item.part,item.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b) => {
+  const byDate=String(a.date||'').localeCompare(String(b.date||''));
+  if(byDate) return direction==='oldest'?byDate:-byDate;
+  return String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true});
+ });
  $('count').textContent = '目前顯示 ' + rows.length + ' 筆符合此關係的單集紀錄';
  $('list').innerHTML = rows.length ? rows.map(item => {
   const title = item.title || item.audioTitle || '未命名單集';
@@ -119,7 +135,7 @@ function render() {
 async function load() {
  try {
   const [podcastData,seriesData,memberData] = await LuxyData.loadMany([
-   './podcasts.json?v=8',
+   './podcasts.json?v=9',
    './podcast-groups.json?v=6',
    './members.json?v=5'
   ]);
@@ -133,6 +149,7 @@ async function load() {
  }
 }
 $('search').addEventListener('input',render);
+$('guest-sort').addEventListener('change',render);
 $('tabs').addEventListener('click', event => {
  const button = event.target.closest('button[data-filter]');
  if (!button) return;
