@@ -815,23 +815,6 @@
     "updatedAt": "2026-12-14"
   },
   {
-    "id": "work-idance-zoeycho--e72K4u-ZEJg",
-    "title": "iDance Studio 舞蹈作品",
-    "memberIds": [
-      "zoeycho_"
-    ],
-    "type": "dance-video",
-    "category": "舞蹈／影片",
-    "programName": "iDance Studio",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
-    "sources": [
-      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
-    ],
-    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
-  },
-  {
     "id": "work-idance-zoeycho--A8iv9ZxDnrA",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
