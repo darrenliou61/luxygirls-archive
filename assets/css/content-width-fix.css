@@ -482,3 +482,29 @@ body:not(.home-page) .archive-sidebar *{
   }
   body:not(.home-page) .archive-sidebar .side-note{display:none!important}
 }
+
+
+/* DESKTOP GROUP/MEMBER SIDEBAR STANDARD — no underlines on any sidebar link. */
+@media(min-width:761px){
+ body:not(.home-page) .archive-sidebar,
+ body:not(.home-page) .archive-sidebar *{
+  font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-title{
+  font-size:19px!important;font-weight:600!important;line-height:1.4!important;
+  letter-spacing:.04em!important;text-align:center!important;margin:0!important;
+ }
+ body:not(.home-page) .archive-sidebar .brand-subtitle{
+  font:400 14px/1.8 "Noto Sans TC",sans-serif!important;
+  text-align:center!important;margin:9px 0 0!important;
+ }
+ body:not(.home-page) .archive-sidebar .side-nav a{
+  font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
+  text-align:center!important;padding:14px 9px!important;
+  text-decoration:none!important;text-decoration-line:none!important;
+ }
+ body:not(.home-page) .archive-sidebar a,
+ body:not(.home-page) .archive-sidebar .side-note a{
+  text-decoration:none!important;text-decoration-line:none!important;
+ }
+}
