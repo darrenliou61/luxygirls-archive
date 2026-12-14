@@ -429,3 +429,73 @@ body:not(.home-page) iframe{
   grid-template-columns:1fr!important;
  }
 }
+
+
+/* 2026-12-14: align all inner-page content to the homepage reading width.
+   The old rules constrained main and then constrained its children again,
+   creating a narrow double-inset column on phones. */
+@media (max-width: 850px) {
+  body:has(.lga-topbar) main,
+  body:has(.lga-topbar) main.archive-page,
+  body:has(.lga-topbar) main:not(.archive-main) {
+    width: calc(100% - 40px) !important;
+    max-width: 930px !important;
+    margin-inline: auto !important;
+  }
+
+  body:has(.lga-topbar) main > .hero,
+  body:has(.lga-topbar) main > .toolbar,
+  body:has(.lga-topbar) main > .section,
+  body:has(.lga-topbar) main > .hero-inner,
+  body:has(.lga-topbar) main > .content,
+  body:has(.lga-topbar) main > .timeline-section,
+  body:has(.lga-topbar) main > .roster {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+  }
+
+  body:has(.lga-topbar) main > .hero > .hero-inner,
+  body:has(.lga-topbar) main > .content,
+  body:has(.lga-topbar) main > .section,
+  body:has(.lga-topbar) main > .toolbar {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-inline: 0 !important;
+    padding-inline: 0 !important;
+  }
+
+  body:has(.lga-topbar) .member-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px 12px !important;
+  }
+
+  body:has(.lga-topbar) .member-info {
+    min-width: 0;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 520px) {
+  body:has(.lga-topbar) main,
+  body:has(.lga-topbar) main.archive-page,
+  body:has(.lga-topbar) main:not(.archive-main) {
+    width: calc(100% - 40px) !important;
+  }
+
+  body:has(.lga-topbar) .member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px 12px !important;
+  }
+
+  body:has(.lga-topbar) .member-info h3 {
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+  }
+
+  body:has(.lga-topbar) .member-info p {
+    font-size: 11px !important;
+    overflow-wrap: anywhere !important;
+  }
+}
