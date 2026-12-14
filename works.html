@@ -8,7 +8,7 @@
 <body><div id="site-header"></div><main class="page"><h1>作品資料庫</h1><p class="page-intro">收錄成員及團體的公開作品；經歷紀錄不重複列入此處。</p><div id="list">載入中…</div></main><div id="site-footer"></div>
 <script src="assets/js/common.js"></script><script src="assets/js/data.js"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-Promise.all([fetch('works.json').then(r=>r.json()),fetch('members.json').then(r=>r.json())]).then(([works,members])=>{
+LuxyData.loadMany(['works.json','members.json']).then(([works,members])=>{
  const sorted=[...works].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
  document.getElementById('list').innerHTML=sorted.map(w=>`<article class="work-card"><h3>${esc(w.title)}${w.date?`<span class="work-date">${esc(w.date)}</span>`:''}</h3><p>${(w.memberIds||[]).map(id=>{let m=members.find(x=>x.handle===id);return m?`<a href="member.html?handle=${encodeURIComponent(id)}">${esc(m.display)}</a>`:''}).filter(Boolean).join('、')}</p>${w.artist?`<p class="work-meta">演唱者：${esc(w.artist)}</p>`:''}${w.album?`<p class="work-meta">收錄專輯：${esc(w.album)}</p>`:''}${w.label?`<p class="work-meta">發行廠牌：${esc(w.label)}</p>`:''}<p class="work-meta">${esc(w.creditStatus||'')}</p>${Array.isArray(w.sources)&&w.sources.length?`<p class="work-meta">${w.sources.map((s,i)=>`<a href="${esc(s)}" target="_blank" rel="noopener">來源 ${i+1} ↗</a>`).join('　')}</p>`:''}</article>`).join('')||'<div class="empty">目前沒有已整理的作品。</div>';
 }).catch(()=>document.getElementById('list').innerHTML='<div class="empty">作品資料載入失敗。</div>');
