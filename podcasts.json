@@ -1296,6 +1296,573 @@
     "updatedAt": "2026-12-11"
   },
   {
+    "id": "podcast-guozili-ep1",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP1",
+    "title": "〖果子貍〗EP1｜不在演藝圈要幹嘛？！把PODCAST當備忘錄！",
+    "audioTitle": "〖果子貍〗EP1｜不在演藝圈要幹嘛？！把PODCAST當備忘錄！",
+    "date": "2026-02-24",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=0h6QecNy6dA",
+    "image": "https://img.youtube.com/vi/0h6QecNy6dA/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "果子貍正式開麥，三位主持人分享相識過程、開設 Podcast 的原因，以及離開演藝圈後的人生想像。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=0h6QecNy6dA",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep2",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP2",
+    "title": "〖果子貍〗EP2｜果子貍友情最大難關！？",
+    "audioTitle": "〖果子貍〗EP2｜果子貍友情最大難關！？",
+    "date": "2026-03-03",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=a_Z4_60F4-U",
+    "image": "https://img.youtube.com/vi/a_Z4_60F4-U/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "聊聊果子貍三位主持人之間的友情與相處考驗。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=a_Z4_60F4-U",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep3",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP3",
+    "title": "〖果子貍〗EP3｜聲友會第一位大來賓！林襄 夢想當家庭主婦？",
+    "audioTitle": "〖果子貍〗EP3｜聲友會第一位大來賓！林襄 夢想當家庭主婦？",
+    "date": "2026-03-10",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=kxiM20cdUaA",
+    "image": "https://img.youtube.com/vi/kxiM20cdUaA/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "聲友會邀請林襄作客，聊生活與未來想像。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=kxiM20cdUaA",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep4",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP4",
+    "title": "〖果子貍〗EP4｜回顧經典賽感動瞬間！一顆球讓台灣看見希望！",
+    "audioTitle": "〖果子貍〗EP4｜回顧經典賽感動瞬間！一顆球讓台灣看見希望！",
+    "date": "2026-03-17",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=1Yxyp9yHKcw",
+    "image": "https://img.youtube.com/vi/1Yxyp9yHKcw/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "回顧經典賽帶來的感動與棒球話題。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=1Yxyp9yHKcw",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep5",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP5",
+    "title": "〖果子貍〗EP5｜人要比車兇！油門在哪邊？！",
+    "audioTitle": "〖果子貍〗EP5｜人要比車兇！油門在哪邊？！",
+    "date": "2026-03-24",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=JwHXO8xmpsw",
+    "image": "https://img.youtube.com/vi/JwHXO8xmpsw/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "分享開車與交通生活中的趣事。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=JwHXO8xmpsw",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep6",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP6",
+    "title": "〖果子貍〗EP6｜茫茫人海遇見祢，寵物教會我們的事｜聲友會 ft.郭靜",
+    "audioTitle": "〖果子貍〗EP6｜茫茫人海遇見祢，寵物教會我們的事｜聲友會 ft.郭靜",
+    "date": "2026-03-31",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=l5AolwIYXIU",
+    "image": "https://img.youtube.com/vi/l5AolwIYXIU/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "邀請郭靜分享與寵物相處的故事及生活體悟。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=l5AolwIYXIU",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep7",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP7",
+    "title": "〖果子貍〗EP7｜另一半的邊界感：「阿就真的沒怎樣啊」",
+    "audioTitle": "〖果子貍〗EP7｜另一半的邊界感：「阿就真的沒怎樣啊」",
+    "date": "2026-04-07",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=CzNBhqUo_yc",
+    "image": "https://img.youtube.com/vi/CzNBhqUo_yc/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "討論親密關係中的界線、獨立與相處方式。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=CzNBhqUo_yc",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep8",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP8",
+    "title": "〖果子貍〗EP8｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP8｜單集標題待核對",
+    "date": "2026-04-14",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=WzP-oHOQLRc",
+    "image": "https://img.youtube.com/vi/WzP-oHOQLRc/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=WzP-oHOQLRc",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep9",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP9",
+    "title": "〖果子貍〗EP9｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP9｜單集標題待核對",
+    "date": "2026-04-21",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=h83JN8BIkdA",
+    "image": "https://img.youtube.com/vi/h83JN8BIkdA/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=h83JN8BIkdA",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep10",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP10",
+    "title": "〖果子貍〗EP10｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP10｜單集標題待核對",
+    "date": "2026-04-28",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=vBWAucyp6rw",
+    "image": "https://img.youtube.com/vi/vBWAucyp6rw/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=vBWAucyp6rw",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep11",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP11",
+    "title": "〖果子貍〗EP11｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP11｜單集標題待核對",
+    "date": "2026-05-05",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=j2jMYBD4BHc",
+    "image": "https://img.youtube.com/vi/j2jMYBD4BHc/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=j2jMYBD4BHc",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep12",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP12",
+    "title": "婚前同居到底必不必要？從生活摩擦到原形畢露｜【果子貍】EP12",
+    "audioTitle": "婚前同居到底必不必要？從生活摩擦到原形畢露｜【果子貍】EP12",
+    "date": "2026-05-11",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=wdW0NNlwN3A",
+    "image": "https://img.youtube.com/vi/wdW0NNlwN3A/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "從主持人的感情經驗出發，討論婚前同居、生活磨合與親密關係。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=wdW0NNlwN3A",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep13",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP13",
+    "title": "〖果子貍〗EP13｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP13｜單集標題待核對",
+    "date": "2026-05-19",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=gxinNbBN6MA",
+    "image": "https://img.youtube.com/vi/gxinNbBN6MA/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=gxinNbBN6MA",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep14",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP14",
+    "title": "旅行回來後，竟然變了一個人｜【果子貍】 EP14",
+    "audioTitle": "旅行回來後，竟然變了一個人｜【果子貍】 EP14",
+    "date": "2026-05-25",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=ouxllMdKx88",
+    "image": "https://img.youtube.com/vi/ouxllMdKx88/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "聊籃籃赴美旅行的經歷、文化差異與旅途趣事。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=ouxllMdKx88",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "影片標題及主題已依公開影片資訊核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep15",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP15",
+    "title": "〖果子貍〗EP15｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP15｜單集標題待核對",
+    "date": "2026-06-02",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=7inP2v7amDE",
+    "image": "https://img.youtube.com/vi/7inP2v7amDE/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=7inP2v7amDE",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep16",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP16",
+    "title": "〖果子貍〗EP16｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP16｜單集標題待核對",
+    "date": "2026-06-09",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=M80uRpWylps",
+    "image": "https://img.youtube.com/vi/M80uRpWylps/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=M80uRpWylps",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep17",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP17",
+    "title": "〖果子貍〗EP17｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP17｜單集標題待核對",
+    "date": "2026-06-16",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=IW4h-yOK7us",
+    "image": "https://img.youtube.com/vi/IW4h-yOK7us/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=IW4h-yOK7us",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep18",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP18",
+    "title": "〖果子貍〗EP18｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP18｜單集標題待核對",
+    "date": "2026-06-23",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=3ijt1tAo260",
+    "image": "https://img.youtube.com/vi/3ijt1tAo260/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=3ijt1tAo260",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep19",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP19",
+    "title": "〖果子貍〗EP19｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP19｜單集標題待核對",
+    "date": "2026-06-30",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=DUjpSGdlEY0",
+    "image": "https://img.youtube.com/vi/DUjpSGdlEY0/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=DUjpSGdlEY0",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep20",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP20",
+    "title": "〖果子貍〗EP20｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP20｜單集標題待核對",
+    "date": "2026-07-07",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=7BE-QB0eoME",
+    "image": "https://img.youtube.com/vi/7BE-QB0eoME/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=7BE-QB0eoME",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "podcast-guozili-ep21",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP21",
+    "title": "〖果子貍〗EP21｜單集標題待核對",
+    "audioTitle": "〖果子貍〗EP21｜單集標題待核對",
+    "date": "2026-07-14",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=GlV7AGOi74Y",
+    "image": "https://img.youtube.com/vi/GlV7AGOi74Y/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=GlV7AGOi74Y",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
+    ],
+    "verificationStatus": "已依使用者提供的播放清單順序配對影片；單集標題及簡介待核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
     "id": "podcast-guozili-ep22",
     "category": "member",
     "series": "果子貍",
@@ -1934,5 +2501,35 @@
     "verificationStatus": "已核對公開節目單集標題、發布日期與單集說明；收聽連結指向單集資訊頁。",
     "updatedAt": "2026-12-14",
     "videoStatus": "依使用者提供播放清單順序配對，影片標題與單集資訊仍以節目資料為準"
+  },
+  {
+    "id": "podcast-guozili-ep42",
+    "category": "member",
+    "series": "果子貍",
+    "seriesId": "series-guozili",
+    "episode": "EP42",
+    "title": "〖果子貍〗EP42｜Energy 當年到底有多紅？保母車竟然被粉絲搶走？｜聲友會 ft. TORO、無尊",
+    "audioTitle": "〖果子貍〗EP42｜Energy 當年到底有多紅？保母車竟然被粉絲搶走？｜聲友會 ft. TORO、無尊",
+    "date": "2026-12-08",
+    "platform": "YouTube｜果子貍官方頻道",
+    "videoUrl": "https://www.youtube.com/watch?v=MjsPO1Pcov0",
+    "image": "https://img.youtube.com/vi/MjsPO1Pcov0/hqdefault.jpg",
+    "imageSource": "YouTube",
+    "imageStatus": "依使用者提供的官方播放清單影片建立",
+    "description": "無尊代班主持，邀請 Energy 的 TORO 作客，並聊到 Energy 的演藝往事及舒子晨的追星經驗。",
+    "hostIds": [
+      "nikita.hsu"
+    ],
+    "memberIds": [],
+    "guestNames": [
+      "TORO",
+      "無尊"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=MjsPO1Pcov0",
+      "https://podcasts.apple.com/tw/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+    ],
+    "verificationStatus": "標題、內容及日期依 Apple Podcasts 單集資料核對；YouTube 影片依使用者提供清單配對。",
+    "updatedAt": "2026-12-14"
   }
 ]
