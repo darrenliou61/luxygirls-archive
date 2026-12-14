@@ -688,3 +688,32 @@ body.archive-members-page,
 body.archive-member-page{
   overflow-x:hidden;
 }
+
+
+/* Shared title panel: consistent dark surface across all archive sections. */
+body:has(.lga-topbar) .archive-title-panel{
+  width:100%;
+  margin:0 0 30px;
+  padding:clamp(28px,4vw,42px);
+  background:#101010!important;
+  color:#f3f1ee!important;
+  border:1px solid #45413d!important;
+}
+body:has(.lga-topbar) .archive-title-panel .eyebrow{
+  color:#b9b7b3!important;
+  margin:0 0 12px;
+}
+body:has(.lga-topbar) .archive-title-panel h1{
+  color:#f3f1ee!important;
+  margin:0 0 14px;
+}
+body:has(.lga-topbar) .archive-title-panel .archive-intro{
+  color:#c8c5c0!important;
+  margin:0;
+}
+@media(max-width:760px){
+  body:has(.lga-topbar) .archive-title-panel{
+    margin-bottom:24px;
+    padding:25px 20px;
+  }
+}
