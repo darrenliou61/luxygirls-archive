@@ -99,38 +99,108 @@
   document.querySelectorAll('.archive-sidebar, .lga-topbar, header.site-header').forEach(element => element.remove());
   document.body.insertAdjacentHTML('afterbegin', sidebar);
 
-  // Keep the member work index directly below the sticky masthead.
-  // Set the sticky offset on the index itself so it cannot be lost to CSS
-  // cascade/order differences between the page stylesheet and shared styles.
+  // Pin the member work index below the mobile masthead.
+  // A CSS sticky child cannot outlive its short .content-section parent (especially
+  // when the selected category has no cards). Use a fixed bar plus a flow spacer.
   if (page === 'member.html') {
     const masthead = document.querySelector('.archive-sidebar');
     if (masthead) {
-      let measureFrame = 0;
-      const updateMemberIndexOffset = function () {
-        if (measureFrame) cancelAnimationFrame(measureFrame);
-        measureFrame = requestAnimationFrame(function () {
-          measureFrame = 0;
-          const height = masthead.offsetHeight;
-          document.documentElement.style.setProperty('--mobile-sidebar-bottom', height + 'px');
-          document.querySelectorAll('.work-category-filters').forEach(function (index) {
-            index.style.setProperty('top', height + 'px', 'important');
-          });
+      let index = null;
+      let spacer = null;
+      let originalStyle = null;
+      let frame = 0;
+
+      const unpin = function () {
+        if (!index) return;
+        index.classList.remove('is-pinned');
+        if (originalStyle === null) index.removeAttribute('style');
+        else index.setAttribute('style', originalStyle);
+        if (spacer && spacer.parentNode) spacer.parentNode.removeChild(spacer);
+        spacer = null;
+        originalStyle = null;
+      };
+
+      const bindIndex = function () {
+        const found = document.querySelector('.work-category-filters');
+        if (found === index) return;
+        unpin();
+        index = found;
+        originalStyle = null;
+      };
+
+      const update = function () {
+        if (frame) cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(function () {
+          frame = 0;
+          bindIndex();
+          if (!index) return;
+          if (!window.matchMedia('(max-width: 760px)').matches) {
+            unpin();
+            return;
+          }
+
+          const headerBottom = Math.max(0, masthead.getBoundingClientRect().bottom);
+          const anchor = spacer || index;
+          const anchorTop = anchor.getBoundingClientRect().top;
+          const indexHeight = spacer ? spacer.getBoundingClientRect().height : index.getBoundingClientRect().height;
+          const footer = document.querySelector('.lga-site-footer, footer.site-footer');
+          const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
+          const shouldPin = anchorTop <= headerBottom + 1 && footerTop > headerBottom + indexHeight;
+
+          if (shouldPin && !spacer) {
+            const rect = index.getBoundingClientRect();
+            const style = window.getComputedStyle(index);
+            originalStyle = index.getAttribute('style');
+            spacer = document.createElement('div');
+            spacer.setAttribute('aria-hidden', 'true');
+            spacer.style.cssText = [
+              'display:block',
+              'width:' + rect.width + 'px',
+              'height:' + rect.height + 'px',
+              'margin-top:' + style.marginTop,
+              'margin-right:' + style.marginRight,
+              'margin-bottom:' + style.marginBottom,
+              'margin-left:' + style.marginLeft,
+              'visibility:hidden',
+              'pointer-events:none'
+            ].join(';');
+            index.parentNode.insertBefore(spacer, index);
+            index.classList.add('is-pinned');
+            index.style.setProperty('position', 'fixed', 'important');
+            index.style.setProperty('top', headerBottom + 'px', 'important');
+            index.style.setProperty('left', rect.left + 'px', 'important');
+            index.style.setProperty('width', rect.width + 'px', 'important');
+            index.style.setProperty('margin', '0', 'important');
+            index.style.setProperty('z-index', '1090', 'important');
+          } else if (!shouldPin && spacer) {
+            unpin();
+          } else if (shouldPin && spacer) {
+            const rect = spacer.getBoundingClientRect();
+            index.style.setProperty('top', headerBottom + 'px', 'important');
+            index.style.setProperty('left', rect.left + 'px', 'important');
+            index.style.setProperty('width', rect.width + 'px', 'important');
+          }
         });
       };
-      updateMemberIndexOffset();
+
+      update();
       if ('ResizeObserver' in window) {
-        const mastheadObserver = new ResizeObserver(updateMemberIndexOffset);
-        mastheadObserver.observe(masthead);
+        const observer = new ResizeObserver(update);
+        observer.observe(masthead);
+        const watchIndex = function () {
+          bindIndex();
+          if (index) observer.observe(index);
+        };
+        watchIndex();
       }
-      const indexObserver = new MutationObserver(function () {
-        if (document.querySelector('.work-category-filters')) updateMemberIndexOffset();
-      });
-      indexObserver.observe(document.body, { childList: true, subtree: true });
-      window.addEventListener('resize', updateMemberIndexOffset, { passive: true });
-      window.addEventListener('orientationchange', updateMemberIndexOffset, { passive: true });
-      window.addEventListener('load', updateMemberIndexOffset, { once: true });
+      const contentObserver = new MutationObserver(update);
+      contentObserver.observe(document.body, { childList: true, subtree: true });
+      window.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update, { passive: true });
+      window.addEventListener('orientationchange', update, { passive: true });
+      window.addEventListener('load', update, { once: true });
       if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(updateMemberIndexOffset).catch(function () {});
+        document.fonts.ready.then(update).catch(function () {});
       }
     }
   }
