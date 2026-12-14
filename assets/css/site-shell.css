@@ -725,9 +725,9 @@ body:has(.lga-topbar) .archive-title-panel .archive-intro{
    Page-specific content structures remain intact.
    ========================================================= */
 body:not(.home-page){
-  --lga-side:258px;
-  --lga-content:790px;
-  --lga-gutter:34px;
+  --lga-side:303px;
+  --lga-content:930px;
+  --lga-gutter:40px;
   background:#050505!important;
   color:#f3f1ee!important;
 }
@@ -804,7 +804,7 @@ body:not(.home-page) .lga-site-footer{
   background:#090909!important;color:#85817c!important;
   border-top:1px solid #45413d!important;
 }
-body:not(.home-page) .lga-footer-inner{max-width:790px!important;padding:30px 34px 20px!important}
+body:not(.home-page) .lga-footer-inner{max-width:930px!important;padding:30px 40px 20px!important}
 body:not(.home-page) .lga-footer-inner p{color:#b9b7b3!important}
 body:not(.home-page) .lga-footer-inner small{color:#85817c!important}
 body:not(.home-page) .lga-footer-inner nav a{color:#b9b7b3!important}
@@ -844,7 +844,7 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
    block on inner pages uses that same centered 790px frame,
    regardless of title-panel background or component styling.
    ========================================================= */
-:root{--lga-content:790px}
+:root{--lga-content:930px}
 @media(min-width:761px){
  body:not(.home-page) main > *{
   box-sizing:border-box!important;
