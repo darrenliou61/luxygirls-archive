@@ -304,6 +304,9 @@ if(workFilters){
   emptyNotice.hidden=true;
   gallery.insertAdjacentElement("afterend",emptyNotice);
  }
+ const workCategoryStorageKey="lga:index:member:"+handle;
+ const getSavedWorkCategory=()=>{try{return localStorage.getItem(workCategoryStorageKey)||"";}catch(error){return "";}};
+ const saveWorkCategory=value=>{try{localStorage.setItem(workCategoryStorageKey,String(value));}catch(error){}};
  const normalizeCategory=value=>String(value||"").normalize("NFC").trim();
  const buttons=[...workFilters.querySelectorAll("button[data-work-filter]")];
  const available=buttons.filter(button=>workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter)));
@@ -334,14 +337,14 @@ if(workFilters){
   const button=event.target.closest("button[data-work-filter]");
   if(!button||!workFilters.contains(button)||button.disabled)return;
   applyWorkFilter(button.dataset.workFilter);
-  window.LuxyIndexState.set("member:"+handle,button.dataset.workFilter);
+  saveWorkCategory(button.dataset.workFilter);
  });
- const savedCategory=window.LuxyIndexState.get("member:"+handle,"");
+ const savedCategory=getSavedWorkCategory();
  const savedButton=buttons.find(button=>!button.disabled&&normalizeCategory(button.dataset.workFilter)===normalizeCategory(savedCategory));
  const initialButton=savedButton||buttons.find(button=>button.dataset.workFilter==="影視"&&!button.disabled)||available[0];
  if(initialButton){
   applyWorkFilter(initialButton.dataset.workFilter);
-  window.LuxyIndexState.set("member:"+handle,initialButton.dataset.workFilter);
+  saveWorkCategory(initialButton.dataset.workFilter);
  }else if(emptyNotice)emptyNotice.hidden=false;
 }
 }
