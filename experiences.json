@@ -99,27 +99,27 @@
     "id": "exp-xixi.0118-03",
     "memberId": "xixi.0118",
     "category": "personal",
-    "description": "年份待確認：曾赴韓國學習約一年，確切年份待確認。",
-    "date": "",
+    "description": "2022/05：赴韓國留學；留學結束時間待補。",
+    "date": "2022-05",
     "sourceIds": [
       "source-017",
       "source-005",
       "source-004"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "起始年月由使用者補充；結束時間未提供。"
   },
   {
     "id": "exp-xixi.0118-04",
     "memberId": "xixi.0118",
     "category": "group",
-    "description": "2024：以練習生身分參與台灣運動文化展相關活動。",
-    "date": "2024",
+    "description": "2024/03/09：於台灣運動文化展以 LuxyGirls 成員身分初登場。",
+    "date": "2024-03-09",
     "sourceIds": [
       "source-017",
       "source-005",
       "source-004"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "日期與活動名稱由使用者補充。"
   },
   {
     "id": "exp-xixi.0118-05",
@@ -1133,5 +1133,23 @@
       "source-009"
     ],
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+  },
+  {
+    "id": "exp-xixi.0118-06",
+    "memberId": "xixi.0118",
+    "category": "personal",
+    "description": "2024/03/30：擔任 IKIGAI 燒肉專門店一日店長。",
+    "date": "2024-03-30",
+    "sourceIds": [],
+    "certainty": "日期與活動內容由使用者補充。"
+  },
+  {
+    "id": "exp-xixi.0118-07",
+    "memberId": "xixi.0118",
+    "category": "personal",
+    "description": "2024/03/30–03/31：擔任豐米便當一日店長。",
+    "date": "2024-03-30",
+    "sourceIds": [],
+    "certainty": "日期與活動內容由使用者補充。"
   }
 ]
