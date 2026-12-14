@@ -43,13 +43,13 @@ main.archive-page .gallery-fallback .gallery-kind{font-size:12px!important;lette
 
 </style><link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-1">
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261215-1"><link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head>
-<body><div id="site-header"></div><main class="archive-page"><p class="eyebrow">影視 / ARCHIVE</p><h1>影視</h1><p class="archive-intro">整理 LuxyGirls 團體與成員參與的公開影視內容，包括官方影音、節目片段、舞蹈影片及音樂影像。每筆資料保留原始來源連結，點選卡片即可前往原始平台觀看。</p><div class="archive-tabs" id="tabs"><button data-filter="all" aria-pressed="true">全部影視</button><button data-filter="official" aria-pressed="false">官方影音／節目</button><button data-filter="dance" aria-pressed="false">舞蹈影片</button><button data-filter="music" aria-pressed="false">音樂影像／MV</button></div><div class="archive-count" id="count">載入資料中…</div><section class="archive-grid" id="grid"><div class="archive-empty">正在載入影視資料…</div></section></main><div id="site-footer"></div><script src="assets/js/common.js?v=20261215-1"></script><script src="assets/js/data.js"></script><script src="assets/js/youtube-thumbnail.js?v=1"></script><script>
+<body><div id="site-header"></div><main class="archive-page"><p class="eyebrow">影視 / ARCHIVE</p><h1>影視</h1><p class="archive-intro">整理 LuxyGirls 團體與成員參與的公開影視內容，包括官方影音、節目片段、舞蹈影片及音樂影像。每筆資料保留原始來源連結，點選卡片即可前往原始平台觀看。</p><div class="archive-tabs" id="tabs"><button data-filter="official" aria-pressed="false">官方影音／節目</button><button data-filter="dance" aria-pressed="false">舞蹈影片</button><button data-filter="music" aria-pressed="false">音樂影像／MV</button></div><div class="archive-count" id="count">載入資料中…</div><section class="archive-grid" id="grid"><div class="archive-empty">正在載入影視資料…</div></section></main><div id="site-footer"></div><script src="assets/js/common.js?v=20261215-1"></script><script src="assets/js/data.js"></script><script src="assets/js/youtube-thumbnail.js?v=1"></script><script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let entries=[],filter='all';
+let entries=[],filter='official';
 function youtubeThumb(...urls){return window.LuxyYouTubeThumbnail.thumbnail(...urls);}
 function updateFilmTabs(){
  const buttons=[...document.querySelectorAll('#tabs button[data-filter]')];
- const counts={all:entries.length,official:entries.filter(item=>item.bucket==='official').length,dance:entries.filter(item=>item.bucket==='dance').length,music:entries.filter(item=>item.bucket==='music').length};
+ const counts={official:entries.filter(item=>item.bucket==='official').length,dance:entries.filter(item=>item.bucket==='dance').length,music:entries.filter(item=>item.bucket==='music').length};
  buttons.forEach(button=>{
   const count=counts[button.dataset.filter]||0;
   button.disabled=count===0;
@@ -65,7 +65,7 @@ function updateFilmTabs(){
  buttons.forEach(button=>button.setAttribute('aria-pressed',String(!button.disabled&&button.dataset.filter===filter)));
 }
 function render(){
- const rows=entries.filter(x=>filter==='all'||x.bucket===filter);
+ const rows=entries.filter(x=>x.bucket===filter);
  document.getElementById('count').textContent='目前收錄 '+rows.length+' 筆影視紀錄';
  document.getElementById('grid').innerHTML=rows.length?rows.map(x=>'<article class="archive-card">'+(x.image?'<img class="gallery-image" src="'+esc(x.image)+'" alt="'+esc(x.title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback"><span class="gallery-kind">'+esc(x.platform||x.kind)+'</span><span class="gallery-mark">LUXY</span></div>')+'<div class="gallery-overlay"><h2>'+esc(x.title)+'</h2><small>'+esc(x.platform||x.kind)+' · '+esc(x.date||'日期未提供')+(x.members?' · '+esc(x.members):'')+'</small></div>'+(x.url?'<a class="gallery-card-link" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer" aria-label="另開新分頁觀看：'+esc(x.title)+'">'+esc(x.title)+'</a>':'')+'</article>').join(''):'<div class="archive-empty">目前沒有符合此分類的已確認資料。</div>';
 }
