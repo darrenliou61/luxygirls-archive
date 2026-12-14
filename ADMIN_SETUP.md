@@ -9,6 +9,11 @@
 - 所有資料表啟用 RLS；公開資料可讀，寫入需管理員身分。
 - 不在前端放置 `service_role` 金鑰。
 
+## 管理後台資料範圍說明
+- 目前 Supabase CRUD 與 JSON 匯入涵蓋成員、經歷、作品、來源、活動、媒體及團體。
+- `podcasts.json` 與 `podcast-groups.json` 尚未建立 Supabase 資料表，也尚未納入管理後台；目前 Podcast 前台仍以 JSON 為資料來源。不要將「後台已支援所有網站資料」視為已完成。
+- `groups.json` 的 `memberIds` 及 `media.json` 的 `eventIds` 會保存在對應資料表的 JSON 欄位中。
+
 ## 尚未完成／需要 Supabase 專案資訊的部分
 1. 建立 Supabase 專案並執行 `supabase/schema.sql`。
 2. 在 Supabase Authentication 建立第一位使用者。
