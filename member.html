@@ -320,7 +320,10 @@ if(workFilters){
   buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===wanted)));
   workCards.forEach(card=>{
    const matches=normalizeCategory(card.dataset.workCategory)===wanted;
+   // Use an explicit display value as well as the hidden attribute so
+   // page-level card display rules cannot leave the selected gallery blank.
    card.hidden=!matches;
+   card.style.display=matches?"block":"none";
    card.setAttribute("aria-hidden",String(!matches));
    if(matches)visibleCount++;
   });
