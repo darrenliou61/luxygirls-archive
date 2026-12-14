@@ -82,7 +82,7 @@
  body:has(.lga-topbar) main > .toolbar,
  body:has(.lga-topbar) main > .section{padding-left:0!important;padding-right:0!important}
 
- body:has(.lga-topbar) .profile-hero{max-width:790px!important}
+ body:has(.lga-topbar) .profile-hero{max-width:930px!important}
  body:has(.lga-topbar) .profile-hero h1{font-size:clamp(34px,4vw,44px)!important}
  body:has(.lga-topbar) .profile-hero p{font-size:16px!important}
  @media(max-width:850px){
