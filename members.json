@@ -365,9 +365,10 @@
       "instagram": "https://www.instagram.com/nikita.hsu/"
     },
     "sources": [
-      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512"
+      "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512",
+      "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-14",
     "roleIds": [
       "role-16",
       "role-09",
@@ -385,7 +386,8 @@
     ],
     "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
     "sourceIds": [
-      "source-007"
+      "source-007",
+      "source-027"
     ]
   },
   {
