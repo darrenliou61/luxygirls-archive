@@ -53,6 +53,7 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 <button type="button" data-filter="member" aria-pressed="false">成員節目</button>
 <button type="button" data-filter="guest" aria-pressed="false">成員受訪節目</button>
 </div>
+<div class="podcast-tools" id="guest-search-tools" hidden><input id="search" type="search" placeholder="搜尋受訪節目、成員或標題" aria-label="搜尋成員受訪節目"></div>
 
 <div id="count" class="archive-count" aria-live="polite">載入中…</div>
 <section id="list" class="podcast-grid" aria-label="Podcast 單集列表"><div class="podcast-empty">正在載入 Podcast…</div></section>
@@ -86,7 +87,8 @@ function galleryCard(href,title,meta,date,image,kind) {
   '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(meta||'Podcast')+(date?' · '+escapeHTML(date):'')+'</small></div></a>';
 }
 function render() {
- const query = '';
+ $('guest-search-tools').hidden = filter !== 'guest';
+ const query = filter === 'guest' ? $('search').value.trim().toLocaleLowerCase() : '';
  if (filter === 'group' || filter === 'member') {
   const category = filter === 'group' ? 'group' : 'member';
   const rows = seriesItems.filter(item => item.category === category).filter(item => [item.title,item.titleEn,item.description].join(' ').toLocaleLowerCase().includes(query));
@@ -117,7 +119,7 @@ function render() {
 async function load() {
  try {
   const [podcastData,seriesData,memberData] = await LuxyData.loadMany([
-   './podcasts.json?v=7',
+   './podcasts.json?v=8',
    './podcast-groups.json?v=6',
    './members.json?v=5'
   ]);
@@ -130,6 +132,7 @@ async function load() {
   $('list').innerHTML = '<div class="podcast-error">'+escapeHTML(error.message || '發生未知錯誤')+'。請稍後重新整理頁面。</div>';
  }
 }
+$('search').addEventListener('input',render);
 $('tabs').addEventListener('click', event => {
  const button = event.target.closest('button[data-filter]');
  if (!button) return;
