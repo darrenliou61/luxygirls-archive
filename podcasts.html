@@ -12,37 +12,32 @@
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/archive-layout.css">
 <style>
-.archive-page{width:min(930px,calc(100% - 36px));margin:0 auto;padding:42px 0 80px}
-.archive-page .eyebrow{font-size:12px;letter-spacing:.16em;color:#e58b55;margin:0 0 10px}
-.archive-page h1{margin:0 0 10px}
-.archive-intro{margin:0 0 24px;color:#c8c5c0}
-.podcast-series{padding:18px 0;margin:22px 0;border-top:1px solid #45413d;border-bottom:1px solid #45413d}
-.podcast-series h2{margin:4px 0 8px}
-.podcast-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
-.podcast-links a{color:#e58b55}
-.podcast-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 14px}
-.podcast-tabs button{padding:9px 13px;border:1px solid #45413d;background:#101010;color:#c8c5c0;cursor:pointer}
-.podcast-tabs button[aria-pressed=true]{border-color:#e58b55;color:#e58b55}
-.podcast-tools{margin:14px 0}
-.podcast-tools input{width:100%;padding:13px 14px;border:1px solid #45413d;background:#101010;color:#f3f1ee}
-.archive-count{margin:12px 0 18px;color:#aaa}
+:root{--gallery-ink:#25282b;--gallery-muted:#7a8286;--gallery-line:#dedfdf}
+body{background:#fff!important;color:var(--gallery-ink)!important}
+.archive-page{width:min(1180px,calc(100% - 64px));max-width:1180px;margin:0 auto;padding:58px 0 110px}
+.archive-page .eyebrow{font-size:10px;letter-spacing:.22em;color:#8a969b!important;margin:0 0 12px}
+.archive-page h1{font:400 clamp(30px,3.4vw,42px) "Playfair Display","Noto Sans TC",serif;margin:0 0 12px;color:#303336}
+.archive-intro{max-width:760px;font-size:16px;line-height:1.9;color:#7c8589!important;margin:0 0 28px}
+.podcast-tabs{display:flex;gap:18px;flex-wrap:wrap;margin:22px 0 15px}
+.podcast-tabs button{border:0;border-bottom:1px solid transparent;background:transparent;color:#7b858a;padding:8px 0;font:15px "Noto Sans TC",sans-serif;cursor:pointer}
+.podcast-tabs button[aria-pressed=true]{color:#30383b;border-bottom-color:#7d929b}
+.podcast-tools{margin:14px 0 18px}
+.podcast-tools input{width:min(100%,520px);padding:11px 2px;border:0;border-bottom:1px solid var(--gallery-line);background:transparent;color:#333;font:15px "Noto Sans TC",sans-serif;outline:none}
+.archive-count{font-size:13px;letter-spacing:.08em;color:#9aa1a4;margin:12px 0 18px}
 .podcast-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;width:100%;align-items:stretch}
-.podcast-card{position:relative;display:block;min-width:0;aspect-ratio:1.25/1;padding:0!important;overflow:hidden;border:1px solid #45413d!important;background:#101010;color:#f3f1ee;text-decoration:none;transition:border-color .2s}
-.podcast-card:hover{border-color:#e58b55!important}
-.podcast-card:focus-visible{outline:2px solid #e58b55;outline-offset:3px}
-.podcast-card .gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.78);transition:transform .45s,filter .3s}
-.podcast-card .gallery-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#262321,#101010 60%,#1c1b1a);color:#e58b55}
-.podcast-card .gallery-fallback .gallery-mark{font:italic 38px/.95 "Playfair Display",serif;opacity:.9}
-.podcast-card .gallery-fallback .gallery-kind{font-size:11px;letter-spacing:.18em;color:#b9b7b3}
-.podcast-card .gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;background:rgba(5,5,5,.82);color:#fff;min-height:68px;display:flex;flex-direction:column;justify-content:center}
-.podcast-card .gallery-overlay h2{font-size:16px!important;line-height:1.55!important;margin:0;color:#fff!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.podcast-card .gallery-overlay small{font-size:13px;color:#d0ceca;margin-top:4px}
+.podcast-card{position:relative;display:block;width:100%;min-width:0;aspect-ratio:1.25/1;padding:0!important;overflow:hidden;border:0!important;border-radius:0!important;background:#e9edef!important;box-shadow:none!important;text-decoration:none;color:#fff}
+.podcast-card .gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72);transition:transform .45s,filter .3s}
+.podcast-card .gallery-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;background:linear-gradient(135deg,#dfe6e8,#bfcbd0 55%,#899ba3);color:#33444b}
+.podcast-card .gallery-fallback .gallery-mark{font:italic 38px/.95 "Playfair Display",serif;opacity:.8}
+.podcast-card .gallery-fallback .gallery-kind{font-size:9px;letter-spacing:.2em}
+.podcast-card .gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:10px 13px 11px;background:rgba(9,14,17,.76);color:#fff;min-height:58px;display:flex;flex-direction:column;justify-content:center}
+.podcast-card .gallery-overlay h2{font:500 16px/1.55 "Noto Sans TC",sans-serif;color:#fff!important;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.podcast-card .gallery-overlay small{font:13px/1.5 "DM Sans","Noto Sans TC",sans-serif;color:#d4dadd;letter-spacing:.04em;margin-top:3px}
 .podcast-card:hover .gallery-image{transform:scale(1.045);filter:saturate(1)}
-.podcast-card-meta{font-size:12px;color:#aaa;line-height:1.7}
-.podcast-card-people{font-size:12px;color:#c8c5c0;margin-top:7px}
-.podcast-empty,.podcast-error{grid-column:1/-1;padding:24px 0;border-top:1px solid #45413d;color:#aaa;line-height:1.9}
-@media(max-width:900px){.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
-@media(max-width:560px){.archive-page{padding:38px 0 72px}.podcast-grid{grid-template-columns:1fr;gap:20px}.podcast-card{aspect-ratio:1.55/1}}
+.podcast-card:focus-visible{outline:2px solid #7d929b;outline-offset:3px}
+.podcast-empty,.podcast-error{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;line-height:1.9;background:transparent!important}
+@media(max-width:900px){.archive-page{width:calc(100% - 44px)}.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+@media(max-width:560px){.archive-page{width:calc(100% - 36px);padding:38px 0 72px}.podcast-grid{grid-template-columns:1fr;gap:20px}.podcast-card{aspect-ratio:1.55/1}.archive-page h1{font-size:34px}.archive-intro{font-size:16px}.podcast-tabs{gap:13px}}
 </style>
 </head>
 <body>
@@ -50,7 +45,7 @@
 <main class="archive-page">
 <p class="eyebrow">PODCAST / AUDIO ARCHIVE</p>
 <h1>Podcast</h1>
-<p class="archive-intro">依團體與成員的參與關係整理節目及單集。只記錄公開來源明確支持的參與資訊；未確認的人員與角色保持留白。</p>
+<p class="archive-intro">整理 LuxyGirls 團體節目、團外節目及成員受訪節目。以節目封面、標題與日期呈現，點選卡片即可查看節目介紹及單集資料。</p>
 <div class="podcast-tabs" id="tabs" role="group" aria-label="Podcast 分類">
 <button type="button" data-filter="group" aria-pressed="true">團體節目</button>
 <button type="button" data-filter="member" aria-pressed="false">團外節目</button>
@@ -78,6 +73,18 @@ function thumbFor(item) {
  const url = item.videoUrl || '';
  const match = url.match(/(?:youtube\.com\/(?:watch\?.*v=|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
  return match ? 'https://img.youtube.com/vi/'+match[1]+'/hqdefault.jpg' : '';
+}
+function matches(item) {
+ if (filter === 'group') return item.category === 'group' || item.category === 'subgroup' || item.category === 'original';
+ if (filter === 'member') return item.category === 'member';
+ return item.category === 'guest' || item.legacyCategory === 'guest';
+}
+function galleryCard(href,title,meta,date,image,kind) {
+ const safeHref = escapeHTML(href);
+ return '<a class="podcast-card" href="'+safeHref+'">'+
+  (image ? '<img class="gallery-image" src="'+escapeHTML(image)+'" alt="'+escapeHTML(title)+'" loading="lazy" onerror="this.remove()">' :
+  '<div class="gallery-fallback"><span class="gallery-kind">'+escapeHTML(kind||'PODCAST')+'</span><span class="gallery-mark">PODCAST</span></div>')+
+  '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(meta||'Podcast')+(date?' · '+escapeHTML(date):'')+'</small></div></a>';
 }
  if (filter === 'group') return item.category === 'group';
  if (filter === 'member') return item.category === 'member';
