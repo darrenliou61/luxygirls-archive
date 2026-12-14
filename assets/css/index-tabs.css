@@ -120,6 +120,7 @@ body .work-category-filters button:disabled::after{content:none!important}
 
 
 /* Shared pinned-index state: same opaque surface and edge on every page. */
+body .lga-page-index.lga-index-pinned,
 body .archive-tabs.lga-index-pinned,
 body .podcast-tabs.lga-index-pinned,
 body .work-category-filters.lga-index-pinned{
