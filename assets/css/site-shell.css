@@ -960,7 +960,7 @@ body:not(.home-page) .lga-footer-bottom{grid-column:1/-1;color:#85817c!important
 /* Desktop sidebar logo: fixed 130px width, centered; preserve image ratio. */
 @media(min-width:761px){
   body:not(.home-page) .archive-sidebar .brand-mark{
-    width:130px!important;
+    width:calc(303px * .6)!important;
     height:auto!important;
     margin:0 auto 14px!important;
     display:block!important;
