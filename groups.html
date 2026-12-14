@@ -225,6 +225,28 @@ body.archive-group-page .timeline{position:relative!important;isolation:isolate!
  body.archive-group-page .timeline-copy{position:relative!important;z-index:1!important}
 }
 </style>
+<style id="group-timeline-year-type-final">
+/* One typographic rule for every year, including both ends of a range. */
+body.archive-group-page .timeline .timeline-year,
+body.archive-group-page .timeline .timeline-year *,
+body.archive-group-page .timeline .year-range,
+body.archive-group-page .timeline .year-range>span{
+ font-family:"Playfair Display",Georgia,serif!important;
+ font-style:italic!important;
+ font-weight:400!important;
+ font-size:18px!important;
+ letter-spacing:0!important;
+ line-height:1.25!important;
+}
+@media(max-width:760px){
+ body.archive-group-page .timeline .timeline-year,
+ body.archive-group-page .timeline .timeline-year *,
+ body.archive-group-page .timeline .year-range,
+ body.archive-group-page .timeline .year-range>span{
+  font-size:13px!important;
+ }
+}
+</style>
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
