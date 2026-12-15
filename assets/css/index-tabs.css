@@ -133,3 +133,32 @@ body .work-category-filters.lga-index-pinned{
   box-shadow:0 10px 24px rgba(0,0,0,.42)!important;
   isolation:isolate!important;
 }
+
+
+/* Secondary music filters on the Vian member profile. */
+body .music-subcategory-filters:not([hidden]){
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:8px!important;
+  width:100%!important;
+  margin:0 0 20px!important;
+  padding:10px 0!important;
+  border-bottom:1px solid var(--lga-index-line)!important;
+}
+body .music-subcategory-filters button{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;min-width:0!important;min-height:44px!important;
+  margin:0!important;padding:8px 6px!important;
+  border:1px solid var(--lga-index-line)!important;border-radius:0!important;
+  background:#101010!important;color:var(--lga-index-text)!important;
+  font:500 14px/1.4 "Noto Sans TC",sans-serif!important;text-align:center!important;
+}
+body .music-subcategory-filters button[aria-pressed="true"]{
+  color:var(--lga-index-orange)!important;border-color:var(--lga-index-orange)!important;
+  background:#1a1714!important;
+}
+@media(max-width:560px){
+  body .music-subcategory-filters:not([hidden]){gap:6px!important}
+  body .music-subcategory-filters button{min-height:42px!important;font-size:13px!important}
+}
