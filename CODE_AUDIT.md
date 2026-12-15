@@ -349,3 +349,13 @@
 - 第三支影片可由 YouTube 公開標題辨識為「上菜囉 LuxyGirls ft. 舒子晨最新一鏡到底舞蹈影片」；其餘四支暫以待核對標題標示。五筆日期與成員參與名單均未推定，`memberIds` 留空。
 - 作品總數由 94 增為 99；舞蹈作品由 49 增為 54；成員作品關聯仍為 172。iDance Studio 原有 49 筆數量不變。
 - 同步更新 README 與 data manifest。YouTube metadata audit 由 `works.json` 更新觸發，後續需檢查可取得的標題與日期。
+
+
+## 2026-12-15｜全站次分類索引固定規則統一
+- 將原先僅針對 Podcast 的次分類固定邏輯，擴充為全站通用次分類索引管理。
+- 支援 `.lga-page-subindex`、`.archive-subtabs`、`.secondary-category-index`、`[data-lga-index-level="secondary"]`，並保留既有 `.podcast-tabs` 相容。
+- 次分類頂線未碰到主分類索引底線前保持正常文件流；碰到時固定於主分類正下方，頂線不得超過主分類底線，不提前固定、不重疊。
+- 主分類解除固定、次分類隱藏或離開有效區域時，次分類同步解除固定並恢復原始位置；使用 spacer 維持文件流高度，避免捲動跳動。
+- `assets/js/common.js` 負責全站固定行為；`assets/css/index-tabs.css` 擴充通用次分類固定狀態外觀。
+- README 已補入全站主分類／次分類索引規則。新增頁面必須使用共用次分類標記，不可另寫互相衝突的固定程式。
+- 驗證：完成 JavaScript 區塊替換與靜態字串檢查；仍需於桌面與手機瀏覽器實際捲動驗收。
