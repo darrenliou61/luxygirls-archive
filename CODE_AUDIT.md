@@ -318,3 +318,11 @@
 - 保留團體單曲名稱、日期及 YouTube 原始連結；不刪除作品本身。
 - 更新後作品仍為 93 筆；成員作品關聯由 184 降為 172，15 位成員有作品關聯、7 位目前沒有作品關聯。
 - 同步更新 README；YouTube audit 將由 `works.json` 變更觸發重新產生。
+
+
+## 2026-12-15｜新增〈不要去Club〉音樂影像
+
+- 依使用者提供的 YouTube 影片與播放清單連結，新增 `work-mv-buyaoquclub` 至 `works.json`，分類沿用音樂影像／MV 使用的 `group-music` 類型。
+- 標題：〈不要去Club〉；依可查得的影片索引資料標示演唱者為黃明志 ft. 羅百吉；影片 ID `jmMzUkzx4d0`。
+- 未有來源確認 LuxyGirls 成員參與，因此 `memberIds` 留空，不推定成員關聯；未確認日期亦不填寫。
+- 作品總數由 93 更新為 94；成員作品關聯數維持 172。同步更新 README 與 data manifest。
