@@ -76,7 +76,7 @@ LuxyData.loadMany(['./works.json?v=film-gallery-5','./members.json?v=film-galler
   const bucket=isCollabMv?'collab-mv':x.type==='music'||x.type==='group-music'?'single':x.type==='program'?'program':'dance';
   const kind=bucket==='single'?'單曲':bucket==='program'?'綜藝節目':bucket==='dance'?'舞蹈作品':'合作MV';
   const urls=[x.videoUrl,x.url,x.sources||[]];
-  return {id:x.id,title:x.title,kind,bucket,date:x.date,image:youtubeThumb(urls)||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:x.channelTitle||x.platform||'',members:names(x.memberIds),description:x.creditStatus||''};
+  return {id:x.id,title:x.title,kind,bucket,date:x.date,image:youtubeThumb(urls)||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:x.platform||'',members:names(x.memberIds),description:x.creditStatus||''};
  });
  const seen=new Set();entries=fromWorks.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
  updateFilmTabs();render();
