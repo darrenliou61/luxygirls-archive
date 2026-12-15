@@ -2444,7 +2444,7 @@
   },
   {
     "id": "work-shirley-program-01",
-    "title": "雪莉參與節目（YouTube 資料同步中）",
+    "title": "Luxy girl 竟然單身那麼久？得得帥到沒有主動追過女生! feat. DoDomen Ian",
     "memberIds": [
       "shirley_01_12"
     ],
@@ -2454,12 +2454,15 @@
     "sources": [
       "https://www.youtube.com/watch?v=cgVZKYqgXh0"
     ],
-    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube Data API 稽核同步後補齊。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "YouTube Data API 稽核已取得影片標題、頻道及發布日期；成員歸屬依使用者提供。",
+    "updatedAt": "2026-12-15",
+    "date": "2026-05-28",
+    "publishedAt": "2026-05-28T15:38:18Z",
+    "programName": "給約嗎？"
   },
   {
     "id": "work-shirley-program-02",
-    "title": "雪莉參與節目（YouTube 資料待核對）",
+    "title": "【ㄟˊ猜不到吧 ! 】我緯NBA瘋狂 來看比賽拿大獎 | 2024.12.14 ｜Feat. 雪莉、洪都拉斯、張立東、梁赫群",
     "memberIds": [
       "shirley_01_12"
     ],
@@ -2469,7 +2472,10 @@
     "sources": [
       "https://www.youtube.com/watch?v=w8jZHh9-HDI"
     ],
-    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube Data API 稽核核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "YouTube Data API 稽核已取得影片標題、頻道及發布日期；成員歸屬依使用者提供。",
+    "updatedAt": "2026-12-15",
+    "date": "2024-12-14",
+    "publishedAt": "2024-12-14T04:05:08Z",
+    "programName": "ㄟˊ猜不到吧！"
   }
 ]
