@@ -1,15 +1,47 @@
 {
-  "generatedAt": "2026-12-15T03:00:11.638Z",
+  "generatedAt": "2026-12-15T03:29:17.118Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 134,
-  "uniqueVideoCount": 132,
+  "linkedRecordCount": 133,
+  "uniqueVideoCount": 131,
   "missingVideoCount": 0,
   "records": [
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-20200530-idance-luxygirls",
+      "recordTitle": "iDance Studio X LuxyGirls",
+      "recordType": "官方影音",
+      "memberIds": [
+        "djbubbletw",
+        "becca_ting",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "e72K4u-ZEJg",
+      "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+      "youtube": {
+        "title": "iDance Studio X LuxyGirls / Zoey Choreography",
+        "description": "iDance Studio X LuxyGirls\n@LUXYGIRLSTAIWANofficial \n-\n● LuxyGirls\n└ Facebook: https://facebook.com/LuxyGirls/\n└ Instagram: https://instagram.com/luxygirlcrew\n└ YouTube: https:/www.youtube.com/user/x20020110\n\n\n● Choreography\n└ Zoey 卓穎 https://www.instagram.com/zowywu_\n\n● Dancer\n└ 泡泡 / Becca / 安可 / Katy / 方糖 / 奧莉薇 / Sabrina / 克拉拉 / Liliya / 蜜卡兒\n\n● Imaging Team\n└ Yun 哲昀 https://www.instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://www.instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://www.instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#Luxygirls\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-05-30T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
     {
       "sourceFile": "media.json",
       "recordId": "media-20250807-luxy-whitehouse-ep1",
@@ -1878,7 +1910,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "cutewa555"
+        "cutewa555",
+        "acat0324"
       ],
       "hostIds": [],
       "videoId": "lOplkyhiWUE",
@@ -2096,67 +2129,6 @@
     },
     {
       "sourceFile": "works.json",
-      "recordId": "work-idance-nicole-teng-VfnfGIN1FIA",
-      "recordTitle": "iDance Studio 舞蹈作品",
-      "recordType": "dance-video",
-      "memberIds": [
-        "nicole___teng"
-      ],
-      "hostIds": [],
-      "videoId": "VfnfGIN1FIA",
-      "videoUrl": "https://www.youtube.com/watch?v=VfnfGIN1FIA",
-      "youtube": {
-        "title": "Kye Russoul ft Nitra Nicole - Rock My Body / Shannon Choreography",
-        "description": "iDance Studio\nSong /\n-\n● Choreography\n└ https://instagram.com/\n\n● Dancer\n└ https://instagram.com/\n└ \n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
-        "channelTitle": "iDance Studio",
-        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
-        "publishedAt": "2022-07-16T11:00:10Z",
-        "tags": [
-          "iDanceStudio",
-          "Dance",
-          "Choreography",
-          "TaiwanDance",
-          "DanceFilm"
-        ],
-        "categoryId": "17",
-        "duration": "PT1M49S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "works.json",
-      "recordId": "work-idance-zoey-2020",
-      "recordTitle": "iDance Studio × LuxyGirls / Zoey Choreography",
-      "recordType": "dance-video",
-      "memberIds": [
-        "zoeycho_",
-        "becca_ting"
-      ],
-      "hostIds": [],
-      "videoId": "e72K4u-ZEJg",
-      "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
-      "youtube": {
-        "title": "iDance Studio X LuxyGirls / Zoey Choreography",
-        "description": "iDance Studio X LuxyGirls\n@LUXYGIRLSTAIWANofficial \n-\n● LuxyGirls\n└ Facebook: https://facebook.com/LuxyGirls/\n└ Instagram: https://instagram.com/luxygirlcrew\n└ YouTube: https:/www.youtube.com/user/x20020110\n\n\n● Choreography\n└ Zoey 卓穎 https://www.instagram.com/zowywu_\n\n● Dancer\n└ 泡泡 / Becca / 安可 / Katy / 方糖 / 奧莉薇 / Sabrina / 克拉拉 / Liliya / 蜜卡兒\n\n● Imaging Team\n└ Yun 哲昀 https://www.instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://www.instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://www.instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#Luxygirls\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
-        "channelTitle": "iDance Studio",
-        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
-        "publishedAt": "2020-05-30T11:00:11Z",
-        "tags": [
-          "iDanceStudio",
-          "Dance",
-          "Choreography",
-          "TaiwanDance",
-          "DanceFilm"
-        ],
-        "categoryId": "17",
-        "duration": "PT1M45S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "works.json",
       "recordId": "work-idance-zoeycho--0lDzkuw9SmQ",
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
@@ -2231,7 +2203,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "djbubbletw"
       ],
       "hostIds": [],
       "videoId": "a1LPyWEM8Ns",
@@ -2421,7 +2394,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "cutewa555"
       ],
       "hostIds": [],
       "videoId": "c-3AaQtOuDc",
@@ -2680,7 +2654,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "clara62555"
       ],
       "hostIds": [],
       "videoId": "GiqHuahPAgk",
@@ -2710,7 +2685,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "cutewa555"
       ],
       "hostIds": [],
       "videoId": "hyN-3uea4zQ",
@@ -2734,7 +2710,9 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "cutewa555",
+        "xixi.0118"
       ],
       "hostIds": [],
       "videoId": "JdYHRSS6cE4",
@@ -3476,7 +3454,8 @@
       "recordTitle": "iDance Studio 舞蹈作品",
       "recordType": "dance-video",
       "memberIds": [
-        "zoeycho_"
+        "zoeycho_",
+        "cutewa555"
       ],
       "hostIds": [],
       "videoId": "YLLkU2d3BBQ",
