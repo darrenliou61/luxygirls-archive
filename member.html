@@ -186,6 +186,32 @@ main > .back:hover{color:#f3ad7f!important}
  .experience-date{font-size:12px!important}
  .experience-description{font-size:13px!important}
 }
+
+/* Refined mobile typography for member experience records */
+.experience-date{
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif!important;
+ font-size:16px!important;
+ font-weight:600!important;
+ line-height:1.8!important;
+ letter-spacing:.01em!important;
+}
+.experience-description{
+ font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif!important;
+ font-size:17px!important;
+ font-weight:500!important;
+ line-height:1.95!important;
+ letter-spacing:.015em!important;
+}
+@media(max-width:560px){
+ .experience-item{grid-template-columns:126px minmax(0,1fr)!important;column-gap:14px!important;padding:18px 0!important}
+ .experience-date{font-size:15px!important;line-height:1.9!important}
+ .experience-description{font-size:17px!important;line-height:1.95!important}
+}
+@media(max-width:390px){
+ .experience-item{grid-template-columns:116px minmax(0,1fr)!important;column-gap:11px!important}
+ .experience-date{font-size:14px!important}
+ .experience-description{font-size:16px!important}
+}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-10">
