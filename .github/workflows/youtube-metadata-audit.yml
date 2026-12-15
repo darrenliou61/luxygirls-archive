@@ -10,6 +10,7 @@ on:
       - "media.json"
       - "podcasts.json"
       - "scripts/sync-youtube-audit.mjs"
+      - ".github/workflows/youtube-metadata-audit.yml"
 
 permissions:
   contents: write
