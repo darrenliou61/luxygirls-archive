@@ -280,6 +280,12 @@ if(workFilters){
   button.setAttribute("aria-pressed","false");
  });
  const subButtons=subFilters?[...subFilters.querySelectorAll("button[data-music-subfilter]")]:[];
+ subButtons.forEach(button=>{
+  const hasWorks=workCards.some(card=>normalizeCategory(card.dataset.workCategory)==="音樂作品"&&normalizeCategory(card.dataset.workSubcategory)===normalizeCategory(button.dataset.musicSubfilter));
+  button.disabled=!hasWorks;
+  button.setAttribute("aria-disabled",String(!hasWorks));
+  button.title=hasWorks?"":"此分類目前沒有已整理的作品";
+ });
  const applySubFilter=selected=>{
   selectedSubcategory=normalizeCategory(selected);
   if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
