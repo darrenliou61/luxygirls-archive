@@ -402,3 +402,10 @@
 
 ## 2026-12-15｜夏芝 MV 分類調整
 - 將〈Summer Day〉（work-vian-video-07）從「合作MV」調整至夏芝個人頁的「MV」分類；只變更作品分類，不刪除或重建作品紀錄。
+
+
+## 2026-12-15｜夏芝〈公主病〉個人創作
+- 新增作品 ID `work-vian-youtube-15`，影片 ID `FNtm2xKHj9U`，分類為音樂作品／個人創作。
+- YouTube Data API description：歌手夏芝 Vian；Released on 2026-04-02；Producer、Composer、Lyricist 均列丘暘 Yang Chiu。
+- 日期採官方說明欄標示的發行日期，不採 API UTC publishedAt 換算出的前一日。
+- works.json 共 131 筆、191 個成員作品關聯；data-manifest.json workCount 同步更新。
