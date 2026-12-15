@@ -1846,5 +1846,167 @@
     ],
     "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-06",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "個人創作",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=obLnxr_RN4g",
+    "sources": [
+      "https://www.youtube.com/watch?v=obLnxr_RN4g"
+    ],
+    "creditStatus": "使用者確認分類為個人；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-07",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ukL7VAU6z10",
+    "sources": [
+      "https://www.youtube.com/watch?v=ukL7VAU6z10"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-08",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=H8nxjA714A8",
+    "sources": [
+      "https://www.youtube.com/watch?v=H8nxjA714A8"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-09",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=kHpuSU7gtA0",
+    "sources": [
+      "https://www.youtube.com/watch?v=kHpuSU7gtA0"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-10",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=pfp0aYE_coU",
+    "sources": [
+      "https://www.youtube.com/watch?v=pfp0aYE_coU"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-11",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=vMFU6l-gfeI",
+    "sources": [
+      "https://www.youtube.com/watch?v=vMFU6l-gfeI"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-12",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=v6ETne_XVoY",
+    "sources": [
+      "https://www.youtube.com/watch?v=v6ETne_XVoY"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-13",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=JMDcwshXL-E",
+    "sources": [
+      "https://www.youtube.com/watch?v=JMDcwshXL-E"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-14",
+    "title": "音樂作品（待 API 核對）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "COVER",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=57frh2kvaLY",
+    "sources": [
+      "https://www.youtube.com/watch?v=57frh2kvaLY"
+    ],
+    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
