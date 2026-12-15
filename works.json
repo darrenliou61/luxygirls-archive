@@ -2440,5 +2440,20 @@
     "verificationStatus": "JVID 頁面標示作品上架日期為 2024/08/18，頁面標題明確標示模特兒為雪莉；此日期為上架日期，非已確認拍攝日期。",
     "updatedAt": "2026-12-15",
     "image": "https://img.jvid.com/minify_image/1600/3/1723767572965_64469/2024/08/16/94e852f5b9d86376130aad99570ce832233ae0341b83cdc771ec33c2f6d7617e.jpg"
+  },
+  {
+    "id": "work-shirley-program-01",
+    "title": "雪莉參與節目（YouTube 資料同步中）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=cgVZKYqgXh0",
+    "sources": [
+      "https://www.youtube.com/watch?v=cgVZKYqgXh0"
+    ],
+    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube Data API 稽核同步後補齊。",
+    "updatedAt": "2026-12-15"
   }
 ]
