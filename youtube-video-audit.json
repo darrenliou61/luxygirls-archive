@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T06:40:00.850Z",
+  "generatedAt": "2026-12-15T06:48:35.267Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 164,
-  "uniqueVideoCount": 163,
+  "linkedRecordCount": 171,
+  "uniqueVideoCount": 170,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4284,6 +4284,193 @@
         "categoryId": "10",
         "duration": "PT4M32S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-01",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "VVpA_sqmmNI",
+      "videoUrl": "https://www.youtube.com/watch?v=VVpA_sqmmNI",
+      "youtube": {
+        "title": "2022桃園體育運動展演會暨體育有功人員表揚活動 萬能科大表藝組 VNU girls",
+        "description": "桃園體表會VNU girls演出 \nOne more last time  @henryyoungmusic  \nSneakers  & DALA DALA @ITZY \n\nChoreography by  HenryC",
+        "channelTitle": "VNU Production",
+        "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+        "publishedAt": "2022-10-02T03:34:40Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT9M3S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-02",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "wC8kJDtQESQ",
+      "videoUrl": "https://www.youtube.com/watch?v=wC8kJDtQESQ",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC CHALLENGE] - ITZY  ''ICY'' DANCE cover By VNU girls from TAIWAN",
+        "description": "#kpopinpublicchallenge #kpopdancecover  #itzy #icy \n\nFollow us on instagram @vnu001_official\nhttps://www.instagram.com/vnu001_official/",
+        "channelTitle": "VNU Production",
+        "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+        "publishedAt": "2022-10-09T15:35:32Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT3M20S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-03",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "sATog-EQNHA",
+      "videoUrl": "https://www.youtube.com/watch?v=sATog-EQNHA",
+      "youtube": {
+        "title": "TC成果展2022 表演團體 【VNU GIRLS】完整版",
+        "description": "@TCstudio2012 \n表演團體之一 VNU girls \n此次帶給大家一首原創舞蹈兩首cover\n別忘記訂閱我們 收看未來的 VNU tv情報\n\n＃萬能科大表藝組 ＃桃園最強女團 \n\nIG: https://www.instagram.com/vnu001_official/",
+        "channelTitle": "VNU Production",
+        "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+        "publishedAt": "2022-11-16T09:17:17Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT8M29S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-04",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "yJhIGD8qDx4",
+      "videoUrl": "https://www.youtube.com/watch?v=yJhIGD8qDx4",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC CHALLENGE] - ONE MORE LAST TIME By VNU girls from TAIWAN",
+        "description": "Choreographer / HenryC \nSong / One more last time feat. Ashley Alisha\nProducer / Henry Young\n\n@henryyoungmusic \n\n完整版影片請至 @TCstudio2012 \n\nIG : https://www.instagram.com/vnu001_official/",
+        "channelTitle": "VNU Production",
+        "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+        "publishedAt": "2022-12-27T13:00:11Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-05",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "IDUUjnU5NBA",
+      "videoUrl": "https://www.youtube.com/watch?v=IDUUjnU5NBA",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC CHALLENGE] - TWICE - SCIENTIST cover By VNU girls from TAIWAN",
+        "description": "#kpopinpublicchallenge #kpopdancecover  #twice  #scientist \n\nFollow us on instagram @vnu001_official\nhttps://www.instagram.com/vnu001_official/",
+        "channelTitle": "VNU Production",
+        "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+        "publishedAt": "2023-01-11T06:51:41Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M7S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-06",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "dance-video",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "R8NaFLhR90M",
+      "videoUrl": "https://www.youtube.com/watch?v=R8NaFLhR90M",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC | ONE TAKE]TWICE(트와이스) - 'Talk that Talk' Dance Cover from Taiwan | All enJoy",
+        "description": "[ Music ]\n🎵TWICE(트와이스)- 'Talk that Talk'\n\n[ Follow us ]\n🔗Nayeon(나연) - 喬喬Joy / https://instagram.com/chiaoz1219\n    Tzuyu(쯔위) - 易芝Vian / https://instagram.com/acat0324\n    Mina(미나) - 小舞5R / https://instagram.com/xu5r\n    Sana(사나) - 玉卿Wyc / https://www.instagram.com/gyeong.o_\n    Dahyun(다현) - 葉子Yeh / https://instagram.com/yeh9_25\n    Chaeyoung(채영) - 鈺祺Uki / https://instagram.com/uxukii.13\n    Momo(모모) - 安汝Annu / https://www.instagram.com/annu8946\n    Jeongyeon(정연) - 文伃WenyuWu / https://www.instagram.com/winnie20891102\n    Jihyo(지효) - 娜菈Mina / https://instagram.com/hnl__mina\n\n[ Film & Edit ]\n🔗妤蓉Urong / https://instagram.com/urong39\n🎥https://www.instagram.com/onanon_studio\n\n[ Contact ]\n✉️ joyce90121976@gmail.com",
+        "channelTitle": "All enJoy",
+        "channelId": "UCYir02gQjER-xozB5CKg1xg",
+        "publishedAt": "2022-10-22T13:00:11Z",
+        "tags": [
+          "#twice",
+          "#talkthattalk"
+        ],
+        "categoryId": "24",
+        "duration": "PT3M7S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-video-07",
+      "recordTitle": "影片資料待 YouTube API 核對",
+      "recordType": "collab-mv",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "i4F8GLAGt1U",
+      "videoUrl": "https://www.youtube.com/watch?v=i4F8GLAGt1U",
+      "youtube": {
+        "title": "王泰翔 2000wtx - 《Summer Day 🔆》feat. @8lak88",
+        "description": "請搭配CC字幕服用🌴\n\n2000 twothousandxx【夏日戀曲 Summer day 🔆】feat. ​⁠8lak Official Music Video\n\n#KKBOX華語速報新歌\n\n💿數位收聽\n\nhttps://www.soundscape.net/a/41069\n\n✨ 2000 - Summer day 夏日戀曲 ft. 8lak  [Tiktok / IG Reels Version] (sped up + reverb)\nhttps://youtu.be/7rKiyNSAWuc\n\n\n「Sunshine Summer Day～搭配著妳的美～」2023年夏天最沁涼的戀曲來了！\n\n擁有強大歌喉、同時擅長創作時事歌曲的2000 twothousandxx，攜手好兄弟8lak，獻上粉絲暌違已久的合作歌曲「Summer Day」。\n歡快的曲風、容易跟著搖擺的節奏，不論是夏日派對還是出遊車程，絕對都很適合搭配這首歌，營造歡樂浪漫的氛圍，they will never ever let u down。\n\n除了歌曲終於發行，這次兩位的好朋友們也前來MV力挺，大家一起在海邊、民宿同樂，\n所以這個盛夏不論出遊或派對，大家別忘記和朋友們高唱「Sunshine Summer Day」，不論是限時動態、vlog，都別忘記配上「Summer Day」，和我們一起創造最美好的夏日回憶☀️\n\n#Summerday #夏日戀曲 #8lak #2000twothousandxx\n\n2000twothousandxx : https://www.instagram.com/2000twothousandxx/\n8lak : https://www.instagram.com/8lak88/\n\n—\n\nLyrics 歌詞\n\nSunshine Summer day \n搭配著你的美\nay 隨著海的呼吸進退\n營造那浪漫的氛圍\n\nSunshine Summer Love \n妳散發薰衣草的香味\n總能讓我沉醉\n\nShawty come here we can have fun\n跟著我去趟天堂 保證妳會難忘\n要我跟你到處 hang out\n這遊戲沒有規則 玩法讓妳選擇 \ndropping in this summer\nAnd popping over the world\nChristian Dior on my slippers \n比不過妳一個眼神 yeah~\n你開口對我說\nGirl 請你放輕鬆\nWon’t take back the love That I gave you\nOh Baby plz take me to the best view \n就要你心底和眼裡全部都只有我\n霸佔走你所有的溫柔\nI will never ever let u down \n\nSunshine Summer day \n搭配著你的美\nAy 隨著海的呼吸進退\n營造那浪漫的氛圍\n\nSunshine Summer Love\nAy 妳散發薰衣草的香味\n總能讓我沉醉\n\nI been wake up in the morning light\nI think we have a wonderful night \n什麼都能合得來\n想要再聽一次\n在我耳邊念我名字\n\n會慢慢來\n感受你的愛 我的壞\nWant you be mine\nAnd we could just run them red light\n\nSunshine baby I just wanna feel you \n似乎這世界上的萬物 都能與你共舞\n眼前的妳讓海岸變得更美\n在Coconut tree 的底下一起喝個爛醉\n撩妹的話 我真的不會說\n所以寶貝別怕 我是真的不會走\n感情的話 我也不是萬事通\n反正聽說牽手就能把女生的心給牽走\n\nSunshine Summer day \n搭配著你的美\nAy 隨著海的呼吸進退\n營造那浪漫的氛圍\n\nSunshine Summer Love\nAy 妳散發薰衣草的香味\n總能讓我沉醉\n\n-\n\n詞 Lyrics｜2000twothousandxx / 8lak\n曲 Composer｜2000twothousandxx / 8lak\n製作人 Producer｜白羊 @唯有音樂\n編曲 Music Arranger｜白羊\n混音工程師 Mixing Engineer｜白羊 / 潘偉凡\n母帶後期工程師 Mastering Engineer｜白羊\n發行 Published by｜唯有音樂 Only Music\n側拍 BTS Still｜張儒旭 Shee\nLover boyz 經紀 Artist Management｜Queenie\n妝髮 Make Up & Hair｜左 @tso_evolrich / 啊袁 @harper_evolrich\n\n-\n\n影像製作 Production Company｜生・映像制作 Saying Production\n演員 Actor｜夏芝 Vian\n監製 Executive Producer｜KEYNO\n導演 Director｜林彥儒 YaNRu Lin\n製片 Producer｜育信 LaSin / Cyyyyyyy周\n攝影 DOP｜黃威銘 Wei Ming Huang\nB機攝影 B Camera｜胡晉瑋  Hu Chin Wei\n攝影助理 AC｜胡晉瑋  Hu Chin Wei\n\n美術 Art Director｜Polly Huang黃品慈\n美術助理 Set Dresser｜Jason Xu 許景翔\n剪接 Editor｜林彥儒 YaNRu Lin\n調光 Colorist｜KEYNO\n數位單曲封面 Single Cover｜KEYNO\n\n-\n\n友情客串 Cameo appearance\n韓保羅 @paulxx.rabbit\n王士豪 @samuel1031\n陳柏諦 @buddy__star1216\n李芷婷 @zhiting_li\n台北建東&踢噗 @jd_onlymusic\n施岳儒 @yue_ru0910\n林詠翔aka 龍哥 @yongxiang_0810\n梁微醺 @w0319x\n畢威 @diza_weed_0409\n筠婷TING @cat80329\n喬喬Joy @chiaoz1219\n李婕 @gummy_bear_4011\n\n特別感謝 Special thanks to\nOutfit Studio\nEVOLRICH\nMetattoo\nInsta360 \nTC Studio\n白沙灣沐藍棧 Ocean Blue Inn\n我媽",
+        "channelTitle": "王泰翔 2000wtx",
+        "channelId": "UC8IrHp6nl0Bm9u14SO7EKmw",
+        "publishedAt": "2023-06-23T11:00:10Z",
+        "tags": [
+          "Summer day",
+          "sunshine summer day",
+          "2000 summer day",
+          "8lak summer day",
+          "夏天歌",
+          "8lak",
+          "2000twothousandxx",
+          "夏日",
+          "李芷婷",
+          "派對歌",
+          "Summer Day 夏日戀曲",
+          "2000 8lak",
+          "夏日戀曲",
+          "8lak paradise",
+          "Summer"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M14S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
