@@ -2601,5 +2601,71 @@
       "麻由"
     ],
     "legacyCategory": "original"
+  },
+  {
+    "id": "podcast-dj-lese-ep08-part1",
+    "category": "guest",
+    "series": "DJ樂色事",
+    "seriesEn": "",
+    "episode": "EP.8",
+    "part": "上集",
+    "title": "DJ樂色事－EP.8（上集）DJ Bubble 泡泡",
+    "audioTitle": "DJ樂色事 - EP.8 (上集) DJ Bubble 泡泡",
+    "date": "2021-10-10",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/es/podcast/dj%E6%A8%82%E8%89%B2%E4%BA%8B-ep-8-%E4%B8%8A%E9%9B%86-dj-bubble-%E6%B3%A1%E6%B3%A1/id1575583175?i=1000538119306",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "DJ樂色事 EP.8 上集 DJ Bubble 泡泡",
+    "description": "邀請 DJ Bubble（泡泡）擔任來賓，分享 DJ 工作與個人經歷。依 Podcast 公開節目資料整理。",
+    "hostIds": [],
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "guestNames": [
+      "DJ Bubble 泡泡"
+    ],
+    "sources": [
+      "https://podcasts.apple.com/es/podcast/dj%E6%A8%82%E8%89%B2%E4%BA%8B-ep-8-%E4%B8%8A%E9%9B%86-dj-bubble-%E6%B3%A1%E6%B3%A1/id1575583175?i=1000538119306"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 單集連結；日期依 Podcast 節目列表記載。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "podcast-dj-lese-ep08-part2",
+    "category": "guest",
+    "series": "DJ樂色事",
+    "seriesEn": "",
+    "episode": "EP.8",
+    "part": "下集",
+    "title": "DJ樂色事－EP.8（下集）DJ Bubble 泡泡",
+    "audioTitle": "DJ樂色事 - EP.8 (下集) DJ Bubble 泡泡",
+    "date": "2021-10-17",
+    "platform": "Apple Podcasts",
+    "videoUrl": "",
+    "audioUrl": "https://podcasts.apple.com/es/podcast/dj%E6%A8%82%E8%89%B2%E4%BA%8B-ep-8-%E4%B8%8B%E9%9B%86-dj-bubble-%E6%B3%A1%E6%B3%A1/id1575583175?i=1000538833801",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "DJ樂色事 EP.8 下集 DJ Bubble 泡泡",
+    "description": "邀請 DJ Bubble（泡泡）擔任來賓，分享 DJ 工作與個人經歷。依 Podcast 公開節目資料整理。",
+    "hostIds": [],
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "guestNames": [
+      "DJ Bubble 泡泡"
+    ],
+    "sources": [
+      "https://podcasts.apple.com/es/podcast/dj%E6%A8%82%E8%89%B2%E4%BA%8B-ep-8-%E4%B8%8B%E9%9B%86-dj-bubble-%E6%B3%A1%E6%B3%A1/id1575583175?i=1000538833801"
+    ],
+    "verificationStatus": "已核對 Apple Podcasts 單集連結；日期依 Podcast 節目列表記載。",
+    "updatedAt": "2026-12-15"
   }
 ]
