@@ -177,3 +177,23 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
 @media(prefers-reduced-motion:reduce){
   .archive-page .gallery-image{transition:none!important}
 }
+
+
+/* Global card metadata row: program name may truncate; episode and date remain complete.
+   Use this structure for podcast, video, work and other dated archive cards. */
+.lga-card-meta-line{
+  display:flex!important;align-items:center!important;gap:6px!important;
+  width:100%!important;min-width:0!important;max-width:100%!important;
+  margin-top:4px!important;overflow:hidden!important;white-space:nowrap!important;
+  font:400 12px/1.45 "DM Sans","Noto Sans TC",sans-serif!important;
+  color:var(--lga-list-meta)!important;
+}
+.lga-card-meta-name{
+  display:block!important;flex:1 1 auto!important;min-width:0!important;
+  overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;
+}
+.lga-card-meta-episode,.lga-card-meta-date{
+  display:block!important;flex:0 0 auto!important;min-width:max-content!important;
+  white-space:nowrap!important;overflow:visible!important;
+}
+.lga-card-meta-date{font-variant-numeric:tabular-nums!important}

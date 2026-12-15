@@ -56,7 +56,7 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 @media(max-width:900px){.archive-page{width:calc(100% - 44px)}.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.archive-page{width:calc(100% - 36px);padding:38px 0 72px}.podcast-grid{grid-template-columns:1fr;gap:20px}.podcast-card{aspect-ratio:1.55/1}.archive-page h1{font-size:34px}.archive-intro{font-size:16px}.podcast-tabs{gap:13px}}
 </style>
-<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head>
+<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-2"></head>
 <body>
 <div id="site-header"></div>
 <main class="archive-page">
@@ -102,10 +102,13 @@ function matches(item) {
 }
 function galleryCard(href,title,meta,date,image,kind) {
  const safeHref = escapeHTML(href);
+ const metaParts = String(meta || 'Podcast').split(' · ');
+ const programName = metaParts.shift() || 'Podcast';
+ const episodeLabel = metaParts.join(' · ');
  return '<a class="podcast-card" href="'+safeHref+'">'+
   (image ? '<img class="gallery-image" src="'+escapeHTML(image)+'" alt="'+escapeHTML(title)+'" loading="lazy" onerror="this.remove()">' :
   '<div class="gallery-fallback"><span class="gallery-kind">'+escapeHTML(kind||'PODCAST')+'</span><span class="gallery-mark">PODCAST</span></div>')+
-  '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><small>'+escapeHTML(meta||'Podcast')+(date?' · '+escapeHTML(date):'')+'</small></div></a>';
+  '<div class="gallery-overlay"><h2>'+escapeHTML(title)+'</h2><div class="lga-card-meta-line" aria-label="'+escapeHTML([programName,episodeLabel,date].filter(Boolean).join(' · '))+'"><span class="lga-card-meta-name" title="'+escapeHTML(programName)+'">'+escapeHTML(programName)+'</span>'+(episodeLabel?'<span class="lga-card-meta-episode">'+escapeHTML(episodeLabel)+'</span>':'')+(date?'<time class="lga-card-meta-date" datetime="'+escapeHTML(date)+'">'+escapeHTML(date)+'</time>':'')+'</div></div></a>';
 }
 function render() {
  $('list').classList.toggle('guest-interview-list',filter==='guest');

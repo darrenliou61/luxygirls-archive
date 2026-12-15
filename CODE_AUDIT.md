@@ -199,3 +199,11 @@
 - Podcast 單集頁載入相同工具，僅對缺少日期且有單集影片連結的紀錄補查；原始 JSON 日期仍是權威來源。
 - oEmbed 僅用於標題／作者，不再當成日期來源；相對日期不轉成正式日期。
 - 靜態盤點：`works.json` 98 筆，66 筆有 YouTube 連結但日期空白；`podcasts.json` 82 筆，1 筆日期空白且沒有單集 YouTube 連結。未批次填入無法核實的日期。
+
+
+## 2026-12-15｜全站節目名稱／集數／日期單列規則
+- 依使用者提供的 Podcast 卡片截圖，建立全站共用單列資訊結構：節目名稱可縮短並顯示省略號；集數與日期完整保留、不可換行或縮小。
+- 共用 CSS 寫入 `assets/css/archive-list-system.css`，新增 `.lga-card-meta-line`、`.lga-card-meta-name`、`.lga-card-meta-episode`、`.lga-card-meta-date`。
+- `podcasts.html` 的卡片產生器已改為分欄輸出節目名稱、集數及日期，三者同列；日期只輸出一次。Podcast 頁 CSS 版本更新至 `archive-list-system.css?v=20261215-2`。
+- 此共用規則供 Podcast、影視、MV、節目、音樂作品及其他具有名稱／集數／日期欄位的卡片沿用；未有資料的欄位不輸出，不補造資料。
+- 靜態檢查確認舊版 galleryCard 已替換，日期只在單一 time 元素輸出；尚未取得修正後瀏覽器截圖，視覺驗收待使用者刷新確認。
