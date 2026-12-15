@@ -104,7 +104,7 @@ main > .back:hover{color:#f3ad7f!important}
 
 /* Works gallery aligned with News archive cards */
 .work-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;width:100%;align-items:stretch}
-.work-gallery-card{position:relative;display:block;min-width:0;aspect-ratio:1.25/1;overflow:hidden;background:#e9edef;color:#25282b;text-decoration:none}
+.work-gallery-card{position:relative;display:block;width:100%;min-width:0;min-height:220px;aspect-ratio:1.25/1;overflow:hidden;background:#e9edef;color:#25282b;text-decoration:none}
 .work-gallery-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72);transition:transform .45s,filter .3s}
 .work-gallery-no-image{position:absolute;inset:0;background:#f1f2f2}
 .work-gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:10px 13px 11px;background:rgba(9,14,17,.76);color:#fff;min-height:48px;display:flex;flex-direction:column;justify-content:center}
@@ -112,7 +112,7 @@ main > .back:hover{color:#f3ad7f!important}
 .work-gallery-overlay small{font:13px/1.5 "DM Sans","Noto Sans TC",sans-serif;color:#d4dadd;letter-spacing:.04em;margin-top:3px}
 .work-gallery-card:hover .work-gallery-image{transform:scale(1.045);filter:saturate(1)}
 @media(max-width:900px){.work-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
-@media(max-width:560px){.work-gallery{grid-template-columns:1fr;gap:20px}.work-gallery-card{aspect-ratio:1.55/1}}
+@media(max-width:560px){.work-gallery{grid-template-columns:minmax(0,1fr);gap:20px;width:100%;min-width:0}.work-gallery-card{width:100%;height:clamp(220px,calc((100vw - 34px)/1.55),360px)!important;min-height:220px!important;aspect-ratio:auto!important}}
 .work-category-filters{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 24px;padding:0 0 14px;border-bottom:1px solid #393633}.work-category-filters button{appearance:none;border:0;border-bottom:1px solid transparent;background:transparent;color:#aaa;padding:8px 0;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer}.work-category-filters button[aria-pressed="true"]{color:#e58b55;border-bottom-color:#e58b55}.work-gallery-card[aria-disabled="true"]{cursor:default}.work-gallery-card[hidden]{display:none!important}
 /* Member work-category index: one canonical visual rule.
    Pinning is controlled by common.js so it is not constrained by the short works section. */
@@ -167,7 +167,7 @@ main > .back:hover{color:#f3ad7f!important}
 }
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-2"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-6">
+<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-7">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head><body class="archive-member-page">
 <header class="site-header"><a href="./index.html"><div class="brand-name">LUXYGIRLS ARCHIVE</div><div class="brand-tag">UNOFFICIAL MEMBER ENCYCLOPEDIA</div></a><a class="header-link" href="./members.html">← ALL MEMBERS</a></header>
 <main><a class="back" href="./members.html">← 返回成員列表</a><article id="profile"><p class="empty">正在載入成員資料…</p></article></main>
@@ -200,7 +200,7 @@ profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`
 <section class="content-section"><div class="section-heading"><h2>基本資料</h2><span>PROFILE DETAILS</span></div><dl class="facts">${facts.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
 <section class="content-section"><div class="section-heading"><h2>個人經歷</h2><span>PERSONAL EXPERIENCE</span></div>${expList(personal,sources,false)}</section>
 <section class="content-section"><div class="section-heading"><h2>團體經歷</h2><span>GROUP EXPERIENCE</span></div>${expList(group,sources,false)}</section>${notes.length?`<section class="content-section"><div class="section-heading"><h2>資料備註</h2><span>EDITORIAL NOTES</span></div>${expList(notes,sources,false)}</section>`:''}
-<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="全部作品" aria-pressed="true">全部作品</button><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-program-name="'+esc(w.programName||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
+<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-program-name="'+esc(w.programName||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
 `;async function applyYouTubeTitles(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
  const endpoints=['https://pipedapi.ducks.party','https://api.piped.private.coffee'];
@@ -269,7 +269,7 @@ if(workFilters){
  }
  const normalizeCategory=value=>String(value||"").normalize("NFC").trim();
  const buttons=[...workFilters.querySelectorAll("button[data-work-filter]")];
- const available=buttons.filter(button=>button.dataset.workFilter==="全部作品"?workCards.length>0:workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter)));
+ const available=buttons.filter(button=>workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter)));
  buttons.forEach(button=>{
   const enabled=available.includes(button);
   button.disabled=!enabled;
@@ -282,7 +282,7 @@ if(workFilters){
   let visibleCount=0;
   buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===wanted)));
   workCards.forEach(card=>{
-   const matches=wanted==="全部作品"||normalizeCategory(card.dataset.workCategory)===wanted;
+   const matches=normalizeCategory(card.dataset.workCategory)===wanted;
    // Use an explicit display value as well as the hidden attribute so
    // page-level card display rules cannot leave the selected gallery blank.
    card.hidden=!matches;
@@ -298,7 +298,7 @@ if(workFilters){
   if(!button||!workFilters.contains(button)||button.disabled)return;
   applyWorkFilter(button.dataset.workFilter);
  });
- const initialButton=buttons.find(button=>button.dataset.workFilter==="全部作品"&&!button.disabled)||available[0];
+ const initialButton=available[0];
  if(initialButton){
   applyWorkFilter(initialButton.dataset.workFilter);
  }else if(emptyNotice)emptyNotice.hidden=false;
