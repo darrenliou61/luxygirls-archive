@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:58:40.363Z",
+  "generatedAt": "2026-12-15T06:59:29.192Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -4290,7 +4290,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-vian-podcast-video-01",
-      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordTitle": "【Podcast】職業舞團如何進入啦啦隊領域、Zoey和夏芝的師徒故事、怎麼加入LUXY GIRLS｜林魂精華｜Ep.74-01 @LUXYGIRLSTAIWANofficial",
       "recordType": "podcast",
       "memberIds": [
         "acat0324"
@@ -4314,7 +4314,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-vian-podcast-video-02",
-      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordTitle": "S2EP1：那些一起走過的階段，最後帶我來到這裡 feat. 夏芝 Vian",
       "recordType": "podcast",
       "memberIds": [
         "acat0324"
@@ -4338,7 +4338,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-vian-podcast-video-03",
-      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordTitle": "Threads 調查局：跟你在一起好自在，但我不想談戀愛 | RF171 ft. @LUXYGIRLSTAIWANofficial",
       "recordType": "podcast",
       "memberIds": [
         "acat0324"
@@ -4376,7 +4376,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-vian-podcast-video-04",
-      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordTitle": "EP79｜最親近的人傷我最深！夏芝、Zoey現身討說法：不講清楚我不走【#吐在巷口】",
       "recordType": "podcast",
       "memberIds": [
         "acat0324"
