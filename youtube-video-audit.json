@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T15:21:15.571Z",
+  "generatedAt": "2026-12-15T15:36:54.203Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 189,
-  "uniqueVideoCount": 188,
+  "linkedRecordCount": 202,
+  "uniqueVideoCount": 201,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4338,6 +4338,444 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-program-5zsxQuj_Kzo",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "5zsxQuj_Kzo",
+      "videoUrl": "https://www.youtube.com/watch?v=5zsxQuj_Kzo",
+      "youtube": {
+        "title": "【會員專屬】喝酒遊戲–吹牛！！芸綺的逆襲  嗎？！",
+        "description": "相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-07-31T09:19:22Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M51S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-BsFfyd9nD6w",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "BsFfyd9nD6w",
+      "videoUrl": "https://www.youtube.com/watch?v=BsFfyd9nD6w",
+      "youtube": {
+        "title": "【來去婆家】女神怎麼可能住這裡？！立東說這間房子根本是XX？！凸出的戰服令人不敢直視 #張立東 #zoey",
+        "description": "真的 我願意接你過來住...\n好婆IG：zoeycho_\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-04-03T10:00:24Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT16M34S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-dKp7IyOud5w",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "djbubbletw",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "dKp7IyOud5w",
+      "videoUrl": "https://www.youtube.com/watch?v=dKp7IyOud5w",
+      "youtube": {
+        "title": "20260804 百變智多星 -新奇罐頭開箱 (玉兔 Nia 宛宛 翊萱 泡泡 小蛙)",
+        "description": "本集來賓：\n玉兔、Nia、宛宛、翊萱、泡泡、小蛙\n=================================\n⭐️ #看MUCH瘋港劇 ⭐️\n📌請鎖定CH38年代MUCH台\nhttps://www.facebook.com/SomuchTV\n=================================\n👉訂閱、關注百變智多星，才不會錯過更多精彩的內容喔👈\n📌Facebook臉書：\nhttps://pse.is/5jhplh\n📌Instagram：\nhttps://pse.is/5jhpns",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2026-08-04T14:00:06Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "玉兔",
+          "Nia",
+          "宛宛",
+          "翊萱",
+          "泡泡",
+          "小蛙"
+        ],
+        "categoryId": "23",
+        "duration": "PT47M26S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-O3pp8UhyASQ",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "O3pp8UhyASQ",
+      "videoUrl": "https://www.youtube.com/watch?v=O3pp8UhyASQ",
+      "youtube": {
+        "title": "【會員專屬】Zoey超有料的學生制服！！完全遮不住的性感短裙！！",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-02-11T11:50:53Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M6S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-oeoizJAUC7Q",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "oeoizJAUC7Q",
+      "videoUrl": "https://www.youtube.com/watch?v=oeoizJAUC7Q",
+      "youtube": {
+        "title": "【來去婆家】立東無意爆出超大八卦？！Luxy girls 內部迎來解散危機？！Zoey比舊家大3.5坪的新家...  #張立東  #zoey    #來去婆家  #luxy girls",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\nZoey ig：zoeycho_\n\n1️⃣按讚2️⃣留言3️⃣加入會員 就有機會抽 Zoey 個人毛巾\n抽獎報名表單🙋‍♂️\nhttps://forms.gle/aYiiBT3pnkgoCgSw6\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-02-26T10:01:13Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT14M31S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-pdWfUUx_zFA",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "pdWfUUx_zFA",
+      "videoUrl": "https://www.youtube.com/watch?v=pdWfUUx_zFA",
+      "youtube": {
+        "title": "來都來了 那就加入會員吧！！林倢索命紅直接一套輸出！！祝福各位大展紅圖！！",
+        "description": "林倢IG：jie_ollie\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-07-10T12:01:30Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT1M56S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-Ru2WL5bMrRs",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "djbubbletw"
+      ],
+      "hostIds": [],
+      "videoId": "Ru2WL5bMrRs",
+      "videoUrl": "https://www.youtube.com/watch?v=Ru2WL5bMrRs",
+      "youtube": {
+        "title": "在家悶爆了～跟姊姊微出國！當女神在女神遊艇號！女DJ BUBBLE八寶｜【DJ BUBBLE'S VLOG EP.2】",
+        "description": "DJ BUBBLE'S VLOG EP.2\n\n女DJ BUBBLE 八寶的首支Vlog上線啦！\n\n女神遊艇、船長、攝影師、彩妝師、助理、全套DJ設備…\n\n帶你看看BUBBLE自己第一支（也可能是最後一支？）大陣仗、高成本的影片拍攝花絮～\n\n雖然過程中除了歡樂、也是累到不行，\n\n但在女神遊艇上欣賞 #藍色公路 的夕陽美景時；瞬間就被療癒～\n\n快來看看結合眾人滿滿心血的作品！\n(正片連結)\n\n#Boatpartymusic #Boatparty #GODDESSYACHT\n\n【DJ BUBBLE’S VLOG】讓你跟節奏一起盪漾\n\n追蹤八寶： \n🍭Instragram: Djbubbletw \n🍭Twitch:Djbubbleofficial \n🍭Facebook : Kimberly 泡泡 \n🍭DJANE Top票選：https://djanetop.com/djanes/bubble/ \n🍭DJ工作邀約 ：djbubble@theloop-production.com",
+        "channelTitle": "DjBubble",
+        "channelId": "UC6FQzt5WqRZtsWQBgApEtyw",
+        "publishedAt": "2021-10-02T11:00:28Z",
+        "tags": [
+          "女神遊艇",
+          "dj",
+          "vlog",
+          "遊艇",
+          "派對"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M49S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-xNKTkTOTmn0",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "djbubbletw"
+      ],
+      "hostIds": [],
+      "videoId": "xNKTkTOTmn0",
+      "videoUrl": "https://www.youtube.com/watch?v=xNKTkTOTmn0",
+      "youtube": {
+        "title": "泡泡雙D合一秀性感噴發！沈玉琳老人魅惑法超尬…… 威廉沈歡樂送【網路獨家EP62】20220415",
+        "description": "本集來賓：#泡泡\n\n「禮物大接力，把愛傳下去！」每集來賓收到外送的禮物後，必須陪威廉沈再尋找一份新的禮物，送給下一集的來賓。\n《#威廉沈歡樂送》YouTube頻道 每週五晚間9點\n🛵《威廉沈歡樂送》YouTube▶️https://bit.ly/35WUOoO\n\n「地表最震撼」組合！當#荒謬大師沈玉琳 遇上 #瘋瘋貴婦Melody，擦出你意想不到的火花！\n《#11點熱吵店》每週一至週五晚間11點 TVBS 42歡樂台／TVBS精采台／TVBS-Asia\n🍳《11點熱吵店》YouTube▶️https://bit.ly/3hkpwvV\n\n🍳《11點熱吵店》官方粉絲團▶️https://www.facebook.com/chopchopshow\n🍳《11點熱吵店》官方Instagram▶️https://www.instagram.com/chopchopshow07/\n🍳TVBS官方網站▶️https://www.tvbs.com.tw/\n🍳TVBS節目表▶️https://schedule.tvbs.com.tw/entertainment/",
+        "channelTitle": "威廉沈歡樂送",
+        "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+        "publishedAt": "2022-04-15T13:00:13Z",
+        "tags": [
+          "TVBS",
+          "煽色腥",
+          "11點熱吵店",
+          "11點熱炒店",
+          "沈玉琳",
+          "美食",
+          "旅遊",
+          "美妝保養",
+          "荒謬大師",
+          "威廉沈歡樂送",
+          "威廉沈",
+          "外送",
+          "中天",
+          "中天電視",
+          "中天關台",
+          "中天新聞",
+          "中天主播",
+          "中天新聞直播",
+          "中天綜合台",
+          "中天娛樂台",
+          "小明星大跟班",
+          "我愛小明星大跟班",
+          "吳宗憲",
+          "吳姍儒",
+          "同學來了",
+          "麻辣天后傳",
+          "來去CHECK IN",
+          "康熙來了",
+          "康熙經典",
+          "育涵",
+          "巫苡萱",
+          "咪雅",
+          "詹子晴",
+          "林莎",
+          "紀卜心",
+          "蕾拉",
+          "元元",
+          "茉晶",
+          "薔薔",
+          "藍星蕾",
+          "Albee",
+          "籃籃",
+          "小鈅",
+          "倪暄",
+          "陳爾冬",
+          "沐雨柔",
+          "琳妲",
+          "粿粿",
+          "黃鐙輝",
+          "阿樂",
+          "羚小鹿",
+          "黃沐妍",
+          "林襄",
+          "梓梓",
+          "劉心語",
+          "鬼鬼",
+          "曾甜",
+          "正妹",
+          "美女",
+          "啦啦隊",
+          "桃猿",
+          "樂天",
+          "孟潔",
+          "派派",
+          "林可",
+          "肝連",
+          "筠熹",
+          "張家瑋",
+          "菲菲",
+          "短今",
+          "艾融",
+          "安希",
+          "JKF",
+          "綜藝大熱門",
+          "綜藝玩很大",
+          "娛樂星世界",
+          "虎牙",
+          "伊伊",
+          "步步",
+          "希希",
+          "秀秀子",
+          "若潼",
+          "穎樂",
+          "樂天女孩",
+          "富邦悍將",
+          "清春少女",
+          "優質頻道",
+          "健康節目",
+          "教育意義",
+          "泡泡"
+        ],
+        "categoryId": "24",
+        "duration": "PT21M39S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-XS2gr2hW2qs",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "djbubbletw"
+      ],
+      "hostIds": [],
+      "videoId": "XS2gr2hW2qs",
+      "videoUrl": "https://www.youtube.com/watch?v=XS2gr2hW2qs",
+      "youtube": {
+        "title": "【來去婆家】泡泡的家裡比夜店還嗨！！LUXY GIRL的戰服果然有料？？#張立東  #來去婆家",
+        "description": "夏天到了，想到海邊看比基尼了\n好婆IG：djbubbletw\n相關合作邀約請洽➡️sureme720830@gmail.com\n經紀人小明➡️0915907037\nIG：https://www.instagram.com/leoleo917/\nFB：https://www.facebook.com/changlitung\nTikTok：https://www.tiktok.com/@UCBKyaH1-TpSB7m_xE0BojYg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2024-05-09T10:00:26Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT16M19S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-ZIAUf8H6NoM",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "ZIAUf8H6NoM",
+      "videoUrl": "https://www.youtube.com/watch?v=ZIAUf8H6NoM",
+      "youtube": {
+        "title": "20260106 百變智多星 預告-冬季溫泉大賞 (陳艾熙 屠潔 張柏謙 舒子晨 小CALL 陳天仁)",
+        "description": "陳艾熙、屠潔、張柏謙、舒子晨、小CALL、陳天仁\n=================================\n⭐️ #看MUCH瘋港劇 ⭐️\n📌請鎖定CH38年代MUCH台\nhttps://www.facebook.com/SomuchTV\n=================================\n👉訂閱、關注百變智多星，才不會錯過更多精彩的內容喔👈\n📌Facebook臉書：\nhttps://pse.is/5jhplh\n📌Instagram：\nhttps://pse.is/5jhpns",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2026-01-06T04:00:38Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "陳艾熙",
+          "屠潔",
+          "張柏謙",
+          "舒子晨",
+          "小CALL",
+          "陳天仁"
+        ],
+        "categoryId": "23",
+        "duration": "PT31S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-zQ-ylmYzSD0",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "zQ-ylmYzSD0",
+      "videoUrl": "https://www.youtube.com/watch?v=zQ-ylmYzSD0",
+      "youtube": {
+        "title": "【來去婆家】林倢以前是偶像女團成員？？為了末日預言準備避難包？？頻道首次開放會員限定戰服！！#張立東 #ollie #林倢",
+        "description": "⚠️本集有抽獎環節大家一定要仔細看完喔！！💯💯💯\n🔥林倢的興趣愛好超MAN\n🔥避難包內容豐富？！\n🔥會員頻道性感戰服超辣？！\n\n🥰來都來了，趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n1️⃣按讚2️⃣留言3️⃣分享 就有機會可以抽到林倢特製衛生紙喔！！\n抽獎報名表單🙋‍♂️\nhttps://forms.gle/cHyXUWob8ugRzJwN8\n\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n林倢IG：jie_ollie\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-07-10T12:02:01Z",
+        "tags": [
+          "紅ㄐㄧㄝ",
+          "紅姐",
+          "張立東",
+          "林倢ㄝ",
+          "林倢"
+        ],
+        "categoryId": "24",
+        "duration": "PT15M26S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-zRZMsQswDTE",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "zRZMsQswDTE",
+      "videoUrl": "https://www.youtube.com/watch?v=zRZMsQswDTE",
+      "youtube": {
+        "title": "重磅回歸！喝酒遊戲第二彈來啦！！豪華陣容誰才是“醉”大贏家！！",
+        "description": "🔥會員專屬額外收錄2項爆笑遊戲！！\n🔥醉瘋狂的玩法，開場就黃腔不斷？！\n🔥來看2025醉新撒嬌方式！敲頭甩髮全都來？！\n\n🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：   / @ddlongdqiang  \n\n感謝場地提供\nHOOTERS美式餐廳 慶城店\n台北市松山區慶城街18號\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-07-31T10:01:37Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT17M4S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-ZYFOkX3qTRY",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "ZYFOkX3qTRY",
+      "videoUrl": "https://www.youtube.com/watch?v=ZYFOkX3qTRY",
+      "youtube": {
+        "title": "【會員專屬】喝酒遊戲–句首接龍！！快來看看這群藝人喝醉後能多不顧形象？！",
+        "description": "相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-07-31T08:59:43Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT4M17S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-shirley-program-01",
       "recordTitle": "Luxy girl 竟然單身那麼久？得得帥到沒有主動追過女生! feat. DoDomen Ian",
       "recordType": "program",
@@ -5995,7 +6433,8 @@
       "recordTitle": "東東隆咚鏘",
       "recordType": "program",
       "memberIds": [
-        "xixi.0118"
+        "xixi.0118",
+        "zoeycho_"
       ],
       "hostIds": [],
       "videoId": "cLghIj3Q-ZA",
@@ -6092,7 +6531,11 @@
       "recordType": "program",
       "memberIds": [
         "xixi.0118",
-        "acat0324"
+        "acat0324",
+        "djbubbletw",
+        "zoeycho_",
+        "natali.manikhina",
+        "cutewa555"
       ],
       "hostIds": [],
       "videoId": "qfYUSKy4Xv4",
@@ -6128,7 +6571,11 @@
       "recordType": "program",
       "memberIds": [
         "xixi.0118",
-        "acat0324"
+        "acat0324",
+        "nikita.hsu",
+        "kaiqi29",
+        "zoeycho_",
+        "cutewa555"
       ],
       "hostIds": [],
       "videoId": "_z6Yj7FmopU",
@@ -6163,7 +6610,9 @@
       "recordTitle": "百變智多星",
       "recordType": "program",
       "memberIds": [
-        "xixi.0118"
+        "xixi.0118",
+        "nikita.hsu",
+        "acat0324"
       ],
       "hostIds": [],
       "videoId": "PkRvFXPiSmU",
