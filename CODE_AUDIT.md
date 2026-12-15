@@ -243,7 +243,7 @@
 
 ### 來源及媒體待整理項目
 - `experiences.json` 有 24 筆缺少 `sourceIds`；這些項目需要逐筆追溯，不得任意指派現有來源 ID。
-- `sources.json` 共 27 筆：12 筆缺少標題、19 筆仍待核對內容、另有 2 筆狀態空白。URL 均應保留原值，補標題前須檢視原始頁面。
+- `sources.json` 共 27 筆：12 筆缺少標題、22 筆仍待核對內容、另有 2 筆狀態空白。URL 均應保留原值，補標題前須檢視原始頁面。
 - `media-xixi-jkf-01`、`media-xixi-jkf-02` 已依相同 URL 的來源索引補入標題；原始討論串目前無法直接讀取，日期與內容仍待核對，不補造資料。
 
 ### 本次變更範圍
@@ -251,3 +251,12 @@
 - README 與本檢查文件同步更新最新統計。
 - YouTube audit 需在本次 `works.json` 推送後由既有 GitHub Actions workflow 重新產生；在取得新的 `generatedAt` 與最新 audit 前，不宣稱快照已完成同步。
 - 舊分支尚未刪除；待資料及 audit 驗收完成後再依差異逐一決定。
+
+### 舊分支盤點（2026-12-15）
+- 除 `main` 外共 21 個舊分支；逐一與最新 `main` 比較後，21 個分支目前均為 diverged，仍各自有 1 至 64 個未進入 main 的獨有提交。不得批次合併或刪除。
+- 經檢查單一提交分支內容，以下 3 個可列為安全清理候選（本次未刪除）：
+  - `rename-uploaded-djt-logo`：唯一提交為圖片檔重新命名；其圖片 blob SHA 與目前 main 的 `assets/images/luxygirls-djt-league-logo.png` 完全相同，main 已保有相同資產。
+  - `fix-logo-image-host`：唯一提交將側欄 Logo 改為 raw GitHub URL；目前 main 已採用相同 URL，且 main 已使用較新的同名圖片資產。
+  - `fix-sidebar-logo-path`：唯一提交使用的舊版 `/luxygirls-archive/...?...v=2` 路徑已被 main 的 raw GitHub URL 方案取代。
+- 其餘 18 個分支暫時保留。包含 `feature/group-history-layout`、`mobile-header-match-homepage`、`homepage-sidebar-typography-sync`、`replace-sidebar-logo` 等分支，仍有未進入 main 的不同版面或資產內容，尚未完成逐項採納／淘汰判斷。
+- 本次只完成刪除安全性評估，沒有刪除任何分支；候選分支仍保留，避免在使用者確認前移除歷史參照。
