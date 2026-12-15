@@ -77,7 +77,7 @@
     "date": "",
     "platform": "JKF",
     "url": "https://jkforum.net/thread-15858907-1-1.html",
-    "description": "已提供連結，尚未核對原始標題及日期。",
+    "description": "標題已與 sources.json 中相同 URL 的來源紀錄交叉對照；原始 JKF 討論串目前無法直接讀取，發文日期與正文內容仍待核對。",
     "memberIds": [
       "xixi.0118"
     ],
@@ -85,7 +85,7 @@
     "sources": [
       "https://jkforum.net/thread-15858907-1-1.html"
     ],
-    "verificationStatus": "待核對"
+    "verificationStatus": "標題已交叉對照；日期與內容待核對"
   },
   {
     "id": "media-xixi-jkf-02",
@@ -94,7 +94,7 @@
     "date": "",
     "platform": "JKF",
     "url": "https://jkforum.net/thread-15849972-1-1.html",
-    "description": "已提供連結，尚未核對原始標題及日期。",
+    "description": "標題已與 sources.json 中相同 URL 的來源紀錄交叉對照；原始 JKF 討論串目前無法直接讀取，發文日期與正文內容仍待核對。",
     "memberIds": [
       "xixi.0118"
     ],
@@ -102,7 +102,7 @@
     "sources": [
       "https://jkforum.net/thread-15849972-1-1.html"
     ],
-    "verificationStatus": "待核對"
+    "verificationStatus": "標題已交叉對照；日期與內容待核對"
   },
   {
     "id": "media-20230302-setn-interview",
