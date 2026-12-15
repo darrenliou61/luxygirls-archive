@@ -1759,7 +1759,7 @@
   },
   {
     "id": "work-vian-youtube-01",
-    "title": "音樂作品（標題待確認）",
+    "title": "夏芝Vian-吹不散的溫柔 (Official Video)",
     "memberIds": [
       "acat0324"
     ],
@@ -1767,17 +1767,17 @@
     "category": "音樂作品",
     "subCategory": "個人創作",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2024-11-03",
     "videoUrl": "https://www.youtube.com/watch?v=fyB2OEIWEG8",
     "sources": [
       "https://www.youtube.com/watch?v=fyB2OEIWEG8"
     ],
-    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-02",
-    "title": "音樂作品（標題待確認）",
+    "title": "知道嗎",
     "memberIds": [
       "acat0324"
     ],
@@ -1785,17 +1785,17 @@
     "category": "音樂作品",
     "subCategory": "FEAT.",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2024-03-28",
     "videoUrl": "https://www.youtube.com/watch?v=39R71OAydcM",
     "sources": [
       "https://www.youtube.com/watch?v=39R71OAydcM"
     ],
-    "creditStatus": "使用者確認為 FEAT. 合作作品；合作對象、正式標題與發布日期待影片 metadata 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-03",
-    "title": "音樂作品（標題待確認）",
+    "title": "易芝 Vian - Pretty Day (Official Video)",
     "memberIds": [
       "acat0324"
     ],
@@ -1803,17 +1803,17 @@
     "category": "音樂作品",
     "subCategory": "個人創作",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2023-02-14",
     "videoUrl": "https://www.youtube.com/watch?v=fgTYGROW7uc",
     "sources": [
       "https://www.youtube.com/watch?v=fgTYGROW7uc"
     ],
-    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-04",
-    "title": "音樂作品（標題待確認）",
+    "title": "易芝 Vian & 禪波 ZENBØ - 溝通不良 Miscommunication (Official Video)",
     "memberIds": [
       "acat0324"
     ],
@@ -1821,17 +1821,17 @@
     "category": "音樂作品",
     "subCategory": "FEAT.",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-05-27",
     "videoUrl": "https://www.youtube.com/watch?v=trNXEAxf1FY",
     "sources": [
       "https://www.youtube.com/watch?v=trNXEAxf1FY"
     ],
-    "creditStatus": "使用者確認為 FEAT. 合作作品；合作對象、正式標題與發布日期待影片 metadata 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-05",
-    "title": "音樂作品（標題待確認）",
+    "title": "想你的一到九遍",
     "memberIds": [
       "acat0324"
     ],
@@ -1839,35 +1839,18 @@
     "category": "音樂作品",
     "subCategory": "個人創作",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-01-20",
     "videoUrl": "https://www.youtube.com/watch?v=DEbJ9Md46E8",
     "sources": [
-      "https://www.youtube.com/watch?v=DEbJ9Md46E8"
-    ],
-    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
-    "updatedAt": "2026-12-15"
-  },
-  {
-    "id": "work-vian-youtube-06",
-    "title": "音樂作品（待 API 核對）",
-    "memberIds": [
-      "acat0324"
-    ],
-    "type": "music",
-    "category": "音樂作品",
-    "subCategory": "個人創作",
-    "artist": "夏芝 Vian",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=obLnxr_RN4g",
-    "sources": [
+      "https://www.youtube.com/watch?v=DEbJ9Md46E8",
       "https://www.youtube.com/watch?v=obLnxr_RN4g"
     ],
-    "creditStatus": "使用者確認分類為個人；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。 另附 WHO's Back ep.1 演唱影片作為同一作品的補充影音來源。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-07",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #言不由衷 _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1875,17 +1858,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2021-10-15",
     "videoUrl": "https://www.youtube.com/watch?v=ukL7VAU6z10",
     "sources": [
       "https://www.youtube.com/watch?v=ukL7VAU6z10"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-08",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #失物招領 _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1893,17 +1876,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-01-25",
     "videoUrl": "https://www.youtube.com/watch?v=H8nxjA714A8",
     "sources": [
       "https://www.youtube.com/watch?v=H8nxjA714A8"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-09",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #TiAmo _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1911,17 +1894,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2021-11-17",
     "videoUrl": "https://www.youtube.com/watch?v=kHpuSU7gtA0",
     "sources": [
       "https://www.youtube.com/watch?v=kHpuSU7gtA0"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-10",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #我睡不著 _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1929,17 +1912,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-03-21",
     "videoUrl": "https://www.youtube.com/watch?v=pfp0aYE_coU",
     "sources": [
       "https://www.youtube.com/watch?v=pfp0aYE_coU"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-11",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #完   _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1947,17 +1930,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-08-02",
     "videoUrl": "https://www.youtube.com/watch?v=vMFU6l-gfeI",
     "sources": [
       "https://www.youtube.com/watch?v=vMFU6l-gfeI"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-12",
-    "title": "音樂作品（待 API 核對）",
+    "title": "易芝 Vian #慷慨 _M/V【 Cover Video 】｜#辰音樂CHENMUSIC",
     "memberIds": [
       "acat0324"
     ],
@@ -1965,17 +1948,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-12-01",
     "videoUrl": "https://www.youtube.com/watch?v=v6ETne_XVoY",
     "sources": [
       "https://www.youtube.com/watch?v=v6ETne_XVoY"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-13",
-    "title": "音樂作品（待 API 核對）",
+    "title": "Fly me to the moon cover by VIAN",
     "memberIds": [
       "acat0324"
     ],
@@ -1983,17 +1966,17 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-11-22",
     "videoUrl": "https://www.youtube.com/watch?v=JMDcwshXL-E",
     "sources": [
       "https://www.youtube.com/watch?v=JMDcwshXL-E"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-youtube-14",
-    "title": "音樂作品（待 API 核對）",
+    "title": "Letting go cover by VIAN",
     "memberIds": [
       "acat0324"
     ],
@@ -2001,12 +1984,12 @@
     "category": "音樂作品",
     "subCategory": "COVER",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2022-11-23",
     "videoUrl": "https://www.youtube.com/watch?v=57frh2kvaLY",
     "sources": [
       "https://www.youtube.com/watch?v=57frh2kvaLY"
     ],
-    "creditStatus": "使用者確認分類為COVER；正式標題、發布日期及影片說明欄待 YouTube API 核對。",
+    "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
     "updatedAt": "2026-12-15"
   }
 ]
