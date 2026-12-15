@@ -180,27 +180,15 @@
   {
     "id": "work-group-luxy-light",
     "title": "Luxy Light",
-    "memberIds": [
-      "acat0324",
-      "nikita.hsu",
-      "zoeycho_",
-      "djbubbletw",
-      "lenna4726",
-      "jie_ollie214",
-      "maisie21315",
-      "mita.___u",
-      "clara62555",
-      "natali.manikhina",
-      "kaiqi29",
-      "nicole___teng"
-    ],
+    "memberIds": [],
     "type": "group-music",
-    "creditStatus": "LuxyGirls 首張團體單曲，2026-10-09 公開。舒子晨、夏芝、Zoey 為來源明確記載的三位主唱；此 memberIds 僅列原始資料明確提及參與者，非完整 15 人名單。",
+    "creditStatus": "LuxyGirls 團體單曲，以 LUXYGIRLS 團體名義收錄，不逐一列出成員。",
     "date": "2026-10-09",
     "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
     "sources": [
       "https://www.youtube.com/watch?v=LPF9cOHzYUQ"
-    ]
+    ],
+    "updatedAt": "2026-12-15"
   },
   {
     "id": "work-xixi-01",
