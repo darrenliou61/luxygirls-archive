@@ -100,8 +100,9 @@
   const navStyle = document.createElement('style');
   navStyle.textContent = `
     .side-nav-group{width:100%;text-align:center}
-    .side-nav-submenu{display:grid;grid-template-columns:1fr;gap:0;max-height:0;opacity:0;overflow:hidden;transition:max-height .25s ease,opacity .2s ease}
-    .side-nav-group:hover .side-nav-submenu,.side-nav-group:focus-within .side-nav-submenu,.side-nav-group.is-active .side-nav-submenu{max-height:100px;opacity:1}
+    .side-nav-submenu{display:grid;grid-template-columns:1fr;gap:0;max-height:none;opacity:1;overflow:visible;margin:0 0 5px}
+    .side-nav .side-nav-sub-link{display:block;width:100%;padding:7px 8px 9px 22px;color:#aaa39c;text-align:center;font-size:13px}
+    .side-nav .side-nav-sub-link:hover,.side-nav .side-nav-sub-link[aria-current=page]{color:var(--accent,#e58b55)}
     .side-nav .side-nav-sub-link{font-size:13px;padding:7px 8px 9px;color:#aaa39c}
     .side-nav .side-nav-sub-link[aria-current=page]{color:var(--accent,#e58b55)}
     .side-nav-group.is-active>.side-nav-parent{color:var(--accent,#e58b55)}
