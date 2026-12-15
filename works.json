@@ -2670,5 +2670,73 @@
     ],
     "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube metadata audit 核對。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-djbubbletw-mixset-beachside",
+    "title": "DJ Bubble's Beachside Mixset in Taiwan",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "music",
+    "category": "DJ Mixset",
+    "date": "",
+    "description": "海灘、戶外派對風格混音。",
+    "videoUrl": "",
+    "sources": [
+      "https://www.youtube.com/@djbubble2753/videos"
+    ],
+    "verificationStatus": "依使用者提供之 DJ Bubble 作品清單整理；個別影片網址與發布日期待 YouTube 頻道逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-djbubbletw-mixset-hiphop",
+    "title": "30分鐘嘻哈嗨歌金曲 Remix",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "music",
+    "category": "DJ Mixset",
+    "date": "",
+    "description": "中文嘻哈、華語流行及經典派對歌曲混音。",
+    "videoUrl": "",
+    "sources": [
+      "https://www.youtube.com/@djbubble2753/videos"
+    ],
+    "verificationStatus": "依使用者提供之 DJ Bubble 作品清單整理；個別影片網址與發布日期待 YouTube 頻道逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-djbubbletw-mixset-2021-cn-en",
+    "title": "2021 中英文歌曲 Mixset",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "music",
+    "category": "DJ Mixset",
+    "date": "",
+    "description": "歐美流行及中英文歌曲混音。",
+    "videoUrl": "",
+    "sources": [
+      "https://www.youtube.com/@djbubble2753/videos"
+    ],
+    "verificationStatus": "依使用者提供之 DJ Bubble 作品清單整理；個別影片網址與發布日期待 YouTube 頻道逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-djbubbletw-mixset-workout",
+    "title": "2021 居家運動必聽歌曲 Mix",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "music",
+    "category": "DJ Mixset",
+    "date": "",
+    "description": "以高 BPM 電音及熱血音樂為主的運動混音。",
+    "videoUrl": "",
+    "sources": [
+      "https://www.youtube.com/@djbubble2753/videos"
+    ],
+    "verificationStatus": "依使用者提供之 DJ Bubble 作品清單整理；個別影片網址與發布日期待 YouTube 頻道逐支核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
