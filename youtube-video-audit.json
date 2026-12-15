@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:02:54.984Z",
+  "generatedAt": "2026-12-15T14:05:25.573Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -6646,7 +6646,8 @@
       "recordType": "program",
       "memberIds": [
         "xixi.0118",
-        "acat0324"
+        "acat0324",
+        "shirley_01_12"
       ],
       "hostIds": [],
       "videoId": "4REpcxAh3xM",
