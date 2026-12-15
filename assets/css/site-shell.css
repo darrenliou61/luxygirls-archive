@@ -309,10 +309,12 @@ body:not(.home-page) iframe{
  background:#111;
 }
 @media(max-width:760px){
- body:not(.home-page) main,
- body:not(.home-page) main.page,
- body:not(.home-page) main.archive-page,
- body:not(.home-page) main:not(.archive-page){
+ /* Group/member pages use the canonical full-width main plus 17px gutter
+    from page-system.css. Do not shrink their main a second time here. */
+ body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main,
+ body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main.page,
+ body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main.archive-page,
+ body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main:not(.archive-page){
   width:calc(100% - 32px)!important;
  }
  body:not(.home-page) .podcast-detail-meta{
