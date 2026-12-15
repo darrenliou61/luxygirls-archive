@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T03:29:17.118Z",
+  "generatedAt": "2026-12-15T03:36:00.189Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 133,
-  "uniqueVideoCount": 131,
+  "linkedRecordCount": 134,
+  "uniqueVideoCount": 132,
   "missingVideoCount": 0,
   "records": [
     {
@@ -1900,6 +1900,41 @@
         "tags": [],
         "categoryId": "24",
         "duration": "PT1H2M37S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-group-luxy-light",
+      "recordTitle": "Luxy Light",
+      "recordType": "group-music",
+      "memberIds": [
+        "acat0324",
+        "nikita.hsu",
+        "zoeycho_",
+        "djbubbletw",
+        "lenna4726",
+        "jie_ollie214",
+        "maisie21315",
+        "mita.___u",
+        "clara62555",
+        "natali.manikhina",
+        "kaiqi29",
+        "nicole___teng"
+      ],
+      "hostIds": [],
+      "videoId": "LPF9cOHzYUQ",
+      "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
+      "youtube": {
+        "title": "還沒空拍MV 來先聽歌✨LuxyLIGHT🌙by 美式啦啦隊LuxyGirls📣",
+        "description": "千呼萬喚始出來 我們竟然出單出單曲了🤩\nLuxy Girls - Luxy Light⭐️\n\n演唱團員\n主唱-舒子晨、夏芝、Zoey\n\n泡泡 雪莉Mita Nicole\n林倢 小蛙 幻晞 梅希 Qiyana愷琪\nLenna Natalia Clara\n\n贊助 海亞大健康\n\n製作人｜Ivanka Hua/舒子晨\n\n平面製作｜CNPan Photography\n\n影像製作｜烏鴉工作室\n\n\n\nSong Credit\n\n作詞 Lyrics｜作曲 Composer｜\n\n張凱 KaiCaesar、王靖凱 Kai Wang、張韋泓\n\n監製 Executive Producer｜梯依恩 TeN\n\n製作人 Producer｜溫蒂蒂 Wendy T.\n\n配唱製作人Vocal Producer｜KC\n\n執行製作 Executive producer｜江宛柔 Ronees Chiang\n\n編曲 Music Arranger｜張凱 KaiCaesar、鍵盤 Keyboard｜張韋泓、吉他 Guitar｜王靖凱 Kai Wang\n\n和聲編寫 Backing Vocal Arranger｜溫蒂蒂 Wendy T.\n\n和聲 Backing Vocal｜溫蒂蒂 Wendy T.、KC\n\n錄音師 Recording Engineer｜Mixing Engineer｜梯依恩 TeN\n\n錄音｜混音室 Mixing Studio｜海揚創意股份有限公司\n\n母帶後期工程師 Mastering Engineer｜陸崇樂Brian Elgin\n\n母帶後期處理錄音室 Mastering Studio｜\n\n｜這家錄音室 Resident Studios",
+        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+        "publishedAt": "2026-10-09T08:45:09Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M24S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
