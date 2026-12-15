@@ -627,7 +627,8 @@
     "id": "work-xixi-program-05",
     "title": "東東隆咚鏘",
     "memberIds": [
-      "xixi.0118"
+      "xixi.0118",
+      "zoeycho_"
     ],
     "type": "program",
     "category": "節目",
@@ -638,7 +639,7 @@
       "https://www.youtube.com/watch?v=cLghIj3Q-ZA"
     ],
     "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-15"
   },
   {
     "id": "work-xixi-program-06",
@@ -696,7 +697,11 @@
     "title": "20250317百變智多星-啦啦隊女孩 Luxy Girls(泡泡 Zoey Natali 夏芝 晞晞 小蛙)",
     "memberIds": [
       "xixi.0118",
-      "acat0324"
+      "acat0324",
+      "djbubbletw",
+      "zoeycho_",
+      "natali.manikhina",
+      "cutewa555"
     ],
     "type": "program",
     "category": "節目",
@@ -708,14 +713,18 @@
     ],
     "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
   },
   {
     "id": "work-xixi-program-10",
     "title": "20261124電視播出📺★網路首播在20261204★ 百變智多星-Luxy Girls (舒子晨 幻晞 Qiyana Zoey  夏芝 小蛙)",
     "memberIds": [
       "xixi.0118",
-      "acat0324"
+      "acat0324",
+      "nikita.hsu",
+      "kaiqi29",
+      "zoeycho_",
+      "cutewa555"
     ],
     "type": "program",
     "category": "節目",
@@ -727,13 +736,15 @@
     ],
     "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
   },
   {
     "id": "work-xixi-program-11",
     "title": "百變智多星",
     "memberIds": [
-      "xixi.0118"
+      "xixi.0118",
+      "nikita.hsu",
+      "acat0324"
     ],
     "type": "program",
     "category": "節目",
@@ -744,7 +755,8 @@
       "https://www.youtube.com/watch?v=PkRvFXPiSmU"
     ],
     "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-15",
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
   },
   {
     "id": "work-xixi-program-12",
@@ -2737,6 +2749,228 @@
       "https://www.youtube.com/@djbubble2753/videos"
     ],
     "verificationStatus": "依使用者提供之 DJ Bubble 作品清單整理；個別影片網址與發布日期待 YouTube 頻道逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-xNKTkTOTmn0",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=xNKTkTOTmn0",
+    "sources": [
+      "https://www.youtube.com/watch?v=xNKTkTOTmn0"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-XS2gr2hW2qs",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=XS2gr2hW2qs",
+    "sources": [
+      "https://www.youtube.com/watch?v=XS2gr2hW2qs"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-Ru2WL5bMrRs",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "djbubbletw"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=Ru2WL5bMrRs",
+    "sources": [
+      "https://www.youtube.com/watch?v=Ru2WL5bMrRs"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-5zsxQuj_Kzo",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=5zsxQuj_Kzo",
+    "sources": [
+      "https://www.youtube.com/watch?v=5zsxQuj_Kzo"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-ZYFOkX3qTRY",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ZYFOkX3qTRY",
+    "sources": [
+      "https://www.youtube.com/watch?v=ZYFOkX3qTRY"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-O3pp8UhyASQ",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=O3pp8UhyASQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=O3pp8UhyASQ"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-pdWfUUx_zFA",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=pdWfUUx_zFA",
+    "sources": [
+      "https://www.youtube.com/watch?v=pdWfUUx_zFA"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-BsFfyd9nD6w",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=BsFfyd9nD6w",
+    "sources": [
+      "https://www.youtube.com/watch?v=BsFfyd9nD6w"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-zQ-ylmYzSD0",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=zQ-ylmYzSD0",
+    "sources": [
+      "https://www.youtube.com/watch?v=zQ-ylmYzSD0"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-zRZMsQswDTE",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=zRZMsQswDTE",
+    "sources": [
+      "https://www.youtube.com/watch?v=zRZMsQswDTE"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-oeoizJAUC7Q",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=oeoizJAUC7Q",
+    "sources": [
+      "https://www.youtube.com/watch?v=oeoizJAUC7Q"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-dKp7IyOud5w",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "djbubbletw",
+      "cutewa555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=dKp7IyOud5w",
+    "sources": [
+      "https://www.youtube.com/watch?v=dKp7IyOud5w"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-program-ZIAUf8H6NoM",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ZIAUf8H6NoM",
+    "sources": [
+      "https://www.youtube.com/watch?v=ZIAUf8H6NoM"
+    ],
+    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
     "updatedAt": "2026-12-15"
   }
 ]
