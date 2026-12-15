@@ -423,3 +423,9 @@
 - 確認 6 支影片 `VVpA_sqmmNI`、`wC8kJDtQESQ`、`sATog-EQNHA`、`yJhIGD8qDx4`、`IDUUjnU5NBA`、`R8NaFLhR90M` 已存在 `works.json`，均關聯 `acat0324`，分類為「舞蹈作品」。
 - 顯示異常根因：`member.html` 的 `workCategory()` 將 `dance-video` 映射成「舞蹈／影片」，而非成員頁分類「舞蹈作品」。
 - 已修正映射：`dance-video`、`舞蹈影片`、`舞蹈／影片` 統一顯示為「舞蹈作品」。未建立重複資料、未刪除作品。
+
+
+## 2026-12-15｜幻晞寫真封面測試
+- 在幻晞 `xixi.0118` 個人頁先測試 Dcard 寫真封面：`work-xixi-photoshoot-02`、`-03`、`-05`。
+- 封面使用各篇 Dcard 原始貼文第一張橫式照片的原圖 CDN URL，寫入作品 `image` 欄位；成員頁既有卡片渲染會優先讀取 `image`，不需改版面程式。
+- 另外 4 筆來源頁面目前未能可靠取得圖片／尺寸資料，暫不套用猜測圖片；待能讀取原始貼文後再補。
