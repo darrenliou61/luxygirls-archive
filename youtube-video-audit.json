@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T04:50:17.733Z",
+  "generatedAt": "2026-12-15T05:39:22.139Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 84,
-  "uniqueVideoCount": 83,
+  "linkedRecordCount": 150,
+  "uniqueVideoCount": 149,
   "missingVideoCount": 0,
   "records": [
     {
@@ -2643,6 +2643,1607 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-idance-cutewa555-lOplkyhiWUE",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "cutewa555",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "lOplkyhiWUE",
+      "videoUrl": "https://www.youtube.com/watch?v=lOplkyhiWUE",
+      "youtube": {
+        "title": "ITZY - LOCO / CuteWa Choreography",
+        "description": "iDance Studio\nSong /\n-\n● Choreography\n└ https://instagram.com/\n\n● Dancer\n└ https://instagram.com/\n└ \n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-12-15T11:00:14Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M5S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-cutewa555-OuOKGCbgEuU",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "cutewa555",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "OuOKGCbgEuU",
+      "videoUrl": "https://www.youtube.com/watch?v=OuOKGCbgEuU",
+      "youtube": {
+        "title": "Weeekly(위클리) _ After School / CuteWa Choreography @Weeekly",
+        "description": "iDance Studio\nSong / Weeekly(위클리) _ After School\n-\n● Choreography\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n\n● Dancer\n└ Nina https://instagram.com/nina_05.04\n└ 巧巧 https://instagram.com/chiaobiiaoao\n└ Cindy 玉真 https://instagram.com/cindysun1218\n└ 文綺 https://instagram.com/wenchi_1027\n└ 透透 https://instagram.com/_0713tal_\n└ 毛毛 https://instagram.com/dd52_fan_0321\n└ Ruru https://instagram.com/ruruchi_0523\n└ 小玲 \n└ Abbie https://instagram.com/abbieyaa\n└ Penny 品容 https://instagram.com/___.cpl3210\n└ Lizhen 俐蓁 https://instagram.com/lizhen.149\n└ 劉庭 https://instagram.com/rika1435\n└ Vian 易芝 https://instagram.com/acat0324\n└ Mego 陸婷 https://instagram.com/xxmegolu0325xx\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#NEWRELEASE #MV #1theK\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-09-03T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "NEWRELEASE",
+          "MV",
+          "1theK"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M6S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-cutewa555-XsWbds9su_o",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "cutewa555",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "XsWbds9su_o",
+      "videoUrl": "https://www.youtube.com/watch?v=XsWbds9su_o",
+      "youtube": {
+        "title": "오마이걸(OH MY GIRL) - Dun Dun Dance / CuteWa Choreography @OHMYGIRL",
+        "description": "iDance Studio\nSong / 오마이걸(OH MY GIRL) - Dun Dun Dance\n-\n● Choreography\n└ CuteWa 小蛙 @cutewa555\n\n● Dancer\n└ 珮珍 https://instagram.com/winnie082035\n└ 沁恩 https://instagram.com/cn0630\n└ 宮澤日菜子\n└ Annie 宜錦 https://instagram.com/annie1123_\n└ 小雞 https://instagram.com/siiii7__\n└ Mego https://instagram.com/xxmegolu0325xx\n└ 蔡蔡 https://instagram.com/ccc14520\n└ 寧寧 https://instagram.com/hrn1211\n└ 柳丁 https://instagram.com/rika1435\n└ Vian 易芝 https://instagram.com/acat0324\n└ 瀚瀚 https://instagram.com/han920626\n└ Lizhen 俐蓁 https://instagram.com/lizhen.149\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-11-10T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M26S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-cutewa555-yIwPEP4Yd6s",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "cutewa555",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "yIwPEP4Yd6s",
+      "videoUrl": "https://www.youtube.com/watch?v=yIwPEP4Yd6s",
+      "youtube": {
+        "title": "모모랜드(MOMOLAND) - Ready Or Not / CuteWa Choreography @MOMOLAND_official",
+        "description": "iDance Studio\nSong / 모모랜드(MOMOLAND) - Ready Or Not\n-\n● Choreography\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n\n● Dancer\n└ 偲妤 https://instagram.com/ksi.yy\n└ Joyce 思岑 https://instagram.com/joyce_10301031\n└ 小雞 https://instagram.com/siiii7__\n└ Paulina 品彤 https://instagram.com/p_aulina261\n└ Jessica 之筑 https://instagram.com/jessica59487\n└ 小雨 https://instagram.com/itrain_yj\n└ Eva https://instagram.com/evvaaaaa0519\n└ 毛毛 https://instagram.com/dd52_fan_0321\n└ Hannah 庭瑋 https://instagram.com/0.4.2.2._\n└ Annie 宜錦 https://instagram.com/annie1123_\n└ Julie https://instagram.com/julie_chu.u\n└ 太深 https://instagram.com/tai_song_ggininder\n└ Lina 詅予 https://instagram.com/1018.yu_\n└ Winnie 1亭 https://instagram.com/pooh_0612\n└ Penny 品容 https://instagram.com/___.cpl3210\n└ 寧寧 https://instagram.com/hrn1211\n└ 蔡蔡 https://instagram.com/ccc14520\n└ Abby 艾比 https://instagram.com/abby28920\n└ Vian 易芝 https://instagram.com/acat0324\n└ Lizhen 俐蓁 https://instagram.com/lizhen.149\n└ 劉庭 https://instagram.com/rika1435\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#모모랜드 #MOMOLAND #Ready_Or_Not\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-04-24T11:00:16Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "모모랜드",
+          "MOMOLAND",
+          "Ready_Or_Not"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M20S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-luxygirls-20200530",
+      "recordTitle": "iDance Studio X LuxyGirls / Zoey Choreography",
+      "recordType": "dance-video",
+      "memberIds": [
+        "djbubbletw",
+        "becca_ting",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "e72K4u-ZEJg",
+      "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+      "youtube": {
+        "title": "iDance Studio X LuxyGirls / Zoey Choreography",
+        "description": "iDance Studio X LuxyGirls\n@LUXYGIRLSTAIWANofficial \n-\n● LuxyGirls\n└ Facebook: https://facebook.com/LuxyGirls/\n└ Instagram: https://instagram.com/luxygirlcrew\n└ YouTube: https:/www.youtube.com/user/x20020110\n\n\n● Choreography\n└ Zoey 卓穎 https://www.instagram.com/zowywu_\n\n● Dancer\n└ 泡泡 / Becca / 安可 / Katy / 方糖 / 奧莉薇 / Sabrina / 克拉拉 / Liliya / 蜜卡兒\n\n● Imaging Team\n└ Yun 哲昀 https://www.instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://www.instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://www.instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#Luxygirls\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-05-30T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-nicole-teng-4q8DrPogZxc",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "nicole___teng"
+      ],
+      "hostIds": [],
+      "videoId": "4q8DrPogZxc",
+      "videoUrl": "https://www.youtube.com/watch?v=4q8DrPogZxc",
+      "youtube": {
+        "title": "JEON SOMI (전소미) - ‘Fxxked Up’ / Nicole Choreography【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / JEON SOMI (전소미) - ‘Fxxked Up’\n-\n● Dancer\n└ Nicole https://instagram.com/nicole___teng\n└ 羿潔 https://instagram.com/dd_y_bb\n└ 露西 https://instagram.com/lucydollflower\n└ 小露\n└ 沁恩\n└ 令晴\n└ 可茵\n└ Felicia 惠玲\n└ 薰薰\n└ 文綺 https://instagram.com/wenchi_1027\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-12-27T10:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M9S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-nicole-teng-8QNAsMtnKd8",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "nicole___teng"
+      ],
+      "hostIds": [],
+      "videoId": "8QNAsMtnKd8",
+      "videoUrl": "https://www.youtube.com/watch?v=8QNAsMtnKd8",
+      "youtube": {
+        "title": "Janet Jackson - Dammn Baby / Nicole Choreography【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / Janet Jackson - Dammn Baby\n-\n● Choreography\n└ Nicole https://instagram.com/nicole__teng\n\n● Dancer\n└ 楊楊 https://instagram.com/yaaaaawennn___\n└ 小恩\n└ 珮菁\n└ 令晴\n└ Rose https://instagram.com/rosalie__usay\n└ Nana https://instagram.com/nana_yu0103\n└ 文綺 https://instagram.com/wenchi_1027\n└ Maggie 閔琪 https://instagram.com/maggie.0904\n└ Sunny 芸 https://instagram.com/sunnysport_1231\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-09-17T10:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M24S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-nicole-teng-AZPABaP6kPY",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "nicole___teng"
+      ],
+      "hostIds": [],
+      "videoId": "AZPABaP6kPY",
+      "videoUrl": "https://www.youtube.com/watch?v=AZPABaP6kPY",
+      "youtube": {
+        "title": "Ariana Grande ft. Nicki Minaj - Gimme On Up / Nicole Choreography 【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / Ariana Grande ft. Nicki Minaj - Gimme On Up\n-\n● Choreography\n└ Nicole https://instagram.com/nicole___teng\n\n● Dancer\n└ Yuan https://instagram.com/oiu_xiu_yuan\n└ 文綺 https://instagram.com/wenchi_1027\n└ April https://instagram.com/chunchou1229\n└ 令晴 https://instagram.com/lingchin0201\n└ Annie 宜錦 https://instagram.com/annie1123_\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-10-20T10:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M32S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--0lDzkuw9SmQ",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "0lDzkuw9SmQ",
+      "videoUrl": "https://www.youtube.com/watch?v=0lDzkuw9SmQ",
+      "youtube": {
+        "title": "BLACKPINK – ‘Lovesick Girls’  / Zoey",
+        "description": "iDance Studio\nSong / BLACKPINK – ‘Lovesick Girls’ \n-\n● Dancer\n└ Zoey https://instagram.com/zoeywu_\n└ Elaine 怡翎 https://instagram.com/jb42030\n└ 羽倢 https://instagram.com/y.uuch__\n└ Peipei 培瑜 https://instagram.com/ppchang0316\n└ 透透 https://instagram.com/_0713tal_\n└ Peggy https://instagram.com/nioiuy\n└ Alma https://instagram.com/saealma\n└ Alice https://instagram.com/yi_ling_9917\n└ 亭羽 https://instagram.com/jyvonne9513\n└ Jean https://instagram.com/jeanwu0505\n└ Lynn 慧琳 https://instagram.com/huilin0628\n└ 佳臻 https://instagram.com/babyee.ee\n└ Phoebe 云菲 https://instagram.com/phoebe860621\n└ Jolin 雨昊 https://instagram.com/jolinchenn\n└ 品溱\n└ 姿奕 https://instagram.com/zyi_____\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#BLACKPINK #블랙핑크 #1stFULLALBUM\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-01-29T11:00:15Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "BLACKPINK",
+          "블랙핑크",
+          "1stFULLALBUM"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M12S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--4o6hxNGTQGg",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555",
+        "clara62555",
+        "aa0947618960"
+      ],
+      "hostIds": [],
+      "videoId": "4o6hxNGTQGg",
+      "videoUrl": "https://www.youtube.com/watch?v=4o6hxNGTQGg",
+      "youtube": {
+        "title": "Kep1er 케플러 | ‘WA DA DA’ / Zoey",
+        "description": "iDance Studio\nSong / Kep1er 케플러 | ‘WA DA DA’\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 涵琳 https://instagram.com/hanlinnnnn_\n└ 吉吉 https://instagram.com/aa0947618960\n└ 被被 https://instagram.com/vava_1130\n└ Annie 宜錦 https://instagram.com/annie1123_\n└ 婷潔 https://instagram.com/ytc___15y\n└ 小鹿 https://instagram.com/dear_deer.__\n└ Clara 克啦啦 https://instagram.com/clara62555\n└ Vian 易芝 https://instagram.com/acat0324\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n└ Bella https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#Kep1er #케플러 #WADADA\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-07-29T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "Kep1er",
+          "케플러",
+          "WADADA"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M16S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--a1LPyWEM8Ns",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "djbubbletw"
+      ],
+      "hostIds": [],
+      "videoId": "a1LPyWEM8Ns",
+      "videoUrl": "https://www.youtube.com/watch?v=a1LPyWEM8Ns",
+      "youtube": {
+        "title": "JEON SOMI (전소미) - ‘Fast Forward’ / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong /\n-\n● Choreography\n└ https://instagram.com/\n\n● Dancer\n└ https://instagram.com/\n└ \n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-12-30T10:00:08Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M55S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--A4FA-qdbOSA",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "A4FA-qdbOSA",
+      "videoUrl": "https://www.youtube.com/watch?v=A4FA-qdbOSA",
+      "youtube": {
+        "title": "NewJeans (뉴진스) 'Super Shy' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / NewJeans (뉴진스) 'Super Shy'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Becca https://instagram.com/r.ebecca_0315\n└ 文綺 https://instagram.com/wenchi_1027\n└ Zoe 若妤 https://instagram.com/zoe__ohoh\n└ 汁液 https://instagram.com/zyi_____\n└ 甯甯 https://instagram.com/xxxniiingxxx\n└ Edy https://instagram.com/edycoco_129\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-11-08T10:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M34S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--A6_UAkk1Hpk",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "maisie21315"
+      ],
+      "hostIds": [],
+      "videoId": "A6_UAkk1Hpk",
+      "videoUrl": "https://www.youtube.com/watch?v=A6_UAkk1Hpk",
+      "youtube": {
+        "title": "iDance Studio X AIR SPACE",
+        "description": "iDance Studio X AIR SPACE\n-\n● Sponsor: AIR SPACE \n└ Official Website: https://bit.ly/35N6da4\n└ Facebook: https://facebook.com/AIRSPACE.tw\n└ Instagram: https://instagram.com/airspacetaiwan\n\n● Dancer\n└ Hana Yang 牙牙 https://instagram.com/hanababe1114\n└ 波浪聚焦爆乳比基尼-日光黃\n└ 棉料短版長袖襯衫-綠\n└ https://bit.ly/3dBwsmr\n\n└ Mermaid 蕭蕭 https://instagram.com/mermaid_hsiao\n└ 印花爆乳單綁帶比基尼-藍粉\n└ 日常百搭長袖襯衫-白\n└ https://bit.ly/2YWkrnE\n\n└ Demi 黛咪 https://instagram.com/demi_huangyun\n└ 波浪聚焦爆乳比基尼-粉紫\n└ 2WAY鏤空透膚綁帶上衣-米白\n└ https://bit.ly/2SWVjt2\n\n└ Froggy 小蛙 https://instagram.com/littlefroggy1535\n└ 印花爆乳單綁帶比基尼-黃底綠葉\n└ 日常百搭長袖襯衫-粉紅\n└ https://bit.ly/3fPudy2\n\n└ Hanee 聿萱 https://instagram.com/hhanee_\n└ 第二代喬奶神器比基尼-白(優惠價$1190)\n└ 棉料短版長袖襯衫-橘\n└ 顯瘦美臀抽鬚短褲-綠\n└ https://bit.ly/2SUUmBJ\n\n└ Maisie 初初 https://instagram.com/maisie21315\n└ 3WAY印花爆乳雙綁帶比基尼-粉彩\n└ 棉料短版長袖襯衫-白\n└ https://bit.ly/3fIWw0P\n\n└ TU 凸凸 https://instagram.com/tu_thelively\n└ 印花波浪聚焦爆乳比基尼-藍粉\n└ 2WAY鏤空鉤織短版上衣-黃\n└ https://bit.ly/3dFEgUv\n\n└ Yu Ching 渝晴 https://instagram.com/yu_ching0928\n└ 素色爆乳單綁帶比基尼-橘(優惠價NT$990)\n└ 後扭結鏤空編織上衣-米白\n└ https://bit.ly/2SYjffH\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#AIRSPACE #CPUSHUP #bikini #整型級喬奶神器 #比基尼\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-05-15T12:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M4S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--A8iv9ZxDnrA",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "A8iv9ZxDnrA",
+      "videoUrl": "https://www.youtube.com/watch?v=A8iv9ZxDnrA",
+      "youtube": {
+        "title": "Kehlani - How That Taste / Zoey Choreography",
+        "description": "iDance Studio\nSong / Kehlani - How That Taste\n-\n● Choreography\n└ Zoey 卓穎 https://instagram.com/zoeywu_\n\n● Dancer\n└ Ashley 珮熏 https://instagram.com/ccpphh\n└ Yun 婕筠 https://www.instagram.com/piao_891010\n└ Sherry 文萱 https://instagram.com/piao_891010\n└ Phoebe 云菲 https://instagram.com/pphoebe860621\n└ 函茵 https://instagram.com/cheer_anita\n└ Anna 鍾憶 https://instagram.com/weiwei703\n└ Amber 冠婷 https://instagram.com/guan_0323\n└ Xena 薰仙 https://instagram.com/_xenaxx\n└ 羽倢 https://instagram.com/y.uuch__\n└ 庭瑋 https://instagram.com/0.4.2.2._\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ 斌慧 https://instagram.com/___12015\n└ Shih-Hsuan 士萱 https://instagram.com/shihsssuan\n└ 儀婷 https://instagram.com/joyceee_____\n└ 姿奕 https://instagram.com/__gemini.0618__\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills0200392\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-06-12T11:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M24S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--bhzMtkl9lnM",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118",
+        "acat0324",
+        "clara62555",
+        "jchiayu"
+      ],
+      "hostIds": [],
+      "videoId": "bhzMtkl9lnM",
+      "videoUrl": "https://www.youtube.com/watch?v=bhzMtkl9lnM",
+      "youtube": {
+        "title": "LE SSERAFIM (르세라핌) 'Perfect Night' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / LE SSERAFIM (르세라핌) 'Perfect Night'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 姿因 https://instagram.com/philly.yu.14\n└ Ivy https://instagram.com/ivy841031\n└ 家伃 https://instagram.com/jchiayu\n└ 汁液 https://instagram.com/zyi_____\n└ Becca https://instagram.com/r.ebecca_0315\n└ 文綺 https://instagram.com/wenchi_1027\n└ uu https://instagram.com/yuwenkung\n└ 麵包 https://instagram.com/breadliu\n└ Vian 易芝 https://instagram.com/acat0324\n└ Xixi 晞晞 https://instagram.com/xixi.0118\n└ Clara 克拉拉 https://instagram.com/clara62555\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2024-02-16T11:00:08Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M59S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--C_fudI6LinI",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "C_fudI6LinI",
+      "videoUrl": "https://www.youtube.com/watch?v=C_fudI6LinI",
+      "youtube": {
+        "title": "ILLIT (아일릿) ‘Magnetic’ / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / ILLIT (아일릿) ‘Magnetic’\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 婷婷 https://instagram.com/tinaaaaalee\n└ 雨桑 https://instagram.com/yu_shan904\n└ Linda\n└ Becca https://instagram.com/r.ebecca_0315\n└ 文綺 https://instagram.com/wenchi_1027\n└ 被被 https://instagram.com/babe._1130\n└ 汁液 https://instagram.com/zyi_____\n└ Xixi 晞晞 https://instagram.com/xixi.0118\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2024-08-09T11:00:08Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M9S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--c-3AaQtOuDc",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "c-3AaQtOuDc",
+      "videoUrl": "https://www.youtube.com/watch?v=c-3AaQtOuDc",
+      "youtube": {
+        "title": "EVERGLOW (에버글로우) - DUN DUN / Zoey @EVERGLOWOFFICIAL​",
+        "description": "iDance Studio\nSong / EVERGLOW (에버글로우) - DUN DUN\n-\n● Dancer\n└ Zoey 卓穎 https://www.instagram.com/zoeywu_\n└ Dong 東東 https://www.instagram.com/dong_0604\n└ Sandy 豆芽 https://www.instagram.com/sandy_doya\n└ Sabrina https://www.instagram.com/whatsabfrenchie\n└ 筱嵐 https://www.instagram.com/smallblue1231\n└ Vivian 韻庭 https://www.instagram.com/lyud_fly\n└ 函茵 https://www.instagram.com/cheer_anita\n└ 方淳 https://www.instagram.com/tinyfang0917\n└ Natalie 佳倚 https://www.instagram.com/mmeow_19\n└ 書瑄 https://www.instagram.com/wawa00112\n└ 珳心 https://www.instagram.com/wen_12_02\n└ Xena 薰仙 https://www.instagram.com/_xenaxx\n└ 斌慧 https://www.instagram.com/___12015 \n└ Amber 冠婷 https://www.instagram.com/guan_0323\n└ 琇蕙 https://www.instagram.com/xiuhui_pan\n└ 姿奕 https://www.instagram.com/__gemini.0618__\n\n● Image Director\n└ Yun 阿昀 https://www.instagram.com/yundtk2009\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#EVERGLOW #DUNDUN #에버글로우\n#iDanceStudio #iDance﻿ #Taiwan\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-04-08T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M15S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--cKgK57LlVt0",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "jchiayu"
+      ],
+      "hostIds": [],
+      "videoId": "cKgK57LlVt0",
+      "videoUrl": "https://www.youtube.com/watch?v=cKgK57LlVt0",
+      "youtube": {
+        "title": "NewJeans (뉴진스) 'Hype Boy' / Zoey",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / NewJeans (뉴진스) 'Hype Boy'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Coco 孟孟 https://instagram.com/coco_wada0224\n└ Claire 菡菡 https://instagram.com/precioso_s.h.l\n└ 沙拉 https://instagram.com/snow_blueeee\n└ uu https://instagram.com/yuwenkung\n└ 家伃 https://instagram.com/jchiayu\n└ Iny 插頭 https://instagram.com/iny1683747\n└ Clara 克拉拉 https://instagram.com/clara6255\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-01-14T11:00:10Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M39S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--E3lGGGRz3z8",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "E3lGGGRz3z8",
+      "videoUrl": "https://www.youtube.com/watch?v=E3lGGGRz3z8",
+      "youtube": {
+        "title": "BLACKPINK - ‘Pink Venom’ / Zoey",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / BLACKPINK - ‘Pink Venom’\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Tammy https://instagram.com/tanghsuan\n└ 小豚 https://instagram.com/aliiina_xx\n└ uu https://instagram.com/yuwenkung\n└ Coco 孟璇 https://instagram.com/coco_wada0224\n└ Sylvie 彥匀 https://instagram.com/sylvie.ch15\n└ Vivi https://instagram.com/xjparkx\n└ Liliya https://instagram.com/lilya_loka\n└ Bella https://instagram.com/bellaintaipei\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-11-30T11:00:09Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M1S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--EbexVsX7LJo",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "EbexVsX7LJo",
+      "videoUrl": "https://www.youtube.com/watch?v=EbexVsX7LJo",
+      "youtube": {
+        "title": "BLACKPINK - ‘Shut Down’  / Zoey",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / BLACKPINK - ‘Shut Down’ \n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 婷婷 https://instagram.com/tinaaaaalee\n└ Coco 孟孟 https://instagram.com/coco_wada0224\n└ 昀潔 https://instagram.com/yunjie_1018\n└ 湘香 https://instagram.com/xx2370095633\n└ Tammy https://instagram.com/tanghsuan\n└ Pei En 沛恩 https://instagram.com/patricia_pie_lee\n└ Kelly 于萱 https://instagram.com/hsuan941118\n└ Iny 插頭 https://instagram.com/iny1683747\n└ Clara 克拉拉 https://instagram.com/clara6255\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-12-28T11:00:07Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M50S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--ezBj1ZjYMHM",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "ezBj1ZjYMHM",
+      "videoUrl": "https://www.youtube.com/watch?v=ezBj1ZjYMHM",
+      "youtube": {
+        "title": "ITZY (있지) - WANNABE / Zoey @JYPEntertainment",
+        "description": "iDance Studio\nSong / ITZY (있지) - WANNABE\n-\n● Dancer\n└ Zoey 卓穎 https://instagram.com/zoeywu_\n└ 羽倢 https://instagram.com/y.uuch__\n└ Phoebe 云菲 https://instagram.com/pphoebe860621\n└ Ching 頤亭 https://instagram.com/__ching__77\n└ Rosie 子虔 https://instagram.com/rosie_01.28\n└ Stella 梓淳 https://instagram.com/pepper_0621\n└ 家葳 https://instagram.com/chia_wei_03\n└ 卿怡 https://instagram.com/chingyi_1995\n└ 千慈 https://instagram.com/amberdan1130\n└ Amber 冠婷 https://instagram.com/guan_0323\n└ Julie 玟均 https://instagram.com/julielin_s\n└ 怜蕙 https://instagram.com/0h_761420\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Anna 憶 https://instagram.com/weiwei703\n└ 自萱 https://instagram.com/yzsh_1224\n└ Xena 薰仙 https://instagram.com/_xenaxx\n└ 琇蕙 https://instagram.com/xiuhui_pan\n└ Gemini 姿奕 https://instagram.com/__gemini.0618__\n└ Candy 糖糖https://instagram.com/candy20417\n└ Kua 嘻小瓜https://instagram.com/kuakua_0629\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills0200392\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#ITZY #ITzME #WANNABE\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-05-13T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M34S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--F5iJQxozDJo",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "lenna4726",
+        "clara62555",
+        "jchiayu"
+      ],
+      "hostIds": [],
+      "videoId": "F5iJQxozDJo",
+      "videoUrl": "https://www.youtube.com/watch?v=F5iJQxozDJo",
+      "youtube": {
+        "title": "TWICE \"SET ME FREE\" / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / TWICE \"SET ME FREE\"\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 林倢\n└ 小豚 https://instagram.com/aliiina_xx\n└ Olivia https://instagram.com/oliviachang0930\n└ Lenna 雅琳 https://instagram.com/lenna4726 \n└ 怪怪 https://instagram.com/guai_18y\n└ 家伃 https://instagram.com/jchiayu\n└ 喬可\n└ Clara 克拉拉 https://instagram.com/clara62555\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-06-17T10:00:09Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M11S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--FCQQCTagaSs",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "cutewa555",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "FCQQCTagaSs",
+      "videoUrl": "https://www.youtube.com/watch?v=FCQQCTagaSs",
+      "youtube": {
+        "title": "LISA - 'LALISA' / Zoey",
+        "description": "iDance Studio\nSong / LISA - 'LALISA'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 佳倚 https://instagram.com/mmeow19_\n└ Roxy https://instagram.com/hanlinnnnn_\n└ Lily https://instagram.com/wllxxc\n└ Celine 證涵 https://instagram.com/celine_pei\n└ 采穎 https://instagram.com/pansy_ho0623\n└ 文綺 https://instagram.com/wenchi_1027\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Clara克拉拉 https://instagram.com/clara62555\n└ 瀚瀚 https://instagram.com/dancehan\n└ Vian 易芝 https://instagram.com/acato324\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#LISA #리사 #BLACKPINK\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-12-08T11:00:14Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "LISA",
+          "리사",
+          "BLACKPINK"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M29S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--fTgdreGdsrs",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "fTgdreGdsrs",
+      "videoUrl": "https://www.youtube.com/watch?v=fTgdreGdsrs",
+      "youtube": {
+        "title": "HYOLYN (효린) ‘Layin' Low’ / Zoey",
+        "description": "iDance Studio\nSong / HYOLYN (효린) ‘Layin' Low’\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Joanna https://instagram.com/jojobanaaana\n└ Tun 虹慧 https://instagram.com/0921_snow\n└ 涵琳 https://instagram.com/hanlinnnnn_\n└ 被被 https://instagram.com/vava_1130\n└ 忻慈 https://instagram.com/hsintzu0829\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Clara 克啦啦 https://instagram.com/clara62555\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324 \n└ 刺刺 https://instagram.com/junhaohu\n└ 瀚瀚 https://instagram.com/han920626\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#효린 #HYOLYN #LAYIN_LOW\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-04-23T11:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "효린",
+          "HYOLYN",
+          "LAYIN_LOW"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M6S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--GiqHuahPAgk",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "GiqHuahPAgk",
+      "videoUrl": "https://www.youtube.com/watch?v=GiqHuahPAgk",
+      "youtube": {
+        "title": "IVE - eleven / Zoey",
+        "description": "iDance Studio\nSong /\n-\n● Choreography\n└ https://instagram.com/\n\n● Dancer\n└ https://instagram.com/\n└ \n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-05-10T11:00:32Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M58S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--hyN-3uea4zQ",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "hyN-3uea4zQ",
+      "videoUrl": "https://www.youtube.com/watch?v=hyN-3uea4zQ",
+      "youtube": {
+        "title": "Jennie - SOLO / Zoey",
+        "description": "IP Dance Skool SS\n台北市松山區基隆路一段8號14樓\n\n■ 課程報名-官方Line：@ipdanceenter\n■ 場地租借-官方Line：@ipdancespace\n■ 粉絲專頁：https://goo.gl/pmKlqG\n■ Instagram：\nhttps://www.instagram.com/ipdanceskoolss",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2019-01-28T06:43:29Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT1M48S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--JdYHRSS6cE4",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "cutewa555",
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "JdYHRSS6cE4",
+      "videoUrl": "https://www.youtube.com/watch?v=JdYHRSS6cE4",
+      "youtube": {
+        "title": "CLC - Black Dress / Zoey",
+        "description": "IP Dance Skool SS\n台北市松山區基隆路一段8號14樓\n\n■報名專線：(02) 3765-3699\n■17Fit 訂課系統：\nhttps://17fit.com/ipdanceskool/songsh...\n■ IP 松山館 粉絲專頁：\nhttps://goo.gl/pmKlqG\n■ IP 松山館 YouTube：\nhttps://goo.gl/YMdFcU\n■ IP 松山館 Instagram：\nhttps://www.instagram.com/ipdanceskoolss",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2018-12-03T14:32:46Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT2M10S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--JQmmWIJLcY8",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "jie_ollie214",
+        "maisie21315",
+        "acat0324",
+        "jchiayu"
+      ],
+      "hostIds": [],
+      "videoId": "JQmmWIJLcY8",
+      "videoUrl": "https://www.youtube.com/watch?v=JQmmWIJLcY8",
+      "youtube": {
+        "title": "LE SSERAFIM (르세라핌) 'Swan Song' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / LE SSERAFIM (르세라핌) 'Swan Song'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 初初 https://instagram.com/maisie21315\n└ 多莉 https://instagram.com/sxx_0723\n└ 子凡 https://instagram.com/tttiffanylife_91\n└ Becca https://instagram.com/r.ebecca_0315\n└ 被被 https://instagram.com/babe._1130\n└ 家伃 https://instagram.com/jchiayu\n└ 汁液 https://instagram.com/zyi_____\n└ 一隻貓 https://instagram.com/acat0324\n└ 林倢 https://instagram.com/jie_ollie214\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2024-06-24T11:00:08Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M51S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--jsPpTCQYt5o",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "jsPpTCQYt5o",
+      "videoUrl": "https://www.youtube.com/watch?v=jsPpTCQYt5o",
+      "youtube": {
+        "title": "aespa 에스파 - Black Mamba / Zoey @aespa",
+        "description": "iDance Studio\nSong / aespa 에스파 - Black Mamba\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Ann 慈慈 https://instagram.com/a741519234\n└ 蔡蔡 https://instagram.com/juc014\n└ Jennica 靜怡 https://instagram.com/jingyi6715\n└ Ruby 芯慧 https://instagram.com/hui0714tw\n└ Vivian 瑋珊 https://instagram.com/viviaaaanhsu\n└ Ailey\n└ Tina 靖婷 https://instagram.com/t_i_n_a_ting1004\n└ Hsinyi 芯儀 https://instagram.com/_hsinyi_chy.919_\n└ Lynn 慧琳 https://instagram.com/huilin0628\n└ 佳臻 https://instagram.com/babyee.ee\n└ 小米 https://instagram.com/sabrina_3.31 \n└ Joanna https://instagram.com/hsuan_93\n└ Phoebe 云菲 https://instagram.com/phoebe860621\n└ 羽倢 https://instagram.com/y.uuch__\n└ 透透 https://instagram.com/_0713tal_\n└ Gemini 姿奕 https://instagram.com/zyi____ \n└ Cutewa 小蛙 https://instagram.com/cutewa555 \n└ Vian 易芝 https://instagram.com/acat0324\n└ Abby 艾比 https://instagram.com/abby28920 \n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#aespa #æspa #BlackMamba\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-04-14T11:00:16Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "aespa",
+          "æspa",
+          "BlackMamba"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M54S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--jV_zrRPogs4",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "jV_zrRPogs4",
+      "videoUrl": "https://www.youtube.com/watch?v=jV_zrRPogs4",
+      "youtube": {
+        "title": "JEON SOMI (전소미) - 'XOXO' / Zoey",
+        "description": "iDance Studio\nSong / JEON SOMI (전소미) - 'XOXO'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Iny 插頭 https://instagram.com/iny1683747\n└ Pei En 沛恩 https://instagram.com/patricia_pie_lee\n└ 文綺 https://instagram.com/wenchi_1027\n└ 姿奕 https://instagram.com/zyi____\n└ Babyee https://instagram.com/babyee.here\n└ Bella https://instagram.com/bellaintaipei\n└ CuteWa 小蛙 https://instagram.com/cutewa555 \n└ Clara 克啦啦 https://instagram.com/clara62555 \n└ Vian 易芝 https://instagram.com/acat0324\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#JEONSOMI #전소미 #JEONSOMI_XOXO\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-02-16T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "JEONSOMI",
+          "전소미",
+          "JEONSOMI_XOXO"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M24S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--KieLRgRY0L0",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "KieLRgRY0L0",
+      "videoUrl": "https://www.youtube.com/watch?v=KieLRgRY0L0",
+      "youtube": {
+        "title": "Twice - Feel Special / Zoey @TWICE",
+        "description": "iDance Studio\n台北市松山區基隆路一段8號14樓\n-\n● Dancer\n└ Zoey 卓穎 https://www.instagram.com/zoeywu_\n└ Linda 琳蛋 https://www.instagram.com/linda831212\n└ 吳君姿 https://www.instagram.com/orangewu_927\n└ 陳毓琳 https://www.instagram.com/00____127\n└ Mika 徐韻庭 https://www.instagram.com/lyud_fly\n└ 黃斌慧\n└ 晞晞 https://www.instagram.com/xixi.0118\n└ 林妮 https://www.instagram.com/linnydancing\n└ 小蛙 https://www.instagram.com/clarion0515\n└ 姿奕 https://www.instagram.com/__gemini.0618__\n\n● Image Director\n└ Yun 阿昀 https://www.instagram.com/yundtk2009\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube：@idancestudiotw \n■Instagram：https://www.instagram.com/idancestudiotw\n■Facebook：https://goo.gl/pmKlqG\n\n#TWICE #트와이스 #FeelSpecial",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-01-22T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "TWICE",
+          "트와이스",
+          "FeelSpecial"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M25S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--lrQ4wN1LF7k",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "lrQ4wN1LF7k",
+      "videoUrl": "https://www.youtube.com/watch?v=lrQ4wN1LF7k",
+      "youtube": {
+        "title": "Destiny Rogers - Tomboy(LISA Dance ver.) / Zoey  @lalalalisa_m @imdestinyrogers",
+        "description": "iDance Studio\nSong / Destiny Rogers - Tomboy(LISA Dance ver.)\n-\n● Choreography \n└ Zoey https://instagram.com/zoeycho_\n\n● Dancer\n└ Albee 冬晴 https://instagram.com/albee.0301\n└ Chiaobao https://instagram.com/chiaobiiaoao \n└ Joanne https://instagram.com/joanne.o726_\n└ 偲妤 https://instagram.com/ksi.yy\n└ 文綺 https://instagram.com/wenchi_1027\n└ 小米 https://instagram.com/sabrina_3.31 \n└ 忻慈 https://instagram.com/hsintzu0829\n└ 沛綺 https://instagram.com/celine1202b\n└ 佳芊 https://instagram.com/chu_1788\n└ Liliya 莉亞 https://instagram.com/lilya_loka\n└ Alma https://instagram.com/saealma\n└ 育瑄 https://instagram.com/brillianttung\n└ Teen https://instagram.com/teenlin9\n└ 語柔 https://instagram.com/meixdozly_1017202 \n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Clara 克啦啦 https://instagram.com/clara62555\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324 \n└ Demi 蘊帆 https://instagram.com/demi59487\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-06-23T11:00:15Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M3S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--mMySiyKhdx8",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "mMySiyKhdx8",
+      "videoUrl": "https://www.youtube.com/watch?v=mMySiyKhdx8",
+      "youtube": {
+        "title": "IVE 아이브 'LOVE DIVE' / Zoey",
+        "description": "iDance Studio\nSong / IVE 아이브 'LOVE DIVE'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ 潔兒 https://instagram.com/y._u._i\n└ Iny 插頭 https://instagram.com/iny1683747\n└ 文綺 https://instagram.com/wenchi_1027\n└ 羊P https://instagram.com/sheeppp\n└ 被被 https://instagram.com/vava_1130\n└ Vian 易芝 https://instagram.com/acat0324\n└ Abby 艾比 https://instagram.com/abby28920 \n└ Clara 克啦啦 https://instagram.com/clara62555\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#IVE #아이브 #アイヴ\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-08-06T11:00:15Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP",
+          "IVE",
+          "아이브",
+          "アイヴ"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M50S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--naP_qZ-ZO3M",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "naP_qZ-ZO3M",
+      "videoUrl": "https://www.youtube.com/watch?v=naP_qZ-ZO3M",
+      "youtube": {
+        "title": "SOMI (전소미) - DUMB DUMB / Zoey @THEBLACKLABEL",
+        "description": "iDance Studio\nSong / SOMI (전소미) - DUMB DUMB\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Chloe https://instagram.com/chloe.is_\n└ 忻慈 https://instagram.com/hsintzu0829\n└ Amber 惠萱 https://instagram.com/hsuan00117\n└ 怡翎 https://instagram.com/jb42030\n└ 芙嘉 https://instagram.com/tes_0810\n└ Peggy 沛翎 https://instagram.com/aoki_0115\n└ 佳臻 https://instagram.com/babyee.ee\n└ Jennifer https://instagram.com/jennifer_xinyu\n└ Jolin https://instagram.com/jolinchenn\n└ 吉吉 https://instagram.com/g_i_g_i_0829\n└ 姿奕 https://instagram.com/zyi___\n└ CuteWa 小蛙 https://instagram.com/catewa555\n└ Vian 易芝 https://instagram.com/acat0324\n└ 瀚瀚 https://instagram.com/han920626\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#JEONSOMI #전소미 #DUMBDUMB\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-11-06T11:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "JEONSOMI",
+          "전소미",
+          "DUMBDUMB"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--NvqH8Y4DY6I",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118",
+        "acat0324",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "NvqH8Y4DY6I",
+      "videoUrl": "https://www.youtube.com/watch?v=NvqH8Y4DY6I",
+      "youtube": {
+        "title": "HYOLYN(효린) - SAY MY NAME(쎄마넴) / Zoey",
+        "description": "商業合作 ► souldancedoggy@gmail.com\n-\niDance Studio\nSong / HYOLYN(효린) - SAY MY NAME(쎄마넴)\n-\n● Dancer\n└ Zoey https://instagram.com/zoeywu_\n└ Yun 婕筠 https://instagram.com/piao_891010\n└ 羽倢 https://instagram.com/y.uuch__\n└ 嬿如 https://instagram.com/206amyc\n└ 沛蓉 https://instagram.com/_lllalllbllll_\n└ 晞晞 https://instagram.com/xixi.0118 \n└ 庭瑋 https://instagram.com/0.4.2.2_\n└ 冠冠 https://instagram.com/guan_0323\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Cutewa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#효린 #HYOLYN #SAYMYNAME\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-01-06T11:00:09Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "효린",
+          "HYOLYN",
+          "SAYMYNAME"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M9S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--oFfpHfA3ZYY",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "lenna4726",
+        "cutewa555",
+        "clara62555",
+        "aaaicek1205"
+      ],
+      "hostIds": [],
+      "videoId": "oFfpHfA3ZYY",
+      "videoUrl": "https://www.youtube.com/watch?v=oFfpHfA3ZYY",
+      "youtube": {
+        "title": "aespa 에스파 'Spicy' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / aespa 에스파 'Spicy'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Iris 麗欣 https://instagram.com/irismilk_w\n└ Wendy 昕爰 https://instagram.com/w_yuan.10_\n└ Caloline 奕禎 https://instagram.com/c.caloline\n└ 文綺 https://instagram.com/wenchi_1027\n└ Becca https://instagram.com/r.ebecca_0315\n└ Katrina 冰淇淋 https://instagram.com/aaaicek1205\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Clara 克拉拉 https://instagram.com/clara62555\n└ Lenna 雅琳 https://instagram.com/lenna4726\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-08-12T10:00:09Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M21S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--p9IF9j45TVc",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "p9IF9j45TVc",
+      "videoUrl": "https://www.youtube.com/watch?v=p9IF9j45TVc",
+      "youtube": {
+        "title": "LE SSERAFIM FEARLESS / Zoey",
+        "description": "iDance Studio\nSong / LE SSERAFIM FEARLESS\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Tammy https://instagram.com/tanghsuan\n└ Nikki https://instagram.com/hihipush\n└ Pei En 沛恩 https://instagram.com/patricia_pie_lee\n└ 小米 https://instagram.com/sabrina_3.31\n└ 文綺 https://instagram.com/wenchi_1027\n└ 姿奕 https://instagram.com/zyi_____\n└ Vivian 瑋珊 https://instagram.com/viviaaaanhsu\n└ Abby 艾比 https://instagram.com/abby28920 \n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-09-07T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M46S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--pBAIB3mo7eI",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "pBAIB3mo7eI",
+      "videoUrl": "https://www.youtube.com/watch?v=pBAIB3mo7eI",
+      "youtube": {
+        "title": "청하 (CHUNG HA) - Stay Tonight / Zoey",
+        "description": "iDance Studio\nSong / 청하 (CHUNG HA) - Stay Tonight\n-\n● Dancer\n└ Zoey https://www.instagram.com/zoeywu_ \n└ Demi https://www.instagram.com/demi_huangyun\n└ Catpig https://www.instagram.com/catpig0626\n└ Jin https://www.instagram.com/jin.kuo\n└ Moon https://www.instagram.com/moonface1025\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-07-01T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M15S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--Pr6C7vOp4uk",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "Pr6C7vOp4uk",
+      "videoUrl": "https://www.youtube.com/watch?v=Pr6C7vOp4uk",
+      "youtube": {
+        "title": "SOMI (전소미) - 'What You Waiting For' / Zoey",
+        "description": "iDance Studio\nSong / SOMI (전소미) - 'What You Waiting For'\n-\n● Dancer\n└ Zoey 卓穎 https://instagram.com/zoeywu_\n└ 祺祺 https://instagram.com/stephaniechi_0328\n└ 游恩 https://instagram.com/qoo12363\n└ 羽倢 https://instagram.com/y.uuch__\n└ 筠絜 https://instagram.com/yuncciii\n└ 書瑄 https://instagram.com/wawa00112\n└ 吉吉 https://instagram.com/g_i_g_i_0829\n└ Hannah 庭瑋 https://instagram.com/0.4.2.2._\n└ Phoebe 云菲 https://instagram.com/phoebe860621\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Candy 糖糖 https://instagram.com/candy20417\n└ Leilei 蕾蕾 https://instagram.com/leilei_0107\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills0200392\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#SOMI #전소미 #WHATYOUWAITINGFOR\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-10-30T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "#SOMI",
+          "#전소미",
+          "#WHATYOUWAITINGFOR"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M4S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--QNg4PMi9r0k",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "QNg4PMi9r0k",
+      "videoUrl": "https://www.youtube.com/watch?v=QNg4PMi9r0k",
+      "youtube": {
+        "title": "Ariana Grande - everytime / Zoey Choreography",
+        "description": "iDance Studio\nSong / Ariana Grande - everytime\n-\n● Choreography\n└ Zoey https://instagram.com/zoeycho_\n\n● Dancer\n└ 采穎 https://instagram.com/pansy_ho0623\n└ 塔塔 https://instagram.com/dbu_anita\n└ 文綺 https://instagram.com/wenchi_1027\n└ 忻慈 https://instagram.com/hsintzu0829\n└ Annie 宜錦 https://instagram.com/annie1123_\n└ Vian 易芝 https://instagram.com/acat0324\n└ 克拉拉 https://instagram.com/clara62555\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-12-24T11:00:13Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--qy5ycpBKrSI",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "qy5ycpBKrSI",
+      "videoUrl": "https://www.youtube.com/watch?v=qy5ycpBKrSI",
+      "youtube": {
+        "title": "BLACKPINK - 'How You Like That' / Zoey",
+        "description": "iDance Studio\nSong / BLACKPINK - 'How You Like That'\n\n● Dancer\n└ Zoey 卓穎 https://instagram.com/zoeywu_\n└ 羽倢 https://instagram.com/y.uuch__\n└ 怡萱 https://instagram.com/yisyuan.he\n└ 宜紜 https://instagram.com/i7538962000\n└ Debbie 岱葳 https://instagram.com/bae_dev\n└ Doris https://instagram.com/doris.223\n└ Yun 婕筠 https://instagram.com/piao_891010\n└ 冠冠 https://instagram.com/guan_0323\n└ Pei Ju 沛汝 https://instagram.com/peijuc\n└ 佳臻 https://instagram.com/babyee.ee\n└ 俞文 https://instagram.com/yuwenkung\n└ Mandy 孟萱 https://instagram.com/lemon342\n└ Ariel 子妤 https://instagram.com/chutzuyu\n└ 沛蓉 https://instagram.com/_lllalllbllll_\n└ Jolin 雨昊 https://instagram.com/jolinchenn \n└ 昱昀 https://instagram.com/yuyun0912\n└ Phoebe 云菲 https://instagram.com/phoebe860621\n└ Anna https://instagram.com/weiwei703\n└ Mika 韻庭 https://instagram.com/lyud_fly \n└ 斌慧\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills0200392\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#BLACKPINK #블랙핑크 #HowYouLikeThat\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-10-15T11:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "BLACKPINK",
+          "블랙핑크",
+          "HowYouLikeThat"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M59S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--s-Et2fFIIKQ",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "s-Et2fFIIKQ",
+      "videoUrl": "https://www.youtube.com/watch?v=s-Et2fFIIKQ",
+      "youtube": {
+        "title": "Ariana Grande - positions / Zoey Choreography @ArianaGrande",
+        "description": "iDance Studio\nSong / Ariana Grande - positions\n-\n● Choreography\n└ Zoey https://instagram.com/zoeycho_\n\n● Dancer\n└ Chiaobao https://instagram.com/chiaobiiaoao \n└ 玉茹 https://instagram.com/buii_04033\n└ Mei 瀞儀 https://instagram.com/duck92092\n└ 羽倢 https://instagram.com/y.uuch__\n└ Yvonne 千又 https://instagram.com/qianhe_01115\n└ 芭妹 https://instagram.com/8mbei\n└ 媛媛 https://instagram.com/stephaniechi_0328\n└ Astrid 寧恕 https://instagram.com/astridchang0405\n└ Cai 婕筠 https://instagram.com/caiii.yy\n└ 小米 https://instagram.com/sabrina_3.31 \n└ 吉吉 https://instagram.com/g_i_g_i_0829\n└ Hera 欣樺 https://instagram.com/hera.z__\n└ 育瑄 https://instagram.com/xxuan0603\n└ Joanna https://instagram.com/hsuan_93\n└ Tun 虹慧 https://instagram.com/0921_snow\n└ Peipei 培瑜 https://instagram.com/ppchang0316\n└ Hannah 庭瑋 https://instagram.com/0.4.2.2._ \n└ Jing Wen 香香 https://instagram.com/xiang___.xx \n└ QIU PIN YU 黑豬 https://instagram.com/lisa900305\n└ 語柔 https://instagram.com/meixdozly_1017202 \n└ 海苔 https://instagram.com/cheer_anita\n└ Jolin 雨昊 https://instagram.com/jolinchenn\n└ Mika 韻庭 https://instagram.com/lyud_fly\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-04-24T13:00:14Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M57S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--SXitSE9DLyY",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "SXitSE9DLyY",
+      "videoUrl": "https://www.youtube.com/watch?v=SXitSE9DLyY",
+      "youtube": {
+        "title": "IVE 아이브 'Kitsch' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / IVE 아이브 'Kitsch'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Tammy https://instagram.com/tanghsuan\n└ Lily 采蓉 https://instagram.com/_r.zhou_\n└ Sabrina https://instagram.com/jhen_01_12\n└ Anita 塔塔 https://instagram.com/dbu_anita\n└ NJ https://instagram.com/nj0305\n└ Oshia https://instagram.com/tingting850315\n└ 文綺 https://instagram.com/wenchi_1027\n└ 汁液 https://instagram.com/zyi_____\n└ Annie 宜錦 https://instagram.com/annie1123_\n└ 紫爺 https://instagram.com/yiru_carrie\n└ McKayla https://instagram.com/mmkaykay \n└ 芳伃 https://instagram.com/mamie_0317\n└ Clara 克拉拉 https://instagram.com/clara62555\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-06-28T16:00:21Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M23S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--t6T1py7eUpk",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "aaaicek1205",
+        "jchiayu",
+        "aa0947618960",
+        "lenna4726",
+        "clara62555",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "t6T1py7eUpk",
+      "videoUrl": "https://www.youtube.com/watch?v=t6T1py7eUpk",
+      "youtube": {
+        "title": "TWICE \"MOONLIGHT SUNRISE\" / Zoey",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / TWICE \"MOONLIGHT SUNRISE\"\n-\n● Dancer\n└ Zoey @zoeycho_\n└ 小豚 @aliiina_xx\n└ Chi @chihchili\n└ Katrina @aaaicek1205\n└ 金妮 @kristalandkortny\n└ 婷婷 @tinaaaaalee\n└ Olivia @oliviachang0930\n└ 家伃 @jchiayu\n└ 吉吉 @aa0947618960\n└ 記鹿 @dear_deer.__\n└ 姿奕 @zyi____\n└ Lenna雅琳 @lenna4726\n└ Abby 艾比 / @abby28920 \n└ Clara 克啦啦 / @clara62555\n└ Vian 易芝 / @acat0324\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2023-03-31T10:00:12Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M33S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--ufW3OXH1ZgQ",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "acat0324",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "ufW3OXH1ZgQ",
+      "videoUrl": "https://www.youtube.com/watch?v=ufW3OXH1ZgQ",
+      "youtube": {
+        "title": "TWICE \"I CAN'T STOP ME\" / Zoey",
+        "description": "iDance Studio\nSong / TWICE \"I CAN'T STOP ME\"\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Ikki 77 https://instagram.com/linikki\n└ Dolly 多莉 https://instagram.com/du4j\n└ Christine 芸芸 https://instagram.com/yunyun.hyw\n└ 芷吟 https://instagram.com/lin.zhiyin\n└ 羽倢 https://instagram.com/y.uuch__\n└ Sabrina https://instagram.com/sabrina_3.31\n└ Vivian 瑋珊 https://instagram.com/viviaaaanhsu\n└ 克岩 https://instagram.com/bossliao_0402\n└ 亭羽 https://instagram.com/jyvonne9513\n└ 語柔 https://instagram.com/meidoxly_1017202\n└ 育瑄 https://instagram.com/brillianttung\n└ Chiao 喬喬 https://instagram.com/chiao_1025\n└ 思穎 https://instagram.com/kiara12218\n└ Joyce https://instagram.com/joycesky717\n└ Wendy https://instagram.com/xin.0301\n└ Emma https://instagram.com/emma357159\n└ 葦葦 https://instagram.com/11_vicky_24\n└ Phoebe 云菲 https://instagram.com/phoebe860621\n└ 金姍 https://instagram.com/jshan7311\n└ 佳臻 https://instagram.com/babyee.ee\n└ 俞文 https://instagram.com/yuwenkung\n└ 海苔 https://instagram.com/cheer_anima\n└ Andrea 方伶 https://instagram.com/andreaxlox\n└ Vivian 韻庭 https://instagram.com/lyud_fly\n└ CuteWa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324\n└ Abby 艾比 https://instagram.com/abby28920\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Stylist\n└ Cher 巧如 https://instagram.com/kills_smoll28\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2021-03-12T11:00:16Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "TWICE",
+          "Eyeswideopen",
+          "ICANTSTOPME"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M28S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--UyBDd2pVbpk",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118",
+        "acat0324",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "UyBDd2pVbpk",
+      "videoUrl": "https://www.youtube.com/watch?v=UyBDd2pVbpk",
+      "youtube": {
+        "title": "HYOLYN(효린) - SAY MY NAME(쎄마넴) / Zoey",
+        "description": "iDance Studio\nSong / HYOLYN(효린) - SAY MY NAME(쎄마넴)\n-\n● Dancer\n└ Zoey https://instagram.com/zoeywu_\n└ Yun 婕筠 https://instagram.com/piao_891010\n└ 羽倢 https://instagram.com/y.uuch__\n└ 嬿如 https://instagram.com/206amyc\n└ 沛蓉 https://instagram.com/_lllalllbllll_\n└ 晞晞 https://instagram.com/xixi.0118 \n└ 庭瑋 https://instagram.com/0.4.2.2_\n└ 冠冠 https://instagram.com/guan_0323\n└ Mika 韻庭 https://instagram.com/lyud_fly\n└ Cutewa 小蛙 https://instagram.com/cutewa555\n└ Vian 易芝 https://instagram.com/acat0324\n\n● Imaging Team\n└ Yun 哲昀 https://instagram.com/movieup_yun (Image Director)\n└ Bella 貝拉 https://instagram.com/bellayun43 (Production Assistant)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang 威廉 https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#효린 #HYOLYN #SAYMYNAME\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2022-09-28T11:03:10Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M9S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--VRBo0AvRi7E",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118",
+        "lenna4726",
+        "maisie21315",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "VRBo0AvRi7E",
+      "videoUrl": "https://www.youtube.com/watch?v=VRBo0AvRi7E",
+      "youtube": {
+        "title": "LE SSERAFIM (르세라핌) 'HOT' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / LE SSERAFIM (르세라핌) 'HOT'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Lenna 雅琳 https://instagram.com/lenna4726\n└ Vian 夏芝 https://instagram.com/acat0324\n└ 晞晞 https://instagram.com/xixi.0118\n└ Yuki https://instagram.com/_yuki1014\n└ 初初 https://instagram.com/maisie21315\n└ 文綺 https://instagram.com/wenchi_1027\n└ Pin https://instagram.com/pin_910902\n└ 若君 https://instagram.com/chun._.0118\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n#kpop #cover #dance #街舞 #舞蹈\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2025-07-23T11:00:07Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "DanceFilm",
+          "KPOP",
+          "taiwan",
+          "iDance",
+          "cover",
+          "街舞",
+          "舞蹈"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M12S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--x3lrNJb2Ae4",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "xixi.0118",
+        "djbubbletw",
+        "jchiayu",
+        "aa0947618960"
+      ],
+      "hostIds": [],
+      "videoId": "x3lrNJb2Ae4",
+      "videoUrl": "https://www.youtube.com/watch?v=x3lrNJb2Ae4",
+      "youtube": {
+        "title": "IVE 아이브 'Baddie' / Zoey【iDance】",
+        "description": "商業合作 業配相關\n ► souldancedoggy@gmail.com\n\n👉 Support iDance and keep the sexy dance videos coming !\nhttps://www.buymeacoffee.com/iDanceStudio\n👉 支持並贊助iDance 讓更多的性感舞蹈影片持續上線！\nhttps://portaly.cc/iDanceStudio/support\n\n----\niDance Studio\nSong / IVE 아이브 'Baddie'\n-\n● Dancer\n└ Zoey https://instagram.com/zoeycho_\n└ Becca https://instagram.com/r.ebecca_0315\n└ 文綺 https://instagram.com/wenchi_1027\n└ Kathy 元元 https://instagram.com/kathyxia98\n└ Edy https://instagram.com/edycoco_129\n└ 家伃 https://instagram.com/jchiayu\n└ 吉吉 https://instagram.com/aa0947618960\n└ 汁液 https://instagram.com/zyi_____\n└ Kimberly 泡泡 https://instagram.com/djbubbletw\n└ Xixi 晞晞 https://instagram.com/xixi.0118\n\n● Imaging Team\n└ Yun https://instagram.com/movieup_yun (Image Director)\n\n● Makeup Artist\n└ Jolly.Beauty https://instagram.com/jolly.beauty_\n└ 99 https://instagram.com/99.yce___\n\n● Production\n└ Kero Wang https://instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://instagram.com/idancestudiotw\n-\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://instagram.com/idancestudiotw",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2024-02-02T11:00:08Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm",
+          "KPOP"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M18S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-zoeycho--YLLkU2d3BBQ",
+      "recordTitle": "iDance Studio 舞蹈作品",
+      "recordType": "dance-video",
+      "memberIds": [
+        "zoeycho_",
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "YLLkU2d3BBQ",
+      "videoUrl": "https://www.youtube.com/watch?v=YLLkU2d3BBQ",
+      "youtube": {
+        "title": "ITZY - DALLA DALLA / Zoey",
+        "description": "IP Dance Skool SS\n台北市松山區基隆路一段8號14樓\n\n■ 課程報名-官方Line：@ipdanceenter\n■ 場地租借-官方Line：@ipdancespace\n■ 粉絲專頁：https://goo.gl/pmKlqG\n■ Instagram：\nhttps://www.instagram.com/ipdanceskoolss",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2019-05-16T13:42:32Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT2M15S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-mv-buyaoquclub",
       "recordTitle": "黃明志【不要去Club】 Ft. 羅百吉 + Luxy Girls (Official Music Video)",
       "recordType": "group-music",
@@ -2682,6 +4283,873 @@
         ],
         "categoryId": "10",
         "duration": "PT4M32S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-01",
+      "recordTitle": "綜藝大集合",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "1qlQUQ_pRVI",
+      "videoUrl": "https://www.youtube.com/watch?v=1qlQUQ_pRVI",
+      "youtube": {
+        "title": "【綜藝大集合】籃籃揮棒落！？阿龐阿虎前輩與晚輩的爭鬥！？玩水玩了個寂寞🥹 空幻晞出乎意料的年紀！？瓜哥跳舞脖子痛舞！？ 郭忠祐全村的希望是你！？余思達婚後好拼命🥺台南安南 2025.5.4",
+        "description": "主持人：#胡瓜 #阿翔 #籃籃 #郭忠祐 #賴慧如\n本集來賓：#阿龐 #余思達 #阿虎 #馬丁 #宜芳 #YAMI #小楓 #幻晞\n\n00:00:00 精彩搶先看\n00:05:13 布袋撞元郎－籃籃、賴慧如\n00:06:47 布袋撞元郎－阿龐、阿虎\n00:19:46 籃籃隊驚險獲勝\n00:36:25 倒水一遊－阿龐、余思達、YAMI、小楓、幻晞\n00:42:36 瓜哥的脖子舞\n00:45:31 幸福外婆橋－宜芳、宜芳、余思達、小楓\n00:48:59 幸福外婆橋－馬丁、郭忠祐、幻晞、YAMI\n01:03:15 新東國中跳繩隊\n01:08:36 跳繩挑戰賽－余思達、郭忠祐、阿龐\n01:12:22 跳繩挑戰賽－阿龐、余思達、阿虎、馬丁、宜芳、YAMI、小楓、幻晞\n01:26:44 誰最腳滑 －余思達\n\n\n以上節目由安美諾美白修護霜冠名贊助播出\n\n❣️5週讓妳好看！ #安美諾美白修護霜\n✔美白✔淡斑✔撫紋✔保濕✔抗老\n❣️全館優惠詳情：https://amiino.vip/x1wN9\n\n\n🔶《綜藝大集合 正片》\n【週一 12：15】https://youtube.com/playlist?list=PLi0ZZWlxtL4HAiQjwZ6djimZBm7uW8jOf\n🔶《大集合精華》\n【週四 19：00】https://youtube.com/playlist?list=PLi0ZZWlxtL4EtB60wFzSwvKnLSjauwzJe",
+        "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+        "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+        "publishedAt": "2025-05-05T04:15:01Z",
+        "tags": [
+          "胡瓜",
+          "阿翔",
+          "籃籃",
+          "郭忠祐",
+          "賴慧如",
+          "米威",
+          "Eason",
+          "阿本",
+          "曾芑豪",
+          "妖嬌",
+          "宜芳",
+          "塵疑雲",
+          "小Call"
+        ],
+        "categoryId": "24",
+        "duration": "PT1H30M16S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-02",
+      "recordTitle": "綜藝大集合",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "YrNxg8elswc",
+      "videoUrl": "https://www.youtube.com/watch?v=YrNxg8elswc",
+      "youtube": {
+        "title": "【綜藝大集合】瓜哥新遊戲翻車暴怒！？跟董哥有這麼癡呆嗎哭笑不得？看板球星梁家榮到現場！？居然是靠大集合維生的忠實粉絲全力轟 轟轟轟轟~~籃籃一次過瓜哥送套房！？桃園中壢 2025.11.30",
+        "description": "主持人：#胡瓜 #阿翔 #籃籃 #郭忠祐 #賴慧如 \n本集來賓：#董至成 #李競 #Rock #米威 #宜芳 #金淵珍 #楊淨宇 #幻晞 \n\n00:00:00 精彩搶先看\n00:04:09 移動翹翹板－胡瓜\n00:05:08 移動翹翹板－董至成\n00:11:20 郭忠祐改姓謝！？\n00:19:14 搖滾大四喜－胡瓜 + 賴慧如 \n00:21:53 搖滾大四喜－阿翔 + 幻晞\n00:23:44 搖滾大四喜－宜芳 + 米威\n00:27:19 溜溜球分海－胡瓜 +董至成\n00:39:12 趣味跑壘大賽－董至成+金淵珍+幻晞 \n00:49:40 趣味跑壘大賽－RocK+宜芳+楊淨宇\n01:00:01 百尺竿頭－楊淨宇\n01:02:43 百尺竿頭－米威\n01:06:36 百尺竿頭－李競\n01:09:13 百尺竿頭－Rock\n01:10:09 百尺竿頭－郭忠祐\n01:22:24 建醮立牌樓－李競\n01:23:42 建醮立牌樓－郭忠祐\n01:27:00 建醮立牌樓－籃籃\n\n以上節目由安美諾美白修護霜冠名贊助播出\n\n❣️5週讓妳好看！ #安美諾美白修護霜\n✔美白✔淡斑✔撫紋✔保濕✔抗老\n❣️全館優惠詳情：https://amiino.vip/x1wN9\n\n\n🔶《綜藝大集合 正片》\n【週一 12：15】https://youtube.com/playlist?list=PLi0ZZWlxtL4HAiQjwZ6djimZBm7uW8jOf\n🔶《大集合精華》\n【週四 19：00】https://youtube.com/playlist?list=PLi0ZZWlxtL4EtB60wFzSwvKnLSjauwzJe\n\n#綜藝大集合 #zhongyidajihe #综艺大集合 #综艺大集会 #大集合",
+        "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+        "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+        "publishedAt": "2025-12-01T04:15:03Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT1H29M27S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-03",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "jgH6LLJ_p2E",
+      "videoUrl": "https://www.youtube.com/watch?v=jgH6LLJ_p2E",
+      "youtube": {
+        "title": "【會員專屬】這兩套比基尼不看整年白看！！",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n\n相關合作邀約請洽➡️dingyuwang@howkan.com.tw\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-08-27T06:50:00Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT3M57S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-04",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "9blz59xPChk",
+      "videoUrl": "https://www.youtube.com/watch?v=9blz59xPChk",
+      "youtube": {
+        "title": "【東的衣褲優】(無刪減片段版) 今夏最高潮！！比基尼大賞保證一直狂按暫停鍵！！#張立東#Mika #幻晞#東東隆咚鏘",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n\n相關合作邀約請洽➡️dingyuwang@howkan.com.tw\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-11-12T06:14:25Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT18M35S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-05",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "cLghIj3Q-ZA",
+      "videoUrl": "https://www.youtube.com/watch?v=cLghIj3Q-ZA",
+      "youtube": {
+        "title": "【王牌經紀人】假面閨密當場決裂？！直接在徵選現場互扯內衣？！ 三個諧咖從頭吵到尾！！#張立東 #王牌經紀人 #zoey #幻晞 #斐棋",
+        "description": "💥這集不看整季白看💥\n🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n請大家幫忙粉絲熱推喔~~感謝\n\n相關合作邀約請洽➡️dingyuwang@howkan.com.tw\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-06-18T10:00:13Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT30M57S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-06",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "I1sIOOFNU_M",
+      "videoUrl": "https://www.youtube.com/watch?v=I1sIOOFNU_M",
+      "youtube": {
+        "title": "【來去婆家】立東認證比多慧本人漂亮的台版李多慧！？胸前大開側面全裸的超猛戰服！！姊妹鬩牆為了贏直接撲了上去！？#張立東 #晞晞",
+        "description": "🔥超ㄎㄧㄤ少女節目上大談自己被捅進去？！\n🔥luxy girls成員家裡都不超過10坪？！\n🔥性感舞蹈搭配天籟歌聲，如此完美的女友哪裡找？！\n\n🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n幻晞IG：xixi.0118\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-08-14T10:00:33Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT14M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-07",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "rX2yY2ikAkk",
+      "videoUrl": "https://www.youtube.com/watch?v=rX2yY2ikAkk",
+      "youtube": {
+        "title": "【會員專屬】讓人血脈噴張的半裸睡衣！！遊走在黃標邊緣的會員專屬福利！！",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n幻晞IG：xixi.0118\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2025-08-14T08:30:20Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT2M18S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-08",
+      "recordTitle": "東東隆咚鏘",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "-VbQyxUR9PU",
+      "videoUrl": "https://www.youtube.com/watch?v=-VbQyxUR9PU",
+      "youtube": {
+        "title": "馬年都給我動起來！！馬的好累運會登場！！誰才是馬年最強的身體？！#張立東 #安娜 #幻晞 #語萱",
+        "description": "🥰趕緊加入頻道會員，成為忠實東粉，會員專屬🥰\n加入頻道會員：https://www.youtube.com/channel/UCBKyaH1-TpSB7m_xE0BojYg/join\n\n安娜IG：anna0205chen_\n幻晞IG：xixi.0118\n語萱IG：judyxu.813\n\n1️⃣按讚2️⃣留言3️⃣加入會員 就有機會抽 Zoey 個人毛巾\n抽獎報名表單🙋‍♂️\nhttps://forms.gle/aYiiBT3pnkgoCgSw6\n\n相關合作邀約請洽➡️supreme720830@gmail.com\n經紀人小明➡️0915907037\nIG：  / leoleo917  \nFB：  / changlitung  \nTikTok：  / ucbkyah1-tpsb7m_xe0bojyg",
+        "channelTitle": "東東隆咚鏘",
+        "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+        "publishedAt": "2026-02-19T10:00:00Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT18M22S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-09",
+      "recordTitle": "百變智多星",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "qfYUSKy4Xv4",
+      "videoUrl": "https://www.youtube.com/watch?v=qfYUSKy4Xv4",
+      "youtube": {
+        "title": "20250317百變智多星-啦啦隊女孩 Luxy Girls(泡泡 Zoey Natali 夏芝 晞晞 小蛙)",
+        "description": "本集來賓：\n泡泡、Zoey、Natali、夏芝、晞晞、小蛙\n=================================\n⭐️ #看MUCH瘋港劇 ⭐️\n📌請鎖定CH38年代MUCH台\nhttps://www.facebook.com/SomuchTV\n=================================\n👉訂閱、關注百變智多星，才不會錯過更多精彩的內容喔👈\n📌Facebook臉書：\nhttps://pse.is/5jhplh\n📌Instagram：\nhttps://pse.is/5jhpns",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2025-03-17T14:00:06Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "泡泡",
+          "Zoey",
+          "Natali",
+          "夏芝",
+          "晞晞",
+          "小蛙"
+        ],
+        "categoryId": "23",
+        "duration": "PT47M57S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-10",
+      "recordTitle": "百變智多星",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "_z6Yj7FmopU",
+      "videoUrl": "https://www.youtube.com/watch?v=_z6Yj7FmopU",
+      "youtube": {
+        "title": "20261124電視播出📺★網路首播在20261204★ 百變智多星-Luxy Girls (舒子晨 幻晞 Qiyana Zoey  夏芝 小蛙)",
+        "description": "本集來賓:\n舒子晨、幻晞、Qiyana、Zoey、夏芝、小蛙\n=================================\n⭐️ #看MUCH瘋港劇 ⭐️\n📌請鎖定CH38年代MUCH台\nhttps://www.facebook.com/SomuchTV\n=================================\n👉訂閱、關注百變智多星，才不會錯過更多精彩的內容喔👈\n📌Facebook臉書：\nhttps://pse.is/5jhplh\n📌Instagram：\nhttps://pse.is/5jhpns",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2026-12-04T14:00:09Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "舒子晨",
+          "幻晞",
+          "Qiyana",
+          "Zoey",
+          "夏芝",
+          "小蛙"
+        ],
+        "categoryId": "23",
+        "duration": "PT47M31S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-11",
+      "recordTitle": "百變智多星",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "PkRvFXPiSmU",
+      "videoUrl": "https://www.youtube.com/watch?v=PkRvFXPiSmU",
+      "youtube": {
+        "title": "20260825 百變智多星-剛學打扮多荒謬 (舒子晨 幻晞 夏芝 曉帆 穎樂 KIRA)",
+        "description": "本集來賓：\n舒子晨、幻晞、夏芝、曉帆、穎樂、KIRA\n=================================\n⭐️ #看MUCH瘋港劇 ⭐️\n📌請鎖定CH38年代MUCH台\nhttps://www.facebook.com/SomuchTV\n=================================\n👉訂閱、關注百變智多星，才不會錯過更多精彩的內容喔👈\n📌Facebook臉書：\nhttps://pse.is/5jhplh\n📌Instagram：\nhttps://pse.is/5jhpns",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2026-08-25T14:00:06Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "舒子晨",
+          "幻晞",
+          "夏芝",
+          "曉帆",
+          "穎樂",
+          "KIRA"
+        ],
+        "categoryId": "23",
+        "duration": "PT47M47S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-12",
+      "recordTitle": "威廉沈歡樂送",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "26d1VtlNmXg",
+      "videoUrl": "https://www.youtube.com/watch?v=26d1VtlNmXg",
+      "youtube": {
+        "title": "[SUB]直擊啦啦隊正妹後台私密處？！行李箱竟藏謎之棒狀物？女孩手機相簿更狂？林襄リンシャン、沈玉琳大吃驚！ 威廉沈歡樂送【網路獨家EP160】20240405 #台湾チア",
+        "description": "本集來賓：#林襄@95_mizuki_tw #リンシャン、#LuxyGirls、#MuseGirls\n\n「禮物大接力，把愛傳下去！」每集來賓收到外送的禮物後，必須陪威廉沈再尋找一份新的禮物，送給下一集的來賓。\n《#威廉沈歡樂送》YouTube頻道 每週五晚間9點\n🛵《威廉沈歡樂送》YouTube▶️https://bit.ly/35WUOoO\n\n「地表最震撼」組合！當#荒謬大師沈玉琳 遇上 #瘋瘋貴婦Melody，擦出你意想不到的火花！\n《#11點熱吵店》每週一至週五晚間11點 TVBS 42歡樂台／TVBS精采台／TVBS-Asia\n🍳《11點熱吵店》YouTube▶️https://bit.ly/3hkpwvV\n\n🍳《11點熱吵店》官方粉絲團▶️https://www.facebook.com/chopchopshow\n🍳《11點熱吵店》官方Instagram▶️https://www.instagram.com/chopchopshow07/\n🍳TVBS官方網站▶️https://www.tvbs.com.tw/\n🍳TVBS節目表▶️https://schedule.tvbs.com.tw/entertainment/",
+        "channelTitle": "威廉沈歡樂送",
+        "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+        "publishedAt": "2024-04-05T13:00:07Z",
+        "tags": [
+          "TVBS",
+          "煽色腥",
+          "11點熱吵店",
+          "11點熱炒店",
+          "沈玉琳",
+          "美食",
+          "旅遊",
+          "美妝保養",
+          "荒謬大師",
+          "威廉沈歡樂送",
+          "威廉沈",
+          "外送",
+          "中天",
+          "中天電視",
+          "中天關台",
+          "中天新聞",
+          "中天主播",
+          "中天新聞直播",
+          "中天綜合台",
+          "中天娛樂台",
+          "小明星大跟班",
+          "我愛小明星大跟班",
+          "吳宗憲",
+          "吳姍儒",
+          "同學來了",
+          "麻辣天后傳",
+          "來去CHECK IN",
+          "康熙來了",
+          "康熙經典",
+          "育涵",
+          "巫苡萱",
+          "咪雅",
+          "詹子晴",
+          "林莎",
+          "紀卜心",
+          "蕾拉",
+          "元元",
+          "茉晶",
+          "薔薔",
+          "藍星蕾",
+          "Albee",
+          "籃籃",
+          "小鈅",
+          "倪暄",
+          "陳爾冬",
+          "沐雨柔",
+          "琳妲",
+          "粿粿",
+          "黃鐙輝",
+          "阿樂",
+          "羚小鹿",
+          "黃沐妍",
+          "林襄",
+          "梓梓",
+          "劉心語",
+          "鬼鬼",
+          "曾甜",
+          "正妹",
+          "美女",
+          "啦啦隊",
+          "桃猿",
+          "樂天",
+          "孟潔",
+          "派派",
+          "林可",
+          "肝連",
+          "筠熹",
+          "張家瑋",
+          "菲菲",
+          "短今",
+          "艾融",
+          "安希",
+          "JKF",
+          "綜藝大熱門",
+          "綜藝玩很大",
+          "娛樂星世界",
+          "虎牙",
+          "伊伊",
+          "步步",
+          "希希",
+          "秀秀子",
+          "若潼",
+          "穎樂",
+          "樂天女孩",
+          "富邦悍將",
+          "青春少女",
+          "優質頻道",
+          "健康節目",
+          "Mizuki",
+          "台湾チア",
+          "岱縈",
+          "棒球",
+          "孫生",
+          "りんしゃん",
+          "リンシャン",
+          "溫泉",
+          "野溪溫泉",
+          "舒舒",
+          "舒二魚",
+          "混血",
+          "混血正妹",
+          "重機",
+          "女神",
+          "米亞",
+          "嬋柔",
+          "奶昔",
+          "富邦",
+          "比基尼",
+          "泳裝",
+          "電豹女",
+          "蘿拉",
+          "釣蝦女神",
+          "Pilots Crew",
+          "嘎琳",
+          "鈴木富実奈",
+          "LuxyGirls"
+        ],
+        "categoryId": "24",
+        "duration": "PT24M41S",
+        "defaultLanguage": "zh",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-13",
+      "recordTitle": "威廉沈歡樂送",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "46UOwRvvOLQ",
+      "videoUrl": "https://www.youtube.com/watch?v=46UOwRvvOLQ",
+      "youtube": {
+        "title": "[SUB]女女互洗熱舞秀！晞晞完美詮釋純慾系比基尼？林襄リンシャン可愛感男友視角！ 威廉沈歡樂送【網路獨家EP170】20240614 #台湾チア",
+        "description": "本集來賓：#林襄 @95_mizuki_tw #リンシャン、#晞晞 \n\n「禮物大接力，把愛傳下去！」每集來賓收到外送的禮物後，必須陪威廉沈再尋找一份新的禮物，送給下一集的來賓。\n《#威廉沈歡樂送》YouTube頻道 每週五晚間9點\n🛵《威廉沈歡樂送》YouTube▶️https://bit.ly/35WUOoO\n\n「地表最震撼」組合！當#荒謬大師沈玉琳 遇上 #瘋瘋貴婦Melody，擦出你意想不到的火花！\n《#11點熱吵店》每週一至週五晚間11點 TVBS 42歡樂台／TVBS精采台／TVBS-Asia\n🍳《11點熱吵店》YouTube▶️https://bit.ly/3hkpwvV\n\n🍳《11點熱吵店》官方粉絲團▶️https://www.facebook.com/chopchopshow\n🍳《11點熱吵店》官方Instagram▶️https://www.instagram.com/chopchopshow07/\n🍳TVBS官方網站▶️https://www.tvbs.com.tw/\n🍳TVBS節目表▶️https://schedule.tvbs.com.tw/entertainment/",
+        "channelTitle": "威廉沈歡樂送",
+        "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+        "publishedAt": "2024-06-14T13:00:07Z",
+        "tags": [
+          "TVBS",
+          "煽色腥",
+          "11點熱吵店",
+          "11點熱炒店",
+          "沈玉琳",
+          "美食",
+          "旅遊",
+          "美妝保養",
+          "荒謬大師",
+          "威廉沈歡樂送",
+          "威廉沈",
+          "外送",
+          "中天",
+          "中天電視",
+          "中天關台",
+          "中天新聞",
+          "中天主播",
+          "中天新聞直播",
+          "中天綜合台",
+          "中天娛樂台",
+          "小明星大跟班",
+          "我愛小明星大跟班",
+          "吳宗憲",
+          "吳姍儒",
+          "同學來了",
+          "麻辣天后傳",
+          "來去CHECK IN",
+          "康熙來了",
+          "康熙經典",
+          "育涵",
+          "巫苡萱",
+          "咪雅",
+          "詹子晴",
+          "林莎",
+          "紀卜心",
+          "蕾拉",
+          "元元",
+          "茉晶",
+          "薔薔",
+          "藍星蕾",
+          "Albee",
+          "籃籃",
+          "小鈅",
+          "倪暄",
+          "陳爾冬",
+          "沐雨柔",
+          "琳妲",
+          "粿粿",
+          "黃鐙輝",
+          "阿樂",
+          "羚小鹿",
+          "黃沐妍",
+          "林襄",
+          "梓梓",
+          "劉心語",
+          "鬼鬼",
+          "曾甜",
+          "正妹",
+          "美女",
+          "啦啦隊",
+          "桃猿",
+          "樂天",
+          "孟潔",
+          "派派",
+          "林可",
+          "肝連",
+          "筠熹",
+          "張家瑋",
+          "菲菲",
+          "短今",
+          "艾融",
+          "安希",
+          "JKF",
+          "綜藝大熱門",
+          "綜藝玩很大",
+          "娛樂星世界",
+          "虎牙",
+          "伊伊",
+          "步步",
+          "希希",
+          "秀秀子",
+          "若潼",
+          "穎樂",
+          "樂天女孩",
+          "富邦悍將",
+          "青春少女",
+          "優質頻道",
+          "健康節目",
+          "教育意義",
+          "Mizuki",
+          "台湾チア",
+          "岱縈",
+          "棒球",
+          "Wendy",
+          "孫生",
+          "りんしゃん",
+          "リンシャン"
+        ],
+        "categoryId": "24",
+        "duration": "PT22M51S",
+        "defaultLanguage": "zh",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-14",
+      "recordTitle": "威廉沈歡樂送",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "4LpGtJ23wLE",
+      "videoUrl": "https://www.youtube.com/watch?v=4LpGtJ23wLE",
+      "youtube": {
+        "title": "[SUB]LuxyGirls被玩壞了？球池搶襪混戰她遭後面偷襲？遊戲王舒子晨被壓制了？ 威廉沈歡樂送【網路獨家EP197】20241220 #台湾チア",
+        "description": "來賓：#舒子晨 #Zoey #克啦啦 #小蛙 #雪莉 #晞晞  @LUXYGIRLSTAIWANofficial  \n\n「禮物大接力，把愛傳下去！」每集來賓收到外送的禮物後，必須陪威廉沈再尋找一份新的禮物，送給下一集的來賓。\n《#威廉沈歡樂送》YouTube頻道 每週五晚間9點\n🛵《威廉沈歡樂送》YouTube▶️https://bit.ly/35WUOoO\n\n「地表最震撼」組合！當#荒謬大師沈玉琳 遇上 #瘋瘋貴婦Melody，擦出你意想不到的火花！\n《#11點熱吵店》每週一至週五晚間11點 TVBS 42歡樂台／TVBS精采台／TVBS-Asia\n🍳《11點熱吵店》YouTube▶️https://bit.ly/3hkpwvV\n\n🍳《11點熱吵店》官方粉絲團▶️https://www.facebook.com/chopchopshow\n🍳《11點熱吵店》官方Instagram▶️https://www.instagram.com/chopchopshow07/\n🍳TVBS官方網站▶️https://www.tvbs.com.tw/\n🍳TVBS節目表▶️https://schedule.tvbs.com.tw/entertainment/",
+        "channelTitle": "威廉沈歡樂送",
+        "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+        "publishedAt": "2024-12-20T13:00:06Z",
+        "tags": [
+          "TVBS",
+          "煽色腥",
+          "11點熱吵店",
+          "11點熱炒店",
+          "沈玉琳",
+          "美食",
+          "旅遊",
+          "美妝保養",
+          "荒謬大師",
+          "威廉沈歡樂送",
+          "威廉沈",
+          "外送",
+          "中天",
+          "中天電視",
+          "中天關台",
+          "中天新聞",
+          "中天主播",
+          "中天新聞直播",
+          "中天綜合台",
+          "中天娛樂台",
+          "小明星大跟班",
+          "我愛小明星大跟班",
+          "吳宗憲",
+          "吳姍儒",
+          "同學來了",
+          "麻辣天后傳",
+          "來去CHECK IN",
+          "康熙來了",
+          "康熙經典",
+          "育涵",
+          "巫苡萱",
+          "咪雅",
+          "詹子晴",
+          "林莎",
+          "紀卜心",
+          "蕾拉",
+          "元元",
+          "茉晶",
+          "薔薔",
+          "藍星蕾",
+          "Albee",
+          "籃籃",
+          "小鈅",
+          "倪暄",
+          "陳爾冬",
+          "沐雨柔",
+          "琳妲",
+          "粿粿",
+          "阿樂",
+          "羚小鹿",
+          "黃沐妍",
+          "林襄",
+          "梓梓",
+          "劉心語",
+          "鬼鬼",
+          "曾甜",
+          "正妹",
+          "美女",
+          "啦啦隊",
+          "桃猿",
+          "樂天",
+          "孟潔",
+          "派派",
+          "林可",
+          "肝連",
+          "筠熹",
+          "張家瑋",
+          "菲菲",
+          "短今",
+          "艾融",
+          "安希",
+          "JKF",
+          "綜藝大熱門",
+          "綜藝玩很大",
+          "娛樂星世界",
+          "虎牙",
+          "伊伊",
+          "步步",
+          "希希",
+          "秀秀子",
+          "若潼",
+          "穎樂",
+          "樂天女孩",
+          "富邦悍將",
+          "青春少女",
+          "優質頻道",
+          "健康節目",
+          "教育意義",
+          "Mizuki",
+          "台湾チア",
+          "岱縈",
+          "棒球",
+          "Wendy",
+          "孫生",
+          "りんしゃん",
+          "リンシャン",
+          "女神",
+          "台鋼",
+          "味全龍",
+          "統一",
+          "中信",
+          "富邦",
+          "赤鬼伯伯",
+          "李多慧",
+          "이다혜",
+          "李雅英",
+          "이아영",
+          "安芝儇",
+          "안지현",
+          "邊荷律",
+          "변하율",
+          "LuxyGirls",
+          "舒子晨",
+          "雪莉",
+          "小蛙",
+          "晞晞",
+          "克啦啦",
+          "Zoey"
+        ],
+        "categoryId": "24",
+        "duration": "PT19M53S",
+        "defaultLanguage": "zh",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-15",
+      "recordTitle": "ㄟˊ猜不到吧 !",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "CloipOlWZGo",
+      "videoUrl": "https://www.youtube.com/watch?v=CloipOlWZGo",
+      "youtube": {
+        "title": "【ㄟˊ猜不到吧 ! 】我緯NBA瘋狂 來看比賽拿大獎  | 2024.12.11 Feat . 幻晞、張立東、梁赫群、劉孟竹",
+        "description": "#NBA #美國職籃 #ㄟ猜不到吧 #緯來體育台\n\n\n追蹤 訂閱 緯來體育台相關平台讓你體育消息不間斷\n更多好康有趣的都在這 !\n\n✎緯來體育台Instagram【https://bit.ly/2MdtZqq 】\n✎緯來體育台官方粉絲團【https://www.facebook.com/vlsports 】\n✎緯來體育台LINE官方帳號【https://goo.gl/bb7hsc 】\n✎緯來體育台YouTube頻道【https://goo.gl/kEcPb9 】\n✎緯來體育台Twitch頻道一台【 https://twitch.tv/vlsportofficial 】\n✎緯來體育台Twitch頻道二台【 https://twitch.tv/vlsportofficial1】",
+        "channelTitle": "緯來體育台",
+        "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+        "publishedAt": "2024-12-11T05:49:25Z",
+        "tags": [
+          "緯來體育台",
+          "NBA",
+          "MLB",
+          "中華職棒",
+          "中信兄弟",
+          "味全龍",
+          "樂天桃猿",
+          "富邦悍將",
+          "統一獅",
+          "CPBL",
+          "F1",
+          "棒球",
+          "籃球",
+          "亞運",
+          "體育新聞",
+          "緯來運動STUDIO",
+          "T1",
+          "瓊斯盃",
+          "U12",
+          "U18",
+          "世界棒球經典賽",
+          "亞洲棒球錦標賽",
+          "羽球",
+          "網球",
+          "緯來精采台",
+          "緯來電視網",
+          "緯來",
+          "張立群",
+          "張暘",
+          "李秉昇",
+          "高爾夫球",
+          "體操",
+          "撞球",
+          "跳水",
+          "跆拳道",
+          "柔道",
+          "國際賽事",
+          "國內賽事"
+        ],
+        "categoryId": "17",
+        "duration": "PT34M51S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-16",
+      "recordTitle": "GM冠名播出",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "LCaMmrB4h_M",
+      "videoUrl": "https://www.youtube.com/watch?v=LCaMmrB4h_M",
+      "youtube": {
+        "title": "Luxy Girls晞晞來了! | 小胡福利企劃：這樣追女生真的有用? ft@雨都玫瑰 | 公開版",
+        "description": "👤加入本頻道會員: https://www.youtube.com/channel/UCyUqsKwOoZjLDIvOZXvrLsw/join\nℹ️IG 🔍 gmsohandsome\n💰透過小額贊助讓你的留言出現在GM的影片裡 👉 https://p.ecpay.com.tw/8B33A37",
+        "channelTitle": "GM冠名播出",
+        "channelId": "UCyUqsKwOoZjLDIvOZXvrLsw",
+        "publishedAt": "2026-03-21T11:51:01Z",
+        "tags": [
+          "籃球公道伯",
+          "桃園李敏鎬"
+        ],
+        "categoryId": "17",
+        "duration": "PT26M31S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-xixi-program-17",
+      "recordTitle": "型男大主廚",
+      "recordType": "program",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "hostIds": [],
+      "videoId": "4REpcxAh3xM",
+      "videoUrl": "https://www.youtube.com/watch?v=4REpcxAh3xM",
+      "youtube": {
+        "title": "KAI主廚回型男客座助攻！5道超經典韓式料理 一根嫩豆腐弄倒全部人 城城做的鍋被大家嫌棄超好笑｜型男大主廚 20260225｜KAI 夏芝 幻晞 Nicole 雪莉",
+        "description": "🍴各節重點🍴\n00:00 開頭\n05:12 指定菜接力賽 - 韓式糖醋肉\n09:08 第一棒 雪莉 VS KAI\n13:18 第二棒 Nicole VS 幻晞\n17:11 第三棒 阿城伯 VS 夏芝\n19:36 第四棒 KAI VS 卓小美\n21:03 試吃時間\n22:52 盲選PASS賽\n24:11 Nicole - 泡菜炒豬肉 KAI - 泡菜炒豬肉\n26:11 幻晞 - 韓式泡菜煎餅\n26:51 阿城伯 - 韓式豬肉嫩豆腐鍋\n31:32 卓小美 - 韓式豬肉嫩豆腐鍋\n37:43 成品試吃\n41:35 工商服務時間\n42:128 下集預告\n\nAIGC高效影音製作 品牌脫穎而出 減少50%成本 提升200%製作速度👉👉https://m.aiurl.tw/tuxo8\n三立新聞網APP👉https://m.aiurl.tw/t4xdk\n更多娛樂新聞👉https://m.aiurl.tw/62xov\n\n#型男大主廚 #美食 #料理節目 #料理 #綜藝\n#曾國城 #卓文萱 #詹姆士 #吳秉承\n喜歡型男的朋友們大家可以在下面留言～😊😊\n有什麼問題小編盡量回答！\n不過大家可以減少人身攻擊或政治方面的留言喔⛔️⛔️\n\n晚上7點 三立都會台CH30 首播\n晚上8點 YouTube全集上架 https://www.youtube.com/channel/UCs2zOG_RpVt6yOSHTfWKEXw\n\n訂閱我們就是現在 - https://goo.gl/JpxYC4 \n按讚消息不漏接 - https://www.facebook.com/twcookingshow/\n最後一關IG追蹤敢敢追 - http://bit.ly/2MHKdqJ",
+        "channelTitle": "型男大主廚 Stylish Man - The Chef",
+        "channelId": "UCs2zOG_RpVt6yOSHTfWKEXw",
+        "publishedAt": "2026-02-25T12:00:06Z",
+        "tags": [
+          "dishes",
+          "recipe",
+          "food",
+          "cook",
+          "home",
+          "made",
+          "DIY",
+          "how-to",
+          "easy",
+          "張秋永",
+          "曾國城",
+          "五熊",
+          "卓文萱",
+          "阿基師",
+          "詹姆士",
+          "夏于喬",
+          "郭主義",
+          "吳秉承",
+          "三立都會台",
+          "型男大主廚",
+          "食尚玩家",
+          "KAI",
+          "米澤",
+          "阿明師",
+          "邱寶郎",
+          "寶寶師傅",
+          "陳佑昇",
+          "Jerry",
+          "MAX",
+          "料理之王",
+          "foodie",
+          "chef",
+          "廚師",
+          "料理",
+          "美食"
+        ],
+        "categoryId": "24",
+        "duration": "PT43M51S",
         "defaultLanguage": "zh-TW",
         "liveBroadcastContent": "none"
       }
