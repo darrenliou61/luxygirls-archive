@@ -36,41 +36,6 @@
     "image": "https://statics.mnews.tw/images/f02c295c-a558-48d5-aaf5-2b8fcf091394.jpg"
   },
   {
-    "id": "media-20260216-y2k-party",
-    "title": "LuxyGirls｜Y2K 舞池派對",
-    "type": "官方影音",
-    "date": "2026-02-16",
-    "platform": "YouTube",
-    "url": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-    "description": "LuxyGirls 官方舞蹈／派對影音。",
-    "memberIds": [
-      "zoeycho_"
-    ],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=s6ar12AcnhU"
-    ],
-    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg"
-  },
-  {
-    "id": "media-20260222-behind-scenes",
-    "title": "公主們私底下的樣子原來是...｜幕後花絮",
-    "type": "官方影音",
-    "date": "2026-02-22",
-    "platform": "YouTube",
-    "url": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
-    "description": "LuxyGirls 官方幕後花絮。",
-    "memberIds": [
-      "zoeycho_",
-      "jchiayu"
-    ],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=BhWMWCCcoWw"
-    ],
-    "image": "https://img.youtube.com/vi/BhWMWCCcoWw/hqdefault.jpg"
-  },
-  {
     "id": "media-20230302-setn-interview",
     "title": "獨家／干擾罰球挨轟！啦啦隊首露臉重現一字馬　30字開嗆不忍了",
     "type": "新聞專訪",
@@ -398,69 +363,5 @@
     "sources": [
       "https://news.tvbs.com.tw/entertainment/2058023"
     ]
-  },
-  {
-    "id": "media-20250807-luxy-whitehouse-ep1",
-    "title": "EP1｜原來我一直被操控？渣男 PUA 語錄大公開｜Luxy黑白宮",
-    "type": "官方影音",
-    "date": "2025-08-07",
-    "platform": "YouTube｜LuxyGirls 官方頻道",
-    "url": "https://www.youtube.com/watch?v=0Gbf3zRHq0Y",
-    "description": "《Luxy黑白宮》第一集完整影片，主題為感情關係與 PUA 經驗分享。",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=0Gbf3zRHq0Y"
-    ],
-    "image": "https://img.youtube.com/vi/0Gbf3zRHq0Y/hqdefault.jpg"
-  },
-  {
-    "id": "media-20251006-luxy-whitehouse-ep3",
-    "title": "EP3｜女團內褲都不穿直接上台？最驚嚇的後台特輯｜Luxy黑白宮",
-    "type": "官方影音",
-    "date": "2025-10-06",
-    "platform": "YouTube｜LuxyGirls 官方頻道",
-    "url": "https://www.youtube.com/watch?v=myA782d_rYg",
-    "description": "《Luxy黑白宮》第三集，分享團體演出及後台發生的趣事。",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=myA782d_rYg"
-    ],
-    "image": "https://img.youtube.com/vi/myA782d_rYg/hqdefault.jpg"
-  },
-  {
-    "id": "media-20260919-luxy-whitehouse-ep4",
-    "title": "練習生？啦啦隊真實情況｜誰是最強女高音？｜Luxy黑白宮",
-    "type": "官方影音",
-    "date": "2026-09-19",
-    "platform": "YouTube｜LuxyGirls 官方頻道",
-    "url": "https://www.youtube.com/watch?v=NllQ_TmE8kU",
-    "description": "《Luxy黑白宮》節目影片，內容包含成員練習生經驗、歌唱與團體工作分享。",
-    "memberIds": [],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=NllQ_TmE8kU"
-    ],
-    "image": "https://img.youtube.com/vi/NllQ_TmE8kU/hqdefault.jpg"
-  },
-  {
-    "id": "media-20200530-idance-luxygirls",
-    "title": "iDance Studio X LuxyGirls",
-    "type": "官方影音",
-    "date": "2020-05-30",
-    "platform": "YouTube",
-    "url": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
-    "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。說明欄 Dancer 名單包含泡泡、Becca、克拉拉等成員；Zoey 列於 Choreography，僅記錄編舞身分。",
-    "memberIds": [
-      "djbubbletw",
-      "becca_ting",
-      "clara62555"
-    ],
-    "eventIds": [],
-    "sources": [
-      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
-    ],
-    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg"
   }
 ]
