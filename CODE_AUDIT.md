@@ -278,3 +278,10 @@
 - 其餘指定作品依使用者名單更新；2023-09-17 Nicole Choreography 保留 Nicole 的編舞作品歸屬，依新規則不額外推定其他舞者成員。
 - 修正後資料：`works.json` 96 筆、`media.json` 29 筆；作品成員關聯 185 筆，17 位成員有作品關聯、5 位尚無作品關聯。
 - YouTube audit 需在本次資料更新後重新產生，以同步成員關聯快照；在 audit 完成前，不宣稱 audit 已同步。
+
+
+## 2026-12-15｜移除 TOBII〈BANANA〉舞蹈翻跳
+
+- 依指示自 `works.json` 刪除 `work-qiyana-banana`（TOBII〈BANANA〉舞蹈翻跳，原日期 2026-05-18，原成員關聯 Qiyana）。
+- 最新作品數由 96 筆調整為 95 筆；成員作品關聯由 185 筆調整為 184 筆；舞蹈作品／影片由 52 筆調整為 51 筆。
+- 同步更新 `README.md` 與 `data-manifest.json` 的現行統計。
