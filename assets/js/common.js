@@ -193,12 +193,67 @@
       return height;
     };
 
+    // Podcast 次索引採用第二層固定：只有主分類已固定，且次索引頂線碰到主分類底線時才固定。
+    const secondaryIndex = document.querySelector('.podcast-tabs');
+    const secondaryState = { index: secondaryIndex, spacer: null, originalStyle: null };
+    const unpinSecondary = function () {
+      if (!secondaryState.index || !secondaryState.spacer) return;
+      secondaryState.index.classList.remove('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
+      if (secondaryState.originalStyle === null) secondaryState.index.removeAttribute('style');
+      else secondaryState.index.setAttribute('style', secondaryState.originalStyle);
+      if (secondaryState.spacer.parentNode) secondaryState.spacer.parentNode.removeChild(secondaryState.spacer);
+      secondaryState.spacer = null;
+      secondaryState.originalStyle = null;
+    };
+    const updateSecondary = function (mainIndex) {
+      const sub = secondaryState.index;
+      if (!sub || sub.hidden || window.getComputedStyle(sub).display === 'none' ||
+          !mainIndex || !mainIndex.classList.contains('lga-index-pinned')) {
+        unpinSecondary();
+        return;
+      }
+      const mainRect = mainIndex.getBoundingClientRect();
+      const anchor = secondaryState.spacer || sub;
+      if (anchor.getBoundingClientRect().top > mainRect.bottom + 1) {
+        unpinSecondary();
+        return;
+      }
+      if (!secondaryState.spacer) {
+        const rect = sub.getBoundingClientRect();
+        const style = window.getComputedStyle(sub);
+        secondaryState.originalStyle = sub.getAttribute('style');
+        secondaryState.spacer = document.createElement('div');
+        secondaryState.spacer.className = 'lga-index-spacer lga-subindex-spacer';
+        secondaryState.spacer.setAttribute('aria-hidden', 'true');
+        secondaryState.spacer.style.cssText = [
+          'display:block','box-sizing:border-box','width:' + rect.width + 'px',
+          'height:' + rect.height + 'px','margin-top:' + style.marginTop,
+          'margin-right:' + style.marginRight,'margin-bottom:' + style.marginBottom,
+          'margin-left:' + style.marginLeft,'visibility:hidden','pointer-events:none'
+        ].join(';');
+        sub.parentNode.insertBefore(secondaryState.spacer, sub);
+        sub.classList.add('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
+      }
+      const rect = secondaryState.spacer.getBoundingClientRect();
+      sub.style.setProperty('position', 'fixed', 'important');
+      sub.style.setProperty('top', mainRect.bottom + 'px', 'important');
+      sub.style.setProperty('left', rect.left + 'px', 'important');
+      sub.style.setProperty('width', rect.width + 'px', 'important');
+      sub.style.setProperty('max-width', 'none', 'important');
+      sub.style.setProperty('margin', '0', 'important');
+      sub.style.setProperty('z-index', '1089', 'important');
+      sub.style.setProperty('box-sizing', 'border-box', 'important');
+    };
+
     const update = function () {
       if (frame) cancelAnimationFrame(frame);
       frame = requestAnimationFrame(function () {
         frame = 0;
         const current = refreshIndexes();
-        if (!current.length) return;
+        if (!current.length) {
+          unpinSecondary();
+          return;
+        }
 
         const mobile = window.matchMedia('(max-width: 760px)').matches;
         const headerBottom = mobile && masthead
@@ -215,16 +270,21 @@
           if (state !== active) unpin(state);
         });
 
-        if (!active) return;
+        if (!active) {
+          unpinSecondary();
+          return;
+        }
         const anchor = active.spacer || active.index;
         const indexHeight = anchor.getBoundingClientRect().height;
         const footer = document.querySelector('.lga-site-footer, footer.site-footer, footer.footer');
         const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
         if (footerTop <= headerBottom + indexHeight) {
           unpin(active);
+          unpinSecondary();
           return;
         }
         pin(active, headerBottom);
+        updateSecondary(active.index);
       });
     };
 
@@ -234,6 +294,7 @@
       resizeObserver = new ResizeObserver(update);
       if (masthead) resizeObserver.observe(masthead);
       refreshIndexes().forEach(function (state) { resizeObserver.observe(state.index); });
+      if (secondaryState.index) resizeObserver.observe(secondaryState.index);
     }
     const contentObserver = new MutationObserver(function () {
       const current = refreshIndexes();
