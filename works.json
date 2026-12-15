@@ -2185,5 +2185,24 @@
     "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
     "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
+  },
+  {
+    "id": "work-vian-youtube-15",
+    "title": "音樂作品待 YouTube API 核對",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "個人創作",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=FNtm2xKHj9U",
+    "sources": [
+      "https://www.youtube.com/watch?v=FNtm2xKHj9U"
+    ],
+    "verificationStatus": "已收錄使用者提供的個人創作影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
+    "creditStatus": "使用者確認此筆為夏芝 Vian 個人創作。",
+    "updatedAt": "2026-12-15"
   }
 ]
