@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T13:51:22.478Z",
+  "generatedAt": "2026-12-15T13:53:26.841Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 184,
-  "uniqueVideoCount": 183,
+  "linkedRecordCount": 185,
+  "uniqueVideoCount": 184,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4284,6 +4284,30 @@
         "categoryId": "10",
         "duration": "PT4M32S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-program-01",
+      "recordTitle": "雪莉參與節目（YouTube 資料同步中）",
+      "recordType": "program",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "cgVZKYqgXh0",
+      "videoUrl": "https://www.youtube.com/watch?v=cgVZKYqgXh0",
+      "youtube": {
+        "title": "Luxy girl 竟然單身那麼久？得得帥到沒有主動追過女生! feat. DoDomen Ian",
+        "description": "《給約嗎》全亞洲最真實的矇眼約會節目💗  愛情的火花能否跨越外表的阻隔，還是注定只是一場鬧劇？邀請你一同見證真愛的可能性？！\n=======================\n❤︎ 來賓報名表單：https://forms.gle/qWTmwc543YtqhuaM7\n❤︎ 《給約嗎》現場售票連結：https://comedyclub.kktix.cc/events/tuesdaythemorerizz\n❤︎ 給約嗎 IG : https://www.instagram.com/blind.dating.show/",
+        "channelTitle": "給約嗎? Blind Dating Show",
+        "channelId": "UCxjtwkZ1e3Dlwzak5DQWjgA",
+        "publishedAt": "2026-05-28T15:38:18Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT50M36S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
