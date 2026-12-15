@@ -1824,5 +1824,95 @@
     "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。",
     "verificationStatus": "依 YouTube 說明欄 Dancer 名單記錄泡泡、Becca、克拉拉；Zoey 列於 Choreography，獨立記錄編舞身分。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-01",
+    "title": "音樂作品（標題待確認）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "個人創作",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=fyB2OEIWEG8",
+    "sources": [
+      "https://www.youtube.com/watch?v=fyB2OEIWEG8"
+    ],
+    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-02",
+    "title": "音樂作品（標題待確認）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "FEAT.",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=39R71OAydcM",
+    "sources": [
+      "https://www.youtube.com/watch?v=39R71OAydcM"
+    ],
+    "creditStatus": "使用者確認為 FEAT. 合作作品；合作對象、正式標題與發布日期待影片 metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-03",
+    "title": "音樂作品（標題待確認）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "個人創作",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=fgTYGROW7uc",
+    "sources": [
+      "https://www.youtube.com/watch?v=fgTYGROW7uc"
+    ],
+    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-04",
+    "title": "音樂作品（標題待確認）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "FEAT.",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=trNXEAxf1FY",
+    "sources": [
+      "https://www.youtube.com/watch?v=trNXEAxf1FY"
+    ],
+    "creditStatus": "使用者確認為 FEAT. 合作作品；合作對象、正式標題與發布日期待影片 metadata 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-youtube-05",
+    "title": "音樂作品（標題待確認）",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "subCategory": "個人創作",
+    "artist": "夏芝 Vian",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=DEbJ9Md46E8",
+    "sources": [
+      "https://www.youtube.com/watch?v=DEbJ9Md46E8"
+    ],
+    "creditStatus": "使用者確認為夏芝個人作品；正式標題與發布日期待影片 metadata 核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
