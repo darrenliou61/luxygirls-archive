@@ -172,6 +172,13 @@ async function load(){
    const kind=bucket==='single'?'單曲':bucket==='program'?'綜藝節目':bucket==='dance'?'舞蹈作品':'MV 合作';
    return{id:x.id,title:x.title,kind,bucket,date:x.date,image:youtubeThumb(x.videoUrl,x.url,x.sources||[])||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:channelByRecordId.get(x.id)||x.platform||'',members:names(x.memberIds)};
   });
+  // 僅限制「精彩影音」頁面的顯示，不刪除或修改 works.json 原始作品資料。
+  entries=entries.filter(x=>{
+   if(x.bucket==='single')return x.id==='work-group-luxy-light';
+   if(x.bucket==='program')return false;
+   if(x.bucket==='dance')return x.platform.includes('LUXY GIRLS美式啦啦隊');
+   return true;
+  });
   const seen=new Set();entries=entries.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   updatePodcastTabs();updateFilmTabs();render();
  }catch(error){console.error(error);document.getElementById('count').textContent='資料載入異常';document.getElementById('grid').innerHTML='<div class="archive-empty">精彩影音資料載入失敗，請稍後再試。</div>';}
