@@ -326,3 +326,10 @@
 - 標題：〈不要去Club〉；依可查得的影片索引資料標示演唱者為黃明志 ft. 羅百吉；影片 ID `jmMzUkzx4d0`。
 - 未有來源確認 LuxyGirls 成員參與，因此 `memberIds` 留空，不推定成員關聯；未確認日期亦不填寫。
 - 作品總數由 93 更新為 94；成員作品關聯數維持 172。同步更新 README 與 data manifest。
+
+
+## 2026-12-15｜新增「藝人MV合作」播放清單
+
+- 依使用者提供的 YouTube 播放清單 `PLipMasKagMPsInKLvftmnUJzpejtFw6cJ`，新增 `work-mv-playlist-artist-collabs` 至 `works.json`。
+- YouTube 播放清單標題為「藝人Mv合作」；歸入影視頁「音樂影像／MV」，以播放清單形式連結，不拆分未知影片或推定成員名單。
+- 作品總數由 94 更新為 95；成員作品關聯維持 172。同步更新 README 與 data manifest。
