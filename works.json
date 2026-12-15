@@ -1547,5 +1547,70 @@
     ],
     "description": "黃明志與羅百吉合作歌曲〈不要去Club〉音樂影像。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-dance-FTWZNHLU24w",
+    "title": "舞蹈影片（待核對標題）",
+    "memberIds": [],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=FTWZNHLU24w",
+    "sources": [
+      "https://www.youtube.com/watch?v=FTWZNHLU24w"
+    ],
+    "verificationStatus": "使用者提供影片連結並指定歸入舞蹈影片；影片標題、發布日期及成員參與名單待逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-dance-s6ar12AcnhU",
+    "title": "舞蹈影片（待核對標題）",
+    "memberIds": [],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=s6ar12AcnhU",
+    "sources": [
+      "https://www.youtube.com/watch?v=s6ar12AcnhU"
+    ],
+    "verificationStatus": "使用者提供影片連結並指定歸入舞蹈影片；影片標題、發布日期及成員參與名單待逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-dance-_Xv6VxnlIJ0",
+    "title": "上菜囉 LuxyGirls ft. 舒子晨最新一鏡到底舞蹈影片",
+    "memberIds": [],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=_Xv6VxnlIJ0",
+    "sources": [
+      "https://www.youtube.com/watch?v=_Xv6VxnlIJ0"
+    ],
+    "verificationStatus": "依 YouTube 公開標題辨識；發布日期及成員參與名單待核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-dance-k3AIYXbAq7E",
+    "title": "舞蹈影片（待核對標題）",
+    "memberIds": [],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=k3AIYXbAq7E",
+    "sources": [
+      "https://www.youtube.com/watch?v=k3AIYXbAq7E"
+    ],
+    "verificationStatus": "使用者提供影片連結並指定歸入舞蹈影片；影片標題、發布日期及成員參與名單待逐支核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-dance-5IDt-xHimy8",
+    "title": "舞蹈影片（待核對標題）",
+    "memberIds": [],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=5IDt-xHimy8",
+    "sources": [
+      "https://www.youtube.com/watch?v=5IDt-xHimy8"
+    ],
+    "verificationStatus": "使用者提供影片連結並指定歸入舞蹈影片；影片標題、發布日期及成員參與名單待逐支核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
