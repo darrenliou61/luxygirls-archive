@@ -340,3 +340,12 @@
 - 使用者澄清需求為：將 YouTube 播放清單內每一支影片逐筆新增至「音樂影像／MV」，不是把播放清單本身當成一筆作品。
 - 已從 `works.json` 移除先前錯誤新增的 `work-mv-playlist-artist-collabs` 播放清單佔位紀錄；作品數回復 94 筆。
 - 目前網頁讀取此播放清單時只回傳 YouTube 外框，無法取得影片項目清單；尚未新增任何清單內影片。待取得逐支影片標題與網址後，再依影片資料逐筆匯入。
+
+
+## 2026-12-15｜新增 5 筆舞蹈影片
+
+- 依使用者提供的五支 YouTube 影片連結，新增 5 筆獨立作品至 `works.json`，皆設為 `type: dance-video`、`category: 舞蹈作品`，各自保留單支影片網址。
+- 影片 ID：`FTWZNHLU24w`、`s6ar12AcnhU`、`_Xv6VxnlIJ0`、`k3AIYXbAq7E`、`5IDt-xHimy8`。
+- 第三支影片可由 YouTube 公開標題辨識為「上菜囉 LuxyGirls ft. 舒子晨最新一鏡到底舞蹈影片」；其餘四支暫以待核對標題標示。五筆日期與成員參與名單均未推定，`memberIds` 留空。
+- 作品總數由 94 增為 99；舞蹈作品由 49 增為 54；成員作品關聯仍為 172。iDance Studio 原有 49 筆數量不變。
+- 同步更新 README 與 data manifest。YouTube metadata audit 由 `works.json` 更新觸發，後續需檢查可取得的標題與日期。
