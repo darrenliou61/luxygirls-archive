@@ -203,7 +203,7 @@ profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`
 <section class="content-section"><div class="section-heading"><h2>基本資料</h2><span>PROFILE DETAILS</span></div><dl class="facts">${facts.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
 <section class="content-section"><div class="section-heading"><h2>個人經歷</h2><span>PERSONAL EXPERIENCE</span></div>${expList(personal,sources,false)}</section>
 <section class="content-section"><div class="section-heading"><h2>團體經歷</h2><span>GROUP EXPERIENCE</span></div>${expList(group,sources,false)}</section>${notes.length?`<section class="content-section"><div class="section-heading"><h2>資料備註</h2><span>EDITORIAL NOTES</span></div>${expList(notes,sources,false)}</section>`:''}
-<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈作品">舞蹈作品</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-program-name="'+esc(w.programName||"")+'" data-record-date="'+esc(w.date||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
+<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈作品">舞蹈作品</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><nav class="lga-page-subindex music-subcategory-filters" aria-label="音樂作品次分類" hidden><button type="button" data-music-subfilter="個人創作">個人創作</button><button type="button" data-music-subfilter="FEAT.">FEAT.</button><button type="button" data-music-subfilter="COVER">COVER</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||"")+'" data-program-name="'+esc(w.programName||"")+'" data-record-date="'+esc(w.date||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
 `;async function applyYouTubeTitles(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
  if(!window.LuxyYouTubeMetadata)return;
@@ -244,6 +244,7 @@ const workFilters=profile.querySelector(".work-category-filters");
 if(workFilters){
  const workCards=[...profile.querySelectorAll(".work-gallery-card")];
  const gallery=profile.querySelector("#member-work-gallery");
+ const subFilters=profile.querySelector(".music-subcategory-filters");
  let emptyNotice=profile.querySelector("#work-filter-empty");
  if(!emptyNotice&&gallery){
   emptyNotice=document.createElement("p");
@@ -258,11 +259,12 @@ if(workFilters){
  const readState=()=>{try{return JSON.parse(localStorage.getItem(stateKey)||"{}");}catch(error){return {};}};
  const savedState=readState();
  let selectedCategory="";
+ let selectedSubcategory="";
  let restoring=true;
  let saveFrame=0;
  const saveState=()=>{
   if(restoring)return;
-  try{localStorage.setItem(stateKey,JSON.stringify({category:selectedCategory,scrollY:window.scrollY}));}catch(error){}
+  try{localStorage.setItem(stateKey,JSON.stringify({category:selectedCategory,subcategory:selectedSubcategory,scrollY:window.scrollY}));}catch(error){}
  };
  const scheduleSave=()=>{
   if(saveFrame)return;
@@ -277,13 +279,16 @@ if(workFilters){
   button.title=enabled?"":"此分類目前沒有已整理的作品";
   button.setAttribute("aria-pressed","false");
  });
- const applyWorkFilter=selected=>{
-  const wanted=normalizeCategory(selected);
-  selectedCategory=wanted;
+ const subButtons=subFilters?[...subFilters.querySelectorAll("button[data-music-subfilter]")]:[];
+ const applySubFilter=selected=>{
+  selectedSubcategory=normalizeCategory(selected);
+  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  subButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
   let visibleCount=0;
-  buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===wanted)));
   workCards.forEach(card=>{
-   const matches=normalizeCategory(card.dataset.workCategory)===wanted;
+   const matchesPrimary=normalizeCategory(card.dataset.workCategory)===selectedCategory;
+   const matchesSub=!selectedSubcategory||normalizeCategory(card.dataset.workSubcategory)===selectedSubcategory;
+   const matches=matchesPrimary&&(!selectedSubcategory||matchesSub);
    card.hidden=!matches;
    card.style.display=matches?"block":"none";
    card.setAttribute("aria-hidden",String(!matches));
@@ -292,17 +297,31 @@ if(workFilters){
   if(emptyNotice)emptyNotice.hidden=visibleCount!==0;
   if(gallery)gallery.dataset.visibleCount=String(visibleCount);
  };
+ const applyWorkFilter=selected=>{
+  selectedCategory=normalizeCategory(selected);
+  if(selectedCategory!=="音樂作品")selectedSubcategory="";
+  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===selectedCategory)));
+  applySubFilter(selectedCategory==="音樂作品"?selectedSubcategory:"");
+ };
  workFilters.addEventListener("click",event=>{
   const button=event.target.closest("button[data-work-filter]");
   if(!button||!workFilters.contains(button)||button.disabled)return;
   applyWorkFilter(button.dataset.workFilter);
   saveState();
  });
+ if(subFilters)subFilters.addEventListener("click",event=>{
+  const button=event.target.closest("button[data-music-subfilter]");
+  if(!button||!subFilters.contains(button))return;
+  applySubFilter(button.dataset.musicSubfilter);
+  saveState();
+ });
  const initialButton=available.find(button=>normalizeCategory(button.dataset.workFilter)===normalizeCategory(savedState.category))||available[0];
  if(initialButton){
+  selectedSubcategory=normalizeCategory(savedState.subcategory);
+  if(!subButtons.some(button=>normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory))selectedSubcategory="";
   applyWorkFilter(initialButton.dataset.workFilter);
  }else if(emptyNotice)emptyNotice.hidden=false;
- // Restore the saved browsing position after the member data and index exist.
  if(savedState.category&&Number.isFinite(Number(savedState.scrollY))){
   const targetY=Math.max(0,Number(savedState.scrollY));
   const restore=()=>{
@@ -316,5 +335,5 @@ if(workFilters){
 }
 }
 if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany(['./members.json','./works.json',{path:'./experiences.json',options:{optional:true}},{path:'./sources.json',options:{optional:true}},'./podcasts.json']).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
-</script><script src="assets/js/common.js?v=20261215-4"></script>
+</script><script src="assets/js/common.js?v=20261215-5"></script>
 </body></html>
