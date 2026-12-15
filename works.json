@@ -2204,8 +2204,8 @@
     "memberIds": [
       "acat0324"
     ],
-    "type": "other",
-    "category": "其他作品",
+    "type": "music",
+    "category": "音樂作品",
     "artist": "夏芝 Vian",
     "date": "2026-04-02",
     "videoUrl": "https://www.youtube.com/watch?v=FNtm2xKHj9U",
@@ -2214,7 +2214,8 @@
     ],
     "verificationStatus": "已由 YouTube Data API 核對影片標題、頻道及說明欄；說明欄標示 Released on: 2026-04-02，採用官方發行日期。",
     "creditStatus": "使用者確認此筆為夏芝 Vian 個人創作；YouTube 官方發行資訊列出歌手夏芝 Vian，製作、作曲、作詞為丘暘 Yang Chiu。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "subCategory": "個人創作"
   },
   {
     "id": "work-vian-program-01",
