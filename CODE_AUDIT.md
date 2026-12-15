@@ -301,3 +301,12 @@
 - 依網站實際顯示結果，修正 `podcasts.json` 中 EP0 與 EP1 下集的封面網址，改用 GitHub Pages 專案網站的完整絕對網址，避免相對路徑在 `podcast-series.html` 下解析錯誤。
 - `podcast-groups.json` 的《Luxy黑白宮》系列封面同步改用相同絕對網址。
 - 僅將《Luxy黑白宮》專屬封面指定給本系列 EP0、EP1 下集及系列本身，不將該封面套用到其他頻道的 Podcast 紀錄。
+
+
+## 2026-12-15｜影視頁面 8 筆紀錄清理與 iDance 舞蹈作品歸檔
+
+- 依使用者截圖，刪除影視頁面 8 筆指定卡片資料：`media.json` 的 5 筆（Y2K 舞池派對、幕後花絮、Luxy黑白宮 EP1、EP3、EP4），以及 `works.json` 的 3 筆（假台偶跳舞會噴裝+撲街、Y2K 舞蹈企劃、Y2K 舞池派對）。其他新聞與專訪資料保留。
+- 將 `media-20200530-idance-luxygirls` 從 `media.json` 移入 `works.json`，歸類為 `舞蹈作品`，標題為「iDance Studio X LuxyGirls / Zoey Choreography」。
+- 依影片說明欄區分 credits：Dancer 為泡泡、Becca、克拉拉，列入 `memberIds`；Zoey 為 Choreography，獨立列入 `choreographyMemberIds`，不誤列為 Dancer。
+- 更新後 `works.json` 93 筆、`media.json` 23 筆；作品成員關聯 184 筆、18 位成員有作品關聯、4 位尚無作品關聯。舞蹈作品 49 筆，其中 iDance Studio 49 筆。
+- 同步更新 README 與 data manifest。YouTube audit 將由 `works.json` 更新觸發重新產生，需再核對關聯快照。
