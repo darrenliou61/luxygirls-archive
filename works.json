@@ -2420,5 +2420,20 @@
     ],
     "verificationStatus": "作品名稱與日期依使用者提供的 FURUKE 頁面截圖整理；原文頁面目前無法由工具直接讀取，待進一步核對。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-shirley-photoshoot-05",
+    "title": "抱走哥寫真館－雪莉（舞蹈老師主題）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "2024-08-18",
+    "sources": [
+      "https://www.jvid.com/v/8kMaxOkA"
+    ],
+    "verificationStatus": "JVID 頁面標示作品上架日期為 2024/08/18，頁面標題明確標示模特兒為雪莉；此日期為上架日期，非已確認拍攝日期。",
+    "updatedAt": "2026-12-15"
   }
 ]
