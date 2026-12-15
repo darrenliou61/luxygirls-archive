@@ -398,3 +398,7 @@
 - 四筆影片發布日期：2023-05-30、2026-03-03、2026-11-10、2026-12-06。
 - `member.html` 僅對夏芝略過 `podcasts.json` 自動關聯，其他成員的 Podcast 顯示維持原邏輯。
 - works.json 共 130 筆作品、190 個成員作品關聯；data-manifest.json workCount 已同步更新。
+
+
+## 2026-12-15｜夏芝 MV 分類調整
+- 將〈Summer Day〉（work-vian-video-07）從「合作MV」調整至夏芝個人頁的「MV」分類；只變更作品分類，不刪除或重建作品紀錄。
