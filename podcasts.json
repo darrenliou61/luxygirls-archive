@@ -1152,10 +1152,11 @@
     "imageSource": "",
     "imageStatus": "待確認",
     "imageAlt": "〖漢林LockerRoom〗Ep.14｜雪莉&林倢（LuxyGirls）｜白大象的盒子受訪單集",
-    "description": "節目列表明確列出雪莉與林倢（LuxyGirls）為來賓；目前網站僅連結已建檔成員雪莉。",
+    "description": "節目來賓為雪莉與林倢（阿倢 Ollie），兩位皆列入 LuxyGirls 成員參與紀錄。",
     "hostIds": [],
     "memberIds": [
-      "shirley_01_12"
+      "shirley_01_12",
+      "jie_ollie214"
     ],
     "guestNames": [],
     "sources": [
