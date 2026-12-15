@@ -756,7 +756,7 @@
     "date": "2026-10-12",
     "platform": "Apple Podcasts",
     "videoUrl": "",
-    "audioUrl": "https://podcasts.apple.com/tw/podcast/ep73-%E5%95%A6%E5%95%A6%E9%9A%8A%E8%B7%B32%E5%B9%B4%E5%B0%B1%E8%B2%B7%E6%88%BF-wing-stars%E9%9C%87%E6%92%BC%E6%8F%9B%E8%A1%80-%E9%A0%98%E8%88%AA%E7%8C%BF%E5%95%A6%E5%95%A6%E9%9A%8A%E8%BF%8E3%E6%96%B0%E8%A1%80/id1816439682?i=1000795951225",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/ep73-%E5%95%A6%E5%95%A6%E9%9A%8A%E8%B7%B32%E5%B9%B4%E5%B0%B1%E8%B2%B7%E6%88%BF-wing-stars%E9%9C%87%E6%8F%9B%E8%A1%80-%E9%A0%98%E8%88%AA%E7%8C%BF%E5%95%A6%E5%95%A6%E9%9A%8A%E8%BF%8E3%E6%96%B0%E8%A1%80/id1816439682?i=1000795951225",
     "image": "",
     "imageBackup": "",
     "imageType": "external",
@@ -773,7 +773,7 @@
       "https://podcasts.apple.com/tw/podcast/ep73-%E5%95%A6%E5%95%A6%E9%9A%8A%E8%B7%B32%E5%B9%B4%E5%B0%B1%E8%B2%B7%E6%88%BF-wing-stars%E9%9C%87%E6%8F%9B%E8%A1%80-%E9%A0%98%E8%88%AA%E7%8C%BF%E5%95%A6%E5%95%A6%E9%9A%8A%E8%BF%8E3%E6%96%B0%E8%A1%80/id1816439682?i=1000795951225"
     ],
     "verificationStatus": "已核對 Apple Podcasts 單集說明及受邀來賓資訊",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-15",
     "legacyCategory": "guest"
   },
   {
@@ -1145,7 +1145,7 @@
     "date": "2024-07-26",
     "platform": "Apple Podcasts／Podcast Republic",
     "videoUrl": "",
-    "audioUrl": "https://podcasts.apple.com/us/podcast/linsaffair%E7%99%BD%E5%A4%A7%E8%B1%A1%E7%9A%84%E7%9B%92%E5%AD%90/id1602208161",
+    "audioUrl": "https://podcasts.apple.com/us/podcast/%E6%BC%A2%E6%9E%97lockerroom-ep-14-%E9%9B%AA%E8%8E%89-%E6%9E%97%E5%80%A2-luxygirls/id1602208161?i=1000663413860",
     "image": "",
     "imageBackup": "",
     "imageType": "external",
@@ -1159,11 +1159,10 @@
     ],
     "guestNames": [],
     "sources": [
-      "https://podcastrepublic.net/podcast/1602208161",
-      "https://podcasts.apple.com/us/podcast/linsaffair%E7%99%BD%E5%A4%A7%E8%B1%A1%E7%9A%84%E7%9B%92%E5%AD%90/id1602208161"
+      "https://podcasts.apple.com/us/podcast/%E6%BC%A2%E6%9E%97lockerroom-ep-14-%E9%9B%AA%E8%8E%89-%E6%9E%97%E5%80%A2-luxygirls/id1602208161?i=1000663413860"
     ],
-    "verificationStatus": "已核對 Podcast Republic 節目列表的集名與日期；個別單集直連尚未取得，收聽連結先指向節目頁。",
-    "updatedAt": "2026-12-11"
+    "verificationStatus": "Apple Podcasts 單集直連由使用者提供；集名及雪莉、林倢來賓資訊依既有節目紀錄。",
+    "updatedAt": "2026-12-15"
   },
   {
     "id": "podcast-guest-white-elephant-ep96",
