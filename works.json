@@ -203,40 +203,6 @@
     ]
   },
   {
-    "id": "work-zoey-y2k",
-    "title": "Y2K 舞蹈企劃",
-    "memberIds": [
-      "zoeycho_"
-    ],
-    "type": "video",
-    "creditStatus": "LuxyGirls 官方企劃；Zoey 負責編舞",
-    "date": "2026-02-16",
-    "image": "https://img.youtube.com/vi/s6ar12AcnhU/hqdefault.jpg",
-    "category": "舞蹈／影片"
-  },
-  {
-    "id": "work-nicole-short",
-    "title": "假台偶跳舞會噴裝+撲街",
-    "memberIds": [
-      "nicole___teng"
-    ],
-    "type": "video",
-    "creditStatus": "LuxyGirls 宣傳短片；Nicole 擔任舞蹈編排",
-    "date": "2026-10-09",
-    "category": "舞蹈／影片"
-  },
-  {
-    "id": "work-idance-ollie-y2k",
-    "title": "Y2K 舞池派對",
-    "memberIds": [
-      "jie_ollie214"
-    ],
-    "type": "video",
-    "creditStatus": "LuxyGirls 官方舞蹈影片",
-    "date": "2026-02",
-    "category": "舞蹈／影片"
-  },
-  {
     "id": "work-xixi-01",
     "title": "[視覺精選] 鮮花與少女！白皙甜美正妹「晞晞」在晨光中沐浴，「美乳蜜桃」鮮嫩欲滴",
     "memberIds": [
@@ -1553,5 +1519,30 @@
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
     "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-luxygirls-20200530",
+    "title": "iDance Studio X LuxyGirls / Zoey Choreography",
+    "memberIds": [
+      "djbubbletw",
+      "becca_ting",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-05-30",
+    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+    "sources": [
+      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
+    ],
+    "choreographyBy": "Zoey",
+    "choreographyMemberIds": [
+      "zoeycho_"
+    ],
+    "creditStatus": "Dancer：泡泡、Becca、克拉拉；Choreography：Zoey。Zoey 僅列編舞，不列入 Dancer 參演名單。",
+    "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。",
+    "verificationStatus": "依 YouTube 說明欄 Dancer 名單記錄泡泡、Becca、克拉拉；Zoey 列於 Choreography，獨立記錄編舞身分。",
+    "updatedAt": "2026-12-15"
   }
 ]
