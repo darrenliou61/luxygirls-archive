@@ -474,17 +474,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-acat0324-09",
-    "memberId": "acat0324",
-    "category": "group",
-    "description": "2026-02-16：參與 LuxyGirls Y2K 舞蹈企劃。",
-    "date": "2026-02-16",
-    "sourceIds": [
-      "source-001"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-mita.___u-01",
     "memberId": "mita.___u",
     "category": "personal",
@@ -1163,7 +1152,7 @@
   {
     "id": "exp-acat0324-10",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2023/04/01：黃明志大飛機世界巡迴演唱會（台北場）。",
     "date": "2023-04-01",
     "sourceIds": [],
@@ -1199,7 +1188,7 @@
   {
     "id": "exp-acat0324-14",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2024/10/26：第六屆走鐘獎。",
     "date": "2024-10-26",
     "sourceIds": [],
@@ -1208,7 +1197,7 @@
   {
     "id": "exp-acat0324-15",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2024/11/02：黃明志大飛機世界巡迴演唱會（高雄場）。",
     "date": "2024-11-02",
     "sourceIds": [],
@@ -1217,7 +1206,7 @@
   {
     "id": "exp-acat0324-16",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2025/04/30：FIF.LIVE 打歌舞台 #9〈無限彼岸〉。",
     "date": "2025-04-30",
     "sourceIds": [],
@@ -1226,7 +1215,7 @@
   {
     "id": "exp-acat0324-17",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2025/08/02–03：鑽石舞台之夜。",
     "date": "2025-08-02",
     "sourceIds": [],
@@ -1235,7 +1224,7 @@
   {
     "id": "exp-acat0324-18",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2025/11/23：味全龍拾光祭。",
     "date": "2025-11-23",
     "sourceIds": [],
@@ -1244,7 +1233,7 @@
   {
     "id": "exp-acat0324-19",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2026/03/28–29：吳宗憲 JACKY WU「2026 臭男人演唱會」。",
     "date": "2026-03-28",
     "sourceIds": [],
@@ -1253,7 +1242,7 @@
   {
     "id": "exp-acat0324-20",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2026/07/18：憲憲同樂會。",
     "date": "2026-07-18",
     "sourceIds": [],
@@ -1262,7 +1251,7 @@
   {
     "id": "exp-acat0324-21",
     "memberId": "acat0324",
-    "category": "personal",
+    "category": "group",
     "description": "2026/11/21：2026 味全龍球迷感謝祭。",
     "date": "2026-11-21",
     "sourceIds": [],
