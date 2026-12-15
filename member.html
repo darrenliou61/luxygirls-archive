@@ -201,9 +201,33 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmtDate=s=>String(s||'').replace(/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/,'$1.$2.$3');
 function englishName(display){const parts=String(display||'').trim().split(/\s+/);return parts.length>1?parts.slice(1).join(' '):'';}
 function sourceLabel(url){try{const host=new URL(url).hostname.replace(/^www\\./,'');const names={'instagram.com':'Instagram','youtube.com':'YouTube','facebook.com':'Facebook','jkforum.net':'JKF 捷克論壇','ctinews.com':'中天新聞','ettoday.net':'ETtoday','mirrormedia.mg':'鏡週刊','furuke.com':'Furuke','jvid.com':'JVID','tvbs.com.tw':'TVBS','ftvnews.com.tw':'民視新聞','nownews.com':'NOWnews 今日新聞','wdragons.com':'味全龍官方網站','justmake.tw':'Just Make'};return names[host]||host;}catch(e){return '原始來源';}}
-function formatExperienceDate(value){const raw=String(value||'未註明').trim();if(/^\\d{4}-\\d{2}-\\d{2}$/.test(raw))return raw.replace(/-/g,'.');if(/^\\d{4}-\\d{2}$/.test(raw))return raw.replace(/-/g,'.');return raw;}
-function cleanExperienceDescription(description,date){let text=String(description||'').trim();const raw=String(date||'').trim();if(!raw)return text;const parts=raw.match(/^(\\d{4})(?:[-/.](\\d{1,2}))?(?:[-/.](\\d{1,2}))?$/);if(!parts)return text;const variants=[raw,raw.replace(/-/g,'/'),raw.replace(/-/g,'.')];for(const variant of variants){const escaped=variant.replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\function expList(items,sources,showSources=true){if(!items.length)return '<p class="empty">目前尚無已整理的公開資料。</p>';return `<div class="timeline">${items.map(x=>{const refs=showSources?(x.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean):[];return `<div class="timeline-item"><div class="timeline-date">${esc(x.date||'未註明')}</div><div class="timeline-description">${esc(x.description||'')}</div>${refs.length?`<div class="item-sources">${refs.map((s,i)=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">參考資料「${esc(s.title||sourceLabel(s.url))}」 ↗</a>`).join('')}</div>`:''}</div>`}).join('')}</div>`;}');const re=new RegExp('^\\\\s*'+escaped+'\\\\s*[:：、-]\\\\s*');if(re.test(text)){text=text.replace(re,'');break;}}return text;}
-function expList(items,sources,showSources=true){if(!items.length)return '<p class="empty">目前尚無已整理的公開資料。</p>';return `<div class="experience-list">${items.map(x=>{const refs=showSources?(x.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean):[];const date=formatExperienceDate(x.date);const description=cleanExperienceDescription(x.description,x.date);return `<article class="experience-item"><time class="experience-date">${esc(date)}</time><div class="experience-description">${esc(description)}</div>${refs.length?`<div class="item-sources">${refs.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">參考資料「${esc(s.title||sourceLabel(s.url))}」 ↗</a>`).join('')}</div>`:''}</article>`}).join('')}</div>`;}
+function formatExperienceDate(value){
+ const raw=String(value||'未註明').trim();
+ if(/^\d{4}-\d{2}-\d{2}$/.test(raw)||/^\d{4}-\d{2}$/.test(raw))return raw.replace(/-/g,'.');
+ return raw;
+}
+function cleanExperienceDescription(description,date){
+ let text=String(description||'').trim();
+ const raw=String(date||'').trim();
+ if(!raw)return text;
+ const variants=[raw,raw.replace(/-/g,'/'),raw.replace(/-/g,'.')];
+ for(const prefix of variants){
+  if(!text.startsWith(prefix))continue;
+  let rest=text.slice(prefix.length);
+  if(/^\s*[:：、-]\s*/.test(rest)){text=rest.replace(/^\s*[:：、-]\s*/,'');break;}
+ }
+ return text;
+}
+function expList(items,sources,showSources=true){
+ if(!items.length)return '<p class="empty">目前尚無已整理的公開資料。</p>';
+ return '<div class="experience-list">'+items.map(x=>{
+  const refs=showSources?(x.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean):[];
+  const date=formatExperienceDate(x.date);
+  const description=cleanExperienceDescription(x.description,x.date);
+  const sourceHtml=refs.length?'<div class="item-sources">'+refs.map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">參考資料「'+esc(s.title||sourceLabel(s.url))+'」 ↗</a>').join('')+'</div>':'';
+  return '<article class="experience-item"><time class="experience-date">'+esc(date)+'</time><div class="experience-description">'+esc(description)+'</div>'+sourceHtml+'</article>';
+ }).join('')+'</div>';
+}
 function isIDanceWork(w){return String(w.programName||"").trim()==="iDance Studio"||w.id==="work-idance-zoey-2020"||/^(work-idance-zoeycho--|work-idance-cutewa555-|work-idance-nicole-teng-)/.test(String(w.id||""));}
 function workCategory(w){
  if(isIDanceWork(w))return "舞蹈作品";
