@@ -113,17 +113,20 @@
     "image": "",
     "birthday": "01-31",
     "height": "",
-    "role": "DJ、表演者、舞者、啦啦隊表演者",
+    "role": "DJ、舞者、啦啦隊成員",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "DJ、舞者及啦啦隊表演者，長期參與 LuxyGirls 團體活動。2025 年媒體專訪提及其團體資歷近 16 年，約 2010 年前後僅作為回推參考，不視為正式入團年份；亦參與 DJ 活動及《Luxy黑白宮》節目。",
+    "bio": "DJ Bubble（泡泡，Kimberly）是台灣派對 DJ、舞者及 Luxy Girls 成員。以 Open Format 為主要演出形式，選曲涵蓋 EDM、House、Hip-Hop 與中、英、韓流行音樂，並結合 Mashup、Remix 及舞者背景，依現場氣氛調整音樂與舞台互動。個人 DJ 經歷包括 OMNI Taipei 駐店演出、ALTA 活動 DJ，以及 WATERBOMB、香港與馬來西亞等活動或海外演出；相關年份與場次仍待逐項核實。另隨 Luxy Girls 參與籃球、棒球、公益及跨界活動。個人 DJ 職涯、團體活動與音樂作品分開整理。",
     "socials": {
-      "instagram": "https://www.instagram.com/djbubbletw/"
+      "instagram": "https://www.instagram.com/djbubbletw/",
+      "youtube": "https://www.youtube.com/@djbubble2753"
     },
     "sources": [
-      "https://ctinews.com/news/items/JpnqNqVOWM"
+      "https://ctinews.com/news/items/JpnqNqVOWM",
+      "https://www.youtube.com/@djbubble2753/videos",
+      "https://www.youtube.com/@djbubble2753"
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-15",
     "roleIds": [
       "role-16",
       "role-01",
@@ -133,7 +136,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "依使用者提供之 DJ Bubble 人物資料彙整；演出年份、場次及部分作品連結待逐項核實",
     "sourceIds": [
       "source-001"
     ]
