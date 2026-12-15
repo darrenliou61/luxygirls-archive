@@ -384,3 +384,9 @@
 - 舞蹈作品歸入「舞蹈作品」，MV 歸入「合作MV」。
 - 使用者將七支影片列於夏芝 Vian 個人資料；其中 Talk that Talk 影片說明欄明確列出易芝 Vian 飾演 TWICE Tzuyu。未從其他影片說明欄推定其他成員參與。
 - works.json 共 126 筆作品、186 個成員作品關聯；data-manifest.json workCount 已同步更新。
+
+
+## 2026-12-15｜成員個人頁 Podcast 顯示修正
+- 根因：`member.html` 原本只篩選 `podcasts.json` 的 `hostIds`，造成只以 `memberIds` 登記的受訪來賓／參與紀錄不會顯示。
+- 修正：改為 `hostIds` 或 `memberIds` 任一包含該成員 handle 即納入個人頁 Podcast 作品；保留原始角色欄位，不把來賓誤標成主持。
+- 夏芝目前有 10 筆 Podcast 關聯紀錄，其中主持 1 筆、以參與／來賓身分登記 9 筆；白大象的盒子第 74 集包含在內。
