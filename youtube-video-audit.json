@@ -1,162 +1,15 @@
 {
-  "generatedAt": "2026-12-15T03:36:00.189Z",
+  "generatedAt": "2026-12-15T04:01:01.219Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 134,
-  "uniqueVideoCount": 132,
+  "linkedRecordCount": 131,
+  "uniqueVideoCount": 130,
   "missingVideoCount": 0,
   "records": [
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20200530-idance-luxygirls",
-      "recordTitle": "iDance Studio X LuxyGirls",
-      "recordType": "官方影音",
-      "memberIds": [
-        "djbubbletw",
-        "becca_ting",
-        "clara62555"
-      ],
-      "hostIds": [],
-      "videoId": "e72K4u-ZEJg",
-      "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
-      "youtube": {
-        "title": "iDance Studio X LuxyGirls / Zoey Choreography",
-        "description": "iDance Studio X LuxyGirls\n@LUXYGIRLSTAIWANofficial \n-\n● LuxyGirls\n└ Facebook: https://facebook.com/LuxyGirls/\n└ Instagram: https://instagram.com/luxygirlcrew\n└ YouTube: https:/www.youtube.com/user/x20020110\n\n\n● Choreography\n└ Zoey 卓穎 https://www.instagram.com/zowywu_\n\n● Dancer\n└ 泡泡 / Becca / 安可 / Katy / 方糖 / 奧莉薇 / Sabrina / 克拉拉 / Liliya / 蜜卡兒\n\n● Imaging Team\n└ Yun 哲昀 https://www.instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://www.instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://www.instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#Luxygirls\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
-        "channelTitle": "iDance Studio",
-        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
-        "publishedAt": "2020-05-30T11:00:11Z",
-        "tags": [
-          "iDanceStudio",
-          "Dance",
-          "Choreography",
-          "TaiwanDance",
-          "DanceFilm"
-        ],
-        "categoryId": "17",
-        "duration": "PT1M45S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20250807-luxy-whitehouse-ep1",
-      "recordTitle": "EP1｜原來我一直被操控？渣男 PUA 語錄大公開｜Luxy黑白宮",
-      "recordType": "官方影音",
-      "memberIds": [],
-      "hostIds": [],
-      "videoId": "0Gbf3zRHq0Y",
-      "videoUrl": "https://www.youtube.com/watch?v=0Gbf3zRHq0Y",
-      "youtube": {
-        "title": "EP1.原來我一直被操控?渣男PUA語錄大公開 完整版 Luxy黑白宮｜The White House",
-        "description": "00:00 渣男黑白宮！\n01:45 泡泡抓到前男友劈腿還是選擇原諒？\n11:00 年輕時好傻好天真\n13:10 子晨遇過的時間管理大師\n16:30 跳舞的男生都有夢幻濾鏡？\n25:57 Zeoy的PUA男友讓他長時間焦慮\n44:00 生小孩的前提\n46:35 夏芝在前經紀公司被me too +PUA\n\nIG:luxygirlcrew\nhttps://www.instagram.com/luxygirlcrew?igsh=c3FhMjA2eWhrZW1m",
-        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
-        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
-        "publishedAt": "2025-08-07T13:00:07Z",
-        "tags": [],
-        "categoryId": "24",
-        "duration": "PT1H4M53S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20251006-luxy-whitehouse-ep3",
-      "recordTitle": "EP3｜女團內褲都不穿直接上台？最驚嚇的後台特輯｜Luxy黑白宮",
-      "recordType": "官方影音",
-      "memberIds": [],
-      "hostIds": [],
-      "videoId": "myA782d_rYg",
-      "videoUrl": "https://www.youtube.com/watch?v=myA782d_rYg",
-      "youtube": {
-        "title": "女團內褲都不穿直接上台?最驚嚇的後台特輯來啦!EP3 Luxy黑白宮｜The White House",
-        "description": "00:00  \n00:29 Zoey老師從台下聊到台上 聊到直接改隊形挑戰團員應變能力？Zoey turns small talk into formation chaos test!\n01:37 子晨拿mic表演唱歌也能聊（是多愛聊）Nikita can’t stop chatting—even with a mic.\n02:55  笑的教育，場上出包團長不罵人反而笑最大聲 Leader laughs loudest when mistakes happen.\n04:24  表演突然少個人怎麼辦，用眼神交流（依然在聊）Missing member mid-show? Eye contact saves it.\n05:22  學妹第一年就出大包，被學姊痛毆 Rookie’s first-year blunder ends in senior’s wrath.\n07:00  來一場說走就走的黃明志演唱會？史上最快的出國 Last-minute Namewee concert trip—the fastest ever!\n08:36  一天學完整場演唱會的舞，最ㄍㄧㄥ的夏令營 One day to learn a whole concert dance?!\n09:40  晞晞沒穿內褲就上台，尺度大解放？ Kim-Xi performs with no underwear—total shock!\n12:18  第一場演出就被全裸扒光，是什麼讓溫柔學姊泡泡烙下狠話？Vian’s first show stripped naked—Bubble’s harsh words.\n13:18  尾牙演出打到闆娘印堂發黑 New Year show gone wrong—boss’s wife gets hurt.\n13:49  當Luxygirls就要學會隨機應變，每場都是不可能的任務 Being a Luxygirl = every show is Mission Impossible.\n15:22  跳太嗨直接拆台，三個月薪水都沒了？Stage collapsed mid-dance—3 months’ pay gone!\n17:30  看似正常的演出其實背後都有驚悚故事 Behind every “normal” show is a horror story.\n\n台上看起來風平浪靜其實後台波濤洶湧的後台驚嚇特輯來啦！！！\n\n作為美式啦啦隊的Luxygirls,這幾年的演出到底都遇過多少驚嚇又驚恐的後台故事呢？\n有人沒穿內褲直接上台，還有人直接不上台？！\n留言告訴我們覺得哪個故事最可怕😨😨😨\n\n\nIG:luxygirlcrew\nhttps://www.instagram.com/luxygirlcrew?igsh=c3FhMjA2eWhrZW1m\nhttps://podcasts.apple.com/tw/podcast/luxy%E9%BB%91%E7%99%BD%E5%AE%AE-the-white-house/id1817313060",
-        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
-        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
-        "publishedAt": "2025-10-06T13:00:06Z",
-        "tags": [],
-        "categoryId": "24",
-        "duration": "PT19M52S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20260216-y2k-party",
-      "recordTitle": "LuxyGirls｜Y2K 舞池派對",
-      "recordType": "官方影音",
-      "memberIds": [
-        "zoeycho_"
-      ],
-      "hostIds": [],
-      "videoId": "s6ar12AcnhU",
-      "videoUrl": "https://www.youtube.com/watch?v=s6ar12AcnhU",
-      "youtube": {
-        "title": "我們的誕生是來維持促進世界和平的☮️✌🏻🇺🇸最38美式啦啦隊的舞池Party來了🪩💃歐美姊妹會Y2K年度鉅作（一鏡改三鏡到底，因為公主要變身）#LuxyGirls美式啦啦隊",
-        "description": "⬇️往下滑IG傳送門🚪\n📣全台首創熱情活力美式啦啦隊📣\n🌟歡迎各大聯盟、各類球賽、品牌推廣表演接洽\n\nLuxygirls \nhttps://www.instagram.com/luxygirlcrew?igsh=c3FhMjA2eWhrZW1m \n執行長Ivanka\nhttps://www.instagram.com/ivankahua?igsh=MTcyYjd6Yjd6OHI3YQ==\n啦啦隊隊長舒子晨\nhttps://www.instagram.com/nikita.hsu?igsh=MTIwNXAzeWJsNWdicQ==\n舞蹈編排老師Zoey\nhttps://www.instagram.com/zoeycho_?igsh=dWJuaWIxZWVydnN3\nNatalia\nhttps://www.instagram.com/natali.manikhina?igsh=MTVlMTJnYzhjdmRvaw==\n克啦啦\nhttps://www.instagram.com/clara62555?igsh=cHJ2dmxyaGJndjlw\n泡泡\nhttps://www.instagram.com/djbubbletw?igsh=ZzI5eGJ1bGEzd2k1\nLenna\n https://www.instagram.com/lenna4726?igsh=MWsyYXdiaHhpMzM0Mg==\nMita \nhttps://www.instagram.com/mita_mynerva?igsh=MXJtaHk3bzNuNWhhYw==\n幻晞\nhttps://www.instagram.com/xixi.0118?igsh=MWthdWY2aXhhY2J3dA==\nNicole\nhttps://www.instagram.com/nicole___teng?igsh=OWVic243eTdjejlj\n小蛙\nhttps://www.instagram.com/cutewa555?igsh=NnBld21jaW9zczJ6\n雪莉\nhttps://www.instagram.com/shirley_01_12?igsh=MTM1M3VtcmRjNzE1dg==\nOllie\nhttps://www.instagram.com/jie_ollie214?igsh=NzA0YWZ0ZWlxcGI3\n琪琪\nhttps://www.instagram.com/_kaiqi29_?igsh=bnNuMWlsbDZjczU1\n梅希 初初\nhttps://www.instagram.com/maisie21315?igsh=YWZ1endrbTlxbGtp\nGinny\nhttps://www.instagram.com/aa0947618960?igsh=MWk2Y2V4Z2I3aWRjdA==\nJasmine \nhttps://www.instagram.com/jchiayu?igsh=bmhmbWVxbnJndzFv\nAlina\nhttps://www.instagram.com/_zubkova._?igsh=MXMxamZ3bTVvbTRhcw==\n夏芝\nhttps://www.instagram.com/acat0324?igsh=MWl2d2lwMzFkMmg0cQ%3D%3D&utm_source=qr\n\n✅舞蹈老師 @Zoeycho_\n✅Producer監製、outfits服裝：執行長 @IvankaHua\n✅經紀人 Jasmine @Jchiayu\n✅攝影團隊：動起來影像 Movie Up Studio\nhttps://www.instagram.com/movieupyun_dp?igsh=bGNpZnRianRvbjkz\n✅側拍攝影 烏鴉影像\nhttps://www.instagram.com/ravenstudio170111?igsh=dnpxeWlrcTQwejF4\n✅側拍攝影 CN\nhttps://www.instagram.com/cnpanphotography?igsh=cHY2bmF2aDZ6bzZ5\n✅音樂製作DJ Üsal\nhttps://www.instagram.com/usal.tw?igsh=N2syenVxenN1dWo1\n\n\n📌場地提供：Roller186\n🙏🏻特別感謝：@msecorp @slashieofficial\n🙏🏻特別感謝LUXY好友們友情出演✨✨✨\n\n⬇️活動演出品質保證請洽⬇️\n✅表演接洽-金卡戴珊家族企業Line:KatieParis\n✅各類大型活動統包-Line搜尋🔍黑纖演藝娛樂\n\n本團並無二軍或由前團員或支援舞者組成的任何其他團體。\n請勿聽信不肖業者推薦謊稱二軍低廉舞團，美式啦啦隊LuxyGirls僅此一團。",
-        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
-        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
-        "publishedAt": "2026-02-16T13:00:07Z",
-        "tags": [],
-        "categoryId": "24",
-        "duration": "PT1M51S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20260222-behind-scenes",
-      "recordTitle": "公主們私底下的樣子原來是...｜幕後花絮",
-      "recordType": "官方影音",
-      "memberIds": [
-        "zoeycho_",
-        "jchiayu"
-      ],
-      "hostIds": [],
-      "videoId": "BhWMWCCcoWw",
-      "videoUrl": "https://www.youtube.com/watch?v=BhWMWCCcoWw",
-      "youtube": {
-        "title": "公主們私底下的樣子原來是... #幕後花絮 #LuxyGirls美式啦啦隊",
-        "description": "✅舞蹈老師 @Zoeycho_\n✅Producer監製、outfits服裝：執行長 @IvankaHua\n✅經紀人 Jasmine @Jchiayu\n✅正片攝影團隊：動起來影像 Movie Up Studio\nhttps://www.instagram.com/movieupyun_dp?igsh=bGNpZnRianRvbjkz\n✅側拍攝影.花絮超靠杯剪輯師 烏鴉影像\nhttps://www.instagram.com/ravenstudio170111?igsh=dnpxeWlrcTQwejF4\n✅側拍攝影 CN\nhttps://www.instagram.com/cnpanphotography?igsh=cHY2bmF2aDZ6bzZ5\n✅音樂製作DJ Üsal\nhttps://www.instagram.com/usal.tw?igsh=N2syenVxenN1dWo1\n\n\n📌場地提供：Roller186\n🙏🏻特別感謝：@msecorp @slashieofficial\n🙏🏻特別感謝LUXY好友們友情出演✨✨✨\n\n⬇️活動演出品質保證請洽⬇️\n✅表演接洽-金卡戴珊家族企業Line:KatieParis\n✅各類大型活動統包-Line搜尋🔍黑纖演藝娛樂\n\n本團並無二軍或由前團員或支援舞者組成的任何其他團體。\n請勿聽信不肖業者推薦謊稱二軍低廉舞團，美式啦啦隊LuxyGirls僅此一團。\n\n⬇️往下滑IG傳送門🚪\n📣全台首創熱情活力美式啦啦隊📣\n🌟歡迎各大聯盟、各類球賽、品牌推廣表演接洽\n\nLuxygirls \nhttps://www.instagram.com/luxygirlcrew?igsh=c3FhMjA2eWhrZW1m \n執行長Ivanka\nhttps://www.instagram.com/ivankahua?igsh=MTcyYjd6Yjd6OHI3YQ==\n啦啦隊隊長舒子晨\nhttps://www.instagram.com/nikita.hsu?igsh=MTIwNXAzeWJsNWdicQ==\n舞蹈編排老師Zoey\nhttps://www.instagram.com/zoeycho_?igsh=dWJuaWIxZWVydnN3\nNatalia\nhttps://www.instagram.com/natali.manikhina?igsh=MTVlMTJnYzhjdmRvaw==\n克啦啦\nhttps://www.instagram.com/clara62555?igsh=cHJ2dmxyaGJndjlw\n泡泡\nhttps://www.instagram.com/djbubbletw?igsh=ZzI5eGJ1bGEzd2k1\nLenna\n https://www.instagram.com/lenna4726?igsh=MWsyYXdiaHhpMzM0Mg==\nMita \nhttps://www.instagram.com/mita_mynerva?igsh=MXJtaHk3bzNuNWhhYw==\n幻晞\nhttps://www.instagram.com/xixi.0118?igsh=MWthdWY2aXhhY2J3dA==\nNicole\nhttps://www.instagram.com/nicole___teng?igsh=OWVic243eTdjejlj\n小蛙\nhttps://www.instagram.com/cutewa555?igsh=NnBld21jaW9zczJ6\n雪莉\nhttps://www.instagram.com/shirley_01_12?igsh=MTM1M3VtcmRjNzE1dg==\nOllie\nhttps://www.instagram.com/jie_ollie214?igsh=NzA0YWZ0ZWlxcGI3\n琪琪\nhttps://www.instagram.com/_kaiqi29_?igsh=bnNuMWlsbDZjczU1\n梅希 初初\nhttps://www.instagram.com/maisie21315?igsh=YWZ1endrbTlxbGtp\nGinny\nhttps://www.instagram.com/aa0947618960?igsh=MWk2Y2V4Z2I3aWRjdA==\nJasmine \nhttps://www.instagram.com/jchiayu?igsh=bmhmbWVxbnJndzFv\nAlina\nhttps://www.instagram.com/_zubkova._?igsh=MXMxamZ3bTVvbTRhcw==\n夏芝\nhttps://www.instagram.com/acat0324?igsh=MWl2d2lwMzFkMmg0cQ%3D%3D&utm_source=qr",
-        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
-        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
-        "publishedAt": "2026-02-22T13:00:06Z",
-        "tags": [],
-        "categoryId": "24",
-        "duration": "PT2M55S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "media.json",
-      "recordId": "media-20260919-luxy-whitehouse-ep4",
-      "recordTitle": "練習生？啦啦隊真實情況｜誰是最強女高音？｜Luxy黑白宮",
-      "recordType": "官方影音",
-      "memberIds": [],
-      "hostIds": [],
-      "videoId": "NllQ_TmE8kU",
-      "videoUrl": "https://www.youtube.com/watch?v=NllQ_TmE8kU",
-      "youtube": {
-        "title": "EP14練習生？啦啦隊真實情況⚠️｜誰是最強女高音？| Luxy黑白宮｜The White House",
-        "description": "正式生在場上很耀眼，但背後都有當練習生的秘辛 | Luxy黑白宮｜The White House ,Luxy Podcast\n04:30-09:10 泡泡放歌被倒讚\n09:30-15:25 阿倢前團的經驗\n15:45-19:10 luxy惠妮休斯頓\n30:50-37:00 初初進團小秘訣\n41:23-46:50 zoey 駐唱心酸\n\n#練習生 #唱歌 #推薦 #啦啦隊\n\n【製作團隊】\n監製-夏芝\n製作人-雪莉\n製作助理-Ollie林倢\n社群企劃-幻晞\n影片錄影剪輯- 烏鴉影像\n短片剪輯 -林家宏\n\n訂閱追蹤我們!!\n\n【團體官方ig Luxygirls 】\nhttps://www.instagram.com/luxygirlcre...\n【演出班底人員】\n舒子晨\nhttps://www.instagram.com/nikita.hsu?igsh=MTIwNXAzeWJsNWdicQ==\nZoey\nhttps://www.instagram.com/zoeycho_?igsh=dWJuaWIxZWVydnN3\n小蛙\nhttps://www.instagram.com/cutewa555?igsh=NnBld21jaW9zczJ6\n琪琪\nhttps://www.instagram.com/_kaiqi29_?igsh=bnNuMWlsbDZjczU1\n梅希 初初\nhttps://www.instagram.com/maisie21315?igsh=YWZ1endrbTlxbGtp\n泡泡\nhttps://www.instagram.com/djbubbletw?igsh=ZzI5eGJ1bGEzd2k1",
-        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
-        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
-        "publishedAt": "2026-09-19T13:00:06Z",
-        "tags": [],
-        "categoryId": "24",
-        "duration": "PT50M41S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-more-than-eye-candy-ep07",
@@ -1494,6 +1347,34 @@
     },
     {
       "sourceFile": "podcasts.json",
+      "recordId": "podcast-luxy-ep01-full",
+      "recordTitle": "原來我一直被操控？渣男 PUA 語錄大公開",
+      "recordType": "group",
+      "memberIds": [
+        "nikita.hsu",
+        "djbubbletw",
+        "zoeycho_",
+        "ivankahua",
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "0Gbf3zRHq0Y",
+      "videoUrl": "https://www.youtube.com/watch?v=0Gbf3zRHq0Y",
+      "youtube": {
+        "title": "EP1.原來我一直被操控?渣男PUA語錄大公開 完整版 Luxy黑白宮｜The White House",
+        "description": "00:00 渣男黑白宮！\n01:45 泡泡抓到前男友劈腿還是選擇原諒？\n11:00 年輕時好傻好天真\n13:10 子晨遇過的時間管理大師\n16:30 跳舞的男生都有夢幻濾鏡？\n25:57 Zeoy的PUA男友讓他長時間焦慮\n44:00 生小孩的前提\n46:35 夏芝在前經紀公司被me too +PUA\n\nIG:luxygirlcrew\nhttps://www.instagram.com/luxygirlcrew?igsh=c3FhMjA2eWhrZW1m",
+        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+        "publishedAt": "2025-08-07T13:00:07Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT1H4M53S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
       "recordId": "podcast-luxy-ep02",
       "recordTitle": "美黑時代來了！難道只有膚白才是美？完整版",
       "recordType": "group",
@@ -1905,6 +1786,28 @@
       }
     },
     {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-luxy-ep19",
+      "recordTitle": "麻由公開！台灣男孩被日本女孩喜歡的原因？",
+      "recordType": "group",
+      "memberIds": [],
+      "hostIds": [],
+      "videoId": "a0kQafGD7_s",
+      "videoUrl": "https://www.youtube.com/watch?v=a0kQafGD7_s",
+      "youtube": {
+        "title": "中文怪物 麻由公開！台灣男孩被日本女孩喜歡的原因？EP19 ｜Luxy 黑白宮｜The White House",
+        "description": "在我們台灣眼裡，覺得櫻花妹很可愛 | Luxy黑白宮｜The White House ,Luxy Podcast\n#泡泡 #麻由 #舒子晨 #nicole #NATA \n\n訂閱追蹤我們!!\n【Podcast數位平台】\nhttps://open.firstory.fm/story/cmvtm2...\n【團體官方ig Luxygirls 】\n  https://www.instagram.com/luxygirlcre...\n【Luxy週邊】\nhttps://shopee.tw/ivankah?uls_trackid...\n\n\n【製作團隊】\n製作人-雪莉\n監製-夏芝\n製作助理-Ollie林倢\n社群企劃-梅希\n影片錄影剪輯- 烏鴉影像\n短片剪輯 -林家宏\n\n【演出人員】\n舒子晨\nhttps://www.instagram.com/nikita.hsu?igsh=MTIwNXAzeWJsNWdicQ==\n\nNatalia\nhttps://www.instagram.com/natali.manikhina?igsh=MTVlMTJnYzhjdmRvaw==\n\n泡泡\nhttps://www.instagram.com/djbubbletw?igsh=ZzI5eGJ1bGEzd2k1\n\nNicole\nhttps://www.instagram.com/nicole___teng?igsh=OWVic243eTdjejlj",
+        "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+        "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+        "publishedAt": "2026-12-12T13:00:10Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT37M44S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
       "sourceFile": "works.json",
       "recordId": "work-group-luxy-light",
       "recordTitle": "Luxy Light",
@@ -2065,6 +1968,38 @@
         ],
         "categoryId": "17",
         "duration": "PT2M20S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-idance-luxygirls-20200530",
+      "recordTitle": "iDance Studio X LuxyGirls / Zoey Choreography",
+      "recordType": "dance-video",
+      "memberIds": [
+        "djbubbletw",
+        "becca_ting",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "e72K4u-ZEJg",
+      "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+      "youtube": {
+        "title": "iDance Studio X LuxyGirls / Zoey Choreography",
+        "description": "iDance Studio X LuxyGirls\n@LUXYGIRLSTAIWANofficial \n-\n● LuxyGirls\n└ Facebook: https://facebook.com/LuxyGirls/\n└ Instagram: https://instagram.com/luxygirlcrew\n└ YouTube: https:/www.youtube.com/user/x20020110\n\n\n● Choreography\n└ Zoey 卓穎 https://www.instagram.com/zowywu_\n\n● Dancer\n└ 泡泡 / Becca / 安可 / Katy / 方糖 / 奧莉薇 / Sabrina / 克拉拉 / Liliya / 蜜卡兒\n\n● Imaging Team\n└ Yun 哲昀 https://www.instagram.com/yundtk2009 (Image Director)\n└ Bella 貝拉 https://www.instagram.com/bellayun43 (Production Assistant)\n\n● Production\n└ Kero Wang 威廉 https://www.instagram.com/kerowang69\n\n● Film Space\n└ iDance Studio https://www.instagram.com/idancestudiotw\n-\n#Luxygirls\n#iDanceStudio﻿ #Taiwan #iDance\n——————\n👉🏻瞭解更多﻿﻿\n■課程報名-官方Line：@idancestudio\n■場地租借-官方Line：@idancespace\n■YouTube： @iDance Studio  \n■Facebook：iDance Studio https://goo.gl/pmKlqG\n■Instagram：https://www.instagram.com/idancestudiotw\n■Telegram：https://t.me/idancestudio",
+        "channelTitle": "iDance Studio",
+        "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+        "publishedAt": "2020-05-30T11:00:11Z",
+        "tags": [
+          "iDanceStudio",
+          "Dance",
+          "Choreography",
+          "TaiwanDance",
+          "DanceFilm"
+        ],
+        "categoryId": "17",
+        "duration": "PT1M45S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
