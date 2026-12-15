@@ -310,3 +310,11 @@
 - 依影片說明欄區分 credits：Dancer 為泡泡、Becca、克拉拉，列入 `memberIds`；Zoey 為 Choreography，獨立列入 `choreographyMemberIds`，不誤列為 Dancer。
 - 更新後 `works.json` 93 筆、`media.json` 23 筆；作品成員關聯 184 筆、18 位成員有作品關聯、4 位尚無作品關聯。舞蹈作品 49 筆，其中 iDance Studio 49 筆。
 - 同步更新 README 與 data manifest。YouTube audit 將由 `works.json` 更新觸發重新產生，需再核對關聯快照。
+
+
+## 2026-12-15｜Luxy Light 團體作品顯示方式調整
+
+- 依使用者指示，`work-group-luxy-light` 不再逐一列出參與成員；清空此團體單曲紀錄的 `memberIds`，卡片以 LUXYGIRLS 團體名義呈現。
+- 保留團體單曲名稱、日期及 YouTube 原始連結；不刪除作品本身。
+- 更新後作品仍為 93 筆；成員作品關聯由 184 降為 172，15 位成員有作品關聯、7 位目前沒有作品關聯。
+- 同步更新 README；YouTube audit 將由 `works.json` 變更觸發重新產生。
