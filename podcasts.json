@@ -1081,25 +1081,25 @@
     "date": "2024-12-13",
     "platform": "Apple Podcasts／Podcast Republic",
     "videoUrl": "",
-    "audioUrl": "https://podcasts.apple.com/us/podcast/linsaffair%E7%99%BD%E5%A4%A7%E8%B1%A1%E7%9A%84%E7%9B%92%E5%AD%90/id1602208161",
+    "audioUrl": "https://podcasts.apple.com/us/podcast/%E6%BC%A2%E6%9E%97lockerroom-ep-22-luxygirls-%E6%B3%A1%E6%B3%A1/id1602208161?i=1000680249549",
     "image": "",
     "imageBackup": "",
     "imageType": "external",
     "imageSource": "",
     "imageStatus": "待確認",
     "imageAlt": "〖漢林LockerRoom〗Ep.22｜LuxyGirls 泡泡｜白大象的盒子受訪單集",
-    "description": "節目列表明確以 LuxyGirls 泡泡為本集來賓。",
+    "description": "節目以 LuxyGirls 泡泡為本集來賓。",
     "hostIds": [],
     "memberIds": [
       "djbubbletw"
     ],
     "guestNames": [],
     "sources": [
-      "https://podcastrepublic.net/podcast/1602208161",
-      "https://podcasts.apple.com/us/podcast/linsaffair%E7%99%BD%E5%A4%A7%E8%B1%A1%E7%9A%84%E7%9B%92%E5%AD%90/id1602208161"
+      "https://podcasts.apple.com/us/podcast/%E6%BC%A2%E6%9E%97lockerroom-ep-22-luxygirls-%E6%B3%A1%E6%B3%A1/id1602208161?i=1000680249549",
+      "https://podcastrepublic.net/podcast/1602208161"
     ],
-    "verificationStatus": "已核對 Podcast Republic 節目列表的集名與日期；個別單集直連尚未取得，收聽連結先指向節目頁。",
-    "updatedAt": "2026-12-11"
+    "verificationStatus": "Apple Podcasts 單集直連由使用者提供；集名與發布日期依既有 Podcast Republic 節目列表紀錄。",
+    "updatedAt": "2026-12-15"
   },
   {
     "id": "podcast-guest-white-elephant-hanlin-ep21",
