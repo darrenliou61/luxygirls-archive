@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T14:36:37.897Z",
+  "generatedAt": "2026-12-15T14:47:11.972Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 186,
-  "uniqueVideoCount": 185,
+  "linkedRecordCount": 189,
+  "uniqueVideoCount": 188,
   "missingVideoCount": 0,
   "records": [
     {
@@ -2385,6 +2385,30 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-cute-wa-program-01",
+      "recordTitle": "節目影片（待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "5-FFda0UOb8",
+      "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
+      "youtube": {
+        "title": "S2EP4：不只一種舞台，不只一種身份 feat.小蛙",
+        "description": "出國時，我最在意的其實是「安全感」\n不用擔心網路、流量或隱私外洩。\nSaily eSIM 內建簡易 VPN、惡意廣告封鎖與網路防護\n人多也穩定不卡，流量一目了然。讓你放心旅行，不必一直低頭擔心手機。\n\n現在就點擊下方資訊欄 https://saily.com/abby\n或輸入夏蕾專屬優惠碼【abby】，首次購買享85折！\n-----------------------------------------------------------------------------------------------------------------------\n有些人生，不是直線。\n而是在不同的選擇裡，一點一點走出來的。\n\n這一集《心靈加油站》，邀請到 小蛙。\n她分享了自己一路走來的經歷\n那些在不同階段做出的選擇\n還有在過程中，對自己一次次的重新理解。\n\n有些時候，我們會懷疑自己的決定\n也會在外界的眼光裡，開始動搖。\n但也正是在這些時刻\n慢慢看見自己真正的想法與方向。\n\n有時候，我們以為人生需要一條明確的路\n但其實，很多答案，都是走著走著才出現的。\n而重要的，也許不是每一步都正確\n而是——\n你有沒有在過程裡，更靠近自己一點。",
+        "channelTitle": "林夏蕾Abby",
+        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+        "publishedAt": "2026-03-24T22:00:12Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT41M21S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-dance-_Xv6VxnlIJ0",
       "recordTitle": "上菜囉😋LuxyGirls ft.舒子晨最新一鏡到底舞蹈影片｜瓊斯盃啦啦隊女孩徵選｜想和我們一起站球場上嗎🏀快來報名瓊斯盃專屬啦啦隊📣 @Justmakebeauty 贊助拍攝",
       "recordType": "dance-video",
@@ -4238,6 +4262,31 @@
         "tags": [],
         "categoryId": "22",
         "duration": "PT2M15S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ivanka-nikita-program-01",
+      "recordTitle": "節目影片（待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "ivankahua",
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "rQUN4iWWr5k",
+      "videoUrl": "https://www.youtube.com/watch?v=rQUN4iWWr5k",
+      "youtube": {
+        "title": "【EP07】Luxy Girls「食」力超堅強？！從台上往下看有這種大場面？！啦啦隊收入居然只有x位數？！｜李進良醫師／許英傑律師｜良師律友｜podcast 啦啦隊 職籃 舒子晨 Ivanka 一字馬",
+        "description": "來賓：Luxy Girls 團長Ivanka、隊長 舒子晨\nLuxy Girls「食」力超堅強？！\n從台上往下看有這種大場面？！\n啦啦隊收入居然只有x位數？！\n良師律友帶你看私底下的Luxy Girls 女孩有多可愛！\n#podcast   #啦啦隊 #職籃  #LuxyGirls #舒子晨  #Ivanka  #一字馬\n\n00:00 Luxy Girls團長Ivanka、隊長 舒子晨來啦❤️\n02:04 Luxy Girls開始跳啦啦隊的起源🏀💡\n04:17 「一字馬」事件被拿去地檢署檢舉？！🧑‍⚖️\n06:40以前去夜店就是要開酒跟放照片🍻\n08:15 Luxy Girls出單曲還送整組小卡🫧✨\n09:10表演豐富實力扎實，不管白天夜晚都精彩👍\n13:34 台上居然看得到粉絲在吃炸雞？！🍗\n15:23 女孩食力超堅強？！吃不夠還拿球員的菜狂吃！🍽️\n16:52 職籃vs 職棒啦啦隊居然差在這？！🏀⚾️\n19:49 商演遇到的那些失控大場面！\n21:55 家長都超想送小孩去Luxy Girls練習？！💃\n24:07  Luxy Girls入選標準居然必看xx?! 不綁合約團員都自由之身！\n28:18  收到私密照居然可以報案？！👮🚨\n32:20 啦啦隊收入居然是x位數？！💰",
+        "channelTitle": "良師律友",
+        "channelId": "UC6xYfXlEqJGD5LtpYU9RvsQ",
+        "publishedAt": "2026-10-28T12:00:26Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT38M28S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
@@ -6699,6 +6748,30 @@
         "categoryId": "24",
         "duration": "PT43M51S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-zoey-program-01",
+      "recordTitle": "節目影片（待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "0eH6mRE0GLI",
+      "videoUrl": "https://www.youtube.com/watch?v=0eH6mRE0GLI",
+      "youtube": {
+        "title": "S5EP3：那些因為表演而產生的連結 feat. Zoey卓穎",
+        "description": "有時候，當喜歡的事情變成工作\n我們開始追求更好的表現、承擔更多責任\n卻可能在忙碌中，忘記當初那份單純的快樂。\n\n這一集《心靈加油站》，邀請到 Luxy Girls 成員Zoey卓穎\n\n從舞蹈老師、編舞者，到駐唱歌手、直播主，她用不同的方式，持續做著自己熱愛的表演工作。\n\n從小因為活潑好動而接觸舞蹈，長大後加入 Luxy Girls，逐漸成為團隊中負責舞蹈教學與編排的重要角色。\n\n對細節要求很高的她，總希望每一次演出都能呈現最好的樣子，也因此習慣把團員與整個團隊放在自己前面。\n\n但當責任越來越多，她也慢慢發現，自己似乎忘記了站在舞台上，單純享受跳舞的感覺。\n\n直到開始與其他舞蹈老師分工，她才重新找回那份久違的快樂\n也體會到團隊合作不只是一起努力，更是懂得彼此支持、互相成就。\n\nZoey 分享：\n有時候我們太在意把每件事情做好，反而容易忽略自己的感受。\n\n如果你也總是習慣照顧別人、努力把所有事情做到最好，卻忘了留一點空間給自己，\n\n希望這一集能陪你記得——認真做好喜歡的事情很重要，但別忘了，你也值得享受其中的快樂。",
+        "channelTitle": "林夏蕾Abby",
+        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+        "publishedAt": "2026-10-27T22:00:15Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT37M34S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     }
