@@ -1547,5 +1547,18 @@
     ],
     "description": "黃明志與羅百吉合作歌曲〈不要去Club〉音樂影像。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-mv-playlist-artist-collabs",
+    "title": "藝人MV合作",
+    "memberIds": [],
+    "type": "group-music",
+    "creditStatus": "YouTube 音樂影像／MV 播放清單；以播放清單形式收錄，不逐一列出成員。",
+    "videoUrl": "https://www.youtube.com/playlist?list=PLipMasKagMPsInKLvftmnUJzpejtFw6cJ",
+    "sources": [
+      "https://www.youtube.com/playlist?list=PLipMasKagMPsInKLvftmnUJzpejtFw6cJ"
+    ],
+    "description": "使用者提供的 YouTube「藝人Mv合作」播放清單。",
+    "updatedAt": "2026-12-15"
   }
 ]
