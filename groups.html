@@ -344,6 +344,14 @@ body.archive-group-page .timeline .year-range>span{
  }
 }
 </style>
+<style id="timeline-events-layout">
+.timeline-events{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.timeline-events li{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:start;column-gap:14px;padding:0 0 9px;border-bottom:1px solid rgba(160,170,175,.16);font-family:"Noto Sans TC",sans-serif;font-size:16px;line-height:1.85;color:#d6dadd}
+.timeline-events li:last-child{border-bottom:0;padding-bottom:0}
+.timeline-events .timeline-date{color:#e58b55;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.timeline-events{gap:8px}.timeline-events li{grid-template-columns:92px minmax(0,1fr);column-gap:9px;font-size:13px;line-height:1.8;padding-bottom:7px}}
+@media(max-width:380px){.timeline-events li{grid-template-columns:82px minmax(0,1fr);font-size:12px}}
+</style>
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
@@ -361,10 +369,40 @@ body.archive-group-page .timeline .year-range>span{
 <article class="timeline-item"><div class="timeline-year"><span class="year-range"><span>2005</span><i aria-hidden="true"></i><span>2015</span></span></div><div class="timeline-copy"><h3>夜店舞團發展時期</h3><p>Go-Go Dance、舞池自由舞蹈、多人成舞及主題派對演出，逐步形成團體特色；此處以發展區間呈現，並非逐年活動清單。</p></div></article>
 <article class="timeline-item"><div class="timeline-year">2016</div><div class="timeline-copy"><h3>專業舞團與媒體演出發展</h3><p>公開團體介紹及演出形式延伸至電視節目、MV、商業拍攝及藝人演出合作。</p></div></article>
 <article class="timeline-item"><div class="timeline-year"><span class="year-range"><span>2018</span><i aria-hidden="true"></i><span>2021</span></span></div><div class="timeline-copy"><h3>電視節目、走鐘獎與團體影音</h3><p>包含《上班這黨事》、走鐘獎演出、《Call on me》及《流星密碼》等公開紀錄；各項活動依可查證年份分別整理。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">2023</div><div class="timeline-copy"><h3>籃球賽事與大型演唱會演出</h3><p>2–4 月：第 20 季 S.B.L 超級籃球聯賽；4 月 1 日：黃明志《大飛機》世界巡迴演唱會（台北場）；8 月：第 42 屆威廉瓊斯盃國際籃球邀請賽；9 月：第二屆愛爾麗跨聯盟籃球邀請賽。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">2024</div><div class="timeline-copy"><h3>籃球賽事、公益活動與跨界演出</h3><p>1–4 月：第 21 季 S.B.L 超級籃球聯賽；8 月：第 43 屆威廉瓊斯盃國際籃球邀請賽、第三屆愛爾麗跨聯盟籃球邀請賽；9 月 21 日：愛老人明星公益棒球賽；10 月 26 日：第六屆走鐘獎；11 月 2 日：黃明志《大飛機》世界巡迴演唱會（高雄場）；11 月 21 日：FIBA 亞洲盃籃球賽。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">2025</div><div class="timeline-copy"><h3>職業排球、籃球賽事與球場活動</h3><p>2 月 4 日：第三十一屆亞洲盃籃球賽；3–4 月：第 22 季 S.B.L 超級籃球聯賽；7 月：第 44 屆威廉瓊斯盃國際籃球邀請賽；8 月 2–3 日：鑽石舞台之夜；9 月 20 日：愛老人明星公益棒球賽；9 月 21 日：TPVL 元年季前熱身賽；9 月 27–28 日：Corolla Cup 2025 統規賽；11 月 23 日：味全龍拾光祭；12 月 21 日：TPVL 台灣職業排球例行賽。</p></div></article>
-<article class="timeline-item"><div class="timeline-year">2026</div><div class="timeline-copy"><h3>大型演唱會、球場活動與團體音樂企劃</h3><p>1–4 月：第 23 季 S.B.L 超級籃球聯賽；3 月 28–29 日：吳宗憲 JACKY WU「2026 臭男人演唱會」；9 月 12 日：愛老人明星公益棒球賽；9 月 26–27 日：鑽石舞台之夜；10 月：團體首張單曲《Luxy Light》發行，舒子晨、夏芝與 Zoey 擔任主唱，另有 15 位成員參與錄音；11 月 21 日：2026 味全龍球迷感謝祭。</p></div></article>
+<article class="timeline-item"><div class="timeline-year">2023</div><div class="timeline-copy"><h3>籃球賽事與大型演唱會演出</h3><ul class="timeline-events">
+<li><span class="timeline-date">2–4 月</span>第 20 季 S.B.L 超級籃球聯賽</li>
+<li><span class="timeline-date">4 月 1 日</span>黃明志《大飛機》世界巡迴演唱會（台北場）</li>
+<li><span class="timeline-date">8 月</span>第 42 屆威廉瓊斯盃國際籃球邀請賽</li>
+<li><span class="timeline-date">9 月</span>第二屆愛爾麗跨聯盟籃球邀請賽</li>
+</ul></div></article>
+<article class="timeline-item"><div class="timeline-year">2024</div><div class="timeline-copy"><h3>籃球賽事、公益活動與跨界演出</h3><ul class="timeline-events">
+<li><span class="timeline-date">1–4 月</span>第 21 季 S.B.L 超級籃球聯賽</li>
+<li><span class="timeline-date">8 月</span>第 43 屆威廉瓊斯盃國際籃球邀請賽</li>
+<li><span class="timeline-date">8 月</span>第三屆愛爾麗跨聯盟籃球邀請賽</li>
+<li><span class="timeline-date">9 月 21 日</span>愛老人明星公益棒球賽</li>
+<li><span class="timeline-date">10 月 26 日</span>第六屆走鐘獎</li>
+<li><span class="timeline-date">11 月 2 日</span>黃明志《大飛機》世界巡迴演唱會（高雄場）</li>
+<li><span class="timeline-date">11 月 21 日</span>FIBA 亞洲盃籃球賽</li>
+</ul></div></article>
+<article class="timeline-item"><div class="timeline-year">2025</div><div class="timeline-copy"><h3>職業排球、籃球賽事與球場活動</h3><ul class="timeline-events">
+<li><span class="timeline-date">2 月 4 日</span>第三十一屆亞洲盃籃球賽</li>
+<li><span class="timeline-date">3–4 月</span>第 22 季 S.B.L 超級籃球聯賽</li>
+<li><span class="timeline-date">7 月</span>第 44 屆威廉瓊斯盃國際籃球邀請賽</li>
+<li><span class="timeline-date">8 月 2–3 日</span>鑽石舞台之夜</li>
+<li><span class="timeline-date">9 月 20 日</span>愛老人明星公益棒球賽</li>
+<li><span class="timeline-date">9 月 21 日</span>TPVL 元年季前熱身賽</li>
+<li><span class="timeline-date">9 月 27–28 日</span>Corolla Cup 2025 統規賽</li>
+<li><span class="timeline-date">11 月 23 日</span>味全龍拾光祭</li>
+<li><span class="timeline-date">12 月 21 日</span>TPVL 台灣職業排球例行賽</li>
+</ul></div></article>
+<article class="timeline-item"><div class="timeline-year">2026</div><div class="timeline-copy"><h3>大型演唱會、球場活動與團體音樂企劃</h3><ul class="timeline-events">
+<li><span class="timeline-date">1–4 月</span>第 23 季 S.B.L 超級籃球聯賽</li>
+<li><span class="timeline-date">3 月 28–29 日</span>吳宗憲 JACKY WU「2026 臭男人演唱會」</li>
+<li><span class="timeline-date">9 月 12 日</span>愛老人明星公益棒球賽</li>
+<li><span class="timeline-date">9 月 26–27 日</span>鑽石舞台之夜</li>
+<li><span class="timeline-date">10 月</span>團體首張單曲《Luxy Light》發行；舒子晨、夏芝與 Zoey 擔任主唱，另有 15 位成員參與錄音</li>
+<li><span class="timeline-date">11 月 21 日</span>2026 味全龍球迷感謝祭</li>
+</ul></div></article>
 </div></section>
 <section class="roster"><div class="content"><div class="roster-heading"><div><div class="section-label">03 / CURRENT ROSTER</div><h2>現役成員</h2></div><p>22 位個人現役成員<br>選擇成員查看個人介紹與經歷。</p></div><div class="roster-grid" id="roster"><p>正在載入成員名單…</p></div><div class="official"><div><strong>LuxyGirls 官方 Instagram</strong><p>團體官方帳號獨立列示，不計入 22 位個人現役成員。</p></div><a href="https://www.instagram.com/luxygirlcrew/" target="_blank" rel="noopener noreferrer">@luxygirlcrew ↗</a></div></div></section>
 </main>
