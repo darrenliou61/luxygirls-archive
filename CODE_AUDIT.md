@@ -207,3 +207,47 @@
 - `podcasts.html` 的卡片產生器已改為分欄輸出節目名稱、集數及日期，三者同列；日期只輸出一次。Podcast 頁 CSS 版本更新至 `archive-list-system.css?v=20261215-2`。
 - 此共用規則供 Podcast、影視、MV、節目、音樂作品及其他具有名稱／集數／日期欄位的卡片沿用；未有資料的欄位不輸出，不補造資料。
 - 靜態檢查確認舊版 galleryCard 已替換，日期只在單一 time 元素輸出；尚未取得修正後瀏覽器截圖，視覺驗收待使用者刷新確認。
+
+## 2026-12-15｜資料統計與 YouTube 作品核對更新（最新）
+本節為本日最新資料盤點，取代本文件較早段落中作品關聯數 110、15 位有作品／7 位無作品的舊快照。
+
+### 最新資料統計
+| 驗證項目 | 最新結果 |
+|---|---:|
+| 現役個人成員 | 22 |
+| 經歷 | 105 |
+| 作品 | 98 |
+| 成員作品關聯 | 180 |
+| 有作品關聯的成員 | 18 |
+| 尚無作品關聯的成員 | 4 |
+| 新聞及媒體 | 30 |
+| Podcast 紀錄 | 82 |
+| Podcast 系列 | 2 |
+| 活動 | 0 |
+| 資料來源 | 27 |
+| 職務 | 21 |
+| 團體關係 | 2 |
+
+### 作品分類與日期
+- 舞蹈作品 50、音樂作品 18、節目 17、寫真拍攝 9、舞蹈／影片 4，合計 98 筆。
+- 76 筆原本沒有 `date`；其中 66 筆可由既有 YouTube audit 的 `publishedAt` 欄位取得發布日期，已只補入空白 `date`，未覆蓋原有日期。
+- 其餘 10 筆沒有可用的 YouTube 發布日期，維持空白，不推測日期。
+- 日期使用 YouTube API `publishedAt` 的 UTC 日曆日期（YYYY-MM-DD）；它代表影片上架日期，不宣稱是作品實際拍攝或首演日期。
+
+### iDance 影片說明欄核對
+- 逐支檢視 49 支 iDance Studio 影片的 YouTube 標題、說明欄及可辨識的 Dancer／Choreography credits。
+- 在 `work-idance-zoeycho--t6T1py7eUpk`（TWICE “MOONLIGHT SUNRISE”）說明欄的 Dancer 名單中，明確列出 Katrina、家伃、吉吉、Lenna、Clara、Vian 的現用帳號；已補入對應 6 個 `memberIds`：`aaaicek1205`、`jchiayu`、`aa0947618960`、`lenna4726`、`clara62555`、`acat0324`。
+- 其餘既有關聯保留。舊影片使用的帳號別名、只在標題出現的編舞者名稱，不能單憑「目前說明欄沒有現用帳號」就刪除既有關聯。
+- 不把 Imaging Team、Makeup Artist、Stylist、Production 或 Film Space 人員算作舞者；未明確列出且無法核實的成員不新增。
+- `scripts/sync-youtube-audit.mjs` 只擷取 YouTube metadata，不會自動修改作品日期或成員 credits。更新 `works.json` 後，應由 GitHub Actions 重新產生 audit，確認 27 筆關聯快照同步。
+
+### 來源及媒體待整理項目
+- `experiences.json` 有 28 筆缺少 `sourceIds`；這些項目需要逐筆追溯，不得任意指派現有來源 ID。
+- `sources.json` 共 27 筆：18 筆缺少標題、25 筆狀態仍為「待補來源標題或核對內容」、另有 2 筆狀態空白。URL 均應保留原值，補標題前須檢視原始頁面。
+- `media-xixi-jkf-01`、`media-xixi-jkf-02` 仍待開啟 JKF 原始討論串核對標題、日期及內容；目前不補造資料。
+
+### 本次變更範圍
+- 已更新 `works.json`：補入 66 個空白日期，並補正上述 1 筆作品的 6 個成員關聯。
+- README 與本檢查文件同步更新最新統計。
+- YouTube audit 需在本次 `works.json` 推送後由既有 GitHub Actions workflow 重新產生；在取得新的 `generatedAt` 與最新 audit 前，不宣稱快照已完成同步。
+- 舊分支尚未刪除；待資料及 audit 驗收完成後再依差異逐一決定。
