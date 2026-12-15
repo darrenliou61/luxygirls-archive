@@ -1265,5 +1265,14 @@
     "date": "2026-12-11",
     "sourceIds": [],
     "certainty": "使用者提供；尚未附外部來源核對"
+  },
+  {
+    "id": "exp-shirley-2024-03-09",
+    "memberId": "shirley_01_12",
+    "category": "personal",
+    "description": "2024/03/09：台灣運動文化展。",
+    "date": "2024-03-09",
+    "sourceIds": [],
+    "certainty": "使用者提供；尚未附外部來源核對"
   }
 ]
