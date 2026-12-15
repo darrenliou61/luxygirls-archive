@@ -438,5 +438,1391 @@
     "updatedAt": "2026-12-15",
     "date": "2023-06-02",
     "publishedAt": "2023-06-02"
+  },
+  {
+    "id": "work-vian-01",
+    "title": "想你的一到九遍",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "易芝（Vian）演唱單曲；2022-01-20 正式發行",
+    "date": "2022-01-20",
+    "releaseDate": "2022-01-20",
+    "artist": "易芝（Vian）",
+    "album": "想你的一到九遍 - Single",
+    "label": "Major 7 Creative Co., Ltd.",
+    "sources": [
+      "https://www.shazam.com/zh-tw/song/1605588080/e683b3e4bda0e79a84e4b880e588b0e4b99de9818d",
+      "https://music-tw.line.me/track/5327772001"
+    ]
+  },
+  {
+    "id": "work-vian-02",
+    "title": "Pretty Day",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "個人作品；Official MV 於 2023-02-14 公開",
+    "date": "2023-02-14"
+  },
+  {
+    "id": "work-vian-03",
+    "title": "溝通不良",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "個人／合作音樂作品；完整合作資訊待確認",
+    "date": ""
+  },
+  {
+    "id": "work-vian-04",
+    "title": "知道嗎 (feat. 夏芝)",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "EVE + The Lab 作品，收錄於《Lost but Found》；來源記載 2024-03-29 發行",
+    "date": "2024-03-29"
+  },
+  {
+    "id": "work-vian-05",
+    "title": "吹不散的溫柔",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "夏芝 Vian 個人作品；來源記載 2024 年公開，MV 於 2024-11-03 公開",
+    "date": "2024-11-03"
+  },
+  {
+    "id": "work-vian-06",
+    "title": "公主病",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "music",
+    "creditStatus": "夏芝 Vian 個人作品；來源記載 2026-04-02 發行",
+    "date": "2026-04-02"
+  },
+  {
+    "id": "work-nikita-01",
+    "title": "鐵血公主",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "music",
+    "creditStatus": "舒子晨個人單曲；來源記載 2015 年推出",
+    "date": "2015"
+  },
+  {
+    "id": "work-nikita-02",
+    "title": "RED ANGEL",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "music",
+    "creditStatus": "作品名稱列於原網站資料；發行日期及製作資訊待確認",
+    "date": ""
+  },
+  {
+    "id": "work-nikita-03",
+    "title": "長照症",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "music",
+    "creditStatus": "作品名稱列於原網站資料；發行日期及製作資訊待確認",
+    "date": ""
+  },
+  {
+    "id": "work-ollie-01",
+    "title": "綠草地上的奇蹟",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 數位單曲參與紀錄",
+    "date": "2019"
+  },
+  {
+    "id": "work-ollie-02",
+    "title": "看見夕陽了嗎？",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第三張單曲選拔",
+    "date": "2019"
+  },
+  {
+    "id": "work-ollie-03",
+    "title": "嗚吼嗚吼吼",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第四張單曲",
+    "date": "2020"
+  },
+  {
+    "id": "work-ollie-04",
+    "title": "奔跑吧！企鵝",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP Unit Bellflower 作品",
+    "date": "2020"
+  },
+  {
+    "id": "work-ollie-05",
+    "title": "無根無據 Rumor",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第六張單曲",
+    "date": "2022"
+  },
+  {
+    "id": "work-ollie-06",
+    "title": "11月的腳鍊",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "date": "2023"
+  },
+  {
+    "id": "work-ollie-07",
+    "title": "夢之路",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "date": "2023"
+  },
+  {
+    "id": "work-ollie-08",
+    "title": "Go Now",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "date": "2023"
+  },
+  {
+    "id": "work-xixi-program-01",
+    "title": "綜藝大集合",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "綜藝大集合",
+    "date": "2025-05-05",
+    "videoUrl": "https://www.youtube.com/watch?v=1qlQUQ_pRVI",
+    "sources": [
+      "https://www.youtube.com/watch?v=1qlQUQ_pRVI"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-02",
+    "title": "綜藝大集合",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "綜藝大集合",
+    "date": "2025-12-01",
+    "videoUrl": "https://www.youtube.com/watch?v=YrNxg8elswc",
+    "sources": [
+      "https://www.youtube.com/watch?v=YrNxg8elswc"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-03",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2026-08-27",
+    "videoUrl": "https://www.youtube.com/watch?v=jgH6LLJ_p2E",
+    "sources": [
+      "https://www.youtube.com/watch?v=jgH6LLJ_p2E"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-04",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2026-11-12",
+    "videoUrl": "https://www.youtube.com/watch?v=9blz59xPChk",
+    "sources": [
+      "https://www.youtube.com/watch?v=9blz59xPChk"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-05",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2026-06-18",
+    "videoUrl": "https://www.youtube.com/watch?v=cLghIj3Q-ZA",
+    "sources": [
+      "https://www.youtube.com/watch?v=cLghIj3Q-ZA"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-06",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2025-08-14",
+    "videoUrl": "https://www.youtube.com/watch?v=I1sIOOFNU_M",
+    "sources": [
+      "https://www.youtube.com/watch?v=I1sIOOFNU_M"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-07",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2025-08-14",
+    "videoUrl": "https://www.youtube.com/watch?v=rX2yY2ikAkk",
+    "sources": [
+      "https://www.youtube.com/watch?v=rX2yY2ikAkk"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-08",
+    "title": "東東隆咚鏘",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "東東隆咚鏘",
+    "date": "2026-02-19",
+    "videoUrl": "https://www.youtube.com/watch?v=-VbQyxUR9PU",
+    "sources": [
+      "https://www.youtube.com/watch?v=-VbQyxUR9PU"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-09",
+    "title": "百變智多星",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
+    "date": "2025-03-17",
+    "videoUrl": "https://www.youtube.com/watch?v=qfYUSKy4Xv4",
+    "sources": [
+      "https://www.youtube.com/watch?v=qfYUSKy4Xv4"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-10",
+    "title": "百變智多星",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
+    "date": "2026-12-04",
+    "videoUrl": "https://www.youtube.com/watch?v=_z6Yj7FmopU",
+    "sources": [
+      "https://www.youtube.com/watch?v=_z6Yj7FmopU"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-11",
+    "title": "百變智多星",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "百變智多星",
+    "date": "2026-08-25",
+    "videoUrl": "https://www.youtube.com/watch?v=PkRvFXPiSmU",
+    "sources": [
+      "https://www.youtube.com/watch?v=PkRvFXPiSmU"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-12",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "2024-04-05",
+    "videoUrl": "https://www.youtube.com/watch?v=26d1VtlNmXg",
+    "sources": [
+      "https://www.youtube.com/watch?v=26d1VtlNmXg"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-13",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "2024-06-14",
+    "videoUrl": "https://www.youtube.com/watch?v=46UOwRvvOLQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=46UOwRvvOLQ"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-14",
+    "title": "威廉沈歡樂送",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "威廉沈歡樂送",
+    "date": "2024-12-20",
+    "videoUrl": "https://www.youtube.com/watch?v=4LpGtJ23wLE",
+    "sources": [
+      "https://www.youtube.com/watch?v=4LpGtJ23wLE"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-15",
+    "title": "ㄟˊ猜不到吧 !",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "ㄟˊ猜不到吧 !",
+    "date": "2024-12-11",
+    "videoUrl": "https://www.youtube.com/watch?v=CloipOlWZGo",
+    "sources": [
+      "https://www.youtube.com/watch?v=CloipOlWZGo"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-16",
+    "title": "GM冠名播出",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "GM冠名播出",
+    "date": "2026-03-21",
+    "videoUrl": "https://www.youtube.com/watch?v=LCaMmrB4h_M",
+    "sources": [
+      "https://www.youtube.com/watch?v=LCaMmrB4h_M"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-xixi-program-17",
+    "title": "型男大主廚",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "型男大主廚",
+    "date": "2026-02-25",
+    "videoUrl": "https://www.youtube.com/watch?v=4REpcxAh3xM",
+    "sources": [
+      "https://www.youtube.com/watch?v=4REpcxAh3xM"
+    ],
+    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--VRBo0AvRi7E",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118",
+      "lenna4726",
+      "maisie21315",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2025-07-23",
+    "videoUrl": "https://www.youtube.com/watch?v=VRBo0AvRi7E",
+    "sources": [
+      "https://www.youtube.com/watch?v=VRBo0AvRi7E"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--JdYHRSS6cE4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "cutewa555",
+      "xixi.0118"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2018-12-03",
+    "videoUrl": "https://www.youtube.com/watch?v=JdYHRSS6cE4",
+    "sources": [
+      "https://www.youtube.com/watch?v=JdYHRSS6cE4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--hyN-3uea4zQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2019-01-28",
+    "videoUrl": "https://www.youtube.com/watch?v=hyN-3uea4zQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=hyN-3uea4zQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--YLLkU2d3BBQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2019-05-16",
+    "videoUrl": "https://www.youtube.com/watch?v=YLLkU2d3BBQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=YLLkU2d3BBQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A6_UAkk1Hpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "maisie21315"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-05-15",
+    "videoUrl": "https://www.youtube.com/watch?v=A6_UAkk1Hpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=A6_UAkk1Hpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--ezBj1ZjYMHM",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-05-13",
+    "videoUrl": "https://www.youtube.com/watch?v=ezBj1ZjYMHM",
+    "sources": [
+      "https://www.youtube.com/watch?v=ezBj1ZjYMHM"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--c-3AaQtOuDc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-04-08",
+    "videoUrl": "https://www.youtube.com/watch?v=c-3AaQtOuDc",
+    "sources": [
+      "https://www.youtube.com/watch?v=c-3AaQtOuDc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--KieLRgRY0L0",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-01-22",
+    "videoUrl": "https://www.youtube.com/watch?v=KieLRgRY0L0",
+    "sources": [
+      "https://www.youtube.com/watch?v=KieLRgRY0L0"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A8iv9ZxDnrA",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-06-12",
+    "videoUrl": "https://www.youtube.com/watch?v=A8iv9ZxDnrA",
+    "sources": [
+      "https://www.youtube.com/watch?v=A8iv9ZxDnrA"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--pBAIB3mo7eI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-07-01",
+    "videoUrl": "https://www.youtube.com/watch?v=pBAIB3mo7eI",
+    "sources": [
+      "https://www.youtube.com/watch?v=pBAIB3mo7eI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--qy5ycpBKrSI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-10-15",
+    "videoUrl": "https://www.youtube.com/watch?v=qy5ycpBKrSI",
+    "sources": [
+      "https://www.youtube.com/watch?v=qy5ycpBKrSI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--Pr6C7vOp4uk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-10-30",
+    "videoUrl": "https://www.youtube.com/watch?v=Pr6C7vOp4uk",
+    "sources": [
+      "https://www.youtube.com/watch?v=Pr6C7vOp4uk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--NvqH8Y4DY6I",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118",
+      "acat0324",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-01-06",
+    "videoUrl": "https://www.youtube.com/watch?v=NvqH8Y4DY6I",
+    "sources": [
+      "https://www.youtube.com/watch?v=NvqH8Y4DY6I"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--0lDzkuw9SmQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-01-29",
+    "videoUrl": "https://www.youtube.com/watch?v=0lDzkuw9SmQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=0lDzkuw9SmQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--ufW3OXH1ZgQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-03-12",
+    "videoUrl": "https://www.youtube.com/watch?v=ufW3OXH1ZgQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=ufW3OXH1ZgQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--jsPpTCQYt5o",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-04-14",
+    "videoUrl": "https://www.youtube.com/watch?v=jsPpTCQYt5o",
+    "sources": [
+      "https://www.youtube.com/watch?v=jsPpTCQYt5o"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--s-Et2fFIIKQ",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-04-24",
+    "videoUrl": "https://www.youtube.com/watch?v=s-Et2fFIIKQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=s-Et2fFIIKQ"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--lrQ4wN1LF7k",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-06-23",
+    "videoUrl": "https://www.youtube.com/watch?v=lrQ4wN1LF7k",
+    "sources": [
+      "https://www.youtube.com/watch?v=lrQ4wN1LF7k"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--naP_qZ-ZO3M",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-11-06",
+    "videoUrl": "https://www.youtube.com/watch?v=naP_qZ-ZO3M",
+    "sources": [
+      "https://www.youtube.com/watch?v=naP_qZ-ZO3M"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--FCQQCTagaSs",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "cutewa555",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-12-08",
+    "videoUrl": "https://www.youtube.com/watch?v=FCQQCTagaSs",
+    "sources": [
+      "https://www.youtube.com/watch?v=FCQQCTagaSs"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--QNg4PMi9r0k",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-12-24",
+    "videoUrl": "https://www.youtube.com/watch?v=QNg4PMi9r0k",
+    "sources": [
+      "https://www.youtube.com/watch?v=QNg4PMi9r0k"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--jV_zrRPogs4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-02-16",
+    "videoUrl": "https://www.youtube.com/watch?v=jV_zrRPogs4",
+    "sources": [
+      "https://www.youtube.com/watch?v=jV_zrRPogs4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--fTgdreGdsrs",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-04-23",
+    "videoUrl": "https://www.youtube.com/watch?v=fTgdreGdsrs",
+    "sources": [
+      "https://www.youtube.com/watch?v=fTgdreGdsrs"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--GiqHuahPAgk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-05-10",
+    "videoUrl": "https://www.youtube.com/watch?v=GiqHuahPAgk",
+    "sources": [
+      "https://www.youtube.com/watch?v=GiqHuahPAgk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--4o6hxNGTQGg",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555",
+      "clara62555",
+      "aa0947618960"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-07-29",
+    "videoUrl": "https://www.youtube.com/watch?v=4o6hxNGTQGg",
+    "sources": [
+      "https://www.youtube.com/watch?v=4o6hxNGTQGg"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--mMySiyKhdx8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-08-06",
+    "videoUrl": "https://www.youtube.com/watch?v=mMySiyKhdx8",
+    "sources": [
+      "https://www.youtube.com/watch?v=mMySiyKhdx8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--p9IF9j45TVc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "acat0324",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-09-07",
+    "videoUrl": "https://www.youtube.com/watch?v=p9IF9j45TVc",
+    "sources": [
+      "https://www.youtube.com/watch?v=p9IF9j45TVc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--UyBDd2pVbpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118",
+      "acat0324",
+      "cutewa555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-09-28",
+    "videoUrl": "https://www.youtube.com/watch?v=UyBDd2pVbpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=UyBDd2pVbpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--E3lGGGRz3z8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-11-30",
+    "videoUrl": "https://www.youtube.com/watch?v=E3lGGGRz3z8",
+    "sources": [
+      "https://www.youtube.com/watch?v=E3lGGGRz3z8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--EbexVsX7LJo",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2022-12-28",
+    "videoUrl": "https://www.youtube.com/watch?v=EbexVsX7LJo",
+    "sources": [
+      "https://www.youtube.com/watch?v=EbexVsX7LJo"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--cKgK57LlVt0",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "jchiayu"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-01-14",
+    "videoUrl": "https://www.youtube.com/watch?v=cKgK57LlVt0",
+    "sources": [
+      "https://www.youtube.com/watch?v=cKgK57LlVt0"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--t6T1py7eUpk",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "aaaicek1205",
+      "jchiayu",
+      "aa0947618960",
+      "lenna4726",
+      "clara62555",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-03-31",
+    "videoUrl": "https://www.youtube.com/watch?v=t6T1py7eUpk",
+    "sources": [
+      "https://www.youtube.com/watch?v=t6T1py7eUpk"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--F5iJQxozDJo",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "lenna4726",
+      "clara62555",
+      "jchiayu"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-06-17",
+    "videoUrl": "https://www.youtube.com/watch?v=F5iJQxozDJo",
+    "sources": [
+      "https://www.youtube.com/watch?v=F5iJQxozDJo"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--SXitSE9DLyY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-06-28",
+    "videoUrl": "https://www.youtube.com/watch?v=SXitSE9DLyY",
+    "sources": [
+      "https://www.youtube.com/watch?v=SXitSE9DLyY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--oFfpHfA3ZYY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "lenna4726",
+      "cutewa555",
+      "clara62555",
+      "aaaicek1205"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-08-12",
+    "videoUrl": "https://www.youtube.com/watch?v=oFfpHfA3ZYY",
+    "sources": [
+      "https://www.youtube.com/watch?v=oFfpHfA3ZYY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--A4FA-qdbOSA",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-11-08",
+    "videoUrl": "https://www.youtube.com/watch?v=A4FA-qdbOSA",
+    "sources": [
+      "https://www.youtube.com/watch?v=A4FA-qdbOSA"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--a1LPyWEM8Ns",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "djbubbletw"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-12-30",
+    "videoUrl": "https://www.youtube.com/watch?v=a1LPyWEM8Ns",
+    "sources": [
+      "https://www.youtube.com/watch?v=a1LPyWEM8Ns"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--x3lrNJb2Ae4",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118",
+      "djbubbletw",
+      "jchiayu",
+      "aa0947618960"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2024-02-02",
+    "videoUrl": "https://www.youtube.com/watch?v=x3lrNJb2Ae4",
+    "sources": [
+      "https://www.youtube.com/watch?v=x3lrNJb2Ae4"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--bhzMtkl9lnM",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118",
+      "acat0324",
+      "clara62555",
+      "jchiayu"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2024-02-16",
+    "videoUrl": "https://www.youtube.com/watch?v=bhzMtkl9lnM",
+    "sources": [
+      "https://www.youtube.com/watch?v=bhzMtkl9lnM"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--JQmmWIJLcY8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "jie_ollie214",
+      "maisie21315",
+      "acat0324",
+      "jchiayu"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2024-06-24",
+    "videoUrl": "https://www.youtube.com/watch?v=JQmmWIJLcY8",
+    "sources": [
+      "https://www.youtube.com/watch?v=JQmmWIJLcY8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-zoeycho--C_fudI6LinI",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "zoeycho_",
+      "xixi.0118"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2024-08-09",
+    "videoUrl": "https://www.youtube.com/watch?v=C_fudI6LinI",
+    "sources": [
+      "https://www.youtube.com/watch?v=C_fudI6LinI"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-yIwPEP4Yd6s",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-04-24",
+    "videoUrl": "https://www.youtube.com/watch?v=yIwPEP4Yd6s",
+    "sources": [
+      "https://www.youtube.com/watch?v=yIwPEP4Yd6s"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-OuOKGCbgEuU",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-09-03",
+    "videoUrl": "https://www.youtube.com/watch?v=OuOKGCbgEuU",
+    "sources": [
+      "https://www.youtube.com/watch?v=OuOKGCbgEuU"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-XsWbds9su_o",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-11-10",
+    "videoUrl": "https://www.youtube.com/watch?v=XsWbds9su_o",
+    "sources": [
+      "https://www.youtube.com/watch?v=XsWbds9su_o"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-cutewa555-lOplkyhiWUE",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "cutewa555",
+      "acat0324"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2021-12-15",
+    "videoUrl": "https://www.youtube.com/watch?v=lOplkyhiWUE",
+    "sources": [
+      "https://www.youtube.com/watch?v=lOplkyhiWUE"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-4q8DrPogZxc",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-12-27",
+    "videoUrl": "https://www.youtube.com/watch?v=4q8DrPogZxc",
+    "sources": [
+      "https://www.youtube.com/watch?v=4q8DrPogZxc"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-8QNAsMtnKd8",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-09-17",
+    "videoUrl": "https://www.youtube.com/watch?v=8QNAsMtnKd8",
+    "sources": [
+      "https://www.youtube.com/watch?v=8QNAsMtnKd8"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-nicole-teng-AZPABaP6kPY",
+    "title": "iDance Studio 舞蹈作品",
+    "memberIds": [
+      "nicole___teng"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2023-10-20",
+    "videoUrl": "https://www.youtube.com/watch?v=AZPABaP6kPY",
+    "sources": [
+      "https://www.youtube.com/watch?v=AZPABaP6kPY"
+    ],
+    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "work-idance-luxygirls-20200530",
+    "title": "iDance Studio X LuxyGirls / Zoey Choreography",
+    "memberIds": [
+      "djbubbletw",
+      "becca_ting",
+      "clara62555"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "programName": "iDance Studio",
+    "date": "2020-05-30",
+    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+    "sources": [
+      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
+    ],
+    "choreographyBy": "Zoey",
+    "choreographyMemberIds": [
+      "zoeycho_"
+    ],
+    "creditStatus": "Dancer：泡泡、Becca、克拉拉；Choreography：Zoey。Zoey 僅列編舞，不列入 Dancer 參演名單。",
+    "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。",
+    "verificationStatus": "依 YouTube 說明欄 Dancer 名單記錄泡泡、Becca、克拉拉；Zoey 列於 Choreography，獨立記錄編舞身分。",
+    "updatedAt": "2026-12-15"
   }
 ]
