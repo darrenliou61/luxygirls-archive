@@ -2188,7 +2188,7 @@
   },
   {
     "id": "work-vian-youtube-15",
-    "title": "音樂作品待 YouTube API 核對",
+    "title": "公主病",
     "memberIds": [
       "acat0324"
     ],
@@ -2196,13 +2196,13 @@
     "category": "音樂作品",
     "subCategory": "個人創作",
     "artist": "夏芝 Vian",
-    "date": "",
+    "date": "2026-04-02",
     "videoUrl": "https://www.youtube.com/watch?v=FNtm2xKHj9U",
     "sources": [
       "https://www.youtube.com/watch?v=FNtm2xKHj9U"
     ],
-    "verificationStatus": "已收錄使用者提供的個人創作影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者確認此筆為夏芝 Vian 個人創作。",
+    "verificationStatus": "已由 YouTube Data API 核對影片標題、頻道及說明欄；說明欄標示 Released on: 2026-04-02，採用官方發行日期。",
+    "creditStatus": "使用者確認此筆為夏芝 Vian 個人創作；YouTube 官方發行資訊列出歌手夏芝 Vian，製作、作曲、作詞為丘暘 Yang Chiu。",
     "updatedAt": "2026-12-15"
   }
 ]
