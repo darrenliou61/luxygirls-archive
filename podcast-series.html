@@ -43,7 +43,7 @@
 @media(max-width:900px){.episode-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.archive-page{padding:38px 0 72px}.episode-grid{grid-template-columns:1fr!important;gap:20px!important}.episode-card{min-height:190px!important;aspect-ratio:1.55/1!important}}
 </style>
-<link rel="stylesheet" href="assets/css/page-system.css?v=20261215-5">
+<link rel="stylesheet" href="assets/css/page-system.css?v=20261215-10">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head>
 <body>
 <div id="site-header"></div>
@@ -65,6 +65,7 @@
 <div id="site-footer"></div>
 <script src="assets/js/common.js?v=20261215-3"></script><script src="assets/js/data.js"></script>
 <script src="assets/js/youtube-thumbnail.js?v=1"></script>
+<script src="assets/js/youtube-metadata.js?v=20261215-1"></script>
 <script>
 async function load() {
 'use strict';
@@ -82,6 +83,15 @@ function thumbnail(ep){
   if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
   const categoryLabel=series.category==='group'?'團體自製節目':'成員節目';
   const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目');
+  async function fillMissingEpisodeDates(){
+   if(!window.LuxyYouTubeMetadata)return;
+   await Promise.all(episodes.map(async ep=>{
+    if(ep.date||!ep.videoUrl||!window.LuxyYouTubeMetadata.videoId(ep.videoUrl))return;
+    const result=await window.LuxyYouTubeMetadata.fetch(ep.videoUrl);
+    if(result.date)ep.resolvedDate=result.date;
+   }));
+   renderEpisodes();
+  }
   const searchInput=$('episode-search'), sortSelect=$('episode-sort');
   function renderEpisodes(){
    const query=searchInput.value.trim().toLocaleLowerCase();
@@ -95,7 +105,8 @@ function thumbnail(ep){
    $('episode-count').textContent='目前顯示 '+rows.length+' / '+episodes.length+' 集'+(query?'（標題搜尋）':'');
    $('episodes').innerHTML=rows.length?rows.map(ep=>{
     const title=ep.title||ep.audioTitle||'未命名單集';
-    const meta=[ep.episode,ep.part,ep.date||'日期待確認'].filter(Boolean).join(' · ');
+    const episodeDate=ep.date||ep.resolvedDate||'';
+    const meta=[ep.episode,ep.part,episodeDate?window.LuxyYouTubeMetadata.formatDate(episodeDate):'日期待確認'].filter(Boolean).join(' · ');
     const image=thumbnail(ep);
     return '<a class="episode-card" href="podcast-detail.html?id='+encodeURIComponent(ep.id)+'"><div class="gallery-fallback"><span class="gallery-kind">PODCAST EPISODE</span><span class="gallery-mark">LUXY</span></div>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div></a>';
    }).join(''):'<div class="episode-empty">找不到符合標題的單集。</div>';
@@ -108,6 +119,7 @@ function thumbnail(ep){
   $('series').innerHTML='<div class="episode-meta">'+categoryLabel+'</div><h1>'+esc(series.title||'未命名節目')+(series.titleEn?' '+esc(series.titleEn):'')+'</h1><p class="series-description">'+esc(series.description||'')+'</p>'+(hosts.length?'<p class="series-description">共同主持：'+hosts.map(esc).join('、')+'</p>':'')+'<div class="podcast-links">'+(safe(series.youtubePlaylist)?'<a href="'+esc(safe(series.youtubePlaylist))+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(safe(series.appleShow)?'<a href="'+esc(safe(series.appleShow))+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
   $('episode-heading').textContent=series.category==='group'?'節目單集':'單集紀錄';
   renderEpisodes();
+  fillMissingEpisodeDates();
   document.title=(series.title||'團體節目')+'｜LuxyGirls Archive';
  }catch(e){$('episode-count').textContent='資料無法載入';$('episodes').innerHTML='<div class="episode-error">'+esc(e.message||'發生錯誤')+'</div>';}
 }
