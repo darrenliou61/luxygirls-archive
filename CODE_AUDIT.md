@@ -362,9 +362,18 @@
 
 
 ## 2026-12-15｜夏芝音樂作品資料與次分類
-- 新增 5 筆夏芝 Vian YouTube 音樂作品紀錄，依使用者確認標記：個人創作 3 筆、FEAT. 2 筆；影片正式標題與日期仍待核實，暫不填造。
+- 刪除原有 6 筆夏芝舊音樂作品後，重新整理 YouTube 作品。以 YouTube Data API 核對 14 個影片 ID，依使用者分類整理個人創作 3 筆、FEAT. 2 筆、COVER 8 筆。
 - 對既有作品中已能由紀錄確認的個人作品及 feat. 作品補入 `subCategory`；`work-vian-03` 合作資訊未確認，保留未分類。
-- 夏芝個人頁新增三個音樂作品次分類：個人創作、FEAT.、COVER。未有作品的 COVER 分類保留為空，不隱藏或虛構內容。
+- 夏芝個人頁音樂作品次分類為個人創作、FEAT.、COVER；目前三類均有作品。
 - 前端卡片增加 `data-work-subcategory`，依主分類及次分類雙層篩選；次分類列使用全站共用 `.lga-page-subindex` 固定規則。
-- 作品數：117；音樂作品：24。
-- 驗證限制：YouTube 頁面未能由網頁來源直接讀取，因此正式標題及日期仍待 metadata audit／前端擷取確認；本次不以推測補入。
+- 作品數：119；`category` 為「音樂作品」的紀錄 13 筆。
+- YouTube Data API audit 由 GitHub Actions 成功執行，取得 14 支影片的標題、頻道、發布日期及說明欄；《想你的一到九遍》的演唱影片併入同一作品的 `sources`，未重複建檔。
+
+
+## 2026-12-15｜夏芝音樂作品 YouTube API 核對
+- GitHub Actions「YouTube metadata audit」由 works.json 更新觸發成功，使用既有 YOUTUBE_API_KEY 呼叫 YouTube Data API。
+- 本輪核對 14 個夏芝音樂影片 ID；全部取得標題、頻道及發布日期。
+- 依使用者分類整理：個人創作 3 筆、FEAT. 2 筆、COVER 8 筆。
+- 《想你的一到九遍》的 WHO's Back 演唱影片與既有單曲為同一作品，僅增加來源連結，不另建重複作品。
+- works.json 共 119 筆作品；data-manifest.json workCount 已同步為 119。
+- API 發布日期以 YouTube UTC publishedAt 的日期部分記錄；不以 oEmbed 或未驗證頁面推定日期。
