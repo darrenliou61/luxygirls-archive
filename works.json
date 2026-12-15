@@ -2117,5 +2117,69 @@
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-podcast-video-01",
+    "title": "Podcast 影片資料待 YouTube API 核對",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "podcast",
+    "category": "Podcast",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=z6aJN63gvh8",
+    "sources": [
+      "https://www.youtube.com/watch?v=z6aJN63gvh8"
+    ],
+    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-podcast-video-02",
+    "title": "Podcast 影片資料待 YouTube API 核對",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "podcast",
+    "category": "Podcast",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=2XUsEcvVj08",
+    "sources": [
+      "https://www.youtube.com/watch?v=2XUsEcvVj08"
+    ],
+    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-podcast-video-03",
+    "title": "Podcast 影片資料待 YouTube API 核對",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "podcast",
+    "category": "Podcast",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=TYzcbUCa9rs",
+    "sources": [
+      "https://www.youtube.com/watch?v=TYzcbUCa9rs"
+    ],
+    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-vian-podcast-video-04",
+    "title": "Podcast 影片資料待 YouTube API 核對",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "podcast",
+    "category": "Podcast",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=tcqHurXe0dI",
+    "sources": [
+      "https://www.youtube.com/watch?v=tcqHurXe0dI"
+    ],
+    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
