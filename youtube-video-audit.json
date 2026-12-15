@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:59:29.192Z",
+  "generatedAt": "2026-12-15T07:03:00.282Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -4585,7 +4585,7 @@
       "sourceFile": "works.json",
       "recordId": "work-vian-video-07",
       "recordTitle": "王泰翔 2000wtx - 《Summer Day 🔆》feat. @8lak88",
-      "recordType": "collab-mv",
+      "recordType": "mv",
       "memberIds": [
         "acat0324"
       ],
