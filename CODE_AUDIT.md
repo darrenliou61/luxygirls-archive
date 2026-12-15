@@ -294,3 +294,10 @@
 - 新增 EP1 完整版紀錄，連結官方 YouTube 影片 `0Gbf3zRHq0Y`；原 EP1 上集保留 Apple Podcasts 音訊資料，不再誤用完整版影片連結。
 - 新增 EP19「麻由公開！台灣男孩被日本女孩喜歡的原因？」；日期 2026-12-12，加入 YouTube 影像版與 Apple Podcasts 音訊版連結。因公開說明未確認 LuxyGirls 主持／參與名單，`hostIds`、`memberIds` 保持空白。
 - Podcast 資料總數由 82 筆更新為 84 筆；同步更新 README 與 data manifest。
+
+
+## 2026-12-15｜《Luxy黑白宮》EP0、EP1 下集封面路徑修正
+
+- 依網站實際顯示結果，修正 `podcasts.json` 中 EP0 與 EP1 下集的封面網址，改用 GitHub Pages 專案網站的完整絕對網址，避免相對路徑在 `podcast-series.html` 下解析錯誤。
+- `podcast-groups.json` 的《Luxy黑白宮》系列封面同步改用相同絕對網址。
+- 僅將《Luxy黑白宮》專屬封面指定給本系列 EP0、EP1 下集及系列本身，不將該封面套用到其他頻道的 Podcast 紀錄。
