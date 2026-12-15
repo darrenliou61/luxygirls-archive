@@ -242,9 +242,9 @@
 - `scripts/sync-youtube-audit.mjs` 只擷取 YouTube metadata，不會自動修改作品日期或成員 credits。更新 `works.json` 後，應由 GitHub Actions 重新產生 audit，確認 27 筆關聯快照同步。
 
 ### 來源及媒體待整理項目
-- `experiences.json` 有 28 筆缺少 `sourceIds`；這些項目需要逐筆追溯，不得任意指派現有來源 ID。
-- `sources.json` 共 27 筆：18 筆缺少標題、25 筆狀態仍為「待補來源標題或核對內容」、另有 2 筆狀態空白。URL 均應保留原值，補標題前須檢視原始頁面。
-- `media-xixi-jkf-01`、`media-xixi-jkf-02` 仍待開啟 JKF 原始討論串核對標題、日期及內容；目前不補造資料。
+- `experiences.json` 有 24 筆缺少 `sourceIds`；這些項目需要逐筆追溯，不得任意指派現有來源 ID。
+- `sources.json` 共 27 筆：12 筆缺少標題、19 筆仍待核對內容、另有 2 筆狀態空白。URL 均應保留原值，補標題前須檢視原始頁面。
+- `media-xixi-jkf-01`、`media-xixi-jkf-02` 已依相同 URL 的來源索引補入標題；原始討論串目前無法直接讀取，日期與內容仍待核對，不補造資料。
 
 ### 本次變更範圍
 - 已更新 `works.json`：補入 66 個空白日期，並補正上述 1 筆作品的 6 個成員關聯。
