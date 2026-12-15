@@ -45,7 +45,7 @@ body.archive-member-page a:not(.lga-top-brand):not(.lga-site-footer a){text-deco
    canonical desktop content frame below; do not set these panels to viewport width. */
 body.archive-group-page main>.hero,body.archive-members-page main>.hero,
 body.archive-member-page .profile-hero{
-  margin:0 0 36px!important;
+  margin:0 auto 36px!important;
   background:var(--lga-panel)!important;color:var(--lga-ink)!important;
   border:1px solid var(--lga-line)!important;
 }
@@ -77,7 +77,7 @@ body.archive-group-page .timeline-copy h3{font:700 20px/1.55 var(--lga-font-sans
 body.archive-group-page .timeline-copy p{font:400 16px/1.95 var(--lga-font-sans)!important}
 body.archive-group-page .timeline:before{left:84px!important}
 body.archive-group-page .timeline-item:before{left:74px!important}
-body.archive-members-page .toolbar{width:100%!important;margin:22px 0!important;padding:0!important}
+body.archive-members-page .toolbar{width:100%!important;margin:22px auto!important;padding:0!important}
 body.archive-members-page .toolbar input,body.archive-members-page .toolbar select{
   min-height:48px;background:var(--lga-panel)!important;color:var(--lga-ink)!important;
   border:1px solid var(--lga-line)!important;font:14px var(--lga-font-sans)!important;
