@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:07:23.486Z",
+  "generatedAt": "2026-12-15T07:08:19.148Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -5354,7 +5354,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-vian-youtube-15",
-      "recordTitle": "音樂作品待 YouTube API 核對",
+      "recordTitle": "公主病",
       "recordType": "music",
       "memberIds": [
         "acat0324"
