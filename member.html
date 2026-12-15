@@ -167,12 +167,13 @@ main > .back:hover{color:#f3ad7f!important}
 }
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css">
-<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-9">
+<link rel="stylesheet" href="assets/css/site-shell.css?v=20261215-3"><link rel="stylesheet" href="assets/css/page-system.css?v=20261215-10">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261215-1"></head><body class="archive-member-page">
 <header class="site-header"><a href="./index.html"><div class="brand-name">LUXYGIRLS ARCHIVE</div><div class="brand-tag">UNOFFICIAL MEMBER ENCYCLOPEDIA</div></a><a class="header-link" href="./members.html">← ALL MEMBERS</a></header>
 <main><a class="back" href="./members.html">← 返回成員列表</a><article id="profile"><p class="empty">正在載入成員資料…</p></article></main>
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js"></script>
+<script src="assets/js/youtube-metadata.js?v=20261215-1"></script>
 <script>
 const params=new URLSearchParams(location.search),handle=params.get('handle'),profile=document.getElementById('profile');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -200,39 +201,22 @@ profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`
 <section class="content-section"><div class="section-heading"><h2>基本資料</h2><span>PROFILE DETAILS</span></div><dl class="facts">${facts.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
 <section class="content-section"><div class="section-heading"><h2>個人經歷</h2><span>PERSONAL EXPERIENCE</span></div>${expList(personal,sources,false)}</section>
 <section class="content-section"><div class="section-heading"><h2>團體經歷</h2><span>GROUP EXPERIENCE</span></div>${expList(group,sources,false)}</section>${notes.length?`<section class="content-section"><div class="section-heading"><h2>資料備註</h2><span>EDITORIAL NOTES</span></div>${expList(notes,sources,false)}</section>`:''}
-<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-program-name="'+esc(w.programName||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
+<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈／影片">舞蹈／影片</button><button type="button" data-work-filter="其他作品">其他作品</button></nav><div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-program-name="'+esc(w.programName||"")+'" data-record-date="'+esc(w.date||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
 `;async function applyYouTubeTitles(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
- const endpoints=['https://pipedapi.ducks.party','https://api.piped.private.coffee'];
- const getVideoId=url=>{try{const u=new URL(url,location.href);if(u.hostname==='youtu.be')return u.pathname.slice(1).split('/')[0];return u.searchParams.get('v')||u.pathname.split('/').filter(Boolean)[1]||'';}catch(error){return '';}};
- const formatUploadDate=value=>{if(!value)return '';const match=String(value).match(/^(\\d{4})-(\\d{2})-(\\d{2})/);return match?match[1]+'.'+match[2]+'.'+match[3]:String(value);};
+ if(!window.LuxyYouTubeMetadata)return;
  await Promise.all(cards.map(async card=>{
   const link=card.getAttribute('href')||'';
-  let host='';try{host=new URL(link,location.href).hostname.toLowerCase();}catch(error){return;}
-  if(!(host==='youtu.be'||host.endsWith('youtube.com')||host.endsWith('youtube-nocookie.com')))return;
+  if(!window.LuxyYouTubeMetadata.videoId(link))return;
   const heading=card.querySelector('.work-gallery-overlay h3');
   const meta=card.querySelector('.work-gallery-overlay small');
   if(!heading||!meta)return;
-  const videoId=getVideoId(link);if(!videoId)return;
-  for(const base of endpoints){
-   try{
-    const response=await fetch(base+'/streams/'+encodeURIComponent(videoId),{headers:{'Accept':'application/json'}});
-    if(!response.ok)continue;
-    const data=await response.json();
-    if(data.title)heading.textContent=data.title;
-    const program=card.dataset.programName||'YouTube';
-    const date=formatUploadDate(data.uploadDate);
-    meta.textContent=program+' · '+(date||'日期未提供');
-    return;
-   }catch(error){}
-  }
-  try{
-   const response=await fetch('https://www.youtube.com/oembed?url='+encodeURIComponent(link)+'&format=json');
-   if(!response.ok)return;
-   const data=await response.json();
-   if(data.title)heading.textContent=data.title;
-   if(data.author_name)meta.textContent=data.author_name+' · 日期未提供';
-  }catch(error){}
+  const storedDate=card.dataset.recordDate||'';
+  const program=card.dataset.programName||'YouTube';
+  const result=await window.LuxyYouTubeMetadata.fetch(link);
+  if(result.title)heading.textContent=result.title;
+  const date=storedDate||result.date||'';
+  meta.textContent=program+' · '+(date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認');
  }));
 }
 applyYouTubeTitles();
