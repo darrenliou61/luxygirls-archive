@@ -41,19 +41,23 @@ body.archive-member-page dt,body.archive-members-page .section-head span{
 body.archive-group-page a:not(.lga-top-brand):not(.lga-site-footer a),
 body.archive-members-page a:not(.lga-top-brand):not(.lga-site-footer a),
 body.archive-member-page a:not(.lga-top-brand):not(.lga-site-footer a){text-decoration-color:var(--lga-accent)}
+/* Visual treatment only. Width and horizontal position are owned by the
+   canonical desktop content frame below; do not set these panels to viewport width. */
 body.archive-group-page main>.hero,body.archive-members-page main>.hero,
 body.archive-member-page .profile-hero{
-  width:100%!important;max-width:100%!important;margin:0 0 36px!important;
+  margin:0 0 36px!important;
   background:var(--lga-panel)!important;color:var(--lga-ink)!important;
   border:1px solid var(--lga-line)!important;
 }
-body.archive-group-page .hero-inner,body.archive-group-page .content,
-body.archive-members-page .hero,body.archive-members-page .toolbar,body.archive-members-page .section,
-body.archive-member-page .profile-hero,body.archive-member-page .content-section{
-  width:100%!important;max-width:100%!important;margin-left:auto!important;margin-right:auto!important;
+/* The group hero's inner wrapper fills its already-constrained outer panel.
+   Other content widths are deliberately left to the canonical frame rules. */
+body.archive-group-page .hero-inner{
+  width:100%!important;max-width:100%!important;
+  margin-left:auto!important;margin-right:auto!important;
 }
 body.archive-group-page .content,body.archive-members-page .hero,
-body.archive-members-page .section,body.archive-member-page .content-section{
+body.archive-members-page .toolbar,body.archive-members-page .section,
+body.archive-member-page .profile-hero,body.archive-member-page .content-section{
   background:transparent!important;color:var(--lga-ink)!important;
 }
 body.archive-group-page .about,body.archive-group-page .timeline-section,
