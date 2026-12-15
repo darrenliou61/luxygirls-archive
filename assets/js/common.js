@@ -64,7 +64,7 @@
     ['首頁', 'index.html'],
     ['團體', 'groups.html'],
     ['成員', 'members.html'],
-    { label: '精彩影音', href: 'film-tv.html', children: [{ label: 'Podcast', href: 'podcasts.html' }] },
+    ['精彩影音', 'film-tv.html'],
     ['活動紀錄', 'events.html'],
     ['新聞', 'news.html'],
     ['商店', 'shop.html']
