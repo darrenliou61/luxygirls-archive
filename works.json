@@ -196,7 +196,11 @@
     ],
     "type": "group-music",
     "creditStatus": "LuxyGirls 首張團體單曲，2026-10-09 公開。舒子晨、夏芝、Zoey 為來源明確記載的三位主唱；此 memberIds 僅列原始資料明確提及參與者，非完整 15 人名單。",
-    "date": "2026-10-09"
+    "date": "2026-10-09",
+    "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=LPF9cOHzYUQ"
+    ]
   },
   {
     "id": "work-zoey-y2k",
