@@ -1274,5 +1274,149 @@
     "date": "2024-03-09",
     "sourceIds": [],
     "certainty": "使用者提供；尚未附外部來源核對"
+  },
+  {
+    "id": "exp-lenna-2011",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2011：參與國立臺灣藝術大學《大觀舞集》年度舞蹈公演。",
+    "date": "2011",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2012",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2012：擔任外交部春宴表演舞者，參與官方活動演出。",
+    "date": "2012",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2014-ballet",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2014：參與新北市芭蕾舞團正式公演。",
+    "date": "2014",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2014-yosakoi",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2014：赴日本北海道參與 Yosakoi Soran Festival（夜來索朗祭）。",
+    "date": "2014",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2014-baseball",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2014：參與崇越棒球啦啦隊。",
+    "date": "2014",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2015-basketball",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2015：參與達欣籃球啦啦隊。",
+    "date": "2015",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2015-cosmo-film",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2015：參與王心凌微電影《愛的圓舞曲》芭蕾舞者替身演出。",
+    "date": "2015",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2015-drama",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2015：參與三立偶像劇《莫非，這就是愛情》相關拍攝。",
+    "date": "2015",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2015-mv",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2015：參與周杰倫《功夫熊貓》主題曲 MV 相關拍攝。",
+    "date": "2015",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2016-mv",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2016：參與玖壹壹〈打鐵〉虎牌啤酒 MV 拍攝。",
+    "date": "2016",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-2020-cosmo",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "2020：入選《柯夢波丹》夏日比基尼派對 COSMO Angel（柯夢天使），參與夏日時尚企劃。",
+    "date": "2020",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-catwalk",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "曾與凱渥 CatWalk 模特兒經紀公司合作，參與時尚企劃、品牌活動及拍攝；合作年份待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-dorm",
+    "memberId": "lenna4726",
+    "category": "personal",
+    "description": "參與網路實境企劃《女生宿舍之一室三間》；播出年份及參與內容待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-luxygirls",
+    "memberId": "lenna4726",
+    "category": "group",
+    "description": "近年：參與 Luxy Girls 團體舞蹈演出、體育賽事應援及商業活動。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-sbl",
+    "memberId": "lenna4726",
+    "category": "group",
+    "description": "近年：參與 SBL 彰化柏力力應援活動。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-lenna-charity-baseball",
+    "memberId": "lenna4726",
+    "category": "group",
+    "description": "近年：參與 Luxy Girls 跨界公益棒球賽相關活動。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
   }
 ]
