@@ -72,12 +72,12 @@
   },
   {
     "id": "media-xixi-jkf-01",
-    "title": "[視覺特選] 鮮花與少女！白哲甜美正妹「晞晞」在晨光中沐浴，「美乳蜜桃」鮮嫩欲滴",
+    "title": "[視覺精選] 鮮花與少女！白皙甜美正妹「晞晞」在晨光中沐浴，「美乳蜜桃」鮮嫩欲滴",
     "type": "寫真／圖文",
-    "date": "",
+    "date": "2022-11-24",
     "platform": "JKF",
     "url": "https://jkforum.net/thread-15858907-1-1.html",
-    "description": "標題已與 sources.json 中相同 URL 的來源紀錄交叉對照；原始 JKF 討論串目前無法直接讀取，發文日期與正文內容仍待核對。",
+    "description": "幻晞個人寫真／圖文紀錄；標題與日期依提供資料補正，原始頁面內容未能完整讀取。",
     "memberIds": [
       "xixi.0118"
     ],
@@ -85,16 +85,16 @@
     "sources": [
       "https://jkforum.net/thread-15858907-1-1.html"
     ],
-    "verificationStatus": "標題已交叉對照；日期與內容待核對"
+    "verificationStatus": "標題與日期依提供資料補正；原文內容待核對"
   },
   {
     "id": "media-xixi-jkf-02",
-    "title": "[視覺特選] 甜心正妹「晞晞」誘惑晨間時光，細肩帶小可愛「曲線太挑逗」！",
+    "title": "[視覺精選] 甜心正妹「晞晞」誘惑晨間時光，細肩帶小可愛「曲線太挑逗」！",
     "type": "寫真／圖文",
-    "date": "",
+    "date": "2022-11-22",
     "platform": "JKF",
     "url": "https://jkforum.net/thread-15849972-1-1.html",
-    "description": "標題已與 sources.json 中相同 URL 的來源紀錄交叉對照；原始 JKF 討論串目前無法直接讀取，發文日期與正文內容仍待核對。",
+    "description": "幻晞個人寫真／圖文紀錄；標題與日期依提供資料補正，原始頁面內容未能完整讀取。",
     "memberIds": [
       "xixi.0118"
     ],
@@ -102,7 +102,7 @@
     "sources": [
       "https://jkforum.net/thread-15849972-1-1.html"
     ],
-    "verificationStatus": "標題已交叉對照；日期與內容待核對"
+    "verificationStatus": "標題與日期依提供資料補正；原文內容待核對"
   },
   {
     "id": "media-20230302-setn-interview",
@@ -477,5 +477,124 @@
       "https://www.youtube.com/watch?v=NllQ_TmE8kU"
     ],
     "image": "https://img.youtube.com/vi/NllQ_TmE8kU/hqdefault.jpg"
+  },
+  {
+    "id": "media-xixi-dcard-20220402-curtain",
+    "title": "拍一下窗簾",
+    "type": "寫真／圖文",
+    "date": "2022-04-02",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/238507820",
+    "description": "Dcard 攝影作品貼文；依提供資料收錄，貼文頁面目前無法讀取。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238507820"
+    ],
+    "verificationStatus": "待核對"
+  },
+  {
+    "id": "media-xixi-dcard-20220323-girlhood",
+    "title": "再次噴發少女心（？）",
+    "type": "寫真／圖文",
+    "date": "2022-03-23",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/238425459",
+    "description": "Dcard 攝影作品貼文；依提供資料收錄，貼文頁面目前無法讀取。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238425459"
+    ],
+    "verificationStatus": "待核對"
+  },
+  {
+    "id": "media-xixi-dcard-20220429-pocky",
+    "title": "居家輕寫真-Pocky豪好吃",
+    "type": "寫真／圖文",
+    "date": "2022-04-29",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/238744668",
+    "description": "Dcard 居家輕寫真；頁面標題及模特資訊可讀取，日期依提供資料補入。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238744668"
+    ],
+    "verificationStatus": "標題與模特資訊已核對；日期依提供資料"
+  },
+  {
+    "id": "media-xixi-dcard-20220513-doll",
+    "title": "居家輕寫真-你484想當玩偶",
+    "type": "寫真／圖文",
+    "date": "2022-05-13",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/238876080",
+    "description": "Dcard 居家輕寫真貼文；依提供資料收錄，貼文頁面目前無法讀取。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/238876080"
+    ],
+    "verificationStatus": "待核對"
+  },
+  {
+    "id": "media-xixi-dcard-20220608-17live",
+    "title": "居家輕寫真-17 LIVE 晞晞",
+    "type": "寫真／圖文",
+    "date": "2022-06-08",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/239079698",
+    "description": "Dcard 居家輕寫真；頁面標題及 17LIVE 晞晞模特資訊可讀取，日期依提供資料補入。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/239079698"
+    ],
+    "verificationStatus": "標題與模特資訊已核對；日期依提供資料"
+  },
+  {
+    "id": "media-xixi-dcard-20220614-17live-2",
+    "title": "居家輕寫真-17 LIVE 晞晞2",
+    "type": "寫真／圖文",
+    "date": "2022-06-14",
+    "platform": "Dcard",
+    "url": "https://www.dcard.tw/@steven_nphoto/post/239176145",
+    "description": "Dcard 居家輕寫真；頁面標題及 17LIVE 晞晞模特資訊可讀取，日期依提供資料補入。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.dcard.tw/@steven_nphoto/post/239176145"
+    ],
+    "verificationStatus": "標題與模特資訊已核對；日期依提供資料"
+  },
+  {
+    "id": "media-xixi-smugmug-20250909",
+    "title": "紙飛機韓雜寫真",
+    "type": "寫真／圖文",
+    "date": "2025-09-09",
+    "platform": "SmugMug",
+    "url": "https://jhuphotographer.smugmug.com/Personal-photo/20250909",
+    "description": "個人寫真相簿；依提供資料收錄，原始相簿頁面目前無法讀取。",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Personal-photo/20250909"
+    ],
+    "verificationStatus": "待核對"
   }
 ]
