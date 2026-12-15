@@ -443,5 +443,24 @@
       "https://www.youtube.com/watch?v=NllQ_TmE8kU"
     ],
     "image": "https://img.youtube.com/vi/NllQ_TmE8kU/hqdefault.jpg"
+  },
+  {
+    "id": "media-20200530-idance-luxygirls",
+    "title": "iDance Studio X LuxyGirls",
+    "type": "官方影音",
+    "date": "2020-05-30",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
+    "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。說明欄 Dancer 名單包含泡泡、Becca、克拉拉等成員；Zoey 列於 Choreography，僅記錄編舞身分。",
+    "memberIds": [
+      "djbubbletw",
+      "becca_ting",
+      "clara62555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
+    ],
+    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg"
   }
 ]
