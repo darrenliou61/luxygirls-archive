@@ -1418,5 +1418,95 @@
     "date": "",
     "sourceIds": [],
     "certainty": "依使用者提供之人物資料整理；尚未附外部來源逐項核對"
+  },
+  {
+    "id": "exp-djbubbletw-omni",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "OMNI Taipei：曾任駐店 DJ；任職年份及起訖待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-alta",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "ALTA：曾擔任活動 DJ；活動日期及場次待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-waterbomb",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "WATERBOMB：參與音樂活動演出；年份及場次待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-hongkong",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "香港：曾有海外 DJ 演出；活動名稱及年份待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-malaysia",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "馬來西亞：曾有海外 DJ 演出；活動名稱及年份待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-jonescup",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "description": "瓊斯盃籃球賽：隨 Luxy Girls 參與團體應援；年份及場次待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-intercontinental",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "description": "洲際棒球場：參與 DJ 音樂演出；活動名稱、年份及演出形式待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-charity-baseball",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "description": "公益棒球賽：隨 Luxy Girls 參與團體公益活動；年份及活動名稱待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-pet-yoga",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "description": "毛孩夕陽瑜伽 × DJ 派對：參與 Luxy Girls 跨界活動；年份及活動細節待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-luxy-stage",
+    "memberId": "djbubbletw",
+    "category": "group",
+    "description": "Luxy Girls：參與團體舞台演出；此項為團體活動總述，不代表單一場次。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
   }
 ]
