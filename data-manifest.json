@@ -30,7 +30,7 @@
     "youtubeThumbnails": "影視與 Podcast 列表及媒體詳細頁共用 assets/js/youtube-thumbnail.js。新增影音作品時，只要在 videoUrl、url 或 sources 填入 YouTube 單支影片連結，即自動使用 YouTube hqdefault 封面；支援 youtube.com/watch、youtu.be、shorts、live、embed 等格式。image/imageBackup 僅作為沒有可辨識 YouTube 影片連結時的備援，不必為 YouTube 影片手動上傳封面。只有播放清單連結時無法直接取得單支影片封面，需提供其中一支影片連結。",
     "newsThumbnails": "新聞分頁的 media.json 新增資料只需填寫原文 url（或 sources）；若 image 留白，news.html 會透過 assets/js/article-thumbnail.js 呼叫 Microlink metadata API 擷取文章主圖（data.image.url）作為卡片封面，成功結果以瀏覽器 localStorage 快取，避免重複查詢。若文章未提供可辨識主圖、網站封鎖擷取或服務暫時失敗，保留 NEWS/PRESS 預設封面；已有 image 的舊資料優先沿用，不覆蓋人工指定圖片。",
     "memberWorks": "works.json is the single source of truth for member works; members.json contains no duplicated work ID arrays.",
-    "idanceMemberCredits": "iDance Studio 作品以 YouTube 說明欄 Dancer 名單分配參演成員；若 Dancer 名單未列 LuxyGirls 成員，只記錄明確的舞蹈老師／Choreography 身分，不推定其他成員參演。Choreography 不等同 Dancer。"
+    "idanceMemberCredits": "iDance Studio 作品以 YouTube 說明欄 Dancer 名單分配參演成員；若 Dancer 名單未列 LuxyGirls 成員，只記錄明確的舞蹈老師／Choreography 身分，不推定其他成員參演。Choreography 不等同 Dancer；編舞成員可用 choreographyMemberIds 獨立記錄，不加入 memberIds。"
   },
   "retainedFiles": [
     "events.json"
@@ -42,10 +42,10 @@
     "countedAsMember": false
   },
   "experienceCount": 105,
-  "workCount": 95,
+  "workCount": 93,
   "eventCount": 0,
   "podcastCount": 84,
-  "mediaCount": 29,
+  "mediaCount": 23,
   "podcastSeriesCount": 2,
   "sourceCount": 34,
   "roleCount": 21,
