@@ -216,11 +216,11 @@
 |---|---:|
 | 現役個人成員 | 22 |
 | 經歷 | 105 |
-| 作品 | 98 |
-| 成員作品關聯 | 180 |
-| 有作品關聯的成員 | 18 |
-| 尚無作品關聯的成員 | 4 |
-| 新聞及媒體 | 30 |
+| 作品 | 96 |
+| 成員作品關聯 | 185 |
+| 有作品關聯的成員 | 17 |
+| 尚無作品關聯的成員 | 5 |
+| 新聞及媒體 | 29 |
 | Podcast 紀錄 | 82 |
 | Podcast 系列 | 2 |
 | 活動 | 0 |
@@ -229,7 +229,7 @@
 | 團體關係 | 2 |
 
 ### 作品分類與日期
-- 舞蹈作品 50、音樂作品 18、節目 17、寫真拍攝 9、舞蹈／影片 4，合計 98 筆。舞蹈作品 50 筆中，49 支 iDance Studio 影片列入本輪逐支說明欄核對；另 1 筆為既有「iDance Studio × LuxyGirls / Zoey Choreography」合作紀錄，與本輪 49 支分開計算。
+- 舞蹈作品／影片共 52 筆、音樂作品 18 筆、節目 17 筆、寫真拍攝 9 筆，合計 96 筆；iDance Studio 舞蹈作品保留 49 筆。「iDance Studio X LuxyGirls」合作影片已獨立移至 `media.json`，不再列入成員舞蹈作品。
 - 76 筆原本沒有 `date`；其中 66 筆可由既有 YouTube audit 的 `publishedAt` 欄位取得發布日期，已只補入空白 `date`，未覆蓋原有日期。
 - 其餘 10 筆沒有可用的 YouTube 發布日期，維持空白，不推測日期。
 - 日期使用 YouTube API `publishedAt` 的 UTC 日曆日期（YYYY-MM-DD）；它代表影片上架日期，不宣稱是作品實際拍攝或首演日期。
@@ -237,7 +237,7 @@
 ### iDance 影片說明欄核對
 - 逐支檢視 49 支 iDance Studio 影片的 YouTube 標題、說明欄及可辨識的 Dancer／Choreography credits。
 - 在 `work-idance-zoeycho--t6T1py7eUpk`（TWICE “MOONLIGHT SUNRISE”）說明欄的 Dancer 名單中，明確列出 Katrina、家伃、吉吉、Lenna、Clara、Vian 的現用帳號；已補入對應 6 個 `memberIds`：`aaaicek1205`、`jchiayu`、`aa0947618960`、`lenna4726`、`clara62555`、`acat0324`。
-- 其餘既有關聯保留。舊影片使用的帳號別名、只在標題出現的編舞者名稱，不能單憑「目前說明欄沒有現用帳號」就刪除既有關聯。
+- 其餘既有關聯依逐支核對結果保留或修正。舊影片使用的帳號別名須以說明欄及使用者確認為準，不以標題單獨推定參演。
 - 不把 Imaging Team、Makeup Artist、Stylist、Production 或 Film Space 人員算作舞者；未明確列出且無法核實的成員不新增。
 - `scripts/sync-youtube-audit.mjs` 只擷取 YouTube metadata，不會自動修改作品日期或成員 credits。更新 `works.json` 後，應由 GitHub Actions 重新產生 audit，確認 27 筆關聯快照同步。
 
@@ -260,3 +260,21 @@
   - `fix-sidebar-logo-path`：唯一提交使用的舊版 `/luxygirls-archive/...?...v=2` 路徑已被 main 的 raw GitHub URL 方案取代。
 - 其餘 18 個分支暫時保留。包含 `feature/group-history-layout`、`mobile-header-match-homepage`、`homepage-sidebar-typography-sync`、`replace-sidebar-logo` 等分支，仍有未進入 main 的不同版面或資產內容，尚未完成逐項採納／淘汰判斷。
 - 本次只完成刪除安全性評估，沒有刪除任何分支；候選分支仍保留，避免在使用者確認前移除歷史參照。
+
+
+## 2026-12-15｜iDance Studio 成員分配規則與補充確認
+
+### 正式判定規則
+- 以 YouTube 說明欄的 `Dancer` 名單作為參演成員分配依據。
+- 若 `Dancer` 名單列有舞者，但名單中沒有 LuxyGirls 成員，該筆只記錄成員的舞蹈老師／編舞身分，不新增其他成員參演關聯。
+- `Choreography` 只代表編舞職務，不等同實際參演；不得因影片標題出現編舞者姓名，就推定其他成員參演。
+- 製作人員（Imaging Team、Makeup Artist、Stylist、Production、Film Space）不列為舞者。
+- 若使用者逐支提供確認名單，以使用者確認的成員歸屬更新 `memberIds`。
+
+### 本次資料修正
+- 依使用者確認更新 13 筆 iDance Studio 作品的成員歸屬，包含 Zoey、CuteWa、Kim Xi、Vian、Clara、Bubble 等明確指定成員。
+- 2020-05-30「iDance Studio X LuxyGirls」由 `works.json` 移至 `media.json`，分類為官方影音；媒體成員關聯依說明欄 Dancer 名單記錄泡泡、Becca、克拉拉，Zoey 僅保留編舞身分，不列入該片 Dancer 名單。
+- 2022-07-16「Kye Russoul ft Nitra Nicole - Rock My Body / Shannon Choreography」依使用者指示自 `works.json` 刪除。
+- 其餘指定作品依使用者名單更新；2023-09-17 Nicole Choreography 保留 Nicole 的編舞作品歸屬，依新規則不額外推定其他舞者成員。
+- 修正後資料：`works.json` 96 筆、`media.json` 29 筆；作品成員關聯 185 筆，17 位成員有作品關聯、5 位尚無作品關聯。
+- YouTube audit 需在本次資料更新後重新產生，以同步成員關聯快照；在 audit 完成前，不宣稱 audit 已同步。
