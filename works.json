@@ -2478,5 +2478,145 @@
     "date": "2024-12-14",
     "publishedAt": "2024-12-14T04:05:08Z",
     "programName": "ㄟˊ猜不到吧！"
+  },
+  {
+    "id": "work-lenna-film-01",
+    "title": "《愛的圓舞曲》",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "screen",
+    "category": "微電影",
+    "date": "2015",
+    "description": "王心凌微電影；芭蕾舞者替身演出。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-drama-01",
+    "title": "《莫非，這就是愛情》",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "screen",
+    "category": "戲劇",
+    "date": "2015",
+    "description": "三立偶像劇相關拍攝。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-mv-01",
+    "title": "周杰倫《功夫熊貓》主題曲 MV",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "screen",
+    "category": "MV",
+    "date": "2015",
+    "description": "相關拍攝；實際曲目及演出職務待核對。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-mv-02",
+    "title": "玖壹壹〈打鐵〉虎牌啤酒 MV",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "screen",
+    "category": "MV",
+    "date": "2016",
+    "description": "MV 拍攝。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-01",
+    "title": "Kd 木質地板",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "現代舞、芭蕾相關演出。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-02",
+    "title": "安麗創世代《內在聲音篇》",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "舞蹈演出。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-03",
+    "title": "百威啤酒",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "中國舞演出。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-04",
+    "title": "松陽建案",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "水袖舞演出。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-05",
+    "title": "《霹靂江湖》手遊",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "角色形象廣告。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-lenna-ad-06",
+    "title": "中華菱利商用車",
+    "memberIds": [
+      "lenna4726"
+    ],
+    "type": "advertising",
+    "category": "商業廣告",
+    "date": "",
+    "description": "商業廣告拍攝。",
+    "sources": [],
+    "verificationStatus": "依使用者提供之雅琳人物資料整理；原始作品來源待逐項核實。",
+    "updatedAt": "2026-12-15"
   }
 ]
