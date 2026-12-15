@@ -409,3 +409,11 @@
 - YouTube Data API description：歌手夏芝 Vian；Released on 2026-04-02；Producer、Composer、Lyricist 均列丘暘 Yang Chiu。
 - 日期採官方說明欄標示的發行日期，不採 API UTC publishedAt 換算出的前一日。
 - works.json 共 131 筆、191 個成員作品關聯；data-manifest.json workCount 同步更新。
+
+
+## 2026-12-15｜夏芝節目與其他作品清單
+- `FNtm2xKHj9U`〈公主病〉調整為「其他作品」，不再放在音樂作品／個人創作。
+- 11 支節目影片中，4 支已存在於其他成員作品資料：沿用既有 ID 並補入 `acat0324`，避免重複建檔；其餘 7 支新增作品紀錄。
+- 影片標題、頻道、上架日期與說明欄均由 YouTube Data API 核對；依影片標題／說明欄確認夏芝參與。
+- 新增／更新節目涵蓋型男大主廚、百變智多星、JOE是要對決、又嘉的藝想世界、東的衣褲優、東東隆咚鏘、綜藝大集合、FIF星訪談、威廉沈歡樂送。
+- works.json 共 139 筆作品、202 個成員作品關聯；data-manifest.json workCount 已同步更新。
