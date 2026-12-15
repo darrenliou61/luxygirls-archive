@@ -2455,5 +2455,20 @@
     ],
     "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube Data API 稽核同步後補齊。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-shirley-program-02",
+    "title": "雪莉參與節目（YouTube 資料待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=w8jZHh9-HDI",
+    "sources": [
+      "https://www.youtube.com/watch?v=w8jZHh9-HDI"
+    ],
+    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube Data API 稽核核對。",
+    "updatedAt": "2026-12-15"
   }
 ]
