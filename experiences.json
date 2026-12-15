@@ -229,7 +229,7 @@
     "id": "exp-djbubbletw-06",
     "memberId": "djbubbletw",
     "category": "personal",
-    "description": "2026：參與 ALTA DJ 合作演出、親子 fun 水藝動派對及毛孩夕陽瑜伽 × DJ 星空沙灘派對。",
+    "description": "2026：參與親子 fun 水藝動派對 DJ 演出。",
     "date": "2026",
     "sourceIds": [
       "source-001"
@@ -1432,8 +1432,8 @@
     "id": "exp-djbubbletw-alta",
     "memberId": "djbubbletw",
     "category": "personal",
-    "description": "ALTA：曾擔任活動 DJ；活動日期及場次待確認。",
-    "date": "",
+    "description": "2026：參與 ALTA DJ 合作演出。",
+    "date": "2026",
     "sourceIds": [],
     "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
   },
@@ -1495,8 +1495,8 @@
     "id": "exp-djbubbletw-pet-yoga",
     "memberId": "djbubbletw",
     "category": "group",
-    "description": "毛孩夕陽瑜伽 × DJ 派對：參與 Luxy Girls 跨界活動；年份及活動細節待確認。",
-    "date": "",
+    "description": "2026：隨 Luxy Girls 參與毛孩夕陽瑜伽 × DJ 星空沙灘派對跨界活動。",
+    "date": "2026",
     "sourceIds": [],
     "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
   },
