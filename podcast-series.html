@@ -48,7 +48,7 @@
 <body>
 <div id="site-header"></div>
 <main class="archive-page">
-<a class="archive-back" href="podcasts.html">← 返回 Podcast 分類</a>
+<a class="archive-back" href="film-tv.html?category=podcast">← 返回 Podcast 分類</a>
 <p class="eyebrow" id="series-eyebrow">PODCAST / SERIES</p>
 <section id="series" class="series-hero"><p>正在載入節目資訊…</p></section>
 <h2 class="episode-heading" id="episode-heading">節目單集</h2>
@@ -76,7 +76,7 @@ function thumbnail(ep){
  return window.LuxyYouTubeThumbnail.thumbnail(ep.videoUrl,ep.url,ep.sources||[]) || ep.image || ep.imageBackup || '';
 }
  const id = new URLSearchParams(location.search).get('id');
- if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="podcasts.html">返回 Podcast 分類</a></div>'; return; }
+ if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="film-tv.html?category=podcast">返回 Podcast 分類</a></div>'; return; }
  try{
   const [seriesList,podcasts,members]=await LuxyData.loadMany(['podcast-groups.json?v=6','podcasts.json?v=13','members.json?v=6']);
   const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
