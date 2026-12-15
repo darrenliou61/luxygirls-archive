@@ -1532,5 +1532,20 @@
     "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。",
     "verificationStatus": "依 YouTube 說明欄 Dancer 名單記錄泡泡、Becca、克拉拉；Zoey 列於 Choreography，獨立記錄編舞身分。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-mv-buyaoquclub",
+    "title": "不要去Club",
+    "artist": "黃明志 ft. 羅百吉",
+    "type": "group-music",
+    "memberIds": [],
+    "creditStatus": "以音樂影像／MV 收錄；目前來源未確認 LuxyGirls 成員參與名單，不列個別成員。",
+    "videoUrl": "https://www.youtube.com/watch?v=jmMzUkzx4d0",
+    "sources": [
+      "https://www.youtube.com/watch?v=jmMzUkzx4d0",
+      "https://www.youtube.com/watch?v=jmMzUkzx4d0&list=PLipMasKagMPsInKLvftmnUJzpejtFw6cJ"
+    ],
+    "description": "黃明志與羅百吉合作歌曲〈不要去Club〉音樂影像。",
+    "updatedAt": "2026-12-15"
   }
 ]
