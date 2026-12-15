@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T04:01:01.219Z",
+  "generatedAt": "2026-12-15T04:03:46.494Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -1812,20 +1812,7 @@
       "recordId": "work-group-luxy-light",
       "recordTitle": "Luxy Light",
       "recordType": "group-music",
-      "memberIds": [
-        "acat0324",
-        "nikita.hsu",
-        "zoeycho_",
-        "djbubbletw",
-        "lenna4726",
-        "jie_ollie214",
-        "maisie21315",
-        "mita.___u",
-        "clara62555",
-        "natali.manikhina",
-        "kaiqi29",
-        "nicole___teng"
-      ],
+      "memberIds": [],
       "hostIds": [],
       "videoId": "LPF9cOHzYUQ",
       "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
