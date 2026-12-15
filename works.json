@@ -2120,66 +2120,70 @@
   },
   {
     "id": "work-vian-podcast-video-01",
-    "title": "Podcast 影片資料待 YouTube API 核對",
+    "title": "【Podcast】職業舞團如何進入啦啦隊領域、Zoey和夏芝的師徒故事、怎麼加入LUXY GIRLS｜林魂精華｜Ep.74-01 @LUXYGIRLSTAIWANofficial",
     "memberIds": [
       "acat0324"
     ],
     "type": "podcast",
     "category": "Podcast",
-    "date": "",
+    "date": "2023-05-30",
     "videoUrl": "https://www.youtube.com/watch?v=z6aJN63gvh8",
     "sources": [
       "https://www.youtube.com/watch?v=z6aJN63gvh8"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15",
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
   },
   {
     "id": "work-vian-podcast-video-02",
-    "title": "Podcast 影片資料待 YouTube API 核對",
+    "title": "S2EP1：那些一起走過的階段，最後帶我來到這裡 feat. 夏芝 Vian",
     "memberIds": [
       "acat0324"
     ],
     "type": "podcast",
     "category": "Podcast",
-    "date": "",
+    "date": "2026-03-03",
     "videoUrl": "https://www.youtube.com/watch?v=2XUsEcvVj08",
     "sources": [
       "https://www.youtube.com/watch?v=2XUsEcvVj08"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15",
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
   },
   {
     "id": "work-vian-podcast-video-03",
-    "title": "Podcast 影片資料待 YouTube API 核對",
+    "title": "Threads 調查局：跟你在一起好自在，但我不想談戀愛 | RF171 ft. @LUXYGIRLSTAIWANofficial",
     "memberIds": [
       "acat0324"
     ],
     "type": "podcast",
     "category": "Podcast",
-    "date": "",
+    "date": "2026-11-10",
     "videoUrl": "https://www.youtube.com/watch?v=TYzcbUCa9rs",
     "sources": [
       "https://www.youtube.com/watch?v=TYzcbUCa9rs"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15",
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
   },
   {
     "id": "work-vian-podcast-video-04",
-    "title": "Podcast 影片資料待 YouTube API 核對",
+    "title": "EP79｜最親近的人傷我最深！夏芝、Zoey現身討說法：不講清楚我不走【#吐在巷口】",
     "memberIds": [
       "acat0324"
     ],
     "type": "podcast",
     "category": "Podcast",
-    "date": "",
+    "date": "2026-12-06",
     "videoUrl": "https://www.youtube.com/watch?v=tcqHurXe0dI",
     "sources": [
       "https://www.youtube.com/watch?v=tcqHurXe0dI"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝 Podcast 影片；正式標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
+    "updatedAt": "2026-12-15",
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
   }
 ]
