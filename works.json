@@ -687,7 +687,7 @@
   },
   {
     "id": "work-xixi-program-09",
-    "title": "百變智多星",
+    "title": "20250317百變智多星-啦啦隊女孩 Luxy Girls(泡泡 Zoey Natali 夏芝 晞晞 小蛙)",
     "memberIds": [
       "xixi.0118",
       "acat0324"
@@ -700,13 +700,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=qfYUSKy4Xv4"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 說明欄列出夏芝為本集來賓；依說明欄核對成員參與。"
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
   },
   {
     "id": "work-xixi-program-10",
-    "title": "百變智多星",
+    "title": "20261124電視播出📺★網路首播在20261204★ 百變智多星-Luxy Girls (舒子晨 幻晞 Qiyana Zoey  夏芝 小蛙)",
     "memberIds": [
       "xixi.0118",
       "acat0324"
@@ -719,9 +719,9 @@
     "sources": [
       "https://www.youtube.com/watch?v=_z6Yj7FmopU"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 說明欄列出夏芝為本集來賓；依說明欄核對成員參與。"
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
   },
   {
     "id": "work-xixi-program-11",
@@ -827,7 +827,7 @@
   },
   {
     "id": "work-xixi-program-17",
-    "title": "型男大主廚",
+    "title": "KAI主廚回型男客座助攻！5道超經典韓式料理 一根嫩豆腐弄倒全部人 城城做的鍋被大家嫌棄超好笑｜型男大主廚 20260225｜KAI 夏芝 幻晞 Nicole 雪莉",
     "memberIds": [
       "xixi.0118",
       "acat0324"
@@ -840,9 +840,9 @@
     "sources": [
       "https://www.youtube.com/watch?v=4REpcxAh3xM"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 說明欄列出夏芝為本集來賓；依說明欄核對成員參與。"
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
   },
   {
     "id": "work-idance-zoeycho--VRBo0AvRi7E",
@@ -2212,146 +2212,146 @@
   },
   {
     "id": "work-vian-program-01",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "20260209 百變智多星 打造浪漫情人節(楊昇達 夏芝 艾蜜塔 哈孝遠 顏佑庭 許得寪)",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "百變智多星",
+    "date": "2026-02-09",
     "videoUrl": "https://www.youtube.com/watch?v=pzEPyGeyo3k",
     "sources": [
       "https://www.youtube.com/watch?v=pzEPyGeyo3k"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-02",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "【JOE是要對決遺珠】EP18米其林對決DLC！2025新北必比登開箱！真的好吃嗎？ft.夏芝。珍品餐飲坊、賴岡山羊肉、超人鱸魚、阿爸の芋圓",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "JOE是要對決",
+    "date": "2025-09-29",
     "videoUrl": "https://www.youtube.com/watch?v=8JIQKCZ4Hoo",
     "sources": [
       "https://www.youtube.com/watch?v=8JIQKCZ4Hoo"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-03",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "看了臉紅但｢性感不等於情色」全台最火美式啦啦隊LuxyGirls應援熱度爆表!【#又嘉的藝想世界】‪‪@來去CHECKIN @中天電視CtiTv",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "又嘉的藝想世界",
+    "date": "2025-09-20",
     "videoUrl": "https://www.youtube.com/watch?v=RrWJU-HugdI",
     "sources": [
       "https://www.youtube.com/watch?v=RrWJU-HugdI"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-04",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "【東的衣褲優】夏芝風格多變大換裝！影片內含有UU晃動！！逆天長腿比命還長 #張立東 #夏芝",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "東的衣褲優",
+    "date": "2025-09-11",
     "videoUrl": "https://www.youtube.com/watch?v=R2DLzsq2Mog",
     "sources": [
       "https://www.youtube.com/watch?v=R2DLzsq2Mog"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-05",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "【會員專屬】夏芝帶來重兵器！！會員限定比基尼！！會員趕緊加起來！！",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "東東隆咚鏘",
+    "date": "2025-09-11",
     "videoUrl": "https://www.youtube.com/watch?v=HFmjoG0lYek",
     "sources": [
       "https://www.youtube.com/watch?v=HFmjoG0lYek"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-06",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "【綜藝大集合】水球不長眼瓜哥慘遭偷襲！阿龐被拍到口吐白沫？宜芳力氣竟然那麼大！江振愷超強體能王！ 台北士林 2025.6.15",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "綜藝大集合",
+    "date": "2025-06-16",
     "videoUrl": "https://www.youtube.com/watch?v=mtK4OjGDFrQ",
     "sources": [
       "https://www.youtube.com/watch?v=mtK4OjGDFrQ"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-07",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "FIF星訪談 #11 夏芝  | FIF BACK STAGE - 主持人 各務禮美奈",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "FIF星訪談",
+    "date": "2024-10-04",
     "videoUrl": "https://www.youtube.com/watch?v=rqxQCXxLVnw",
     "sources": [
       "https://www.youtube.com/watch?v=rqxQCXxLVnw"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   },
   {
     "id": "work-vian-program-08",
-    "title": "節目資料待 YouTube Data API 核對",
+    "title": "[SUB]私密野溪吹乒乓球！林襄リンシャン超強回眸 夏芝背後視角引爆動！ 威廉沈歡樂送@williamexpress【網路獨家EP156】20240308 #台湾チア",
     "memberIds": [
       "acat0324"
     ],
     "type": "program",
     "category": "節目",
-    "programName": "節目名稱待核對",
-    "date": "",
+    "programName": "威廉沈歡樂送",
+    "date": "2024-03-08",
     "videoUrl": "https://www.youtube.com/watch?v=Quo9Re29nes",
     "sources": [
       "https://www.youtube.com/watch?v=Quo9Re29nes"
     ],
-    "verificationStatus": "已收錄使用者指定的夏芝節目影片；標題、發布日期及說明欄待 YouTube Data API 核對。",
-    "creditStatus": "使用者指定收錄於夏芝 Vian 節目紀錄；參與名單待依影片說明欄核實。",
+    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
     "updatedAt": "2026-12-15"
   }
 ]
