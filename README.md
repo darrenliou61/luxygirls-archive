@@ -81,3 +81,8 @@ python -m http.server 8000
 - 夏芝個人頁的音樂作品分類下設有三個次分類：個人創作、FEAT.、COVER；目前依使用者標記整理個人創作 3 筆、FEAT. 2 筆、COVER 8 筆。
 - 作品卡片標題與日期以 YouTube Data API 回傳資料為依據；本次新增 6 筆舞蹈作品及 1 筆合作 MV，均已核對影片標題與發布日期。
 - 作品總數目前為 126 筆；其中 category 為「音樂作品」的紀錄 13 筆。
+
+
+## 2026-12-15｜成員個人頁 Podcast 顯示修正
+- `member.html` 的 Podcast 作品整合條件同時讀取 `podcasts.json` 的 `hostIds` 與 `memberIds`；主持、共同主持及受邀來賓紀錄均可顯示於相關成員個人頁。
+- 不更動 Podcast 原始資料、不將來賓改列主持；`podcastRole` 只作為前端衍生角色資訊。
