@@ -123,6 +123,10 @@ body .work-category-filters button:disabled::after{content:none!important}
 body .lga-page-index.lga-index-pinned,
 body .archive-tabs.lga-index-pinned,
 body .podcast-tabs.lga-index-pinned,
+body .lga-page-subindex.lga-index-pinned,
+body .archive-subtabs.lga-index-pinned,
+body .secondary-category-index.lga-index-pinned,
+body [data-lga-index-level="secondary"].lga-index-pinned,
 body .work-category-filters.lga-index-pinned{
   background:#050505!important;
   border-bottom:1px solid var(--lga-index-line)!important;
