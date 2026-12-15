@@ -249,7 +249,7 @@
 ### 本次變更範圍
 - 已更新 `works.json`：補入 66 個空白日期，並補正上述 1 筆作品的 6 個成員關聯。
 - README 與本檢查文件同步更新最新統計。
-- YouTube audit 需在本次 `works.json` 推送後由既有 GitHub Actions workflow 重新產生；在取得新的 `generatedAt` 與最新 audit 前，不宣稱快照已完成同步。
+- YouTube audit 已由 GitHub Actions run #5 成功重新產生，`generatedAt` 為 `2026-12-15T02:51:33.724Z`；134 筆關聯紀錄、132 支不同影片、0 筆缺失影片，67 筆 works audit 記錄與最新 `works.json` 的 `memberIds` 快照差異為 0。
 - 舊分支尚未刪除；待資料及 audit 驗收完成後再依差異逐一決定。
 
 ### 舊分支盤點（2026-12-15）
