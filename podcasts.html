@@ -137,7 +137,7 @@ function render() {
   const title = item.title || item.audioTitle || '未命名單集';
   const video = item.videoUrl || '';
   const audio = item.audioUrl || '';
-  const meta = [item.series || 'Podcast',[item.episode,item.part].filter(Boolean).join(' '),item.date || '日期待確認'].filter(Boolean).join(' · ');
+  const meta = [item.series || 'Podcast',[item.episode,item.part].filter(Boolean).join(' ')].filter(Boolean).join(' · ');
   const people = peopleFor(item).map(person => escapeHTML(person.display || person.handle)).join('、');
   const platformLinks = [video ? '<span>YouTube 影音</span>' : '',audio ? '<span>Podcast 音訊</span>' : ''].filter(Boolean).join('　·　');
   return galleryCard('podcast-detail.html?id='+encodeURIComponent(item.id),title,meta,item.date,thumbFor(item),'PODCAST');
