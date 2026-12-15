@@ -377,3 +377,10 @@
 - 《想你的一到九遍》的 WHO's Back 演唱影片與既有單曲為同一作品，僅增加來源連結，不另建重複作品。
 - works.json 共 119 筆作品；data-manifest.json workCount 已同步為 119。
 - API 發布日期以 YouTube UTC publishedAt 的日期部分記錄；不以 oEmbed 或未驗證頁面推定日期。
+
+
+## 2026-12-15｜夏芝舞蹈作品與 MV YouTube API 核對
+- 新增 6 筆舞蹈作品及 1 筆合作 MV；全部透過 GitHub Actions 的 YouTube Data API audit 取得正式標題、頻道、發布日期與公開說明欄。
+- 舞蹈作品歸入「舞蹈作品」，MV 歸入「合作MV」。
+- 使用者將七支影片列於夏芝 Vian 個人資料；其中 Talk that Talk 影片說明欄明確列出易芝 Vian 飾演 TWICE Tzuyu。未從其他影片說明欄推定其他成員參與。
+- works.json 共 126 筆作品、186 個成員作品關聯；data-manifest.json workCount 已同步更新。
