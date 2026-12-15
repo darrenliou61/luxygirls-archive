@@ -65,7 +65,7 @@
     ['團體', 'groups.html'],
     ['成員', 'members.html'],
     ['Podcast', 'podcasts.html'],
-    ['影視', 'film-tv.html'],
+    ['精彩影音', 'film-tv.html'],
     ['活動紀錄', 'events.html'],
     ['新聞', 'news.html']
   ];
