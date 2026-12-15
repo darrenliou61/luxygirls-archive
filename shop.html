@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="LuxyGirls Archive 商店入口">
+<meta name="description" content="LuxyGirls Archive 商店商品展示，連結至 Shopee 商品頁。">
 <title>商店｜LuxyGirls Archive</title>
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/design-system.css">
@@ -11,9 +11,25 @@
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261215-3">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261215-1">
 <style>
-.shop-panel{min-height:300px;display:grid;place-items:center;text-align:center;border:1px solid #45413d;background:#101010;padding:40px;margin-top:28px}
-.shop-panel .shop-mark{font:italic 42px/1 "Playfair Display",serif;color:#e58b55;letter-spacing:.08em}.shop-link{display:inline-block;margin-top:14px;padding:12px 24px;border:1px solid #e58b55;color:#e58b55;text-decoration:none;letter-spacing:.04em}.shop-link:hover{background:#e58b55;color:#050505}
-.shop-panel p{max-width:520px;color:#c8c2bb;line-height:2}
+.shop-intro{max-width:760px}
+.shop-store-link{display:inline-flex;align-items:center;gap:10px;margin:8px 0 30px;padding:11px 18px;border:1px solid #e58b55;color:#e58b55;text-decoration:none;letter-spacing:.03em;transition:background .2s,color .2s}
+.shop-store-link:hover{background:#e58b55;color:#111}
+.shop-section-heading{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:18px 0 18px;padding-bottom:12px;border-bottom:1px solid #45413d}
+.shop-section-heading h2{margin:0;font-size:20px;font-weight:500;color:#f3f1ee}
+.shop-section-heading p{margin:0;color:#a9a39c;font-size:13px}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}
+.product-card{display:flex;flex-direction:column;min-width:0;text-decoration:none;color:#f3f1ee;border:1px solid #373330;background:#101010;transition:border-color .2s,transform .2s}
+.product-card:hover{border-color:#e58b55;transform:translateY(-3px)}
+.product-image-wrap{width:100%;aspect-ratio:1/1;background:#1a1918;overflow:hidden}
+.product-image{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.product-card:hover .product-image{transform:scale(1.035)}
+.product-info{position:relative;display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:15px 15px 14px}
+.product-number{font:12px "DM Sans",sans-serif;letter-spacing:.14em;color:#e58b55}
+.product-info h2{font:500 15px/1.7 "Noto Sans TC",sans-serif;color:#f3f1ee;margin:8px 0 18px;overflow-wrap:anywhere}
+.product-cta{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-top:auto;padding-top:10px;border-top:1px solid #373330;color:#d5b39d;font-size:13px}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.product-info{padding:12px}.product-info h2{font-size:14px;line-height:1.6}.shop-section-heading{align-items:flex-start;flex-direction:column;gap:5px}}
+@media(max-width:380px){.product-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -21,12 +37,45 @@
 <main class="archive-page">
 <p class="eyebrow">SHOP / STORE</p>
 <h1>商店</h1>
-<p class="archive-intro">前往合作賣場，瀏覽商品與購買資訊。</p>
-<section class="shop-panel">
-<div><div class="shop-mark">SHOP</div><h2>Ivanka H 蝦皮賣場</h2><p>點選下方連結，前往 Shopee 賣場瀏覽商品與購買。</p><a class="shop-link" href="https://shopee.tw/ivankah?categoryId=100639&amp;entryPoint=ShopByPDP&amp;itemId=48668381725" target="_blank" rel="noopener noreferrer">前往 Shopee 賣場 ↗</a></div>
+<p class="archive-intro shop-intro">LuxyGirls 周邊商品與相關作品，整理商品圖片及名稱，點選商品卡即可前往 Shopee 商品頁查看詳細資訊。</p>
+<a class="shop-store-link" href="https://shopee.tw/ivankah?categoryId=100639&amp;entryPoint=ShopByPDP&amp;itemId=48668381725" target="_blank" rel="noopener noreferrer">前往 Ivanka H 蝦皮賣場 ↗</a>
+<div class="shop-section-heading"><h2>商品一覽</h2><p>共 8 件商品</p></div>
+<section class="product-grid" aria-label="Shopee 商品列表">
+<a class="product-card" href="https://shopee.tw/1-i.175133.47068360451" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：夏日款｜瓊斯盃LuxyGirls應援小毛巾">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820ld-mtgqgwacny0x64.webp" alt="夏日款｜瓊斯盃LuxyGirls應援小毛巾" loading="lazy"></div>
+<div class="product-info"><span class="product-number">01</span><h2>夏日款｜瓊斯盃LuxyGirls應援小毛巾</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.46868367965" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：女孩簽名板｜送一字馬貼紙｜美式啦啦隊LuxyGirls">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820ld-mthk4ky2t4w87c.webp" alt="女孩簽名板｜送一字馬貼紙｜美式啦啦隊LuxyGirls" loading="lazy"></div>
+<div class="product-info"><span class="product-number">02</span><h2>女孩簽名板｜送一字馬貼紙｜美式啦啦隊LuxyGirls</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.49668360578" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：牛仔款｜瓊斯盃LuxyGirls團體大浴巾">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820la-mtgs1a0dutxla2.webp" alt="牛仔款｜瓊斯盃LuxyGirls團體大浴巾" loading="lazy"></div>
+<div class="product-info"><span class="product-number">03</span><h2>牛仔款｜瓊斯盃LuxyGirls團體大浴巾</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.54968329016" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：被罵爛的招牌一字馬立牌｜美式啦啦隊LuxyGirls">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820l7-mtkhbu18uj2idf.webp" alt="被罵爛的招牌一字馬立牌｜美式啦啦隊LuxyGirls" loading="lazy"></div>
+<div class="product-info"><span class="product-number">04</span><h2>被罵爛的招牌一字馬立牌｜美式啦啦隊LuxyGirls</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.49518350495" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：夏日款｜瓊斯盃LuxyGirls團體大浴巾">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820li-mtgrqwnc5xc80c@resize_w450_nl.webp" alt="夏日款｜瓊斯盃LuxyGirls團體大浴巾" loading="lazy"></div>
+<div class="product-info"><span class="product-number">05</span><h2>夏日款｜瓊斯盃LuxyGirls團體大浴巾</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.57618333482" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：經典款金屬鑰匙圈｜美式啦啦隊LuxyGirls">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820lc-mtkhc5h65ngncd.webp" alt="經典款金屬鑰匙圈｜美式啦啦隊LuxyGirls" loading="lazy"></div>
+<div class="product-info"><span class="product-number">06</span><h2>經典款金屬鑰匙圈｜美式啦啦隊LuxyGirls</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.43884723837" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：牛仔款｜經典款｜瓊斯盃LuxyGirls團體抱枕">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820lc-mth2p0gdpqmae1.webp" alt="牛仔款｜經典款｜瓊斯盃LuxyGirls團體抱枕" loading="lazy"></div>
+<div class="product-info"><span class="product-number">07</span><h2>牛仔款｜經典款｜瓊斯盃LuxyGirls團體抱枕</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
+<a class="product-card" href="https://shopee.tw/1-i.175133.48668381725" target="_blank" rel="noopener noreferrer" aria-label="前往 Shopee 購買：美式啦啦隊｜首張單曲預購LuxyLight by LuxyGirls">
+<div class="product-image-wrap"><img class="product-image" src="https://down-tw.img.susercontent.com/file/tw-11134201-820l9-mtklq180libp22.webp" alt="美式啦啦隊｜首張單曲預購LuxyLight by LuxyGirls" loading="lazy"></div>
+<div class="product-info"><span class="product-number">08</span><h2>美式啦啦隊｜首張單曲預購LuxyLight by LuxyGirls</h2><span class="product-cta">查看商品 <span aria-hidden="true">↗</span></span></div>
+</a>
 </section>
 </main>
 <div id="site-footer"></div>
-<script src="assets/js/common.js?v=20261215-4"></script>
+<script src="assets/js/common.js?v=20261215-5"></script>
 </body>
 </html>
