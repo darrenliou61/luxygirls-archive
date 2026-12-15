@@ -285,3 +285,12 @@
 - 依指示自 `works.json` 刪除 `work-qiyana-banana`（TOBII〈BANANA〉舞蹈翻跳，原日期 2026-05-18，原成員關聯 Qiyana）。
 - 最新作品數由 96 筆調整為 95 筆；成員作品關聯由 185 筆調整為 184 筆；舞蹈作品／影片由 52 筆調整為 51 筆。
 - 同步更新 `README.md` 與 `data-manifest.json` 的現行統計。
+
+
+## 2026-12-15｜《Luxy黑白宮》播放清單與封面更新
+
+- `podcast-groups.json` 的《Luxy黑白宮｜The White House》系列封面改用使用者提供圖片，新增至 `assets/images/white-house-podcast-cover.jpg`。
+- `podcasts.json` 中此系列原本缺少封面的 EP0、EP1 上集、EP1 下集補上系列封面；已有 YouTube 封面的集數維持原封面。
+- 新增 EP1 完整版紀錄，連結官方 YouTube 影片 `0Gbf3zRHq0Y`；原 EP1 上集保留 Apple Podcasts 音訊資料，不再誤用完整版影片連結。
+- 新增 EP19「麻由公開！台灣男孩被日本女孩喜歡的原因？」；日期 2026-12-12，加入 YouTube 影像版與 Apple Podcasts 音訊版連結。因公開說明未確認 LuxyGirls 主持／參與名單，`hostIds`、`memberIds` 保持空白。
+- Podcast 資料總數由 82 筆更新為 84 筆；同步更新 README 與 data manifest。
