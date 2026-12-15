@@ -1,0 +1,50 @@
+name: YouTube metadata audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 1 * *"
+  push:
+    paths:
+      - "works.json"
+      - "media.json"
+      - "podcasts.json"
+      - "scripts/sync-youtube-audit.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-metadata-audit
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Read YouTube metadata
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/sync-youtube-audit.mjs
+
+      - name: Commit audit report when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add youtube-video-audit.json
+          if git diff --cached --quiet; then
+            echo "YouTube metadata audit is already up to date."
+          else
+            git commit -m "Refresh YouTube video metadata audit"
+            git push origin HEAD:main
+          fi
