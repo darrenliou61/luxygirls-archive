@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T06:49:16.266Z",
+  "generatedAt": "2026-12-15T06:58:40.363Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 171,
-  "uniqueVideoCount": 170,
+  "linkedRecordCount": 175,
+  "uniqueVideoCount": 174,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4284,6 +4284,153 @@
         "categoryId": "10",
         "duration": "PT4M32S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-podcast-video-01",
+      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordType": "podcast",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "z6aJN63gvh8",
+      "videoUrl": "https://www.youtube.com/watch?v=z6aJN63gvh8",
+      "youtube": {
+        "title": "【Podcast】職業舞團如何進入啦啦隊領域、Zoey和夏芝的師徒故事、怎麼加入LUXY GIRLS｜林魂精華｜Ep.74-01 @LUXYGIRLSTAIWANofficial",
+        "description": "台灣最火熱的啦啦隊LUXY GIRLS來啦🔥🔥🔥 很開心可以和Zoey還有夏芝一起聊天！！！\n我們當然不會放過這麼棒的機會，在接下來的時間我們會陸續發佈錄音精彩片段，訂閱、分享我們的頻道就不會錯過最新影片喔！\n--------\n📍完整節目只在Lins Affair podcast show👇👇\n✅Lins Affair podcast FB：https://www.facebook.com/linsaffair\n✅Lins Affair podcast IG：https://www.instagram.com/linsaffair_atlantis/\n✅Lins Affair podcast 收聽連結：https://linktr.ee/linsaffair_atlantis",
+        "channelTitle": "白大象漫遊中",
+        "channelId": "UCFosatQ9hldnbDKr7TUEL3Q",
+        "publishedAt": "2023-05-30T11:41:30Z",
+        "tags": [],
+        "categoryId": "23",
+        "duration": "PT2M22S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-podcast-video-02",
+      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordType": "podcast",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "2XUsEcvVj08",
+      "videoUrl": "https://www.youtube.com/watch?v=2XUsEcvVj08",
+      "youtube": {
+        "title": "S2EP1：那些一起走過的階段，最後帶我來到這裡 feat. 夏芝 Vian",
+        "description": "有些人很早就替自己設好導航\n知道幾歲要到哪裡、成為什麼樣的人。\n\n也有一些人，是邊走邊看風景\n慢慢找到屬於自己的節奏。\n\n這一集《心靈加油站》\n邀請到從高中時期就踏入經紀公司\n以創作歌手身分累積作品、站上選秀舞台\n如今轉換跑道成為啦啦隊成員的——夏芝。\n\n從國中追星種下舞台的種子\n到勇敢加入吉他社、克服社恐上台表演；\n\n從創作歌手的日記式寫歌，到在選秀節目中\n一度強迫自己變得「更有野心」；\n\n再到加入啦啦隊後，重新學舞、重新認識自己。\n\n她慢慢發現——\n不一定要成為最亮的那一個\n也可以走出一條很真實、很自在的路。\n\n夏芝說，如果一件事讓你長期得不到成就感\n也許不是你不夠努力，而是那個環境不適合你。\n有時候，換條路走，並不代表失敗。\n\n如果你也曾經因為別人的聲音懷疑自己\n或正在某個人生岔路口思考該往哪裡走\n\n希望這一集能陪你慢慢想清楚——\n選擇本身，就是一件很真實的事\n而走得慢，也沒有關係。",
+        "channelTitle": "林夏蕾Abby",
+        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+        "publishedAt": "2026-03-03T22:00:02Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT29M23S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-podcast-video-03",
+      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordType": "podcast",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "TYzcbUCa9rs",
+      "videoUrl": "https://www.youtube.com/watch?v=TYzcbUCa9rs",
+      "youtube": {
+        "title": "Threads 調查局：跟你在一起好自在，但我不想談戀愛 | RF171 ft. @LUXYGIRLSTAIWANofficial",
+        "description": "這集 Threads 調查局找來 Luxy Girls 的 Zoey 跟 夏芝，一起來聊聊渣男渣女那些事！ 從渣男訊息盲排名、經典 渣男 / 綠茶 語錄，到各種渣男渣女特徵，看看哪些話術你聽過、哪些行為你也遇過？搞不好你身邊就有一個（或你自己就是？\n\n要從臭直男變身成質感男，有乾淨的臉就達成一半！\n瑞典美容科技品牌 FOREO 全球熱銷的「LUNA 4 洗臉機」\n脈動科技有效帶出毛孔髒污、洗淨黑頭粉刺同時溫和去角質，超柔軟防菌矽膠刷頭耐用又環保\n背面波紋設計順便按摩拉提肌膚，後續保養更加分！\n\n三種機型可以依個人膚質挑選，油肌、混合肌拿綠色、偏乾敏感肌拿紫色、一般肌的話就交給橘色\n告別只用手洗臉的日子，趁現在趕快入手 LUNA 4 洗臉機洗出臉上髒汙！\n\nFOREO的年度黑五最大檔優惠來了！購買 LUNA 4 組合，輸入我們的專屬折扣碼「REALFAKE」，直接就打5.5折！優惠只到12/1，每年只有一次的機會，不要錯過了！\n5.5折優惠：https://foreo.se/IMl8k\n\nThis episode of Threads Investigation Bureau, we’re joined by Luxy Girls’ Zoey and Vian to talk all things Fboys and Fgirls!  From ranking suspicious texts sent to your partner to classic Fboy and pick-me girl lines, we’re breaking down all the typical red flags and toxic behaviors. Which lines have you heard before, and which behaviors have you experienced? Maybe you know someone like this… or maybe it’s you?\n\nLuxy Girls 首張單曲：https://tw.shp.ee/MnQHsgj3\n\nSUBSCRIBE TO THE PODCAST ► https://www.youtube.com/channel/UCosbGL8QDp-4iPPswvMeDWw?sub_confirmation=1\n\nADD US ON:\nINSTAGRAM ► https://www.instagram.com/realfakepod\nTIKTOK ► https://www.tiktok.com/@realfakepod\n\nLISTEN ON:\nSPOTIFY: https://open.spotify.com/show/1TksE7y9IMfQ260RIphbVZ?si=0a65bebc8da349b9\nAPPLE: https://podcasts.apple.com/ca/podcast/realfake/id1696494723\nKKBOX: https://podcast.kkbox.com/tw/channel/4kLuUmtJAAS0srSYvP\n\nWatch Previous Ep (滿分十分有十分？這些爽事一定要傳給子子孫孫) ► https://youtu.be/vVH_Yn4lk_4\n\n📩 合作邀約請來信: realfakepodcast87@gmail.com \n\nTimestamps:\n00:00 FOREO 超級大優惠！\n04:09 INTRO\n05:32 歡迎 Luxy Girls！\n08:49 渣男訊息盲排名\n18:50 渣男渣女特徵\n24:41 這種很常見吧？\n27:27 渣男穿搭\n33:35 渣男語錄大調查\n44:03 綠茶語錄大調查\n54:33 「我只是把他當哥哥而已」\n1:00:27 你怎麼還記得！\n1:03:13 高級進口綠茶\n1:07:53 感情問題太私人了\n1:10:52 Luxy Girls 竟然出專輯！\n1:17:28 現場抽小卡\n1:20:28 ENDING\n\n#podcast #threads #感情 #洗臉機推薦 #黑五優惠 #FOREOLUNA4",
+        "channelTitle": "REALFAKE",
+        "channelId": "UCosbGL8QDp-4iPPswvMeDWw",
+        "publishedAt": "2026-11-10T10:00:10Z",
+        "tags": [
+          "real",
+          "fake",
+          "realfake",
+          "podcast",
+          "realfakepodcast",
+          "realfakepod",
+          "daniel",
+          "sean",
+          "kai",
+          "realfake kai",
+          "realfake daniel",
+          "realfake sean",
+          "rf"
+        ],
+        "categoryId": "22",
+        "duration": "PT1H21M10S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-vian-podcast-video-04",
+      "recordTitle": "Podcast 影片資料待 YouTube API 核對",
+      "recordType": "podcast",
+      "memberIds": [
+        "acat0324"
+      ],
+      "hostIds": [],
+      "videoId": "tcqHurXe0dI",
+      "videoUrl": "https://www.youtube.com/watch?v=tcqHurXe0dI",
+      "youtube": {
+        "title": "EP79｜最親近的人傷我最深！夏芝、Zoey現身討說法：不講清楚我不走【#吐在巷口】",
+        "description": "本集巷口邀請到台灣首支美式啦啦隊團體 — Luxy Girls 以極具張力的美式風格與炸裂舞技制霸各大球場及商演的夏芝與 Zoey ，近年更強勢跨足唱跳單曲與綜藝圈，每一次登場都是話題焦點。今天她們卸下舞台上的高冷氣場，在巷口直白開聊美式啦啦隊的真實日常與幕後秘辛，保證尺度大開、笑料不斷！\n\n巷口周邊請點這：https://www.atlantixofficial.com/collections/%E5%90%90%E5%9C%A8%E5%B7%B7%E5%8F%A3\n\n0:00 開頭\n2:54 你怎麼可以這樣！\n13:51 一直被罵？\n16:39 亞洲父母\n26:00 不夠努力",
+        "channelTitle": "吐在巷口 TTSK",
+        "channelId": "UChpnpFoho4AWovAYypWF0IA",
+        "publishedAt": "2026-12-06T12:00:09Z",
+        "tags": [
+          "吐在巷口",
+          "TTSK",
+          "Luxy Girls",
+          "LuxyGirls",
+          "夏芝",
+          "Zoey",
+          "卓穎",
+          "Luxy Light",
+          "LuxyLite",
+          "Luxy 黑白宮",
+          "美式啦啦隊",
+          "台灣啦啦隊",
+          "職籃啦啦隊",
+          "啦啦隊女孩",
+          "丘暘",
+          "樹翰",
+          "徒增傷口",
+          "創作歌手",
+          "駐唱歌手",
+          "原生家庭",
+          "心理諮商",
+          "心理健康",
+          "婚姻觀",
+          "禁愛令",
+          "Podcast",
+          "台灣Podcast",
+          "訪談節目",
+          "走光",
+          "辣妹",
+          "啦啦隊",
+          "跳舞",
+          "唱歌",
+          "結婚",
+          "生子",
+          "亞洲父母",
+          "情勒"
+        ],
+        "categoryId": "22",
+        "duration": "PT32M40S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
