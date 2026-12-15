@@ -1508,5 +1508,14 @@
     "date": "",
     "sourceIds": [],
     "certainty": "依使用者提供之人物資料整理；年份及個別活動細節尚待來源核實"
+  },
+  {
+    "id": "exp-djbubbletw-starcruises-2025",
+    "memberId": "djbubbletw",
+    "category": "personal",
+    "description": "2025/05/09：壹蘋新聞報導其參與麗星郵輪雷鬼派對 DJ 演出。",
+    "date": "2025-05-09",
+    "sourceIds": [],
+    "certainty": "新聞報導可確認演出活動與報導日期；郵輪活動實際舉辦日期待確認。"
   }
 ]
