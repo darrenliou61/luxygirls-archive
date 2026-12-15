@@ -333,3 +333,10 @@
 - 依使用者提供的 YouTube 播放清單 `PLipMasKagMPsInKLvftmnUJzpejtFw6cJ`，新增 `work-mv-playlist-artist-collabs` 至 `works.json`。
 - YouTube 播放清單標題為「藝人Mv合作」；歸入影視頁「音樂影像／MV」，以播放清單形式連結，不拆分未知影片或推定成員名單。
 - 作品總數由 94 更新為 95；成員作品關聯維持 172。同步更新 README 與 data manifest。
+
+
+## 2026-12-15｜撤回僅新增播放清單連結的錯誤紀錄
+
+- 使用者澄清需求為：將 YouTube 播放清單內每一支影片逐筆新增至「音樂影像／MV」，不是把播放清單本身當成一筆作品。
+- 已從 `works.json` 移除先前錯誤新增的 `work-mv-playlist-artist-collabs` 播放清單佔位紀錄；作品數回復 94 筆。
+- 目前網頁讀取此播放清單時只回傳 YouTube 外框，無法取得影片項目清單；尚未新增任何清單內影片。待取得逐支影片標題與網址後，再依影片資料逐筆匯入。
