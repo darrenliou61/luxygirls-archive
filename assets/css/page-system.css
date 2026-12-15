@@ -101,9 +101,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   border-top:1px solid var(--lga-line)!important;text-align:center!important;
 }
 @media(max-width:760px){
-  body.archive-group-page main>.hero,body.archive-members-page main>.hero,
-  body.archive-members-page main>.toolbar,body.archive-members-page main>.section,
-  body.archive-member-page main>.profile-hero{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important}
+  /* Direct-child width and gutter are handled by the canonical mobile frame. */
   body.archive-group-page .hero-inner{width:100%!important;max-width:none!important;padding:38px 0 34px!important}
   body.archive-group-page .content{width:100%!important;max-width:none!important;padding:0!important}
   body.archive-group-page .about{grid-template-columns:1fr!important;gap:22px!important}
