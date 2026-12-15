@@ -390,3 +390,11 @@
 - 根因：`member.html` 原本只篩選 `podcasts.json` 的 `hostIds`，造成只以 `memberIds` 登記的受訪來賓／參與紀錄不會顯示。
 - 修正：改為 `hostIds` 或 `memberIds` 任一包含該成員 handle 即納入個人頁 Podcast 作品；保留原始角色欄位，不把來賓誤標成主持。
 - 夏芝目前有 10 筆 Podcast 關聯紀錄，其中主持 1 筆、以參與／來賓身分登記 9 筆；白大象的盒子第 74 集包含在內。
+
+
+## 2026-12-15｜夏芝 Podcast 個人頁清單調整
+- 夏芝個人頁排除 `podcasts.json` 中原有 10 筆關聯紀錄的自動顯示；`podcasts.json` 原始 10 筆資料完整保留，沒有刪除。
+- 依使用者指定的 4 支影片建立 `works.json` Podcast 紀錄，並由 YouTube Data API 核對標題、頻道、發布日期及公開說明欄。
+- 四筆影片發布日期：2023-05-30、2026-03-03、2026-11-10、2026-12-06。
+- `member.html` 僅對夏芝略過 `podcasts.json` 自動關聯，其他成員的 Podcast 顯示維持原邏輯。
+- works.json 共 130 筆作品、190 個成員作品關聯；data-manifest.json workCount 已同步更新。
