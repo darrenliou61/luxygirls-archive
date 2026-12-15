@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T13:53:26.841Z",
+  "generatedAt": "2026-12-15T14:02:54.984Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 185,
-  "uniqueVideoCount": 184,
+  "linkedRecordCount": 186,
+  "uniqueVideoCount": 185,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4307,6 +4307,69 @@
         "tags": [],
         "categoryId": "22",
         "duration": "PT50M36S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-program-02",
+      "recordTitle": "雪莉參與節目（YouTube 資料待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "w8jZHh9-HDI",
+      "videoUrl": "https://www.youtube.com/watch?v=w8jZHh9-HDI",
+      "youtube": {
+        "title": "【ㄟˊ猜不到吧 ! 】我緯NBA瘋狂 來看比賽拿大獎  | 2024.12.14 ｜Feat. 雪莉、洪都拉斯、張立東、梁赫群",
+        "description": "#NBA #美國職籃 #ㄟ猜不到吧 #緯來體育台\n\n\n追蹤 訂閱 緯來體育台相關平台讓你體育消息不間斷\n更多好康有趣的都在這 !\n\n✎緯來體育台Instagram【https://bit.ly/2MdtZqq 】\n✎緯來體育台官方粉絲團【https://www.facebook.com/vlsports 】\n✎緯來體育台LINE官方帳號【https://goo.gl/bb7hsc 】\n✎緯來體育台YouTube頻道【https://goo.gl/kEcPb9 】\n✎緯來體育台Twitch頻道一台【 https://twitch.tv/vlsportofficial 】\n✎緯來體育台Twitch頻道二台【 https://twitch.tv/vlsportofficial1】",
+        "channelTitle": "緯來體育台",
+        "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+        "publishedAt": "2024-12-14T04:05:08Z",
+        "tags": [
+          "緯來體育台",
+          "NBA",
+          "MLB",
+          "中華職棒",
+          "中信兄弟",
+          "味全龍",
+          "樂天桃猿",
+          "富邦悍將",
+          "統一獅",
+          "CPBL",
+          "F1",
+          "棒球",
+          "籃球",
+          "亞運",
+          "體育新聞",
+          "緯來運動STUDIO",
+          "T1",
+          "瓊斯盃",
+          "U12",
+          "U18",
+          "世界棒球經典賽",
+          "亞洲棒球錦標賽",
+          "羽球",
+          "網球",
+          "緯來精采台",
+          "緯來電視網",
+          "緯來",
+          "張立群",
+          "張暘",
+          "李秉昇",
+          "高爾夫球",
+          "體操",
+          "撞球",
+          "跳水",
+          "跆拳道",
+          "柔道",
+          "國際賽事",
+          "國內賽事"
+        ],
+        "categoryId": "17",
+        "duration": "PT33M41S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
