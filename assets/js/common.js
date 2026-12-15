@@ -213,8 +213,11 @@
         return;
       }
       const mainRect = mainIndex.getBoundingClientRect();
+      // 次分類的頂線一旦碰到主分類索引底線，就固定在主分類正下方；
+      // 尚未碰到時維持文件流動，避免次分類提前浮起或穿越主分類。
       const anchor = secondaryState.spacer || sub;
-      if (anchor.getBoundingClientRect().top > mainRect.bottom + 1) {
+      const secondaryTop = anchor.getBoundingClientRect().top;
+      if (secondaryTop > mainRect.bottom) {
         unpinSecondary();
         return;
       }
@@ -236,6 +239,7 @@
       }
       const rect = secondaryState.spacer.getBoundingClientRect();
       sub.style.setProperty('position', 'fixed', 'important');
+      // 使用主分類實際底線作為固定位置，兩者之間不留縫隙、不互相覆蓋。
       sub.style.setProperty('top', mainRect.bottom + 'px', 'important');
       sub.style.setProperty('left', rect.left + 'px', 'important');
       sub.style.setProperty('width', rect.width + 'px', 'important');
