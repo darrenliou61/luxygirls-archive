@@ -417,3 +417,9 @@
 - 影片標題、頻道、上架日期與說明欄均由 YouTube Data API 核對；依影片標題／說明欄確認夏芝參與。
 - 新增／更新節目涵蓋型男大主廚、百變智多星、JOE是要對決、又嘉的藝想世界、東的衣褲優、東東隆咚鏘、綜藝大集合、FIF星訪談、威廉沈歡樂送。
 - works.json 共 139 筆作品、202 個成員作品關聯；data-manifest.json workCount 已同步更新。
+
+
+## 2026-12-15｜夏芝舞蹈作品分類顯示修正
+- 確認 6 支影片 `VVpA_sqmmNI`、`wC8kJDtQESQ`、`sATog-EQNHA`、`yJhIGD8qDx4`、`IDUUjnU5NBA`、`R8NaFLhR90M` 已存在 `works.json`，均關聯 `acat0324`，分類為「舞蹈作品」。
+- 顯示異常根因：`member.html` 的 `workCategory()` 將 `dance-video` 映射成「舞蹈／影片」，而非成員頁分類「舞蹈作品」。
+- 已修正映射：`dance-video`、`舞蹈影片`、`舞蹈／影片` 統一顯示為「舞蹈作品」。未建立重複資料、未刪除作品。
