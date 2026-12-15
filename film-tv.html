@@ -83,7 +83,8 @@ body{background:#fff!important;color:var(--gallery-ink)!important}
 .podcast-empty,.podcast-error{grid-column:1/-1;padding:24px 0;border-top:1px solid var(--gallery-line);color:#8a9296;line-height:1.9;background:transparent!important}
 @media(max-width:900px){.archive-page{width:calc(100% - 44px)}.podcast-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
 @media(max-width:560px){.archive-page{width:calc(100% - 36px);padding:38px 0 72px}.podcast-grid{grid-template-columns:1fr;gap:20px}.podcast-card{aspect-ratio:1.55/1}.archive-page h1{font-size:34px}.archive-intro{font-size:16px}.podcast-tabs{gap:13px}}
- .podcast-tabs[hidden]{display:none!important}
+ #podcast-tabs[hidden],#guest-search-tools[hidden]{display:none!important}
+.podcast-tabs[hidden]{display:none!important}
 
 .podcast-card .gallery-fallback.podcast-no-cover{background:linear-gradient(135deg,#262b2e 0%,#171b1d 62%,#30383b 100%);color:#e8ecec}
 .podcast-card .gallery-fallback.podcast-no-cover .gallery-mark{position:absolute;z-index:1;left:18px;right:18px;top:50%;transform:translateY(-50%);font:italic 38px/.95 "Playfair Display",serif;letter-spacing:.04em;color:#e58b55;opacity:.95;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:calc(100% - 36px)}
@@ -141,7 +142,14 @@ function renderFilm(){
 }
 function render(){
  const isPodcast=filmFilter==='podcast';
- document.getElementById('podcast-tabs').hidden=!isPodcast;
+ const podcastTabs=document.getElementById('podcast-tabs');
+ const guestTools=document.getElementById('guest-search-tools');
+ podcastTabs.hidden=!isPodcast;
+ podcastTabs.style.display=isPodcast?'flex':'none';
+ if(!isPodcast){
+  guestTools.hidden=true;
+  guestTools.style.display='none';
+ }
  if(isPodcast)renderPodcast();else renderFilm();
 }
 function updatePodcastTabs(){
