@@ -11,8 +11,18 @@
 }
 /* Index / filter controls: one horizontal row of equal-width options.
    Existing pages use archive-tabs or podcast-tabs; future list pages use archive-index. */
-.archive-page .archive-tabs,
-.archive-page .podcast-tabs,
+/* 主分類索引：單曲／綜藝節目／PODCAST／舞蹈作品／MV 合作 */
+.archive-page .archive-tabs{
+  display:grid!important;grid-auto-flow:column!important;
+  grid-auto-columns:minmax(0,1fr)!important;align-items:stretch!important;
+  gap:12px!important;width:100%!important;margin:22px 0 15px!important;
+}
+/* Podcast 次分類索引獨立設定，避免繼承主分類的版面控制 */
+.archive-page .podcast-tabs{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-auto-flow:initial!important;grid-auto-columns:initial!important;
+  align-items:stretch!important;gap:12px!important;width:100%!important;margin:22px 0 15px!important;
+}
 .archive-page .archive-index{
   display:grid!important;grid-auto-flow:column!important;
   grid-auto-columns:minmax(0,1fr)!important;align-items:stretch!important;
@@ -26,14 +36,14 @@
   padding:10px 6px!important;text-align:center!important;white-space:normal!important;
   overflow-wrap:anywhere!important;
 }
- .archive-page .archive-tabs button,
+.archive-page .archive-tabs button,
 .archive-page .podcast-tabs button,
 .archive-page .archive-index button{
   padding:10px 0!important;border:0!important;border-bottom:1px solid transparent!important;
   background:transparent!important;color:var(--lga-list-meta)!important;
   font:500 15px/1.5 "Noto Sans TC","DM Sans",sans-serif!important;
 }
- .archive-page .archive-tabs button[aria-pressed=true],
+.archive-page .archive-tabs button[aria-pressed=true],
 .archive-page .podcast-tabs button[aria-pressed=true],
 .archive-page .archive-index button[aria-pressed=true]{
   color:var(--lga-list-accent)!important;border-bottom-color:var(--lga-list-accent)!important;
