@@ -193,53 +193,69 @@
       return height;
     };
 
-    // Podcast 次索引採用第二層固定：只有主分類已固定，且次索引頂線碰到主分類底線時才固定。
-    const secondaryIndex = document.querySelector('.podcast-tabs');
-    const secondaryState = { index: secondaryIndex, spacer: null, originalStyle: null };
-    const unpinSecondary = function () {
-      if (!secondaryState.index || !secondaryState.spacer) return;
-      secondaryState.index.classList.remove('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
-      if (secondaryState.originalStyle === null) secondaryState.index.removeAttribute('style');
-      else secondaryState.index.setAttribute('style', secondaryState.originalStyle);
-      if (secondaryState.spacer.parentNode) secondaryState.spacer.parentNode.removeChild(secondaryState.spacer);
-      secondaryState.spacer = null;
-      secondaryState.originalStyle = null;
+    // 全站次分類索引：頂線不得超過主分類索引；碰到主分類底線時才固定在其正下方。
+    // 現有 .podcast-tabs 保持相容；新頁面統一使用 .lga-page-subindex 或 data-lga-index-level="secondary"。
+    const secondarySelector = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, [data-lga-index-level="secondary"]';
+    const secondaryStates = new Map();
+
+    const refreshSecondaryIndexes = function () {
+      const found = Array.from(document.querySelectorAll(secondarySelector));
+      secondaryStates.forEach(function (state, index) {
+        if (!found.includes(index)) {
+          unpinSecondary(state);
+          secondaryStates.delete(index);
+        }
+      });
+      found.forEach(function (index) {
+        if (!secondaryStates.has(index)) secondaryStates.set(index, { index: index, spacer: null, originalStyle: null });
+      });
+      return found.map(function (index) { return secondaryStates.get(index); });
     };
-    const updateSecondary = function (mainIndex) {
-      const sub = secondaryState.index;
+
+    const unpinSecondary = function (state) {
+      if (!state || !state.index || !state.spacer) return;
+      state.index.classList.remove('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
+      if (state.originalStyle === null) state.index.removeAttribute('style');
+      else state.index.setAttribute('style', state.originalStyle);
+      if (state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
+      state.spacer = null;
+      state.originalStyle = null;
+    };
+
+    const updateSecondary = function (state, mainIndex) {
+      const sub = state.index;
       if (!sub || sub.hidden || window.getComputedStyle(sub).display === 'none' ||
           !mainIndex || !mainIndex.classList.contains('lga-index-pinned')) {
-        unpinSecondary();
+        unpinSecondary(state);
         return;
       }
       const mainRect = mainIndex.getBoundingClientRect();
-      // 次分類的頂線一旦碰到主分類索引底線，就固定在主分類正下方；
-      // 尚未碰到時維持文件流動，避免次分類提前浮起或穿越主分類。
-      const anchor = secondaryState.spacer || sub;
+      const anchor = state.spacer || sub;
       const secondaryTop = anchor.getBoundingClientRect().top;
+      // 尚未碰到主分類底線時保持文件流；不允許提前固定或跑到主分類上方。
       if (secondaryTop > mainRect.bottom) {
-        unpinSecondary();
+        unpinSecondary(state);
         return;
       }
-      if (!secondaryState.spacer) {
+      if (!state.spacer) {
         const rect = sub.getBoundingClientRect();
         const style = window.getComputedStyle(sub);
-        secondaryState.originalStyle = sub.getAttribute('style');
-        secondaryState.spacer = document.createElement('div');
-        secondaryState.spacer.className = 'lga-index-spacer lga-subindex-spacer';
-        secondaryState.spacer.setAttribute('aria-hidden', 'true');
-        secondaryState.spacer.style.cssText = [
+        state.originalStyle = sub.getAttribute('style');
+        state.spacer = document.createElement('div');
+        state.spacer.className = 'lga-index-spacer lga-subindex-spacer';
+        state.spacer.setAttribute('aria-hidden', 'true');
+        state.spacer.style.cssText = [
           'display:block','box-sizing:border-box','width:' + rect.width + 'px',
           'height:' + rect.height + 'px','margin-top:' + style.marginTop,
           'margin-right:' + style.marginRight,'margin-bottom:' + style.marginBottom,
           'margin-left:' + style.marginLeft,'visibility:hidden','pointer-events:none'
         ].join(';');
-        sub.parentNode.insertBefore(secondaryState.spacer, sub);
+        sub.parentNode.insertBefore(state.spacer, sub);
         sub.classList.add('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
       }
-      const rect = secondaryState.spacer.getBoundingClientRect();
+      const rect = state.spacer.getBoundingClientRect();
       sub.style.setProperty('position', 'fixed', 'important');
-      // 使用主分類實際底線作為固定位置，兩者之間不留縫隙、不互相覆蓋。
+      // 次分類頂線精準貼齊主分類底線，兩者不重疊、不留縫。
       sub.style.setProperty('top', mainRect.bottom + 'px', 'important');
       sub.style.setProperty('left', rect.left + 'px', 'important');
       sub.style.setProperty('width', rect.width + 'px', 'important');
@@ -255,7 +271,7 @@
         frame = 0;
         const current = refreshIndexes();
         if (!current.length) {
-          unpinSecondary();
+          secondaryStates.forEach(unpinSecondary);
           return;
         }
 
@@ -275,7 +291,7 @@
         });
 
         if (!active) {
-          unpinSecondary();
+          secondaryStates.forEach(unpinSecondary);
           return;
         }
         const anchor = active.spacer || active.index;
@@ -284,11 +300,11 @@
         const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
         if (footerTop <= headerBottom + indexHeight) {
           unpin(active);
-          unpinSecondary();
+          secondaryStates.forEach(unpinSecondary);
           return;
         }
         pin(active, headerBottom);
-        updateSecondary(active.index);
+        refreshSecondaryIndexes().forEach(function (state) { updateSecondary(state, active.index); });
       });
     };
 
@@ -298,11 +314,15 @@
       resizeObserver = new ResizeObserver(update);
       if (masthead) resizeObserver.observe(masthead);
       refreshIndexes().forEach(function (state) { resizeObserver.observe(state.index); });
-      if (secondaryState.index) resizeObserver.observe(secondaryState.index);
+      refreshSecondaryIndexes().forEach(function (state) { resizeObserver.observe(state.index); });
     }
     const contentObserver = new MutationObserver(function () {
       const current = refreshIndexes();
-      if (resizeObserver) current.forEach(function (state) { resizeObserver.observe(state.index); });
+      const secondary = refreshSecondaryIndexes();
+      if (resizeObserver) {
+        current.forEach(function (state) { resizeObserver.observe(state.index); });
+        secondary.forEach(function (state) { resizeObserver.observe(state.index); });
+      }
       update();
     });
     contentObserver.observe(document.body, { childList: true, subtree: true });
