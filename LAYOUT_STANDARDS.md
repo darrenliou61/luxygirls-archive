@@ -97,3 +97,13 @@
 - 資料核對：works.json 98 筆、110 個成員關聯，無失效成員 handle；分類為音樂作品 18、舞蹈／影片 54、寫真拍攝 9、節目 17。15 位成員已有作品關聯，7 位目前在 works.json 沒有關聯紀錄，未擅自把經歷或他人作品複製過去。
 - 以上只修正版型與作品顯示邏輯，不修改 members.json、works.json、experiences.json、podcasts.json 的資料內容。
 - 完成程式碼及資料靜態驗證；仍需真實桌面瀏覽器與 iOS Safari 視覺驗收。
+
+
+## 2026-12-15｜iOS 成員作品空白與團體／成員手機寬度根因修正
+- 對照一般內頁（news.html、podcasts.html）的 main.archive-page 與團體／成員頁 plain main，找到 site-shell.css 的手機通用規則仍對所有非首頁 main 套用 width:calc(100% - 32px)，其選擇器優先權高於 page-system.css 的團體／成員 main width:100%。
+- 這使團體／成員頁同時承受 main 額外縮窄與 17px 內距，造成內容框右側比左側多出約 32px 的留白。修正為 site-shell.css 的通用手機寬度規則排除 archive-group-page、archive-members-page、archive-member-page；三頁完全交由 page-system.css 管理 100% main 與 17px gutter。
+- 成員作品空白：iOS Safari 上作品卡片的封面與標題均採絕對定位，原本只依賴 grid item 的 aspect-ratio 自動推算高度；手機端改為明確設定卡片寬度、height clamp 與 min-height，避免卡片高度塌陷而只留下分類索引。
+- 移除先前誤加的「全部作品」分類按鈕，回復原有分類選項；初始顯示第一個有資料的分類，使用者可切換其他有資料分類。
+- 截圖對應成員為幻晞 Kim Xi（xixi.0118）：works.json 已有 26 筆關聯作品，其中節目 17 筆、寫真拍攝 9 筆；截圖中僅這兩個分類啟用，與資料內容一致。未修改作品資料。
+- groups.html、members.html、member.html 更新載入 site-shell.css?v=20261215-3 與 page-system.css?v=20261215-7。
+- 完成靜態選擇器、版本、資料關聯及 CSS 大括號檢查；尚未取得 iOS Safari 真機畫面回歸驗收，不宣稱已完成視覺驗收。
