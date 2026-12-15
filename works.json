@@ -243,23 +243,6 @@
     "category": "舞蹈／影片"
   },
   {
-    "id": "work-idance-zoey-2020",
-    "title": "iDance Studio × LuxyGirls / Zoey Choreography",
-    "memberIds": [
-      "zoeycho_",
-      "becca_ting"
-    ],
-    "type": "dance-video",
-    "creditStatus": "iDance Studio 官方合作影片；Becca 列為 Dancer，Zoey 擔任編舞",
-    "date": "2020-05-30",
-    "image": "https://img.youtube.com/vi/e72K4u-ZEJg/hqdefault.jpg",
-    "videoUrl": "https://www.youtube.com/watch?v=e72K4u-ZEJg",
-    "sources": [
-      "https://www.youtube.com/watch?v=e72K4u-ZEJg"
-    ],
-    "category": "舞蹈作品"
-  },
-  {
     "id": "work-xixi-01",
     "title": "[視覺精選] 鮮花與少女！白皙甜美正妹「晞晞」在晨光中沐浴，「美乳蜜桃」鮮嫩欲滴",
     "memberIds": [
@@ -708,7 +691,9 @@
     "id": "work-idance-zoeycho--JdYHRSS6cE4",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "cutewa555",
+      "xixi.0118"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -725,7 +710,8 @@
     "id": "work-idance-zoeycho--hyN-3uea4zQ",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "cutewa555"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -742,7 +728,8 @@
     "id": "work-idance-zoeycho--YLLkU2d3BBQ",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "cutewa555"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -794,7 +781,8 @@
     "id": "work-idance-zoeycho--c-3AaQtOuDc",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "cutewa555"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -1106,7 +1094,8 @@
     "id": "work-idance-zoeycho--GiqHuahPAgk",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "clara62555"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -1353,7 +1342,8 @@
     "id": "work-idance-zoeycho--a1LPyWEM8Ns",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "zoeycho_"
+      "zoeycho_",
+      "djbubbletw"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -1505,7 +1495,8 @@
     "id": "work-idance-cutewa555-lOplkyhiWUE",
     "title": "iDance Studio 舞蹈作品",
     "memberIds": [
-      "cutewa555"
+      "cutewa555",
+      "acat0324"
     ],
     "type": "dance-video",
     "category": "舞蹈作品",
@@ -1531,23 +1522,6 @@
     "videoUrl": "https://www.youtube.com/watch?v=4q8DrPogZxc",
     "sources": [
       "https://www.youtube.com/watch?v=4q8DrPogZxc"
-    ],
-    "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
-  },
-  {
-    "id": "work-idance-nicole-teng-VfnfGIN1FIA",
-    "title": "iDance Studio 舞蹈作品",
-    "memberIds": [
-      "nicole___teng"
-    ],
-    "type": "dance-video",
-    "category": "舞蹈作品",
-    "programName": "iDance Studio",
-    "date": "2022-07-16",
-    "videoUrl": "https://www.youtube.com/watch?v=VfnfGIN1FIA",
-    "sources": [
-      "https://www.youtube.com/watch?v=VfnfGIN1FIA"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
     "updatedAt": "2026-12-14"
