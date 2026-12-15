@@ -155,3 +155,13 @@
 - 22 位成員中 15 位目前有作品關聯、7 位在現有 works.json 中沒有作品關聯：雪莉 Shirley、艾雲 Ivanka、沙沙 Sasha Sasaya、佩潔 PJ Chen、家伃 Jasmine、吉吉 Ginny、冰淇淋 Katrina。此七位不以經歷資料或他人作品補造作品。
 - 人物、作品、經歷、Podcast JSON 原始內容均未更動。
 - 驗證範圍：靜態 CSS／HTML／JavaScript 與 JSON 關聯檢查；尚未完成真實 iOS Safari／桌面瀏覽器視覺驗收。
+
+
+## 2026-12-15｜iOS 成員作品空白與團體／成員手機寬度根因修正
+- 根因（寬度）：site-shell.css 的 @media(max-width:760px) 通用 main 選擇器 body:not(.home-page) main，其優先權高於 page-system.css 團體／成員頁 main 規則，仍套用 width:calc(100% - 32px)；同時 page-system.css 又加上左右 17px padding，造成內容框不對稱縮窄。
+- 修正：site-shell.css 通用手機 main 寬度規則排除 archive-group-page、archive-members-page、archive-member-page；這三頁由 page-system.css 唯一控制 width:100%、左右 17px gutter。對照頁為 news.html／podcasts.html 的 main.archive-page。
+- 根因（作品呈現）：成員作品卡片以絕對定位的圖片／標題作為內容，卡片高度只依賴 aspect-ratio；iOS Safari 手機端可能未可靠產生 grid item 高度。改為手機明確 height clamp、min-height、width:100%，不再只依賴 aspect-ratio。
+- 回復成員作品分類原始用途，移除先前誤加的「全部作品」按鈕；初始選取第一個有作品的分類。
+- 截圖成員為幻晞 Kim Xi（xixi.0118），現有 26 筆作品關聯：節目 17、寫真拍攝 9。這兩類在截圖中啟用，其餘分類無此成員作品關聯而停用；JSON 資料未修改。
+- 三頁更新 CSS 快取版本：site-shell 20261215-3、page-system 20261215-7。
+- 已靜態檢查 HTML、CSS 與 JSON 關聯；尚未完成 iOS Safari 真機視覺回歸，不能宣稱視覺驗收完成。
