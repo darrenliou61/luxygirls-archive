@@ -61,7 +61,7 @@ python -m http.server 8000
 - `assets/css/design-system.css`：頁尾與網站導覽頁等共用結構。
 - `assets/css/site-shell.css`：全站深色主題、字體、共用導覽列與頁尾外觀。
 - `assets/js/common.js`：內頁共用導覽列、頁尾及索引狀態記憶；載入共用索引 CSS。
-- `ASSET_VERSION.md`：本機 CSS／JavaScript 快取版本同步規範；目前版本為 `20261216-23`。修改共用資源時，需同步更新所有引用頁面與 `common.js` 動態載入的索引 CSS。
+- `ASSET_VERSION.md`：本機 CSS／JavaScript 快取版本同步規範；目前版本為 `20261216-24`。修改共用資源時，需同步更新所有引用頁面與 `common.js` 動態載入的索引 CSS。
 - `assets/js/data.js`：統一 JSON 載入、HTTP 狀態與資料格式檢查；必要資料失敗時回報錯誤，選用資料可設定備援值。
 - `members.json` 僅保存人物資料；`works.json` 是所有成員作品的唯一資料來源，避免成員資料內重複保存不完整的作品 ID。
 - 各頁保留自己的呈現邏輯；人物、經歷、作品及節目資料仍以 JSON 為準。
@@ -124,3 +124,14 @@ python -m http.server 8000
 - 作品目前有 254 個 `memberIds` 關聯；經歷 80 筆有來源 ID、65 筆尚無來源 ID。未補造來源或活動資料。
 - `data-manifest.json` 升版至 2.7，更新日期與資料筆數同步。
 - YouTube audit 需以本次 GitHub Actions 重新執行後的快照為準；不手動偽造 YouTube API 回傳內容。
+
+
+## 2026-12-16｜Podcast 外部連結與自動封面資料修正
+- Podcast 主分類保留團體節目、成員節目及新增的「成員受訪」次分類；成員受訪分頁現在可直接選取，不再因缺少按鈕而無法進入。
+- 成員受訪單集卡片改為直接開啟該筆紀錄的原始外部平台連結（優先影片連結，其次音訊連結，再依來源及其他版本連結備援），不再導向網站內部 Podcast 單集介紹頁。
+- 團體／成員節目系列頁保留作為系列與集數索引；其中每一集卡片改為直接開啟原始 YouTube／Podcast 外部連結，不再先進入內部單集介紹頁。
+- 舊的 `podcast-detail.html?id=...` 網址改為相容轉址頁：依單集 ID 讀取 `podcasts.json` 並直接轉往原始平台，避免舊書籤仍進入多餘介紹頁。
+- 新增 `assets/js/podcast-metadata.js`：對缺少封面或日期的 Apple Podcasts 紀錄，嘗試透過 Apple Lookup 取得單集標題、發布日期及單集／頻道封面；不覆蓋 JSON 已有的標題、日期及圖片。封面優先使用影片縮圖或單集封面，缺少時使用頻道／系列封面。
+- 靜態資料盤點：Podcast 共 86 筆，團體 23、成員 43、成員受訪 20；86 筆均有可用外部連結、均有標題；20 筆原始資料未填單集圖片，另有 1 筆系列型紀錄未填日期。以上缺漏不以猜測資料寫回 JSON，前端透過外部 metadata 與系列封面備援。
+- 已將 21 個根目錄 HTML 頁面與 `common.js` 動態載入的索引 CSS 快取版本同步至 `20261216-24`；`ASSET_VERSION.md` 同步更新。
+- 驗證範圍：GitHub 原始碼與 JSON 靜態檢查。Apple Lookup 實際跨域回應、封面 CDN 可用性及桌面／手機瀏覽器點擊行為仍需在網站部署後實測。
