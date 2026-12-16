@@ -1556,5 +1556,187 @@
     "date": "2023 年起（待核實）",
     "sourceIds": [],
     "certainty": "依使用者提供之人物資料；頸椎傷勢與職務變化尚待公開來源核實"
+  },
+  {
+    "id": "exp-jie_ollie214-10",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2015 年 8 月 6 日：獲選為 17 名 AKB48 台灣研究生之一。",
+    "date": "2015-08-06",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-11",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2017：與邱品涵代表台灣參與 NHK《SONGS OF TOKYO》相關錄製及演出。",
+    "date": "2017",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-12",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2017 年底：赴日本東京秋葉原 AKB48 劇場，參與阿部瑪利亞生誕祭兼壯行公演。",
+    "date": "2017",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-13",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2018 年 2 月 4 日：通過 TPE48 最終審查，成為正式成員；同年 7 月 30 日，團體改組為 AKB48 Team TP。",
+    "date": "2018",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-14",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2019：參與 AKB48 in Taipei 台北小巨蛋演唱會。",
+    "date": "2019",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-15",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2020：參與 AKB48 Team TP 常駐劇場公演 1st Stage《RESET》。",
+    "date": "2020",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-16",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2020：參與第一屆 AKB48 Team TP 猜拳大會，取得第 12 名，獲得第五張單曲 B 面曲〈機會的順序〉演唱席次；此紀錄不計入實體單曲主打選拔次數。",
+    "date": "2020",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-17",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2020：參與 AKB48 Team TP 二周年紀念演唱會。",
+    "date": "2020",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-18",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2022：參與 AKB48 Team TP 三周年紀念演唱會。",
+    "date": "2022",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-19",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2023 年 7 月 29–30 日：參與 AKB48 Team TP 一期生演唱會《Together Forever》。",
+    "date": "2023-07",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-20",
+    "memberId": "jie_ollie214",
+    "category": "personal",
+    "description": "2023：參與第二套劇場公演《手牽手》；8 月 20 日完成最後一場公演。",
+    "date": "2023-08-20",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-21",
+    "memberId": "jie_ollie214",
+    "category": "group",
+    "description": "2019–2022：隸屬 AKB48 Team TP Unit Bellflower。",
+    "date": "2019",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
+  },
+  {
+    "id": "exp-jie_ollie214-22",
+    "memberId": "jie_ollie214",
+    "category": "group",
+    "description": "2022–2023：團體重新組閣後轉入 Unit TIC TAC TOE，至畢業前為止。",
+    "date": "2022",
+    "sourceIds": [
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
+    ],
+    "certainty": "依使用者提供之人物資料整理；尚未逐項獨立核對"
   }
 ]
