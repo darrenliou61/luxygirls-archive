@@ -38,11 +38,20 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 
 
 /* Member profile information hierarchy refresh */
+/* Fixed member-list return link: text-only hit area, aligned to the profile card. */
 main > .back{
-  font-size:14px!important;font-weight:600!important;letter-spacing:.04em!important;
-  color:#e58b55!important;padding:9px 0!important;margin:5px 0 28px!important;
+  position:fixed!important;top:150px!important;left:0;
+  z-index:2147483647!important;display:inline!important;
+  width:max-content!important;max-width:calc(100vw - 24px)!important;height:auto!important;
+  padding:0!important;margin:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;
+  font-size:14px!important;font-weight:600!important;line-height:1.6!important;
+  letter-spacing:.04em!important;color:#e58b55!important;text-decoration:none!important;
+  white-space:nowrap!important;cursor:pointer;
 }
 main > .back:hover{color:#f3ad7f!important}
+@media(max-width:900px){main > .back{top:92px!important}}
+@media(max-width:560px){main > .back{top:76px!important;font-size:13px!important}}
 .content-section{padding:48px 0!important}
 .section-heading{
   padding-bottom:15px!important;margin-bottom:28px!important;
@@ -192,5 +201,5 @@ main > .back:hover{color:#f3ad7f!important}
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js?v=20261216-25"></script>
 <script src="assets/js/youtube-metadata.js?v=20261216-podcast-titlefix1"></script>\n<script src="assets/js/podcast-metadata.js?v=20261216-ivanka-podcastfilter1"></script>
-<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-channel-name1"></script>
+<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-backlink1"></script>
 </body></html>
