@@ -91,6 +91,10 @@ applyExternalSourceMetadata();
 
 const workFilters=profile.querySelector(".work-category-filters");
 if(workFilters){
+ // The primary index and its conditional secondary index form one stack.
+ // Remove the old search/filter breathing room before common.js measures
+ // either index and creates its fixed-position spacer.
+ workFilters.style.setProperty("margin-bottom","0","important");
  const workCards=[...profile.querySelectorAll(".work-gallery-card")];
  const gallery=profile.querySelector("#member-work-gallery");
  const subFilters=profile.querySelector(".music-subcategory-filters");
