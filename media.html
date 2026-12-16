@@ -446,7 +446,7 @@
 
     async function loadMedia() {
       try {
-        mediaItems = await LuxyData.load(DATA_URL);
+        mediaItems = await LuxyData.load(DATA_URL,{expected:'array'});
         
         updateStats(mediaItems);
         buildTypeFilter(mediaItems);
