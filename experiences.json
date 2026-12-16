@@ -549,7 +549,7 @@
     "id": "exp-nikita.hsu-03",
     "memberId": "nikita.hsu",
     "category": "personal",
-    "description": "2016：與夏語心、康茵茵組成女子舞蹈團體「犯規小姐」，參與舞蹈影片、綜藝合體及商業演出。",
+    "description": "2016：與夏語心、康茵茵組成女子舞蹈團體「犯規小姐」，參與舞蹈影片、綜藝合體及商業演出；代表翻跳與舞蹈內容包括〈New Thang〉、EXID〈Up & Down〉、〈Body On Me〉及〈哈味舞〉。",
     "date": "2016",
     "sourceIds": [
       "source-041"
@@ -1936,5 +1936,14 @@
       "source-049"
     ],
     "certainty": "2023 回歸及隊長職務由 TVBS 報導確認；各場賽事演出日期與完整名單待逐場核對。"
+  },
+  {
+    "id": "exp-nikita.hsu-20",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "description": "2023–2026：隨 Luxy Girls 參與威廉瓊斯盃國際籃球邀請賽、明星公益棒球賽、高雄愛河端午龍舟嘉年華、味全龍球迷感謝祭等團體應援及公開活動；各場日期與個人演出分工待逐項核對。",
+    "date": "2023",
+    "sourceIds": [],
+    "certainty": "活動項目依使用者提供資料整理；逐場官方公告、演出日期及成員名單待核對。"
   }
 ]
