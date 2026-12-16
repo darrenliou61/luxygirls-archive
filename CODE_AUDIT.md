@@ -552,3 +552,9 @@
 - 修正 `podcast-metadata.js` 中 `bySeries` 與 `byTitle` 宣告之間誤植的字面 `\\n`，避免 metadata helper 自身語法解析失敗。
 - `member.html` 更新 Podcast metadata helper 與 member-page 腳本快取版本為 `20261216-podcastfix1`。
 - 注意：外部平台是否能回傳封面取決於該平台是否公開 metadata／是否允許跨域請求；無法取得時會穩定顯示設計 fallback，不會留白。
+
+
+## 2026-12-16｜艾雲人物頁 Podcast 顯示調整
+- 成員人物頁 Podcast 自動關聯規則排除艾雲（`ivankahua`）的「良師律友」節目紀錄，該節目不再出現在艾雲個人介紹的 Podcast 作品區。
+- 僅調整艾雲人物頁的顯示關聯，不刪除 `podcasts.json` 中的節目／來賓紀錄，也不影響精彩影音總覽及其他成員資料。
+- `member.html` 更新 member-page 腳本快取版本為 `20261216-ivanka-podcastfilter1`。
