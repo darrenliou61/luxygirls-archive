@@ -87,8 +87,9 @@ const DATA_URL = "media.json";
         const image = safeURL(item.image);
         const imageAlt = item.imageAlt || title;
 
-        const detailURL =
-          "media-detail.html?id=" + encodeURIComponent(id);
+        const articleURL = safeURL(item.url) ||
+          (Array.isArray(item.sources) ? item.sources.map(safeURL).find(Boolean) : "") ||
+          "";
 
         const imageHTML = image
           ? `
@@ -108,8 +109,13 @@ const DATA_URL = "media.json";
             </div>
           `;
 
+        const cardTag = articleURL
+          ? `<a class="media-card" href="${escapeHTML(articleURL)}" target="_blank" rel="noopener noreferrer">`
+          : `<article class="media-card">`;
+        const cardEnd = articleURL ? "</a>" : "</article>";
+
         return `
-          <a class="media-card" href="${detailURL}">
+          ${cardTag}
             ${imageHTML}
 
             <div class="media-card-content">
@@ -120,7 +126,7 @@ const DATA_URL = "media.json";
                 ${date ? escapeHTML(date) : "日期未提供"}
               </div>
             </div>
-          </a>
+          ${cardEnd}
         `;
       }).join("");
 
