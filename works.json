@@ -2,15 +2,17 @@
   {
     "id": "work-group-luxy-light",
     "title": "Luxy Light",
-    "memberIds": [],
+    "memberIds": [
+      "jie_ollie214"
+    ],
     "type": "group-music",
-    "creditStatus": "LuxyGirls 團體單曲，以 LUXYGIRLS 團體名義收錄，不逐一列出成員。",
+    "creditStatus": "LuxyGirls 團體單曲；林倢 Ollie 列名歌唱參與成員（依使用者提供資料）。",
     "date": "2026-10-09",
     "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
     "sources": [
       "https://www.youtube.com/watch?v=LPF9cOHzYUQ"
     ],
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "work-xixi-01",
@@ -482,7 +484,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 數位單曲參與紀錄",
+    "creditStatus": "AKB48 Team TP 數位單曲參與紀錄；非實體單曲主打選拔。",
     "date": "2019"
   },
   {
@@ -492,7 +494,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第三張單曲選拔",
+    "creditStatus": "AKB48 Team TP 第三張實體單曲主打選拔（實體主打選拔第 1 次）。",
     "date": "2019"
   },
   {
@@ -502,7 +504,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第四張單曲",
+    "creditStatus": "AKB48 Team TP 第四張實體單曲主打選拔（實體主打選拔第 2 次）。",
     "date": "2020"
   },
   {
@@ -512,7 +514,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP Unit Bellflower 作品",
+    "creditStatus": "AKB48 Team TP Unit Bellflower 作品。",
     "date": "2020"
   },
   {
@@ -522,7 +524,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第六張單曲",
+    "creditStatus": "AKB48 Team TP 第六張實體單曲主打選拔（實體主打選拔第 3 次）。",
     "date": "2022"
   },
   {
@@ -532,7 +534,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
     "date": "2023"
   },
   {
@@ -542,7 +544,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
     "date": "2023"
   },
   {
@@ -552,7 +554,7 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "creditStatus": "AKB48 Team TP 第七張單曲相關作品",
+    "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
     "date": "2023"
   },
   {
@@ -2972,5 +2974,17 @@
     ],
     "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "work-ollie-09",
+    "title": "機會的順序",
+    "memberIds": [
+      "jie_ollie214"
+    ],
+    "type": "music",
+    "category": "音樂作品",
+    "creditStatus": "AKB48 Team TP 第五張單曲 B 面曲；第一屆猜拳大會獲選演唱席次，不計入實體單曲主打選拔次數。",
+    "date": "2021",
+    "updatedAt": "2026-12-16"
   }
 ]
