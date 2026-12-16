@@ -518,3 +518,11 @@
 - 更新 `sources.json`：新增使用者提供的 TPE48 團體歷史、畢業公告及 CheerOnAir 人物頁參考連結；來源狀態保留待逐項核對，不宣稱已完成獨立查證。
 - 林倢目前關聯作品共 13 筆，其中音樂作品 10 筆。
 - 尚未補寫加入 LuxyGirls 的確切月份；原始資料未提供的個人學歷及本名仍不列入。
+
+
+## 2026-12-16｜林倢 Ollie 人物頁分類呈現調整
+- 人物頁新增獨立的「劇場公演」、「單曲選拔紀錄」及「重要活動」區塊，依 experiences.json 的 performance、selection、activity 分類呈現。
+- 林倢的研究生及個人職涯事件保留於「個人經歷」；AKB48 Team TP、Unit Bellflower、Unit TIC TAC TOE 與 LuxyGirls 團體歸屬保留於「團體經歷」。
+- 將劇場公演、三次實體單曲主打選拔、猜拳大會獲選曲及演唱會活動分開建檔，避免選拔紀錄與實際作品混算。
+- member-page.js 為共用人物頁程式，所有根目錄 HTML 的本地 CSS／JS 快取版本同步更新至 20261216-25；ASSET_VERSION.md 與 common.js 動態索引 CSS 版本同步。
+- 靜態資料檢查：林倢目前有 19 筆經歷、13 筆關聯作品；音樂作品共 10 筆（含 LuxyGirls 團體單曲〈Luxy Light〉的個人關聯）。
