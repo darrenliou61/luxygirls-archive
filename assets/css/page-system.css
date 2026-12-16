@@ -721,3 +721,31 @@ body.archive-members-page .section-head span{
     padding:23px 18px!important;
   }
 }
+
+
+/* FINAL MOBILE WIDTH NORMALIZATION
+   All inner pages share one viewport-width content frame and the same
+   17px mobile gutter. This overrides older page-specific calc() widths. */
+@media(max-width:760px){
+  body:not(.home-page) main,
+  body:not(.home-page) main.page,
+  body:not(.home-page) main.archive-page,
+  body:not(.home-page) main.media-page,
+  body:not(.home-page) main:not(.archive-main){
+    box-sizing:border-box!important;
+    display:block!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    margin:0!important;
+    padding:28px var(--lga-mobile-gutter)!important;
+  }
+  body:not(.home-page) main > *,
+  body:not(.home-page) main.archive-page > *,
+  body:not(.home-page) main.page > *,
+  body:not(.home-page) main.media-page > *{
+    box-sizing:border-box!important;
+    min-width:0!important;
+    max-width:100%!important;
+  }
+}
