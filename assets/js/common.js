@@ -333,7 +333,7 @@
       }
       update();
     });
-    contentObserver.observe(document.body, { childList: true, subtree: true });
+    contentObserver.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
     window.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update, { passive: true });
     window.addEventListener('orientationchange', update, { passive: true });
