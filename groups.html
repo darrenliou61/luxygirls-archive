@@ -367,8 +367,8 @@ body.archive-group-page .timeline .year-range>span{
 </style>
 
 <style id="group-about-index-final">
-/* Group-page quick links: six equal horizontal index cells on desktop. */
-body.archive-group-page main.content.about .about-copy > div.pill-links{
+/* Correct target: the About block is a section.content, not main.content. */
+body.archive-group-page section.content.about .about-copy > .pill-links{
   display:grid!important;
   grid-template-columns:repeat(6,minmax(0,1fr))!important;
   grid-auto-flow:row!important;
@@ -386,7 +386,7 @@ body.archive-group-page main.content.about .about-copy > div.pill-links{
   border-radius:0!important;
   background:transparent!important;
 }
-body.archive-group-page main.content.about .about-copy > div.pill-links > a{
+body.archive-group-page section.content.about .about-copy > .pill-links > a{
   display:flex!important;
   align-items:center!important;
   justify-content:center!important;
@@ -406,11 +406,11 @@ body.archive-group-page main.content.about .about-copy > div.pill-links > a{
   text-decoration:none!important;
   white-space:nowrap!important;
 }
-body.archive-group-page main.content.about .about-copy > div.pill-links > a:hover{
+body.archive-group-page section.content.about .about-copy > .pill-links > a:hover{
   color:#e58b55!important;
   border-bottom-color:#e58b55!important;
 }
-/* Align both official account handles to the same starting column. */
+/* Keep both handles in one aligned column, with a visible gap before each @. */
 body.archive-group-page .official-socials{display:grid!important;gap:8px!important}
 body.archive-group-page .official-social{
   display:grid!important;
@@ -419,17 +419,15 @@ body.archive-group-page .official-social{
   column-gap:10px!important;
   row-gap:0!important;
 }
-body.archive-group-page .official-social > strong{
-  display:block!important;
-  white-space:nowrap!important;
-}
+body.archive-group-page .official-social > strong{display:block!important;white-space:nowrap!important}
 body.archive-group-page .official-social > a{
   display:inline-block!important;
   justify-self:start!important;
+  padding-left:12px!important;
   white-space:nowrap!important;
 }
 @media(max-width:760px){
-  body.archive-group-page main.content.about .about-copy > div.pill-links{
+  body.archive-group-page section.content.about .about-copy > .pill-links{
     grid-template-columns:repeat(3,minmax(0,1fr))!important;
   }
   body.archive-group-page .official-social{grid-template-columns:88px minmax(0,1fr)!important}
