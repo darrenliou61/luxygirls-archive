@@ -526,3 +526,13 @@
 - 將劇場公演、三次實體單曲主打選拔、猜拳大會獲選曲及演唱會活動分開建檔，避免選拔紀錄與實際作品混算。
 - member-page.js 為共用人物頁程式，所有根目錄 HTML 的本地 CSS／JS 快取版本同步更新至 20261216-25；ASSET_VERSION.md 與 common.js 動態索引 CSS 版本同步。
 - 靜態資料檢查：林倢目前有 22 筆經歷、13 筆關聯作品；音樂作品共 10 筆（含 LuxyGirls 團體單曲〈Luxy Light〉的個人關聯）。
+
+
+## 2026-12-16｜新增三筆成員外部 Podcast 參與紀錄
+- 冰淇淋老師 Katrina＋Ivanka：https://www.youtube.com/watch?v=SfR0WItZq5E
+- 冰淇淋老師 Katrina：https://www.youtube.com/watch?v=NffyFoj5pw4
+- Zoey：https://www.youtube.com/watch?v=fJZblpLVmhM
+- 三筆均收錄於 `podcasts.json`，分類為外部來賓節目（guest），並分別關聯 Katrina（aaaicek1205）、Ivanka（ivankahua）及 Zoey（zoeycho_）。
+- 人物頁的 Podcast 參與區會依 `memberIds` 顯示這三筆紀錄；影片封面使用 YouTube hqdefault 圖片。
+- 使用者提供的名稱暫作紀錄標題；影片正式標題、發布日期、節目系列名稱及實際訪談內容尚待 YouTube metadata 核對，未自行補寫。
+- Podcast 總筆數更新為 89；本次新增 3 筆。
