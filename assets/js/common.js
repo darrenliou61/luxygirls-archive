@@ -126,7 +126,7 @@
   // allows the index to outlive short content sections.
   (function initSharedPinnedIndexes() {
     const masthead = document.querySelector('.archive-sidebar');
-    const selector = '.lga-page-index, .archive-tabs, .work-category-filters';
+    const selector = '.lga-page-index, .archive-tabs, .work-category-filters, .pill-links';
     const states = new Map();
     let frame = 0;
 
