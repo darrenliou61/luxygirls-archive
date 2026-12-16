@@ -536,3 +536,10 @@
 - 人物頁的 Podcast 參與區會依 `memberIds` 顯示這三筆紀錄；影片封面使用 YouTube hqdefault 圖片。
 - 使用者提供的名稱暫作紀錄標題；影片正式標題、發布日期、節目系列名稱及實際訪談內容尚待 YouTube metadata 核對，未自行補寫。
 - Podcast 總筆數更新為 89；本次新增 3 筆。
+
+
+## 2026-12-16｜修復精彩影音頁面無法載入
+- `assets/js/film-tv-page.js` 的 `podcastThumb()` 與 `podcastExternalURL()` 之間誤植字面 `\\n`，造成整支 JavaScript 在解析階段發生 SyntaxError，頁面因此永久停留在載入提示。
+- 將字面 `\\n` 改為正常換行，未變更作品、Podcast 或成員資料。
+- `film-tv.html` 對此頁專用腳本加上 `?v=20261216-fix1`，避免瀏覽器沿用舊版快取；其他頁面與共用資產版本不變。
+- 已確認原始錯誤字串只出現一次，修正後不再包含該語法錯誤標記。尚未完成真實手機瀏覽器端驗收。
