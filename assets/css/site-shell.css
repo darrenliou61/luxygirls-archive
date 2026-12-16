@@ -242,7 +242,6 @@ body:not(.home-page) .podcast-action-link,
 body:not(.home-page) .podcast-source-link,
 body:not(.home-page) .quick-links a,
 body:not(.home-page) .group-links a,
-body:not(.home-page) .pill-links a,
 body:not(.home-page) .button,
 body:not(.home-page) button{
  background:#171513!important;
@@ -475,4 +474,20 @@ body:not(.home-page) iframe{
 
   body.archive-group-page .hero-stats{gap:14px 16px!important}
   body.archive-group-page .timeline-item{column-gap:14px!important}
+}
+
+/* Inline section index links follow the global sidebar navigation: plain text, no pills or boxes. */
+body:not(.home-page) .pill-links{
+ display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:10px 24px!important;
+ margin:18px 0 0!important;padding:0!important;border:0!important;background:transparent!important;
+}
+body:not(.home-page) .pill-links a{
+ display:inline-flex!important;align-items:center!important;min-height:0!important;padding:0!important;
+ border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;
+ background:transparent!important;color:#f3f1ee!important;font-size:14px!important;font-weight:400!important;
+ line-height:1.6!important;text-decoration:none!important;transition:color .2s!important;
+}
+body:not(.home-page) .pill-links a:hover,
+body:not(.home-page) .pill-links a:focus-visible{
+ color:#e58b55!important;background:transparent!important;text-decoration:none!important;
 }
