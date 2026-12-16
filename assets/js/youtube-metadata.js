@@ -1,9 +1,9 @@
 /* Shared YouTube metadata resolver.
-   Stored JSON dates are authoritative. External metadata is fallback-only. */
+   YouTube oEmbed is the preferred title source; Piped is a fallback for dates and channel artwork.
+   Stored JSON dates remain authoritative. */
 (function (global) {
   'use strict';
   const endpoints = ['https://pipedapi.ducks.party', 'https://api.piped.private.coffee'];
-
   function videoId(value) {
     if (!value) return '';
     try {
@@ -19,7 +19,6 @@
     } catch (_) {}
     return '';
   }
-
   function isoDate(value) {
     if (value === null || value === undefined || value === '') return '';
     const match = String(value).trim().match(/^([0-9]{4})-([0-9]{2})-([0-9]{2})(?:$|T|\s)/);
@@ -29,47 +28,45 @@
     if (check.getUTCFullYear() !== year || check.getUTCMonth() !== month - 1 || check.getUTCDate() !== day) return '';
     return match[1] + '-' + match[2] + '-' + match[3];
   }
-
   function timestampDate(value) {
     const number = Number(value);
     if (!Number.isFinite(number) || number <= 0) return '';
-    const milliseconds = number < 100000000000 ? number * 1000 : number;
-    const date = new Date(milliseconds);
+    const date = new Date(number < 100000000000 ? number * 1000 : number);
     if (Number.isNaN(date.getTime())) return '';
     return date.getUTCFullYear() + '-' + String(date.getUTCMonth() + 1).padStart(2, '0') + '-' + String(date.getUTCDate()).padStart(2, '0');
   }
-
   function formatDate(value) {
     const exact = isoDate(value);
     if (exact) return exact.replace(/-/g, '.');
     const yearOnly = String(value || '').trim().match(/^\d{4}$/);
     return yearOnly ? yearOnly[0] : '日期待確認';
   }
-
   async function fetchVideo(url) {
     const id = videoId(url);
-    if (!id) return { title: '', date: '' };
-    let title = '';
+    if (!id) return { title: '', date: '', author: '', thumbnail: '', channelImage: '' };
+    let title = '', author = '', date = '', thumbnail = '', channelImage = '';
+    try {
+      const response = await fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(url) + '&format=json');
+      if (response.ok) {
+        const data = await response.json();
+        title = data.title || '';
+        author = data.author_name || '';
+      }
+    } catch (_) {}
     for (const base of endpoints) {
       try {
         const response = await fetch(base + '/streams/' + encodeURIComponent(id), { headers: { Accept: 'application/json' } });
         if (!response.ok) continue;
         const data = await response.json();
         if (!title && data.title) title = data.title;
-        const date = isoDate(data.uploadDate) || isoDate(data.uploadedDate) || isoDate(data.publishedAt) || timestampDate(data.uploaded);
-        if (date) return { title, date };
+        if (!author && data.uploader) author = data.uploader;
+        date = date || isoDate(data.uploadDate) || isoDate(data.uploadedDate) || isoDate(data.publishedAt) || timestampDate(data.uploaded);
+        thumbnail = thumbnail || data.thumbnailUrl || data.thumbnail || '';
+        channelImage = channelImage || data.uploaderAvatar || data.uploaderAvatarUrl || '';
+        if (title && date && channelImage) break;
       } catch (_) {}
     }
-    // YouTube oEmbed provides title/author only; it is never a date source.
-    try {
-      const response = await fetch('https://www.youtube.com/oembed?url=' + encodeURIComponent(url) + '&format=json');
-      if (response.ok) {
-        const data = await response.json();
-        return { title: title || data.title || '', author: data.author_name || '', date: '' };
-      }
-    } catch (_) {}
-    return { title, date: '' };
+    return { title, date, author, thumbnail, channelImage };
   }
-
   global.LuxyYouTubeMetadata = Object.freeze({ videoId, isoDate, formatDate, fetch: fetchVideo });
 })(window);
