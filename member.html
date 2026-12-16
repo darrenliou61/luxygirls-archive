@@ -38,10 +38,10 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 
 
 /* Member profile information hierarchy refresh */
-/* Fixed return link: exact text-sized hit area, aligned to the profile card. */
+/* Fixed return link anchored to the top-left corner of the portrait column. */
 main > .back{
   position:fixed!important;
-  top:28px!important;
+  top:0;
   left:0;
   z-index:2147483647!important;
   display:table!important;
@@ -67,8 +67,7 @@ main > .back{
 }
 main > .back::before,main > .back::after{content:none!important;display:none!important}
 main > .back:hover{color:#f3ad7f!important}
-@media(max-width:900px){main > .back{top:24px!important}}
-@media(max-width:560px){main > .back{top:20px!important;font-size:13px!important}}
+@media(max-width:560px){main > .back{font-size:13px!important}}
 .content-section{padding:48px 0!important}
 .section-heading{
   padding-bottom:15px!important;margin-bottom:28px!important;
@@ -218,5 +217,5 @@ main > .back:hover{color:#f3ad7f!important}
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js?v=20261216-25"></script>
 <script src="assets/js/youtube-metadata.js?v=20261216-podcast-titlefix1"></script>\n<script src="assets/js/podcast-metadata.js?v=20261216-ivanka-podcastfilter1"></script>
-<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-nikita-program-visible"></script>
+<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-backlink-portrait-anchor"></script>
 </body></html>
