@@ -659,8 +659,8 @@
 
       try {
         const [podcasts, members] = await LuxyData.loadMany([
-          "podcasts.json",
-          "members.json"
+          {path:"podcasts.json",options:{expected:"array"}},
+          {path:"members.json",options:{expected:"array"}}
         ]);
 
         const podcast = podcasts.find(
