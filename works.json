@@ -485,7 +485,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 數位單曲參與紀錄；非實體單曲主打選拔。",
-    "date": "2019"
+    "date": "2019",
+    "videoUrl": "https://youtu.be/MqQAEr9Vqas",
+    "sources": [
+      "https://youtu.be/MqQAEr9Vqas"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-02",
@@ -495,7 +500,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第三張實體單曲主打選拔（實體主打選拔第 1 次）。",
-    "date": "2019"
+    "date": "2019",
+    "videoUrl": "https://youtu.be/fvRiroJlFrw",
+    "sources": [
+      "https://youtu.be/fvRiroJlFrw"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-03",
@@ -505,7 +515,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第四張實體單曲主打選拔（實體主打選拔第 2 次）。",
-    "date": "2020"
+    "date": "2020",
+    "videoUrl": "https://youtu.be/_RFGvw2nEJo",
+    "sources": [
+      "https://youtu.be/_RFGvw2nEJo"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-04",
@@ -515,7 +530,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP Unit Bellflower 作品。",
-    "date": "2020"
+    "date": "2020",
+    "videoUrl": "https://youtu.be/qo90ma6MmZE",
+    "sources": [
+      "https://youtu.be/qo90ma6MmZE"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-05",
@@ -525,7 +545,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第六張實體單曲主打選拔（實體主打選拔第 3 次）。",
-    "date": "2022"
+    "date": "2022",
+    "videoUrl": "https://youtu.be/Wu2_TnAv3Ng",
+    "sources": [
+      "https://youtu.be/Wu2_TnAv3Ng"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-06",
@@ -535,7 +560,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
-    "date": "2023"
+    "date": "2023",
+    "videoUrl": "https://youtu.be/UrQ7cgRhmsw",
+    "sources": [
+      "https://youtu.be/UrQ7cgRhmsw"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-07",
@@ -545,7 +575,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
-    "date": "2023"
+    "date": "2023",
+    "videoUrl": "https://youtu.be/XRN_wI5TvuE",
+    "sources": [
+      "https://youtu.be/XRN_wI5TvuE"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-ollie-08",
@@ -555,7 +590,12 @@
     ],
     "type": "music",
     "creditStatus": "AKB48 Team TP 第七張單曲相關錄音作品。",
-    "date": "2023"
+    "date": "2023",
+    "videoUrl": "https://youtu.be/oKYM7J8C9q0",
+    "sources": [
+      "https://youtu.be/oKYM7J8C9q0"
+    ],
+    "category": "其他作品"
   },
   {
     "id": "work-xixi-program-01",
@@ -2982,9 +3022,13 @@
       "jie_ollie214"
     ],
     "type": "music",
-    "category": "音樂作品",
+    "category": "其他作品",
     "creditStatus": "AKB48 Team TP 第五張單曲 B 面曲；第一屆猜拳大會獲選演唱席次，不計入實體單曲主打選拔次數。",
     "date": "2021",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-16",
+    "videoUrl": "https://youtu.be/iGXF9liOZzc",
+    "sources": [
+      "https://youtu.be/iGXF9liOZzc"
+    ]
   }
 ]
