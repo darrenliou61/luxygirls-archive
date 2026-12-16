@@ -7,7 +7,7 @@ function appleIds(value){
 async function lookup(id){
  if(!id)return null;
  if(cache.has(id))return cache.get(id);
- const task=(async()=>{try{const r=await fetch('https://itunes.apple.com/lookup?id='+encodeURIComponent(id)+'&entity=podcastEpisode');if(!r.ok)return null;const j=await r.json();return (j.results||[]).find(x=>x.wrapperType==='track'||x.wrapperType==='collection')||null;}catch(e){return null;}})();
+ const task=(async()=>{try{const r=await fetch('https://itunes.apple.com/lookup?id='+encodeURIComponent(id)+'&entity=podcastEpisode');if(!r.ok)return null;const j=await r.json();const found=(j.results||[]).find(x=>x.wrapperType==='track'||x.wrapperType==='collection');if(found)return found;const fallback=await fetch('https://itunes.apple.com/lookup?id='+encodeURIComponent(id));if(!fallback.ok)return null;const other=await fallback.json();return (other.results||[])[0]||null;}catch(e){return null;}})();
  cache.set(id,task);return task;
 }
 async function resolve(record){
