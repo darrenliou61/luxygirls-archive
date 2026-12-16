@@ -17,6 +17,11 @@
   grid-auto-columns:minmax(0,1fr)!important;align-items:stretch!important;
   gap:12px!important;width:100%!important;margin:22px 0 15px!important;
 }
+
+/* Podcast view: join the primary and secondary index rows. */
+body.archive-podcast-view .archive-page .archive-tabs{margin-bottom:0!important}
+body.archive-podcast-view .archive-page .podcast-tabs{margin-top:0!important}
+
 /* Podcast 次分類索引獨立設定，避免繼承主分類的版面控制 */
 .archive-page .podcast-tabs{
   display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
