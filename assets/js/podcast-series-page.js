@@ -27,7 +27,10 @@ function thumbnail(ep){
   function renderEpisodes(){
    const query=searchInput.value.trim().toLocaleLowerCase();
    const direction=sortSelect.value;
-   const rows=episodes.filter(ep=>String(ep.title||ep.audioTitle||'').toLocaleLowerCase().includes(query))
+   const rows=episodes.filter(ep=>{
+    const searchable=[series.title,ep.episode,ep.part,ep.title,ep.audioTitle,ep.date,ep.resolvedDate].filter(Boolean).join(' ').toLocaleLowerCase();
+    return searchable.includes(query);
+   })
     .sort((a,b)=>{
      const byDate=String(a.date||'').localeCompare(String(b.date||''));
      if(byDate) return direction==='oldest'?byDate:-byDate;
@@ -35,9 +38,11 @@ function thumbnail(ep){
     });
    $('episode-count').textContent='目前顯示 '+rows.length+' / '+episodes.length+' 集'+(query?'（標題搜尋）':'');
    $('episodes').innerHTML=rows.length?rows.map(ep=>{
-    const title=ep.title||ep.audioTitle||'未命名單集';
+    const rawTitle=ep.title||ep.audioTitle||'未命名單集';
+    const title=ep.episode && !rawTitle.toLocaleLowerCase().includes(ep.episode.toLocaleLowerCase())
+      ? ep.episode+'｜'+rawTitle : rawTitle;
     const episodeDate=ep.date||ep.resolvedDate||'';
-    const meta=[ep.episode,ep.part,episodeDate?window.LuxyYouTubeMetadata.formatDate(episodeDate):'日期待確認'].filter(Boolean).join(' · ');
+    const meta=[series.title,ep.episode,ep.part,episodeDate?window.LuxyYouTubeMetadata.formatDate(episodeDate):'日期待確認'].filter(Boolean).join(' · ');
     const image=thumbnail(ep);
     return '<a class="episode-card" href="podcast-detail.html?id='+encodeURIComponent(ep.id)+'"><div class="gallery-fallback"><span class="gallery-kind">PODCAST EPISODE</span><span class="gallery-mark">LUXY</span></div>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div></a>';
    }).join(''):'<div class="episode-empty">找不到符合標題的單集。</div>';
