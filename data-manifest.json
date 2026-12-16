@@ -1,6 +1,6 @@
 {
-  "version": "2.6",
-  "updatedAt": "2026-12-15",
+  "version": "2.7",
+  "updatedAt": "2026-12-16",
   "rosterCount": 22,
   "activeRosterOnly": true,
   "files": [
@@ -43,13 +43,16 @@
     "url": "https://www.instagram.com/luxygirlcrew/",
     "countedAsMember": false
   },
-  "experienceCount": 105,
-  "workCount": 139,
+  "experienceCount": 145,
+  "workCount": 176,
   "eventCount": 0,
-  "podcastCount": 84,
+  "podcastCount": 86,
   "mediaCount": 23,
   "podcastSeriesCount": 2,
   "sourceCount": 34,
   "roleCount": 21,
-  "groupCount": 2
+  "groupCount": 2,
+  "workMemberRelationCount": 254,
+  "experienceWithSourceCount": 80,
+  "experienceWithoutSourceCount": 65
 }
