@@ -525,4 +525,4 @@
 - 林倢的研究生及個人職涯事件保留於「個人經歷」；AKB48 Team TP、Unit Bellflower、Unit TIC TAC TOE 與 LuxyGirls 團體歸屬保留於「團體經歷」。
 - 將劇場公演、三次實體單曲主打選拔、猜拳大會獲選曲及演唱會活動分開建檔，避免選拔紀錄與實際作品混算。
 - member-page.js 為共用人物頁程式，所有根目錄 HTML 的本地 CSS／JS 快取版本同步更新至 20261216-25；ASSET_VERSION.md 與 common.js 動態索引 CSS 版本同步。
-- 靜態資料檢查：林倢目前有 19 筆經歷、13 筆關聯作品；音樂作品共 10 筆（含 LuxyGirls 團體單曲〈Luxy Light〉的個人關聯）。
+- 靜態資料檢查：林倢目前有 22 筆經歷、13 筆關聯作品；音樂作品共 10 筆（含 LuxyGirls 團體單曲〈Luxy Light〉的個人關聯）。
