@@ -106,14 +106,7 @@ body .work-category-filters{
   width:100%!important;
   margin:0 0 15px!important;
 }
-body .music-subcategory-filters:not([hidden]){
-  display:grid!important;
-  grid-template-columns:repeat(3,minmax(0,1fr))!important;
-  align-items:stretch!important;
-  gap:0!important;
-  width:100%!important;
-  margin:0 0 15px!important;
-}
+
 body .lga-page-subindex:not([hidden]),
 body .archive-subtabs:not([hidden]),
 body .secondary-category-index:not([hidden]),
