@@ -1517,5 +1517,44 @@
     "date": "2025-05-09",
     "sourceIds": [],
     "certainty": "新聞報導可確認演出活動與報導日期；郵輪活動實際舉辦日期待確認。"
+  },
+  {
+    "id": "exp-ivankahua-08",
+    "memberId": "ivankahua",
+    "category": "personal",
+    "description": "職涯早期：以舞者及模特兒身分參與舞台演出與商業活動；目前尚無完整可核對的場次及起訖年份，暫不拆列未確認項目。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料彙整；具體場次與年份待核實"
+  },
+  {
+    "id": "exp-ivankahua-09",
+    "memberId": "ivankahua",
+    "category": "group",
+    "description": "Luxy Girls 創團與團隊發展：資料將 Ivanka 定位為創團推手及前團長，參與團隊建立、成員招募、組織管理及對外合作；正式創團年份與團長任期尚待確認。",
+    "date": "",
+    "sourceIds": [
+      "source-018",
+      "source-006"
+    ],
+    "certainty": "角色依現有資料及使用者提供內容彙整；年份與任期待核實"
+  },
+  {
+    "id": "exp-ivankahua-10",
+    "memberId": "ivankahua",
+    "category": "group",
+    "description": "幕後經營與製作統籌：參與團隊管理、演出統籌、舞台企劃、製作監製及服裝規劃；個別專案分工與服裝設計是否為獨立負責仍待逐項確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料彙整；個別專案及職責範圍待核實"
+  },
+  {
+    "id": "exp-ivankahua-11",
+    "memberId": "ivankahua",
+    "category": "group",
+    "description": "近年團隊職務調整：資料指出 Ivanka 逐步將工作重心由第一線演出轉向幕後經營，並涉及 CEO／執行長角色；正式職稱、起任時間及職務範圍待公開來源確認。",
+    "date": "2023 年起（待核實）",
+    "sourceIds": [],
+    "certainty": "依使用者提供之人物資料；頸椎傷勢與職務變化尚待公開來源核實"
   }
 ]
