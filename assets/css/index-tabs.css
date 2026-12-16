@@ -224,11 +224,15 @@ body .lga-page-subindex.lga-index-pinned,
 body .archive-subtabs.lga-index-pinned,
 body .secondary-category-index.lga-index-pinned,
 body [data-lga-index-level="secondary"].lga-index-pinned,
-body .work-category-filters.lga-index-pinned{
+body .work-category-filters.lga-index-pinned,
+body .pill-links.lga-index-pinned,
+body .pill-links.is-pinned{
   background:#050505!important;
+  background-color:#050505!important;
   border-bottom:1px solid var(--lga-index-line)!important;
   box-shadow:0 10px 24px rgba(0,0,0,.42)!important;
   isolation:isolate!important;
+  opacity:1!important;
 }
 
 /* Mobile keeps the same design language; only touch sizing changes. */
