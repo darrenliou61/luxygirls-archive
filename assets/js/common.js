@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-lga-index-tabs]')) {
     const indexStyles = document.createElement('link');
     indexStyles.rel = 'stylesheet';
-    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-14';
+    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-15';
     indexStyles.setAttribute('data-lga-index-tabs', '');
     document.head.appendChild(indexStyles);
   }
