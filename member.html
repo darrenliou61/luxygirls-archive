@@ -38,19 +38,16 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 
 
 /* Member profile information hierarchy refresh */
-/* Return link is a normal overlay inside the portrait, never viewport-fixed. */
-.portrait .portrait-back{
-  position:absolute!important;
-  top:12px!important;
-  left:12px!important;
-  z-index:20!important;
+/* Return link sits in the intro column's normal document flow. */
+.intro .intro-back{
+  position:static!important;
   display:inline-block!important;
   width:max-content!important;
-  max-width:calc(100% - 24px)!important;
+  max-width:100%!important;
   height:auto!important;
   box-sizing:border-box!important;
   padding:0!important;
-  margin:0!important;
+  margin:0 0 20px!important;
   border:0!important;
   border-radius:0!important;
   background:transparent!important;
@@ -64,9 +61,9 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
   white-space:nowrap!important;
   cursor:pointer!important;
 }
-.portrait .portrait-back::before,.portrait .portrait-back::after{content:none!important;display:none!important}
-.portrait .portrait-back:hover{color:#f3ad7f!important}
-@media(max-width:560px){.portrait .portrait-back{font-size:13px!important}}
+.intro .intro-back::before,.intro .intro-back::after{content:none!important;display:none!important}
+.intro .intro-back:hover{color:#f3ad7f!important}
+@media(max-width:560px){.intro .intro-back{font-size:13px!important;margin-bottom:16px!important}}
 .content-section{padding:48px 0!important}
 .section-heading{
   padding-bottom:15px!important;margin-bottom:28px!important;
