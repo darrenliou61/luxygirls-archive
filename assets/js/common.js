@@ -277,7 +277,6 @@
 
       const indexRect = activeIndex.getBoundingClientRect();
       const historyRect = history.getBoundingClientRect();
-      const mainRect = main.getBoundingClientRect();
       const boundaryY = Math.max(0, indexRect.bottom);
 
       // Activate when the history section top meets the pinned index bottom.
@@ -298,10 +297,10 @@
         document.body.appendChild(groupHistoryBoundary);
       }
 
-      // Cover the main content above the boundary; the pinned index is above
-      // this mask and remains visible. Content below the line keeps scrolling.
-      groupHistoryBoundary.style.left = Math.max(0, mainRect.left) + 'px';
-      groupHistoryBoundary.style.width = Math.max(0, Math.min(mainRect.width, window.innerWidth - mainRect.left)) + 'px';
+      // Keep the boundary mask and its rule strictly within the history
+      // section's own horizontal bounds, not the full main content width.
+      groupHistoryBoundary.style.left = Math.max(0, historyRect.left) + 'px';
+      groupHistoryBoundary.style.width = Math.max(0, Math.min(historyRect.width, window.innerWidth - historyRect.left)) + 'px';
       groupHistoryBoundary.style.height = boundaryY + 'px';
     };
 
