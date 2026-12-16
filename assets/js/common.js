@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-lga-index-tabs]')) {
     const indexStyles = document.createElement('link');
     indexStyles.rel = 'stylesheet';
-    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-11';
+    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-12';
     indexStyles.setAttribute('data-lga-index-tabs', '');
     document.head.appendChild(indexStyles);
   }
@@ -172,7 +172,14 @@
         state.spacer.style.cssText = [
           'display:block','box-sizing:border-box','width:' + rect.width + 'px',
           'height:' + rect.height + 'px','margin-top:' + style.marginTop,
-          'margin-right:' + style.marginRight,'margin-bottom:' + style.marginBottom,
+          'margin-right:' + style.marginRight,'margin-bottom:' + (
+            (function () {
+              const secondary = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, .music-subcategory-filters, [data-lga-index-level="secondary"]';
+              let next = index.nextElementSibling;
+              while (next && next.hidden) next = next.nextElementSibling;
+              return next && next.matches(secondary) ? '0px' : style.marginBottom;
+            })()
+          ),
           'margin-left:' + style.marginLeft,'visibility:hidden','pointer-events:none'
         ].join(';');
         index.parentNode.insertBefore(state.spacer, index);
