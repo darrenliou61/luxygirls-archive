@@ -48,6 +48,7 @@ function renderFilm(){
 }
 function render(){
  const isPodcast=filmFilter==='podcast';
+ document.body.classList.toggle('archive-podcast-view',isPodcast);
  const podcastTabs=document.getElementById('podcast-tabs');
  const guestTools=document.getElementById('guest-search-tools');
  podcastTabs.hidden=!isPodcast;
