@@ -543,3 +543,12 @@
 - 將字面 `\\n` 改為正常換行，未變更作品、Podcast 或成員資料。
 - `film-tv.html` 對此頁專用腳本加上 `?v=20261216-fix1`，避免瀏覽器沿用舊版快取；其他頁面與共用資產版本不變。
 - 已確認原始錯誤字串只出現一次，修正後不再包含該語法錯誤標記。尚未完成真實手機瀏覽器端驗收。
+
+
+## 2026-12-16｜成員人物頁 Podcast 封面與外部 metadata
+- `member-page.js`：成員關聯 Podcast 卡片補入節目系列、集數、分段及日期欄位；無可用封面時使用與「精彩影音／成員受訪」相同方向的深色漸層、橘色系列字樣及圓弧線條，不再顯示空白灰底。
+- 成員人物頁載入 Podcast 資料後，呼叫共用 `podcast-metadata.js`，依 Apple Podcasts URL 中的節目／單集 ID 查詢公開 Lookup API，動態補入可取得的單集標題、發布日期及封面；不回寫 JSON。
+- 非 YouTube 外部 Podcast 頁面仍可透過 Microlink 讀取 Open Graph 圖片，若取得圖片則取代 fallback 封面；Podcast 原有系列、集數與日期標籤不被 publisher 欄位覆蓋。
+- 修正 `podcast-metadata.js` 中 `bySeries` 與 `byTitle` 宣告之間誤植的字面 `\\n`，避免 metadata helper 自身語法解析失敗。
+- `member.html` 更新 Podcast metadata helper 與 member-page 腳本快取版本為 `20261216-podcastfix1`。
+- 注意：外部平台是否能回傳封面取決於該平台是否公開 metadata／是否允許跨域請求；無法取得時會穩定顯示設計 fallback，不會留白。
