@@ -2,7 +2,7 @@
 'use strict';
 const cache=new Map();
 function appleIds(value){
- try{const u=new URL(value);if(!u.hostname.includes('apple.com'))return null;const m=u.pathname.match(/id(\\d+)/);return {track:u.searchParams.get('i')||'',show:m?m[1]:''};}catch(e){return null;}
+ try{const u=new URL(value);if(!u.hostname.includes('apple.com'))return null;const part=u.pathname.split('/').find(x=>x.startsWith('id'))||'';return {track:u.searchParams.get('i')||'',show:part.slice(2)};}catch(e){return null;}
 }
 async function lookup(id){
  if(!id)return null;
