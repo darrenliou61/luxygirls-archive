@@ -260,6 +260,31 @@
       sub.style.setProperty('box-sizing', 'border-box', 'important');
     };
 
+    let groupHistoryBoundary = null;
+    const syncGroupHistoryBoundary = function (activeIndex, mobile) {
+      const isGroupIndex = document.body.classList.contains('archive-group-page')
+        && activeIndex && activeIndex.classList.contains('pill-links');
+      if (!isGroupIndex || mobile) {
+        if (groupHistoryBoundary && groupHistoryBoundary.parentNode) groupHistoryBoundary.parentNode.removeChild(groupHistoryBoundary);
+        groupHistoryBoundary = null;
+        return;
+      }
+      const history = document.querySelector('body.archive-group-page #history.timeline-section');
+      if (!history) return;
+      if (!groupHistoryBoundary) {
+        groupHistoryBoundary = document.createElement('div');
+        groupHistoryBoundary.className = 'group-history-index-boundary-line';
+        groupHistoryBoundary.setAttribute('aria-hidden', 'true');
+        groupHistoryBoundary.style.cssText = 'position:fixed;height:1px;background:#45413d;pointer-events:none;z-index:2147482999;';
+        document.body.appendChild(groupHistoryBoundary);
+      }
+      const indexRect = activeIndex.getBoundingClientRect();
+      const historyRect = history.getBoundingClientRect();
+      groupHistoryBoundary.style.top = Math.max(0, indexRect.bottom - 1) + 'px';
+      groupHistoryBoundary.style.left = historyRect.left + 'px';
+      groupHistoryBoundary.style.width = historyRect.width + 'px';
+    };
+
     const update = function () {
       if (frame) cancelAnimationFrame(frame);
       frame = requestAnimationFrame(function () {
@@ -288,10 +313,12 @@
 
         if (!active) {
           secondary.forEach(unpinSecondary);
+          syncGroupHistoryBoundary(null, mobile);
           return;
         }
 
         pin(active, headerBottom);
+        syncGroupHistoryBoundary(active.index, mobile);
         const mainRect = active.index.getBoundingClientRect();
         const stack = [];
         let stackHeight = 0;
@@ -322,6 +349,7 @@
         if (footerTop <= headerBottom + mainHeight + stackHeight + 1) {
           unpin(active);
           secondary.forEach(unpinSecondary);
+          syncGroupHistoryBoundary(null, mobile);
           return;
         }
 
