@@ -749,3 +749,9 @@ body.archive-members-page .section-head span{
     max-width:100%!important;
   }
 }
+
+
+@media(max-width:760px){
+ body:not(.home-page) main.archive-page{box-sizing:border-box!important;display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;margin:0!important;padding:28px var(--lga-mobile-gutter) 48px!important}
+ body:not(.home-page) main.archive-page>.archive-intro,body:not(.home-page) main.archive-page>.archive-tabs,body:not(.home-page) main.archive-page>.podcast-tabs,body:not(.home-page) main.archive-page>.archive-count,body:not(.home-page) main.archive-page>.archive-grid,body:not(.home-page) main.archive-page>.podcast-grid,body:not(.home-page) main.archive-page>.event-categories,body:not(.home-page) main.archive-page>.event-list,body:not(.home-page) main.archive-page>.product-grid,body:not(.home-page) main.archive-page>.shop-section-heading{box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:100%!important;margin-left:0!important;margin-right:0!important}
+}
