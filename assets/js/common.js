@@ -192,8 +192,18 @@
       index.style.setProperty('width', rect.width + 'px', 'important');
       index.style.setProperty('max-width', 'none', 'important');
       index.style.setProperty('margin', '0', 'important');
-      index.style.setProperty('z-index', '1090', 'important');
+      const isGroupQuickIndex = document.body.classList.contains('archive-group-page') && index.classList.contains('pill-links');
+      index.style.setProperty('z-index', isGroupQuickIndex ? '2147483000' : '1090', 'important');
       index.style.setProperty('box-sizing', 'border-box', 'important');
+      if (isGroupQuickIndex) {
+        // On the group page only, the pinned index underline is a hard
+        // scroll boundary: content must pass behind an opaque index surface.
+        index.style.setProperty('background', '#050505', 'important');
+        index.style.setProperty('background-color', '#050505', 'important');
+        index.style.setProperty('border-bottom', '1px solid #45413d', 'important');
+        index.style.setProperty('isolation', 'isolate', 'important');
+        index.style.setProperty('pointer-events', 'auto', 'important');
+      }
     };
 
     const secondarySelector = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, .music-subcategory-filters, [data-lga-index-level="secondary"]';
