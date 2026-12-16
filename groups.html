@@ -434,6 +434,19 @@ body.archive-group-page .official-social > a{
 }
 </style>
 
+<style id="group-history-index-boundary">
+/* Group page only: the history section top rule meets the pinned
+   quick-index bottom rule and forms one continuous scroll boundary. */
+body.archive-group-page #history.timeline-section{
+  border-top:1px solid #45413d!important;
+  margin-top:-1px!important;
+  position:relative!important;
+  z-index:0!important;
+  background:#050505!important;
+  box-sizing:border-box!important;
+}
+</style>
+
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
