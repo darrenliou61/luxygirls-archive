@@ -43,6 +43,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           # A normal push can race with edits made through the GitHub API.
+          # This workflow also runs after documentation/manifest syncs to refresh the audit snapshot.
           # Rebuild from the latest main on each retry so the audit snapshot
           # always corresponds to the data version being committed.
           for attempt in 1 2 3 4 5; do
