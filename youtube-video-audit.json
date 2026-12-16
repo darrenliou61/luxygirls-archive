@@ -1,15 +1,64 @@
 {
-  "generatedAt": "2026-12-16T11:04:43.801Z",
+  "generatedAt": "2026-12-16T11:15:50.382Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 202,
-  "uniqueVideoCount": 201,
+  "linkedRecordCount": 205,
+  "uniqueVideoCount": 204,
   "missingVideoCount": 0,
   "records": [
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-icecream-ivanka-youtube",
+      "recordTitle": "冰淇淋老師＆Ivanka PODCAST",
+      "recordType": "guest",
+      "memberIds": [
+        "aaaicek1205",
+        "ivankahua"
+      ],
+      "hostIds": [],
+      "videoId": "SfR0WItZq5E",
+      "videoUrl": "https://www.youtube.com/watch?v=SfR0WItZq5E",
+      "youtube": {
+        "title": "男女大不同（ft. 冰淇淋老師＆Ivanka）｜為所欲為EL SQUAD [EP.31]",
+        "description": "0:00 Intro\n1:55 主題「男女大不同」\n9:56 年齡差能接受到哪\n13:54 三次必有一方暈船\n22:25 男女回訊息的方式不同\n36:59 男女怎麼表達愛\n\n歡迎收看為所欲為，在這裡你可以聽到平常聽不到的兩性觀念和想法，\n就讓Eddy和Steve帶你來到你想不到的兩性世界。\n\n喜歡我們請追蹤訂閱，打開🔔通知隨時關注新集數。\n\nPodcast在Apple podcast, Spotify都能找到我們唷！\n\n#podcast ＃為所欲為 #戀愛 #感情＃兩性＃原生家庭",
+        "channelTitle": "為所欲為EL SQUAD",
+        "channelId": "UCFUAAYdhohqWWKbHfElAGtA",
+        "publishedAt": "2025-09-10T17:20:37Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT59M53S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-icecream-katrina-youtube",
+      "recordTitle": "冰淇淋老師 PODCAST",
+      "recordType": "guest",
+      "memberIds": [
+        "aaaicek1205"
+      ],
+      "hostIds": [],
+      "videoId": "NffyFoj5pw4",
+      "videoUrl": "https://www.youtube.com/watch?v=NffyFoj5pw4",
+      "youtube": {
+        "title": "速食愛情（ft. 冰淇淋老師）｜為所欲為EL SQUAD [EP.18]",
+        "description": "0:00 Intro\n2:38 主題「速食愛情」\n6:08 喜歡女生主動嗎？\n19:48 曖昧到發生關係多久算快\n24:44 整容帶來的好處\n33:46 現代的戀愛觀\n48:30 速食愛情到底好不好\n57:59 各位請不要性騷擾\n\n歡迎收看為所欲為，在這裡你可以聽到平常聽不到的兩性觀念和想法，\n就讓Eddy和Steve帶你來到你想不到的兩性世界。\n\n喜歡我們請追蹤訂閱，打開🔔通知隨時關注新集數。\n\nPodcast在Apple podcast, Spotify都能找到我們唷！\n\n#podcast ＃為所欲為 #搞笑 #分享 #戀愛 #推薦  #感情 #熱門 ＃兩性",
+        "channelTitle": "為所欲為EL SQUAD",
+        "channelId": "UCFUAAYdhohqWWKbHfElAGtA",
+        "publishedAt": "2025-04-01T13:39:31Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT1H7M25S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-more-than-eye-candy-ep07",
@@ -31,6 +80,30 @@
         "categoryId": "22",
         "duration": "PT1M46S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-zoey-youtube-fjzblplv",
+      "recordTitle": "ZOEY PODCAST",
+      "recordType": "guest",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "fJZblpLVmhM",
+      "videoUrl": "https://www.youtube.com/watch?v=fJZblpLVmhM",
+      "youtube": {
+        "title": "能不能接受開放式關係（ft. Zoey）｜為所欲為EL SQUAD [EP.30]",
+        "description": "0:00 Intro\n3:52 主題「能不能接受開放式關係」\n13:06 不同的價值觀\n24:57 睜一隻眼閉一隻眼\n35:02 偽單身\n49:00 感情都需要經營\n\n歡迎收看為所欲為，在這裡你可以聽到平常聽不到的兩性觀念和想法，\n就讓Eddy和Steve帶你來到你想不到的兩性世界。\n\n喜歡我們請追蹤訂閱，打開🔔通知隨時關注新集數。\n\nPodcast在Apple podcast, Spotify都能找到我們唷！\n\n#podcast ＃為所欲為 #戀愛 #感情 ＃兩性 ＃原生家庭",
+        "channelTitle": "為所欲為EL SQUAD",
+        "channelId": "UCFUAAYdhohqWWKbHfElAGtA",
+        "publishedAt": "2025-08-27T17:00:53Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT1H30S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
