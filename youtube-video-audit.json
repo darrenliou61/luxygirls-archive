@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:28:38.991Z",
+  "generatedAt": "2026-12-16T11:04:43.801Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -2648,7 +2648,9 @@
       "recordId": "work-group-luxy-light",
       "recordTitle": "Luxy Light",
       "recordType": "group-music",
-      "memberIds": [],
+      "memberIds": [
+        "jie_ollie214"
+      ],
       "hostIds": [],
       "videoId": "LPF9cOHzYUQ",
       "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
