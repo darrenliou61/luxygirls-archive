@@ -365,6 +365,77 @@ body.archive-group-page .timeline .year-range>span{
 @media(max-width:560px){.timeline-events{gap:8px}.timeline-events li{grid-template-columns:92px minmax(0,1fr);column-gap:9px;font-size:13px;line-height:1.8;padding-bottom:7px}}
 @media(max-width:380px){.timeline-events li{grid-template-columns:82px minmax(0,1fr);font-size:12px}}
 </style>
+
+<style id="group-about-index-final">
+/* Group-page quick links: six equal horizontal index cells on desktop. */
+body.archive-group-page main.content.about .about-copy > div.pill-links{
+  display:grid!important;
+  grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-columns:auto!important;
+  flex-direction:initial!important;
+  flex-wrap:nowrap!important;
+  align-items:stretch!important;
+  justify-content:stretch!important;
+  gap:0!important;
+  width:100%!important;
+  margin:22px 0 15px!important;
+  padding:0!important;
+  border:0!important;
+  border-bottom:1px solid #45413d!important;
+  border-radius:0!important;
+  background:transparent!important;
+}
+body.archive-group-page main.content.about .about-copy > div.pill-links > a{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:48px!important;
+  margin:0!important;
+  padding:10px 5px!important;
+  border:0!important;
+  border-bottom:2px solid transparent!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:#c8c5c0!important;
+  font:500 14px/1.5 "Noto Sans TC",sans-serif!important;
+  text-align:center!important;
+  text-decoration:none!important;
+  white-space:nowrap!important;
+}
+body.archive-group-page main.content.about .about-copy > div.pill-links > a:hover{
+  color:#e58b55!important;
+  border-bottom-color:#e58b55!important;
+}
+/* Align both official account handles to the same starting column. */
+body.archive-group-page .official-socials{display:grid!important;gap:8px!important}
+body.archive-group-page .official-social{
+  display:grid!important;
+  grid-template-columns:94px minmax(0,1fr)!important;
+  align-items:baseline!important;
+  column-gap:10px!important;
+  row-gap:0!important;
+}
+body.archive-group-page .official-social > strong{
+  display:block!important;
+  white-space:nowrap!important;
+}
+body.archive-group-page .official-social > a{
+  display:inline-block!important;
+  justify-self:start!important;
+  white-space:nowrap!important;
+}
+@media(max-width:760px){
+  body.archive-group-page main.content.about .about-copy > div.pill-links{
+    grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  }
+  body.archive-group-page .official-social{grid-template-columns:88px minmax(0,1fr)!important}
+}
+</style>
+
 </head>
 <body class="archive-group-page">
 <header class="site-header"><div class="header-inner">
