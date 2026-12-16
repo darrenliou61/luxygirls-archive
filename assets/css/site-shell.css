@@ -315,7 +315,7 @@ body:not(.home-page) iframe{
  body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main.page,
  body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main.archive-page,
  body:not(.home-page):not(.archive-group-page):not(.archive-members-page):not(.archive-member-page) main:not(.archive-page){
-  width:calc(100% - 32px)!important;
+  width:100%!important;
  }
  body:not(.home-page) .podcast-detail-meta{
   grid-template-columns:repeat(2,minmax(0,1fr))!important;
