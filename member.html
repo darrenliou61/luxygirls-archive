@@ -213,6 +213,29 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 .work-gallery-podcast-fallback:after{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(220,230,232,.22);border-radius:50%;right:-12%;bottom:-38%;box-shadow:0 0 0 22px rgba(220,230,232,.035),0 0 0 48px rgba(220,230,232,.025)}
 .podcast-fallback-kind{position:relative;z-index:1;font-size:12px;letter-spacing:.2em;color:#b9c3c6}
 
+
+/* Mobile member return link sits outside the portrait frame, above its top border. */
+.mobile-profile-back{display:none}
+@media(max-width:800px){
+ .mobile-profile-back{
+  display:inline-block!important;
+  position:static!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin:0 0 12px!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  font-size:14px!important;
+  line-height:1.6!important;
+  font-weight:600!important;
+  letter-spacing:.04em!important;
+  color:#e58b55!important;
+ }
+ .portrait-column .portrait-column-back{display:none!important}
+}
+@media(max-width:560px){.mobile-profile-back{font-size:15px!important;margin-bottom:12px!important}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-25"><link rel="stylesheet" href="assets/css/page-system.css?v=20261216-25">
@@ -222,5 +245,5 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js?v=20261216-25"></script>
 <script src="assets/js/youtube-metadata.js?v=20261216-podcast-titlefix1"></script>\n<script src="assets/js/podcast-metadata.js?v=20261216-ivanka-podcastfilter1"></script>
-<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-nikita-four-programs"></script>
+<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-mobile-back-outside1"></script>
 </body></html>
