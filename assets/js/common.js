@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-lga-index-tabs]')) {
     const indexStyles = document.createElement('link');
     indexStyles.rel = 'stylesheet';
-    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-10';
+    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-11';
     indexStyles.setAttribute('data-lga-index-tabs', '');
     document.head.appendChild(indexStyles);
   }
@@ -171,9 +171,7 @@
         state.spacer.setAttribute('aria-hidden', 'true');
         state.spacer.style.cssText = [
           'display:block','box-sizing:border-box','width:' + rect.width + 'px',
-          'height:' + rect.height + 'px','margin-top:' + style.marginTop,
-          'margin-right:' + style.marginRight,'margin-bottom:' + style.marginBottom,
-          'margin-left:' + style.marginLeft,'visibility:hidden','pointer-events:none'
+          'height:' + rect.height + 'px','margin:0','visibility:hidden','pointer-events:none'
         ].join(';');
         index.parentNode.insertBefore(state.spacer, index);
         index.classList.add('is-pinned', 'lga-index-pinned');
