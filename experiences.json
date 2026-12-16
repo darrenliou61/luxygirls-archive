@@ -537,45 +537,46 @@
     "id": "exp-nikita.hsu-01",
     "memberId": "nikita.hsu",
     "category": "personal",
-    "description": "曾參與《大學生了沒》及《超級模王大道2》等節目；各節目年份待逐項核對。",
-    "date": "",
+    "description": "2009 年起：參與《大學生了沒》固定班底演出，開啟電視綜藝曝光；確切加入月份待核對。",
+    "date": "2009",
     "sourceIds": [
-      "source-007"
+      "source-039",
+      "source-042"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "年份依人物職涯整理；固定班底起始月份待核對。"
   },
   {
     "id": "exp-nikita.hsu-03",
     "memberId": "nikita.hsu",
     "category": "personal",
-    "description": "2016：與夏語心、茵茵組成「犯規小姐」。",
+    "description": "2016：與夏語心、康茵茵組成女子舞蹈團體「犯規小姐」，參與舞蹈影片、綜藝合體及商業演出。",
     "date": "2016",
     "sourceIds": [
-      "source-007"
+      "source-041"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "團體組成與成員依公開專訪；各支舞蹈影片及活動日期未逐筆建檔。"
   },
   {
     "id": "exp-nikita.hsu-04",
     "memberId": "nikita.hsu",
     "category": "group",
-    "description": "2023-04：回歸 LuxyGirls，擔任現役成員及隊長。",
+    "description": "2023/04：以 Luxy Girls 隊長身分回歸；此為回歸時間，不代表首次加入團體。",
     "date": "2023-04",
     "sourceIds": [
-      "source-007"
+      "source-055"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "回歸年份及隊長身分依使用者提供資料；官方公告來源待補。"
   },
   {
     "id": "exp-nikita.hsu-05",
     "memberId": "nikita.hsu",
     "category": "group",
-    "description": "2024–至今：參與團體宣傳、公開演出、公益活動及影音企劃。",
+    "description": "2024–至今：以隊長身分參與 Luxy Girls 團體宣傳、公開演出、公益活動及影音企劃；個別場次依活動來源另列。",
     "date": "2024",
     "sourceIds": [
       "source-007"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "團體參與概況；逐場活動與個人工作分工不在此合併推定。"
   },
   {
     "id": "exp-nikita.hsu-07",
@@ -1807,5 +1808,110 @@
       "source-038"
     ],
     "certainty": "主辦單位活動頁列名舒子晨 Nikita 為演出成員；活動實際執行情況未另行查證。"
+  },
+  {
+    "id": "exp-nikita.hsu-09",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "中學時期起：受到 Energy 舞台表演影響開始學習舞蹈，持續累積舞蹈及唱跳表演經驗。",
+    "date": "",
+    "sourceIds": [
+      "source-039",
+      "source-041"
+    ],
+    "certainty": "依中央社與人物專訪內容整理；開始學舞的確切年份待確認。"
+  },
+  {
+    "id": "exp-nikita.hsu-10",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2013：參加《超級模王大道2》，獲得第六名；以模仿謝金燕的唱跳演出受到關注。",
+    "date": "2013",
+    "sourceIds": [
+      "source-039",
+      "source-042"
+    ],
+    "certainty": "節目名次與參賽經歷依公開人物資料及中央社報導；參賽集數未逐項核對。"
+  },
+  {
+    "id": "exp-nikita.hsu-11",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2015–2016：持續發展個人唱跳演藝，推出單曲〈鐵血公主〉，並參與戲劇及電影演出。",
+    "date": "2015",
+    "sourceIds": [
+      "source-039",
+      "source-045"
+    ],
+    "certainty": "單曲年份依中央社報導；戲劇電影作品分別列入作品紀錄。"
+  },
+  {
+    "id": "exp-nikita.hsu-12",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2017：出版個人寫真集《舒子晨Nikita》超激寫真全記錄，拍攝地點為日本沖繩。",
+    "date": "2017",
+    "sourceIds": [
+      "source-043"
+    ],
+    "certainty": "出版年份依出版資料；拍攝地點依使用者提供資料，待補原始出版資訊核對。"
+  },
+  {
+    "id": "exp-nikita.hsu-13",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2017–2021：持續參與綜藝與主持工作，包含《同學！搞什麼鬼》、《上班這黨事》、《食尚玩家》及《環遊世界800天》等節目；各節目任職期間與主持／代班身分分別列於節目紀錄。",
+    "date": "2017",
+    "sourceIds": [
+      "source-040",
+      "source-041",
+      "source-045",
+      "source-046"
+    ],
+    "certainty": "節目與年份依公開報導整理；《食尚玩家》參與身分有代班報導，其他節目起訖待逐項核對。"
+  },
+  {
+    "id": "exp-nikita.hsu-14",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2015–2017：參與電視劇《PMAM之慾望俱樂部》、《生命桃花源》及電影《風雲高手》、《大尾鱸鰻2》等演出。",
+    "date": "2015",
+    "sourceIds": [
+      "source-045"
+    ],
+    "certainty": "作品名單依人物資料及媒體報導整理；角色及片中演出細節待逐項核對。"
+  },
+  {
+    "id": "exp-nikita.hsu-15",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2019：推出個人 EP《RED ANGEL》，同名主打曲結合 Electropop／Dance Trap 與唱跳表演。",
+    "date": "2019-10-24",
+    "sourceIds": [
+      "source-039",
+      "source-041",
+      "source-045"
+    ],
+    "certainty": "發行日期及作品定位依中央社報導；完整曲目與製作名單未在此重複建檔。"
+  },
+  {
+    "id": "exp-nikita.hsu-16",
+    "memberId": "nikita.hsu",
+    "category": "personal",
+    "description": "2026：推出個人單曲〈長照症〉，以台語饒舌、電子音樂及唱跳編排延伸個人音樂創作。",
+    "date": "2026",
+    "sourceIds": [],
+    "certainty": "依使用者提供資料收錄；正式發行日期、官方作品頁及音樂製作名單待確認。"
+  },
+  {
+    "id": "exp-nikita.hsu-17",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "description": "早期：曾加入夜店舞團 Luxy Girls；此段為早期團體淵源，與 2023 年隊長身分回歸分開記錄。",
+    "date": "",
+    "sourceIds": [
+      "source-044"
+    ],
+    "certainty": "NOWnews 2017 年報導記載其早期加入夜店舞團 Luxy Girls；起訖年份待確認。"
   }
 ]
