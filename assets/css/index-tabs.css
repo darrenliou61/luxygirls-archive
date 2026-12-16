@@ -109,6 +109,8 @@ body .podcast-tabs{
 /* Desktop: all eight member categories stay on one line. */
 body .work-category-filters{
   display:grid!important;
+  grid-auto-flow:column!important;
+  grid-auto-columns:minmax(0,1fr)!important;
   grid-template-columns:repeat(8,minmax(0,1fr))!important;
   align-items:stretch!important;
   gap:0!important;
@@ -231,8 +233,12 @@ body .work-category-filters.lga-index-pinned{
 
 /* Mobile keeps the same design language; only touch sizing changes. */
 @media(max-width:560px){
-  /* Mobile retains four columns for readable labels. */
-  body .work-category-filters{grid-template-columns:repeat(4,minmax(0,1fr))!important;}
+  /* Mobile deliberately changes only the member index layout to 4 columns. */
+  body .work-category-filters{
+    grid-auto-flow:row!important;
+    grid-auto-columns:auto!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  }
   body .archive-tabs > button,
   body .podcast-tabs > button,
   body .archive-index > button,
