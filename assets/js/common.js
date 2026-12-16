@@ -261,28 +261,48 @@
     };
 
     let groupHistoryBoundary = null;
+    let groupHistoryBoundaryActive = false;
     const syncGroupHistoryBoundary = function (activeIndex, mobile) {
       const isGroupIndex = document.body.classList.contains('archive-group-page')
         && activeIndex && activeIndex.classList.contains('pill-links');
       if (!isGroupIndex || mobile) {
         if (groupHistoryBoundary && groupHistoryBoundary.parentNode) groupHistoryBoundary.parentNode.removeChild(groupHistoryBoundary);
         groupHistoryBoundary = null;
+        groupHistoryBoundaryActive = false;
         return;
       }
       const history = document.querySelector('body.archive-group-page #history.timeline-section');
-      if (!history) return;
-      if (!groupHistoryBoundary) {
-        groupHistoryBoundary = document.createElement('div');
-        groupHistoryBoundary.className = 'group-history-index-boundary-line';
-        groupHistoryBoundary.setAttribute('aria-hidden', 'true');
-        groupHistoryBoundary.style.cssText = 'position:fixed;height:1px;background:#45413d;pointer-events:none;z-index:2147482999;';
-        document.body.appendChild(groupHistoryBoundary);
-      }
+      const main = document.querySelector('body.archive-group-page main');
+      if (!history || !main) return;
+
       const indexRect = activeIndex.getBoundingClientRect();
       const historyRect = history.getBoundingClientRect();
-      groupHistoryBoundary.style.top = Math.max(0, indexRect.bottom - 1) + 'px';
-      groupHistoryBoundary.style.left = historyRect.left + 'px';
-      groupHistoryBoundary.style.width = historyRect.width + 'px';
+      const mainRect = main.getBoundingClientRect();
+      const boundaryY = Math.max(0, indexRect.bottom);
+
+      // Activate when the history section top meets the pinned index bottom.
+      // Keep the mask active while the group index remains pinned.
+      if (historyRect.top <= boundaryY + 1) groupHistoryBoundaryActive = true;
+
+      if (!groupHistoryBoundaryActive) {
+        if (groupHistoryBoundary && groupHistoryBoundary.parentNode) groupHistoryBoundary.parentNode.removeChild(groupHistoryBoundary);
+        groupHistoryBoundary = null;
+        return;
+      }
+
+      if (!groupHistoryBoundary) {
+        groupHistoryBoundary = document.createElement('div');
+        groupHistoryBoundary.className = 'group-history-index-boundary-mask';
+        groupHistoryBoundary.setAttribute('aria-hidden', 'true');
+        groupHistoryBoundary.style.cssText = 'position:fixed;top:0;pointer-events:none;z-index:2147482999;box-sizing:border-box;background:#050505;border-bottom:1px solid #45413d;';
+        document.body.appendChild(groupHistoryBoundary);
+      }
+
+      // Cover the main content above the boundary; the pinned index is above
+      // this mask and remains visible. Content below the line keeps scrolling.
+      groupHistoryBoundary.style.left = Math.max(0, mainRect.left) + 'px';
+      groupHistoryBoundary.style.width = Math.max(0, Math.min(mainRect.width, window.innerWidth - mainRect.left)) + 'px';
+      groupHistoryBoundary.style.height = boundaryY + 'px';
     };
 
     const update = function () {
