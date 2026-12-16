@@ -231,5 +231,26 @@
     "status": "依提供資料收錄；原始頁面待核對",
     "title": "紙飛機韓雜寫真",
     "date": "2025-09-09"
+  },
+  {
+    "id": "source-035",
+    "url": "https://www.tpe48.tw/pages/about",
+    "type": "external",
+    "title": "TPE48／AKB48 Team TP 團體歷史",
+    "status": "依使用者提供資料收錄；頁面內容待核對"
+  },
+  {
+    "id": "source-036",
+    "url": "https://www.tpe48.tw/blogs/news/125982",
+    "type": "external",
+    "title": "AKB48 Team TP 一期生成員畢業公告",
+    "status": "依使用者提供資料收錄；頁面內容待核對"
+  },
+  {
+    "id": "source-037",
+    "url": "https://cheeronair.com/zh-Hant/people/p-tw-luxy-ollie",
+    "type": "external",
+    "title": "林倢 Ollie｜Luxy Girls 人物及作品紀錄",
+    "status": "依使用者提供資料收錄；頁面內容待核對"
   }
 ]
