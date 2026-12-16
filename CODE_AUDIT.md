@@ -429,3 +429,31 @@
 - 在幻晞 `xixi.0118` 個人頁先測試 Dcard 寫真封面：`work-xixi-photoshoot-02`、`-03`、`-05`。
 - 封面使用各篇 Dcard 原始貼文第一張橫式照片的原圖 CDN URL，寫入作品 `image` 欄位；成員頁既有卡片渲染會優先讀取 `image`，不需改版面程式。
 - 另外 4 筆來源頁面目前未能可靠取得圖片／尺寸資料，暫不套用猜測圖片；待能讀取原始貼文後再補。
+
+
+## 2026-12-16｜第一階段全站資料與文件同步
+
+### 目前 JSON 實際筆數
+
+| 資料 | 實際筆數 |
+|---|---:|
+| 成員 | 22 |
+| 職務 | 21 |
+| 經歷 | 145 |
+| 團體 | 2 |
+| 作品 | 176 |
+| 新聞及媒體 | 23 |
+| Podcast | 86 |
+| Podcast 系列 | 2 |
+| 活動 | 0 |
+| 資料來源 | 34 |
+
+- 作品共有 254 個 `memberIds` 成員關聯；經歷 145 筆中，80 筆具有來源 ID、65 筆沒有來源 ID。
+- 已重新檢查成員 handle、經歷／作品／Podcast ID、作品 YouTube URL、成員關聯、經歷與媒體來源關聯、成員職務／團體／來源關聯；未發現重複 ID、重複作品影片 URL 或懸空關聯。
+- `data-manifest.json` 更新至 2.7，統計與目前 JSON 實際筆數一致。
+- README 的目前資料統計已更新；舊 CODE_AUDIT 歷史段落保留作為過往檢查紀錄，不再視為目前資料快照。
+- YouTube metadata audit 必須由既有 GitHub Actions 使用已設定的 `YOUTUBE_API_KEY` 重新產生；不得以舊資料或手工猜測取代 YouTube API 結果。
+
+### 本階段限制
+
+本階段只更新統計文件與 Manifest，並安排重新執行 YouTube audit；沒有更動人物、經歷、作品、Podcast、媒體或來源原始資料。GitHub Actions 完成前，YouTube audit 快照仍視為待更新。
