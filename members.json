@@ -185,14 +185,14 @@
     "role": "表演者、歌手、舞者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "曾為 TPE48／AKB48 Team TP 一期生成員，經歷 AKB48 台灣徵選、研究生及 Unit TIC TAC TOE 時期，參與多張單曲與舞台演出。2023 年完成 AKB48 Team TP 最後公演後，開始參與 LuxyGirls 團體活動；正式加入日期待確認。",
+    "bio": "台灣表演者，曾為 TPE48／AKB48 Team TP 一期生成員，2015 年自 AKB48 台灣研究生起步，經歷正式成員、Unit Bellflower、Unit TIC TAC TOE、單曲選拔及劇場公演。2023 年完成 AKB48 Team TP 最後公演後，轉向美式啦啦隊表演並參與 LuxyGirls 團體活動；2026 年參與 LuxyGirls 團體單曲〈Luxy Light〉歌唱。",
     "socials": {
       "instagram": "https://www.instagram.com/jie_ollie214/"
     },
     "sources": [
       "https://tpe48.fandom.com/zh-tw/wiki/%E6%9E%97%E5%80%A2"
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "roleIds": [
       "role-16",
       "role-17"
@@ -200,9 +200,12 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "依使用者提供之人物資料整理；加入 LuxyGirls 的確切日期及部分歷史活動細節仍待逐項核對。",
     "sourceIds": [
-      "source-008"
+      "source-008",
+      "source-035",
+      "source-036",
+      "source-037"
     ]
   },
   {
