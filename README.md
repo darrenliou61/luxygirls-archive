@@ -143,3 +143,13 @@ python -m http.server 8000
 
 ## 2026-12-16｜林倢 Ollie 人物頁內容分區
 林倢人物頁新增獨立的「劇場公演」、「單曲選拔紀錄」及「重要活動」區塊；個人經歷與團體經歷仍分開呈現。AKB48 三次實體單曲主打選拔、猜拳大會 B 面曲、劇場公演、演唱會活動與 LuxyGirls 音樂作品各自歸類，並同步更新共用人物頁程式的全站快取版本至 20261216-25。
+
+
+## 2026-12-16｜新增三筆成員外部 Podcast 參與紀錄
+- 冰淇淋老師 Katrina＋Ivanka：https://www.youtube.com/watch?v=SfR0WItZq5E
+- 冰淇淋老師 Katrina：https://www.youtube.com/watch?v=NffyFoj5pw4
+- Zoey：https://www.youtube.com/watch?v=fJZblpLVmhM
+- 三筆均收錄於 `podcasts.json`，分類為外部來賓節目（guest），並分別關聯 Katrina（aaaicek1205）、Ivanka（ivankahua）及 Zoey（zoeycho_）。
+- 人物頁的 Podcast 參與區會依 `memberIds` 顯示這三筆紀錄；影片封面使用 YouTube hqdefault 圖片。
+- 使用者提供的名稱暫作紀錄標題；影片正式標題、發布日期、節目系列名稱及實際訪談內容尚待 YouTube metadata 核對，未自行補寫。
+- Podcast 總筆數更新為 89；本次新增 3 筆。
