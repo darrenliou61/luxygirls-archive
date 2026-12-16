@@ -4,13 +4,13 @@ const $ = id => document.getElementById(id);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe = value => { try { const u = new URL(value); return ['http:','https:'].includes(u.protocol) ? u.href : ''; } catch(e) { return ''; } };
 function thumbnail(ep){
- return window.LuxyYouTubeThumbnail.thumbnail(ep.videoUrl,ep.url,ep.sources||[]) || ep.image || ep.imageBackup || '';
+ return window.LuxyYouTubeThumbnail.thumbnail(ep.videoUrl,ep.url,ep.sources||[]) || ep.image || ep.resolvedImage || ep.imageBackup || ep.channelImage || '';
 }
  const id = new URLSearchParams(location.search).get('id');
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="film-tv.html?category=podcast">返回 Podcast 分類</a></div>'; return; }
  try{
   const [seriesList,podcasts,members]=await LuxyData.loadMany([{path:'podcast-groups.json?v=6',options:{expected:'array'}},{path:'podcasts.json?v=13',options:{expected:'array'}},{path:'members.json?v=6',options:{expected:'array'}}]);
-  const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
+  await window.LuxyPodcastMetadata?.enrich(podcasts,seriesList);\n  const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
   if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
   const categoryLabel=series.category==='group'?'團體自製節目':'成員節目';
   const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目');
