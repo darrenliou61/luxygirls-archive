@@ -233,6 +233,23 @@ body [data-lga-index-level="secondary"][hidden]{
   margin:0!important;
 }
 
+/* Mobile/desktop stack spacing only. Preserve the established index visuals.
+   The hidden guest-search row is skipped when pairing the Podcast index rows. */
+body .archive-page .archive-tabs:has(+ .podcast-tools[hidden] + .podcast-tabs),
+body .archive-page .archive-tabs:has(+ .podcast-tabs),
+body .archive-member-page .work-category-filters:has(+ .music-subcategory-filters),
+body .lga-page-index:has(+ .lga-page-subindex){
+  margin-bottom:0!important;
+}
+body .archive-page .podcast-tabs,
+body .archive-member-page .music-subcategory-filters:not([hidden]),
+body .lga-page-subindex:not([hidden]),
+body .archive-subtabs:not([hidden]),
+body .secondary-category-index:not([hidden]),
+body [data-lga-index-level="secondary"]:not([hidden]){
+  margin-top:0!important;
+  padding-top:0!important;
+}
 /* Site-wide secondary-index contract: every direct item gets an equal Flex share. */
 body .lga-page-subindex:not([hidden]),
 body .podcast-tabs:not([hidden]),
