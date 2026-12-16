@@ -1,29 +1,49 @@
-/* Shared index / category-tab rules for every archive page.
-   The active item alone uses the archive orange; every item in a row has equal width. */
-:root{--lga-index-orange:#e58b55;--lga-index-line:#45413d;--lga-index-text:#c8c5c0}
-
-/* News and Podcast index rows: divide the available width evenly. */
-body .archive-tabs,
-body .podcast-tabs{
-  display:grid!important;
-  grid-template-columns:none!important;
-  grid-auto-flow:column!important;
-  grid-auto-columns:minmax(0,1fr)!important;
-  align-items:stretch!important;
-  gap:0!important;
-  width:100%!important;
-  margin:22px 0 15px!important;
-  padding:0!important;
-  border-bottom:1px solid var(--lga-index-line)!important;
+/* LuxyGirls Archive — single shared index component system.
+   Visual language is shared; only the row layout differs by index role. */
+:root{
+  --lga-index-orange:#e58b55;
+  --lga-index-line:#45413d;
+  --lga-index-text:#c8c5c0;
+  --lga-index-disabled:#55514d;
 }
-body .archive-tabs button,
-body .podcast-tabs button{
+
+/* Shared index row surface and divider. */
+body .archive-tabs,
+body .podcast-tabs,
+body .archive-index,
+body .lga-page-index,
+body .lga-page-subindex,
+body .archive-subtabs,
+body .secondary-category-index,
+body [data-lga-index-level="primary"],
+body [data-lga-index-level="secondary"]{
+  box-sizing:border-box!important;
+  min-width:0!important;
+  border:0!important;
+  border-bottom:1px solid var(--lga-index-line)!important;
+  border-radius:0!important;
+  background:transparent!important;
+  padding:0!important;
+}
+
+/* Shared item appearance — every index uses the same typography and states. */
+body .archive-tabs > button,
+body .podcast-tabs > button,
+body .archive-index > button,
+body .lga-page-index > button,
+body .lga-page-subindex > button,
+body .archive-subtabs > button,
+body .secondary-category-index > button,
+body [data-lga-index-level="primary"] > button,
+body [data-lga-index-level="secondary"] > button{
+  box-sizing:border-box!important;
   display:flex!important;
   align-items:center!important;
   justify-content:center!important;
   width:100%!important;
   min-width:0!important;
   min-height:48px!important;
+  height:auto!important;
   margin:0!important;
   padding:10px 8px!important;
   border:0!important;
@@ -33,92 +53,150 @@ body .podcast-tabs button{
   color:var(--lga-index-text)!important;
   font:500 15px/1.5 "Noto Sans TC",sans-serif!important;
   text-align:center!important;
+  text-decoration:none!important;
   white-space:normal!important;
+  overflow-wrap:anywhere!important;
   cursor:pointer!important;
   transition:color .2s,border-color .2s!important;
 }
-body .archive-tabs button[aria-pressed="true"],
-body .podcast-tabs button[aria-pressed="true"]{
+body .archive-tabs > button[aria-pressed="true"],
+body .podcast-tabs > button[aria-pressed="true"],
+body .archive-index > button[aria-pressed="true"],
+body .lga-page-index > button[aria-pressed="true"],
+body .lga-page-subindex > button[aria-pressed="true"],
+body .archive-subtabs > button[aria-pressed="true"],
+body .secondary-category-index > button[aria-pressed="true"],
+body [data-lga-index-level="primary"] > button[aria-pressed="true"],
+body [data-lga-index-level="secondary"] > button[aria-pressed="true"]{
   color:var(--lga-index-orange)!important;
   border-bottom-color:var(--lga-index-orange)!important;
   background:transparent!important;
 }
-body .archive-tabs button:hover:not([aria-pressed="true"]),
-body .podcast-tabs button:hover:not([aria-pressed="true"]){
+body .archive-tabs > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .podcast-tabs > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .archive-index > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .lga-page-index > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .lga-page-subindex > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .archive-subtabs > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .secondary-category-index > button:hover:not(:disabled):not([aria-pressed="true"]),
+body [data-lga-index-level="primary"] > button:hover:not(:disabled):not([aria-pressed="true"]),
+body [data-lga-index-level="secondary"] > button:hover:not(:disabled):not([aria-pressed="true"]){
   color:#e0dcd6!important;
 }
 
-/* Member work-category and secondary indexes use the same tab language
-   as the site-wide archive indexes: transparent surface, equal widths,
-   muted inactive labels and orange active underline. */
-body .work-category-filters,
-body .music-subcategory-filters:not([hidden]){
+/* Layout contracts: one-line archive indexes, four-column member categories,
+   and equal-width secondary rows. These do not define the visual appearance. */
+body .archive-tabs,
+body .archive-index,
+body .podcast-tabs{
+  display:grid!important;
+  grid-auto-flow:column!important;
+  grid-auto-columns:minmax(0,1fr)!important;
+  grid-template-columns:none!important;
+  align-items:stretch!important;
+  gap:0!important;
+  width:100%!important;
+  margin:22px 0 15px!important;
+}
+body .work-category-filters{
   display:grid!important;
   grid-template-columns:repeat(4,minmax(0,1fr))!important;
   align-items:stretch!important;
   gap:0!important;
   width:100%!important;
   margin:0 0 15px!important;
-  padding:0!important;
-  border:0!important;
-  border-bottom:1px solid var(--lga-index-line)!important;
-  background:transparent!important;
 }
 body .music-subcategory-filters:not([hidden]){
+  display:grid!important;
   grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:0!important;
+  width:100%!important;
   margin:0 0 15px!important;
 }
-body .work-category-filters button,
-body .music-subcategory-filters button{
+body .lga-page-subindex:not([hidden]),
+body .archive-subtabs:not([hidden]),
+body .secondary-category-index:not([hidden]),
+body [data-lga-index-level="secondary"]:not([hidden]){
+  display:flex!important;
+  flex-flow:row nowrap!important;
+  align-items:stretch!important;
+  justify-content:stretch!important;
+  width:100%!important;
+  margin:0 0 15px!important;
+  gap:0!important;
+}
+body .lga-page-subindex:not([hidden]) > *,
+body .archive-subtabs:not([hidden]) > *,
+body .secondary-category-index:not([hidden]) > *,
+body [data-lga-index-level="secondary"]:not([hidden]) > *{
+  box-sizing:border-box!important;
+  flex:1 1 0!important;
+  width:0!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+}
+body .lga-page-subindex:not([hidden]) > a,
+body .archive-subtabs:not([hidden]) > a,
+body .secondary-category-index:not([hidden]) > a,
+body [data-lga-index-level="secondary"]:not([hidden]) > a{
   display:flex!important;
   align-items:center!important;
   justify-content:center!important;
-  width:100%!important;
-  min-width:0!important;
-  min-height:48px!important;
-  height:auto!important;
-  margin:0!important;
-  padding:10px 6px!important;
-  border:0!important;
-  border-bottom:2px solid transparent!important;
-  border-radius:0!important;
-  background:transparent!important;
-  color:var(--lga-index-text)!important;
-  font:500 15px/1.5 "Noto Sans TC",sans-serif!important;
   text-align:center!important;
-  white-space:normal!important;
-  overflow-wrap:anywhere!important;
-  cursor:pointer!important;
-  transition:color .2s,border-color .2s!important;
 }
-body .work-category-filters button[aria-pressed="true"],
-body .music-subcategory-filters button[aria-pressed="true"]{
-  color:var(--lga-index-orange)!important;
-  border-bottom-color:var(--lga-index-orange)!important;
-  background:transparent!important;
+
+/* A secondary row is physically attached to its parent row.
+   Skip hidden search/tool rows left in the DOM between the two indexes. */
+body .archive-tabs:has(+ [hidden] + .podcast-tabs),
+body .archive-tabs:has(+ .podcast-tabs),
+body .lga-page-index:has(+ .lga-page-subindex),
+body .work-category-filters:has(+ .music-subcategory-filters){
+  margin-bottom:0!important;
 }
-body .work-category-filters button:hover:not(:disabled):not([aria-pressed="true"]),
-body .music-subcategory-filters button:hover:not(:disabled):not([aria-pressed="true"]){
-  color:#e0dcd6!important;
+body .podcast-tabs,
+body .lga-page-subindex,
+body .archive-subtabs,
+body .secondary-category-index,
+body .music-subcategory-filters,
+body [data-lga-index-level="secondary"]{
+  margin-top:0!important;
+  padding-top:0!important;
 }
-@media(max-width:560px){
-  body .work-category-filters button,
-  body .music-subcategory-filters button{
-    min-height:46px!important;
-    font-size:14px!important;
-    padding:9px 4px!important;
-  }
+body .archive-tabs[hidden],
+body .podcast-tabs[hidden],
+body .lga-page-subindex[hidden],
+body .archive-subtabs[hidden],
+body .secondary-category-index[hidden],
+body .work-category-filters[hidden],
+body .music-subcategory-filters[hidden],
+body [data-lga-index-level="primary"][hidden],
+body [data-lga-index-level="secondary"][hidden]{
+  display:none!important;
 }
- 
-/* Empty categories are visibly muted and cannot be activated. */
-body .archive-tabs button:disabled,
-body .podcast-tabs button:disabled,
-body .work-category-filters button:disabled,
-body .archive-tabs button[aria-disabled="true"],
-body .podcast-tabs button[aria-disabled="true"],
-body .work-category-filters button[aria-disabled="true"]{
-  color:#55514d!important;
-  border-color:#292725!important;
+
+/* Empty categories share one disabled treatment on every page. */
+body .archive-tabs > button:disabled,
+body .podcast-tabs > button:disabled,
+body .archive-index > button:disabled,
+body .lga-page-index > button:disabled,
+body .lga-page-subindex > button:disabled,
+body .archive-subtabs > button:disabled,
+body .secondary-category-index > button:disabled,
+body [data-lga-index-level="primary"] > button:disabled,
+body [data-lga-index-level="secondary"] > button:disabled,
+body .archive-tabs > button[aria-disabled="true"],
+body .podcast-tabs > button[aria-disabled="true"],
+body .archive-index > button[aria-disabled="true"],
+body .lga-page-index > button[aria-disabled="true"],
+body .lga-page-subindex > button[aria-disabled="true"],
+body .archive-subtabs > button[aria-disabled="true"],
+body .secondary-category-index > button[aria-disabled="true"],
+body [data-lga-index-level="primary"] > button[aria-disabled="true"],
+body [data-lga-index-level="secondary"] > button[aria-disabled="true"]{
+  color:var(--lga-index-disabled)!important;
+  border-bottom-color:transparent!important;
   background:#0b0b0b!important;
   opacity:.58!important;
   cursor:not-allowed!important;
@@ -126,19 +204,8 @@ body .work-category-filters button[aria-disabled="true"]{
   box-shadow:none!important;
   filter:saturate(.35)!important;
 }
-body .archive-tabs button:disabled:hover,
-body .podcast-tabs button:disabled:hover,
-body .work-category-filters button:disabled:hover{
-  color:#55514d!important;
-  border-color:#292725!important;
-  background:#0b0b0b!important;
-}
-body .archive-tabs button:disabled::after,
-body .podcast-tabs button:disabled::after,
-body .work-category-filters button:disabled::after{content:none!important}
 
-
-/* Shared pinned-index state: same opaque surface and edge on every page. */
+/* Shared pinned state. */
 body .lga-page-index.lga-index-pinned,
 body .archive-tabs.lga-index-pinned,
 body .podcast-tabs.lga-index-pinned,
@@ -153,167 +220,19 @@ body .work-category-filters.lga-index-pinned{
   isolation:isolate!important;
 }
 
-
-/* Secondary music filters on the Vian member profile. */
-body .music-subcategory-filters:not([hidden]){
-  display:grid!important;
-  grid-template-columns:repeat(3,minmax(0,1fr))!important;
-  align-items:stretch!important;
-  gap:8px!important;
-  width:100%!important;
-  margin:0 0 20px!important;
-  padding:10px 0!important;
-  border-bottom:1px solid var(--lga-index-line)!important;
-}
-body .music-subcategory-filters button{
-  display:flex!important;align-items:center!important;justify-content:center!important;
-  width:100%!important;min-width:0!important;min-height:44px!important;
-  margin:0!important;padding:8px 6px!important;
-  border:1px solid var(--lga-index-line)!important;border-radius:0!important;
-  background:#101010!important;color:var(--lga-index-text)!important;
-  font:500 14px/1.4 "Noto Sans TC",sans-serif!important;text-align:center!important;
-}
-body .music-subcategory-filters button[aria-pressed="true"]{
-  color:var(--lga-index-orange)!important;border-color:var(--lga-index-orange)!important;
-  background:#1a1714!important;
-}
+/* Mobile keeps the same design language; only touch sizing changes. */
 @media(max-width:560px){
-  body .music-subcategory-filters:not([hidden]){gap:6px!important}
-  body .music-subcategory-filters button{min-height:42px!important;font-size:13px!important}
-}
-
-
-/* Secondary indexes: distribute the full available page width evenly across
-   the current number of items. Flex recalculates automatically on add/remove. */
-body .lga-page-subindex,
-body .archive-subtabs,
-body .secondary-category-index,
-body [data-lga-index-level="secondary"]{
-  display:flex!important;
-  flex-flow:row nowrap!important;
-  align-items:stretch!important;
-  width:100%!important;
-  min-width:0!important;
-  gap:0!important;
-}
-body .lga-page-subindex > *,
-body .archive-subtabs > *,
-body .secondary-category-index > *,
-body [data-lga-index-level="secondary"] > *{
-  box-sizing:border-box!important;
-  flex:1 1 0!important;
-  width:0!important;
-  min-width:0!important;
-  max-width:none!important;
-  margin:0!important;
-}
-body .lga-page-subindex > button,
-body .archive-subtabs > button,
-body .secondary-category-index > button,
-body [data-lga-index-level="secondary"] > button{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  text-align:center!important;
-  white-space:normal!important;
-  overflow-wrap:anywhere!important;
-}
-
-
-/* Unified primary/secondary index stack spacing.
-   A secondary index is part of the primary index block: no search-era
-   margins or padding may create a gap between the two rows. */
-body .lga-page-index:has(+ .lga-page-subindex),
-body .lga-page-index:has(+ [hidden] + .podcast-tabs){
-  margin-bottom:0!important;
-}
-body .lga-page-subindex,
-body .podcast-tabs,
-body .archive-subtabs,
-body .secondary-category-index,
-body .music-subcategory-filters,
-body [data-lga-index-level="secondary"]{
-  margin-top:0!important;
-  margin-bottom:0!important;
-  padding-top:0!important;
-  padding-bottom:0!important;
-}
-body .lga-page-subindex[hidden],
-body .podcast-tabs[hidden],
-body .archive-subtabs[hidden],
-body .secondary-category-index[hidden],
-body .music-subcategory-filters[hidden],
-body [data-lga-index-level="secondary"][hidden]{
-  display:none!important;
-}
-.lga-index-spacer.lga-subindex-spacer{
-  margin:0!important;
-}
-
-/* Mobile/desktop stack spacing only. Preserve the established index visuals.
-   The hidden guest-search row is skipped when pairing the Podcast index rows. */
-body .archive-page .archive-tabs:has(+ .podcast-tools[hidden] + .podcast-tabs),
-body .archive-page .archive-tabs:has(+ .podcast-tabs),
-body .archive-member-page .work-category-filters:has(+ .music-subcategory-filters),
-body .lga-page-index:has(+ .lga-page-subindex){
-  margin-bottom:0!important;
-}
-body .archive-page .podcast-tabs,
-body .archive-member-page .music-subcategory-filters:not([hidden]),
-body .lga-page-subindex:not([hidden]),
-body .archive-subtabs:not([hidden]),
-body .secondary-category-index:not([hidden]),
-body [data-lga-index-level="secondary"]:not([hidden]){
-  margin-top:0!important;
-  padding-top:0!important;
-}
-/* Site-wide secondary-index contract: every direct item gets an equal Flex share. */
-body .lga-page-subindex:not([hidden]),
-body .podcast-tabs:not([hidden]),
-body .archive-subtabs:not([hidden]),
-body .secondary-category-index:not([hidden]),
-body .music-subcategory-filters:not([hidden]),
-body [data-lga-index-level="secondary"]:not([hidden]){
-  display:flex!important;
-  flex-direction:row!important;
-  flex-wrap:nowrap!important;
-  align-items:stretch!important;
-  justify-content:stretch!important;
-  gap:0!important;
-  width:100%!important;
-  min-width:0!important;
-  max-width:100%!important;
-}
-body .lga-page-subindex:not([hidden]) > *,
-body .podcast-tabs:not([hidden]) > *,
-body .archive-subtabs:not([hidden]) > *,
-body .secondary-category-index:not([hidden]) > *,
-body .music-subcategory-filters:not([hidden]) > *,
-body [data-lga-index-level="secondary"]:not([hidden]) > *{
-  box-sizing:border-box!important;
-  flex:1 1 0!important;
-  width:auto!important;
-  min-width:0!important;
-  max-width:none!important;
-  margin-left:0!important;
-  margin-right:0!important;
-}
-body .lga-page-subindex:not([hidden]) > button,
-body .lga-page-subindex:not([hidden]) > a,
-body .podcast-tabs:not([hidden]) > button,
-body .podcast-tabs:not([hidden]) > a,
-body .archive-subtabs:not([hidden]) > button,
-body .archive-subtabs:not([hidden]) > a,
-body .secondary-category-index:not([hidden]) > button,
-body .secondary-category-index:not([hidden]) > a,
-body .music-subcategory-filters:not([hidden]) > button,
-body .music-subcategory-filters:not([hidden]) > a,
-body [data-lga-index-level="secondary"]:not([hidden]) > button,
-body [data-lga-index-level="secondary"]:not([hidden]) > a{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  text-align:center!important;
-  white-space:normal!important;
-  overflow-wrap:anywhere!important;
+  body .archive-tabs > button,
+  body .podcast-tabs > button,
+  body .archive-index > button,
+  body .lga-page-index > button,
+  body .lga-page-subindex > button,
+  body .archive-subtabs > button,
+  body .secondary-category-index > button,
+  body [data-lga-index-level="primary"] > button,
+  body [data-lga-index-level="secondary"] > button{
+    min-height:46px!important;
+    padding:9px 4px!important;
+    font-size:14px!important;
+  }
 }
