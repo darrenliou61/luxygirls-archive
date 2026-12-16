@@ -332,10 +332,10 @@
     "image": "",
     "birthday": "05-06",
     "height": "",
-    "role": "表演者、歌手、藝人、團隊隊長",
-    "joinDate": "2023 年回歸（非首次加入日期）",
+    "role": "藝人、主持人、演員、歌手、舞者、Luxy Girls 隊長",
+    "joinDate": "早期曾參與；2023 年以隊長身分回歸",
     "group": "LuxyGirls",
-    "bio": "歌手、藝人及表演者，曾參與《大學生了沒》、《超級模王大道2》等節目，推出個人音樂作品，並曾與夏語心、茵茵組成「犯規小姐」。2023 年回歸 LuxyGirls 擔任隊長，2026 年參與〈Luxy Light〉主唱及共同製作。",
+    "bio": "舒子晨 Nikita（本名陳盈穎）是台灣藝人、主持人、演員、歌手及舞者，早年以《大學生了沒》固定班底受到關注，並於《超級模王大道2》獲得第六名，以模仿謝金燕的唱跳表演建立「小謝金燕」形象。她自中學時期開始學舞，演藝工作橫跨綜藝、主持、戲劇、電影、音樂及舞蹈；2016 年與夏語心、康茵茵組成「犯規小姐」，推出個人音樂作品並出版寫真。她早期曾參與 Luxy Girls，2023 年以隊長身分回歸，參與團體演出與發展。個人作品、主持節目及團體活動分別建檔。",
     "socials": {
       "instagram": "https://www.instagram.com/nikita.hsu/"
     },
@@ -343,7 +343,7 @@
       "https://podcasts.apple.com/us/podcast/%E6%9E%9C%E5%AD%90%E8%B2%8D/id1879414512",
       "https://www.youtube.com/@%E6%9E%9C%E5%AD%90%E8%B2%8D666"
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-16",
     "roleIds": [
       "role-16",
       "role-09",
@@ -353,7 +353,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "依公開報導及使用者提供資料整理；各作品發行與演出細節依來源標註待核對",
     "sourceIds": [
       "source-007",
       "source-027"
