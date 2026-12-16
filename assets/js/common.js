@@ -6,7 +6,7 @@
   if (!document.querySelector('link[data-lga-index-tabs]')) {
     const indexStyles = document.createElement('link');
     indexStyles.rel = 'stylesheet';
-    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-1';
+    indexStyles.href = 'assets/css/index-tabs.css?v=20261216-2';
     indexStyles.setAttribute('data-lga-index-tabs', '');
     document.head.appendChild(indexStyles);
   }
@@ -130,12 +130,18 @@
     const states = new Map();
     let frame = 0;
 
+    const isVisible = function (element) {
+      if (!element || !element.isConnected || element.hidden) return false;
+      const style = window.getComputedStyle(element);
+      return style.display !== 'none' && style.visibility !== 'hidden';
+    };
+
     const unpin = function (state) {
-      if (!state || !state.index) return;
+      if (!state || !state.index || !state.spacer) return;
       state.index.classList.remove('is-pinned', 'lga-index-pinned');
       if (state.originalStyle === null) state.index.removeAttribute('style');
       else state.index.setAttribute('style', state.originalStyle);
-      if (state.spacer && state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
+      if (state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
       state.spacer = null;
       state.originalStyle = null;
     };
@@ -164,16 +170,10 @@
         state.spacer.className = 'lga-index-spacer';
         state.spacer.setAttribute('aria-hidden', 'true');
         state.spacer.style.cssText = [
-          'display:block',
-          'box-sizing:border-box',
-          'width:' + rect.width + 'px',
-          'height:' + rect.height + 'px',
-          'margin-top:' + style.marginTop,
-          'margin-right:' + style.marginRight,
-          'margin-bottom:' + style.marginBottom,
-          'margin-left:' + style.marginLeft,
-          'visibility:hidden',
-          'pointer-events:none'
+          'display:block','box-sizing:border-box','width:' + rect.width + 'px',
+          'height:' + rect.height + 'px','margin-top:' + style.marginTop,
+          'margin-right:' + style.marginRight,'margin-bottom:' + style.marginBottom,
+          'margin-left:' + style.marginLeft,'visibility:hidden','pointer-events:none'
         ].join(';');
         index.parentNode.insertBefore(state.spacer, index);
         index.classList.add('is-pinned', 'lga-index-pinned');
@@ -187,13 +187,20 @@
       index.style.setProperty('margin', '0', 'important');
       index.style.setProperty('z-index', '1090', 'important');
       index.style.setProperty('box-sizing', 'border-box', 'important');
-      return height;
     };
 
-    // 全站次分類索引：頂線不得超過主分類索引；碰到主分類底線時才固定在其正下方。
-    // 現有 .podcast-tabs 保持相容；新頁面統一使用 .lga-page-subindex 或 data-lga-index-level="secondary"。
     const secondarySelector = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, [data-lga-index-level="secondary"]';
     const secondaryStates = new Map();
+
+    const unpinSecondary = function (state) {
+      if (!state || !state.index || !state.spacer) return;
+      state.index.classList.remove('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
+      if (state.originalStyle === null) state.index.removeAttribute('style');
+      else state.index.setAttribute('style', state.originalStyle);
+      if (state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
+      state.spacer = null;
+      state.originalStyle = null;
+    };
 
     const refreshSecondaryIndexes = function () {
       const found = Array.from(document.querySelectorAll(secondarySelector));
@@ -209,31 +216,8 @@
       return found.map(function (index) { return secondaryStates.get(index); });
     };
 
-    const unpinSecondary = function (state) {
-      if (!state || !state.index || !state.spacer) return;
-      state.index.classList.remove('is-pinned', 'lga-index-pinned', 'lga-subindex-pinned');
-      if (state.originalStyle === null) state.index.removeAttribute('style');
-      else state.index.setAttribute('style', state.originalStyle);
-      if (state.spacer.parentNode) state.spacer.parentNode.removeChild(state.spacer);
-      state.spacer = null;
-      state.originalStyle = null;
-    };
-
-    const updateSecondary = function (state, mainIndex) {
+    const pinSecondary = function (state, top) {
       const sub = state.index;
-      if (!sub || sub.hidden || window.getComputedStyle(sub).display === 'none' ||
-          !mainIndex || !mainIndex.classList.contains('lga-index-pinned')) {
-        unpinSecondary(state);
-        return;
-      }
-      const mainRect = mainIndex.getBoundingClientRect();
-      const anchor = state.spacer || sub;
-      const secondaryTop = anchor.getBoundingClientRect().top;
-      // 尚未碰到主分類底線時保持文件流；不允許提前固定或跑到主分類上方。
-      if (secondaryTop > mainRect.bottom) {
-        unpinSecondary(state);
-        return;
-      }
       if (!state.spacer) {
         const rect = sub.getBoundingClientRect();
         const style = window.getComputedStyle(sub);
@@ -252,8 +236,7 @@
       }
       const rect = state.spacer.getBoundingClientRect();
       sub.style.setProperty('position', 'fixed', 'important');
-      // 次分類頂線精準貼齊主分類底線，兩者不重疊、不留縫。
-      sub.style.setProperty('top', mainRect.bottom + 'px', 'important');
+      sub.style.setProperty('top', top + 'px', 'important');
       sub.style.setProperty('left', rect.left + 'px', 'important');
       sub.style.setProperty('width', rect.width + 'px', 'important');
       sub.style.setProperty('max-width', 'none', 'important');
@@ -267,18 +250,19 @@
       frame = requestAnimationFrame(function () {
         frame = 0;
         const current = refreshIndexes();
-        if (!current.length) {
-          secondaryStates.forEach(unpinSecondary);
-          return;
-        }
+        const secondary = refreshSecondaryIndexes();
 
         const mobile = window.matchMedia('(max-width: 760px)').matches;
-        const headerBottom = mobile && masthead
+        const headerBottom = mobile && masthead && isVisible(masthead)
           ? Math.max(0, masthead.getBoundingClientRect().bottom)
           : 0;
 
         let active = null;
         current.forEach(function (state) {
+          if (!isVisible(state.index)) {
+            unpin(state);
+            return;
+          }
           const anchor = state.spacer || state.index;
           if (anchor.getBoundingClientRect().top <= headerBottom + 1) active = state;
         });
@@ -288,20 +272,47 @@
         });
 
         if (!active) {
-          secondaryStates.forEach(unpinSecondary);
+          secondary.forEach(unpinSecondary);
           return;
         }
-        const anchor = active.spacer || active.index;
-        const indexHeight = anchor.getBoundingClientRect().height;
-        const footer = document.querySelector('.lga-site-footer, footer.site-footer, footer.footer');
-        const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
-        if (footerTop <= headerBottom + indexHeight) {
-          unpin(active);
-          secondaryStates.forEach(unpinSecondary);
-          return;
-        }
+
         pin(active, headerBottom);
-        refreshSecondaryIndexes().forEach(function (state) { updateSecondary(state, active.index); });
+        const mainRect = active.index.getBoundingClientRect();
+        const stack = [];
+        let stackHeight = 0;
+
+        secondary.forEach(function (state) {
+          const sub = state.index;
+          if (!isVisible(sub)) {
+            unpinSecondary(state);
+            return;
+          }
+          const anchor = state.spacer || sub;
+          const rect = anchor.getBoundingClientRect();
+          if (rect.top > mainRect.bottom + stackHeight + 1) {
+            unpinSecondary(state);
+            return;
+          }
+          const height = (state.spacer || sub).getBoundingClientRect().height;
+          stack.push({ state: state, top: mainRect.bottom + stackHeight, height: height });
+          stackHeight += height;
+        });
+
+        const footer = document.querySelector('.lga-site-footer, footer.site-footer, footer.footer');
+        const footerTop = footer && isVisible(footer)
+          ? footer.getBoundingClientRect().top
+          : Infinity;
+        const mainHeight = (active.spacer || active.index).getBoundingClientRect().height;
+
+        if (footerTop <= headerBottom + mainHeight + stackHeight + 1) {
+          unpin(active);
+          secondary.forEach(unpinSecondary);
+          return;
+        }
+
+        stack.forEach(function (item) {
+          pinSecondary(item.state, item.top);
+        });
       });
     };
 
