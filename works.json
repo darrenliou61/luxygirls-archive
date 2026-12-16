@@ -3,14 +3,16 @@
     "id": "work-group-luxy-light",
     "title": "Luxy Light",
     "memberIds": [
-      "jie_ollie214"
+      "jie_ollie214",
+      "nikita.hsu"
     ],
     "type": "group-music",
-    "creditStatus": "LuxyGirls 團體單曲；林倢 Ollie 列名歌唱參與成員（依使用者提供資料）。",
+    "creditStatus": "LuxyGirls 團體單曲；林倢 Ollie、舒子晨 Nikita 列名參與。Nikita 參與主唱及共同製作（依人物資料來源）；其他成員分工依個別來源確認。",
     "date": "2026-10-09",
     "videoUrl": "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
     "sources": [
-      "https://www.youtube.com/watch?v=LPF9cOHzYUQ"
+      "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
+      "https://cheeronair.com/zh-Hans/people/p-tw-luxy-nikita"
     ],
     "updatedAt": "2026-12-16"
   },
