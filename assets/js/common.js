@@ -189,7 +189,7 @@
       index.style.setProperty('box-sizing', 'border-box', 'important');
     };
 
-    const secondarySelector = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, [data-lga-index-level="secondary"]';
+    const secondarySelector = '.lga-page-subindex, .podcast-tabs, .archive-subtabs, .secondary-category-index, .music-subcategory-filters, [data-lga-index-level="secondary"]';
     const secondaryStates = new Map();
 
     const unpinSecondary = function (state) {
