@@ -11,10 +11,10 @@ function updateFilmTabs(){
  buttons.forEach(b=>b.setAttribute('aria-pressed',String(!b.disabled&&b.dataset.filter===filmFilter)));
 }
 const peopleFor=item=>[...new Set([...(Array.isArray(item.hostIds)?item.hostIds:[]),...(Array.isArray(item.memberIds)?item.memberIds:[])])].map(id=>members.find(m=>m.handle===id)).filter(Boolean);
-function podcastThumb(item){return youtubeThumb(item.videoUrl,item.url,item.sources||[])||item.image||item.imageBackup||'';}
-function podcastCard(href,title,meta,date,image,kind){
+function podcastThumb(item){return youtubeThumb(item.videoUrl,item.url,item.sources||[])||item.image||item.resolvedImage||item.imageBackup||item.channelImage||'';}\nfunction podcastExternalURL(item){return [item.videoUrl,item.audioUrl,...(item.sources||[]),...(item.videoVersions||[]).map(x=>x.url),...(item.audioVersions||[]).map(x=>x.url)].find(u=>String(u||'').startsWith('http'))||'';}
+function podcastCard(href,title,meta,date,image,kind,external=false){
  const parts=String(meta||'Podcast').split(' · '),name=parts.shift()||'Podcast',episode=parts.join(' · ');
- return '<a class="podcast-card" href="'+esc(href)+'">'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback podcast-no-cover"><span class="gallery-kind">PODCAST</span><span class="gallery-mark" title="'+esc(name)+'">'+esc(name||'Podcast')+'</span></div>')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc([name,episode,date].filter(Boolean).join(' · '))+'</small></div></a>';
+ return '<a class="podcast-card" href="'+esc(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback podcast-no-cover"><span class="gallery-kind">PODCAST</span><span class="gallery-mark" title="'+esc(name)+'">'+esc(name||'Podcast')+'</span></div>')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc([name,episode,date].filter(Boolean).join(' · '))+'</small></div></a>';
 }
 function renderPodcast(){
  const grid=document.getElementById('grid');
@@ -35,7 +35,7 @@ function renderPodcast(){
  }
  const direction=document.getElementById('guest-sort').value;
  rows=podcastItems.filter(x=>x.category==='guest'||x.legacyCategory==='guest').filter(x=>[x.title,x.audioTitle,x.series,x.episode,x.part,x.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>{const d=String(a.date||'').localeCompare(String(b.date||''));return d?(direction==='oldest'?d:-d):String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true});});
- grid.innerHTML=rows.length?rows.map(x=>podcastCard('podcast-detail.html?id='+encodeURIComponent(x.id),x.title||x.audioTitle||'未命名單集',[x.series||'Podcast',[x.episode,x.part].filter(Boolean).join(' ')].filter(Boolean).join(' · '),x.date,podcastThumb(x),'PODCAST')).join(''):'<div class="podcast-empty">目前沒有符合此分類的紀錄。</div>';
+ grid.innerHTML=rows.length?rows.map(x=>podcastCard(podcastExternalURL(x)||'#',x.title||x.audioTitle||'未命名單集',[x.series||'Podcast',[x.episode,x.part].filter(Boolean).join(' ')].filter(Boolean).join(' · '),x.date||x.resolvedDate,podcastThumb(x),'PODCAST',!!podcastExternalURL(x))).join(''):'<div class="podcast-empty">目前沒有符合此分類的紀錄。</div>';
 }
 function renderFilm(){
  const grid=document.getElementById('grid');grid.classList.remove('podcast-grid');grid.classList.add('archive-grid');
@@ -68,7 +68,7 @@ function updatePodcastTabs(){
 async function load(){
  try{
   const [works,memberData,audit,pData,sData]=await LuxyData.loadMany([{path:'./works.json?v=film-gallery-7',options:{expected:'array'}},{path:'./members.json?v=film-gallery-7',options:{expected:'array'}},{path:'./youtube-video-audit.json?v=film-gallery-7',options:{expected:'object'}},{path:'./podcasts.json?v=10',options:{expected:'array'}},{path:'./podcast-groups.json?v=7',options:{expected:'array'}}]);
-  members=memberData;podcastItems=pData.filter(x=>x&&x.id);podcastSeries=sData;
+  members=memberData;podcastItems=pData.filter(x=>x&&x.id);podcastSeries=sData;await window.LuxyPodcastMetadata?.enrich(podcastItems,podcastSeries);
   const channelByRecordId=new Map((audit.records||[]).filter(r=>r.sourceFile==='works.json'&&r.youtube?.channelTitle).map(r=>[r.recordId,r.youtube.channelTitle]));
   const names=ids=>(ids||[]).map(id=>members.find(m=>m.handle===id)?.display).filter(Boolean).join('、');
   entries=works.filter(x=>['music','group-music','program','dance-video','collab-mv'].includes(x.type)).map(x=>{
