@@ -776,6 +776,7 @@ body.archive-member-page main > .profile-hero{
 body:not(.home-page) main.archive-page > .archive-title-panel,
 body:not(.home-page) main.page > .archive-title-panel,
 body:not(.home-page) main.media-page > .media-heading{
+  min-height:0!important;
   padding:0!important;
   margin:0 auto 38px!important;
 }
