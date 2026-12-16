@@ -479,7 +479,7 @@
 
 ### 文件與資源快取
 - 將 `ASSET_VERSION.md` 的全站資源版本統一為 `20261216-23`。
-- 21 個 HTML 頁面中的本機 CSS／JavaScript 引用已統一更新為 `?v=20261216-23`；舊網址相容頁也納入檢查，未改動其轉址用途。
+- 21 個 HTML 頁面已逐一檢查；其中 20 個含本機 CSS／JavaScript 引用的頁面，引用均統一更新為 `?v=20261216-23`。`podcasts.html` 為純轉址頁，沒有本機 CSS／JavaScript 引用；舊網址相容頁也納入檢查，未改動其轉址用途。
 - `assets/js/common.js` 動態載入的 `assets/css/index-tabs.css` 同步更新為 `?v=20261216-23`。
 - 不更新圖片、JSON、YouTube 或其他外部網址的版本參數；不變更檔名、載入順序及頁面資源選擇。
 
