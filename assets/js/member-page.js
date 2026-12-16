@@ -91,10 +91,6 @@ applyExternalSourceMetadata();
 
 const workFilters=profile.querySelector(".work-category-filters");
 if(workFilters){
- // The primary index and its conditional secondary index form one stack.
- // Remove the old search/filter breathing room before common.js measures
- // either index and creates its fixed-position spacer.
- workFilters.style.setProperty("margin-bottom","0","important");
  const workCards=[...profile.querySelectorAll(".work-gallery-card")];
  const gallery=profile.querySelector("#member-work-gallery");
  const subFilters=profile.querySelector(".music-subcategory-filters");
@@ -144,15 +140,6 @@ if(workFilters){
   if(subFilters){
    const showMusicSubindex=selectedCategory==="音樂作品";
    subFilters.hidden=!showMusicSubindex;
-   // Keep the secondary index directly attached to the primary index.
-   // Explicit display control prevents shared !important index styles from
-   // making a hidden music subindex appear under unrelated categories.
-   subFilters.style.setProperty("display",showMusicSubindex?"grid":"none","important");
-   subFilters.style.setProperty("grid-template-columns","repeat(3,minmax(0,1fr))","important");
-   subFilters.style.setProperty("gap","8px","important");
-   subFilters.style.setProperty("margin","0","important");
-   subFilters.style.setProperty("overflow","visible","important");
-   subFilters.style.setProperty("width","100%","important");
   }
   subButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
   let visibleCount=0;
