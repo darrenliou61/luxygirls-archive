@@ -15,7 +15,7 @@ function podcastThumb(item){return youtubeThumb(item.videoUrl,item.url,item.sour
 function podcastExternalURL(item){return [item.videoUrl,item.audioUrl,...(item.sources||[]),...(item.videoVersions||[]).map(x=>x.url),...(item.audioVersions||[]).map(x=>x.url)].find(u=>String(u||'').startsWith('http'))||'';}
 function podcastCard(href,title,meta,date,image,kind,external=false){
  const parts=String(meta||'Podcast').split(' · '),name=parts.shift()||'Podcast',episode=parts.join(' · ');
- return '<a class="podcast-card" href="'+esc(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback podcast-no-cover"><span class="gallery-kind">PODCAST</span><span class="gallery-mark" title="'+esc(name)+'">'+esc(name||'Podcast')+'</span></div>')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc([name,episode,date].filter(Boolean).join(' · '))+'</small></div></a>';
+ return '<a class="podcast-card" href="'+esc(href)+'"'+(external?' target="_blank" rel="noopener noreferrer"':'')+'>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback podcast-no-cover" aria-hidden="true"></div>')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc([name,episode,date].filter(Boolean).join(' · '))+'</small></div></a>';
 }
 function renderPodcast(){
  const grid=document.getElementById('grid');
