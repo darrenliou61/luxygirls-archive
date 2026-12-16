@@ -213,14 +213,14 @@ main > .back:hover{color:#f3ad7f!important}
  .experience-description{font-size:16px!important}
 }
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/design-system.css?v=20261216-4">
-<link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-4"><link rel="stylesheet" href="assets/css/page-system.css?v=20261216-4">
-<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261216-4"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261216-4"></head><body class="archive-member-page">
+<link rel="stylesheet" href="assets/css/design-system.css?v=20261216-5">
+<link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-5"><link rel="stylesheet" href="assets/css/page-system.css?v=20261216-5">
+<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261216-5"><link rel="stylesheet" href="assets/css/archive-list-system.css?v=20261216-5"></head><body class="archive-member-page">
 <header class="site-header"><a href="./index.html"><div class="brand-name">LUXYGIRLS ARCHIVE</div><div class="brand-tag">UNOFFICIAL MEMBER ENCYCLOPEDIA</div></a><a class="header-link" href="./members.html">← ALL MEMBERS</a></header>
 <main><a class="back" href="./members.html">← 返回成員列表</a><article id="profile"><p class="empty">正在載入成員資料…</p></article></main>
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
-<script src="assets/js/data.js?v=20261216-4"></script>
-<script src="assets/js/youtube-metadata.js?v=20261216-4"></script>
+<script src="assets/js/data.js?v=20261216-5"></script>
+<script src="assets/js/youtube-metadata.js?v=20261216-5"></script>
 <script>
 const params=new URLSearchParams(location.search),handle=params.get('handle'),profile=document.getElementById('profile');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -414,5 +414,5 @@ if(workFilters){
 }
 }
 if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany(['./members.json','./works.json',{path:'./experiences.json',options:{optional:true}},{path:'./sources.json',options:{optional:true}},'./podcasts.json']).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
-</script><script src="assets/js/common.js?v=20261216-4"></script>
+</script><script src="assets/js/common.js?v=20261216-5"></script>
 </body></html>
