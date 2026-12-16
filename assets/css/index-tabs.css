@@ -164,3 +164,40 @@ body .music-subcategory-filters button[aria-pressed="true"]{
   body .music-subcategory-filters:not([hidden]){gap:6px!important}
   body .music-subcategory-filters button{min-height:42px!important;font-size:13px!important}
 }
+
+
+/* Secondary indexes: distribute the full available page width evenly across
+   the current number of items. Flex recalculates automatically on add/remove. */
+body .lga-page-subindex,
+body .archive-subtabs,
+body .secondary-category-index,
+body [data-lga-index-level="secondary"]{
+  display:flex!important;
+  flex-flow:row nowrap!important;
+  align-items:stretch!important;
+  width:100%!important;
+  min-width:0!important;
+  gap:0!important;
+}
+body .lga-page-subindex > *,
+body .archive-subtabs > *,
+body .secondary-category-index > *,
+body [data-lga-index-level="secondary"] > *{
+  box-sizing:border-box!important;
+  flex:1 1 0!important;
+  width:0!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+}
+body .lga-page-subindex > button,
+body .archive-subtabs > button,
+body .secondary-category-index > button,
+body [data-lga-index-level="secondary"] > button{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  text-align:center!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
