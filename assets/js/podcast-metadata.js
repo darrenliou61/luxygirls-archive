@@ -18,11 +18,11 @@ async function resolve(record){
  return {title:episode?.trackName||'',date:episode?.releaseDate||'',image:episode?.artworkUrl600||episode?.artworkUrl160||show?.artworkUrl600||show?.artworkUrl100||'',showImage:show?.artworkUrl600||show?.artworkUrl100||''};
 }
 async function enrich(records,series){
- const bySeries=new Map((series||[]).map(x=>[x.id,x]));
+ const bySeries=new Map((series||[]).map(x=>[x.id,x]));\n const byTitle=new Map((series||[]).map(x=>[x.title,x]));
  await Promise.all((records||[]).map(async p=>{
   const r=await resolve(p);
   if(r){if(!p.title&&!p.audioTitle&&r.title)p.title=r.title;if(!p.date&&r.date)p.resolvedDate=r.date.slice(0,10);if(!p.image&&r.image)p.resolvedImage=r.image;if(!p.channelImage&&r.showImage)p.channelImage=r.showImage;}
-  const s=bySeries.get(p.seriesId);if(!p.image&&!p.resolvedImage&&!p.channelImage&&s?.image)p.channelImage=s.image;
+  const s=bySeries.get(p.seriesId)||byTitle.get(p.series);if(!p.image&&!p.resolvedImage&&!p.channelImage&&s?.image)p.channelImage=s.image;
  }));
  return records;
 }
