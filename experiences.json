@@ -1913,5 +1913,28 @@
       "source-044"
     ],
     "certainty": "NOWnews 2017 年報導記載其早期加入夜店舞團 Luxy Girls；起訖年份待確認。"
+  },
+  {
+    "id": "exp-nikita.hsu-18",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "description": "2026：參與 LuxyGirls 團體單曲〈Luxy Light〉主唱及共同製作，列為團體音樂合作，不併入個人單曲作品。",
+    "date": "2026",
+    "sourceIds": [
+      "source-049"
+    ],
+    "certainty": "依 CheerOnAir 人物資料頁記載；歌曲完整製作名單及各成員分工以正式發行資訊為準。"
+  },
+  {
+    "id": "exp-nikita.hsu-19",
+    "memberId": "nikita.hsu",
+    "category": "group",
+    "description": "2023 起：以 Luxy Girls 隊長身分參與 SBL 彰化柏力力主場應援及公開舞台演出；後續參與威廉瓊斯盃等體育賽事與團體活動。",
+    "date": "2023",
+    "sourceIds": [
+      "source-047",
+      "source-049"
+    ],
+    "certainty": "2023 回歸及隊長職務由 TVBS 報導確認；各場賽事演出日期與完整名單待逐場核對。"
   }
 ]
