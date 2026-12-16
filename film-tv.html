@@ -163,7 +163,7 @@ function updatePodcastTabs(){
 }
 async function load(){
  try{
-  const [works,memberData,audit,pData,sData]=await LuxyData.loadMany(['./works.json?v=film-gallery-7','./members.json?v=film-gallery-7',{path:'./youtube-video-audit.json?v=film-gallery-7',options:{expected:'object'}},'./podcasts.json?v=10','./podcast-groups.json?v=7']);
+  const [works,memberData,audit,pData,sData]=await LuxyData.loadMany([{path:'./works.json?v=film-gallery-7',options:{expected:'array'}},{path:'./members.json?v=film-gallery-7',options:{expected:'array'}},{path:'./youtube-video-audit.json?v=film-gallery-7',options:{expected:'object'}},{path:'./podcasts.json?v=10',options:{expected:'array'}},{path:'./podcast-groups.json?v=7',options:{expected:'array'}}]);
   members=memberData;podcastItems=pData.filter(x=>x&&x.id);podcastSeries=sData;
   const channelByRecordId=new Map((audit.records||[]).filter(r=>r.sourceFile==='works.json'&&r.youtube?.channelTitle).map(r=>[r.recordId,r.youtube.channelTitle]));
   const names=ids=>(ids||[]).map(id=>members.find(m=>m.handle===id)?.display).filter(Boolean).join('、');
