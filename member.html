@@ -176,6 +176,12 @@ main > .back:hover{color:#f3ad7f!important}
  .experience-date{font-size:14px!important}
  .experience-description{font-size:16px!important}
 }
+
+/* Podcast cover fallback matches the guest-interview cards on the archive page. */
+.work-gallery-podcast-fallback{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:22px;box-sizing:border-box;overflow:hidden;background:radial-gradient(circle at 78% 28%,rgba(229,139,85,.10),transparent 34%),linear-gradient(135deg,#262b2e 0%,#171b1d 62%,#30383b 100%);color:#e8ecec}
+.work-gallery-podcast-fallback:after{content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(220,230,232,.22);border-radius:50%;right:-12%;bottom:-38%;box-shadow:0 0 0 22px rgba(220,230,232,.035),0 0 0 48px rgba(220,230,232,.025)}
+.podcast-fallback-kind{position:relative;z-index:1;font-size:12px;letter-spacing:.2em;color:#b9c3c6}
+.podcast-fallback-mark{position:absolute;z-index:1;left:22px;right:22px;top:50%;transform:translateY(-50%);font:italic clamp(30px,5vw,48px)/1 "Playfair Display",serif;letter-spacing:.02em;color:#e58b55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 44px)}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-25"><link rel="stylesheet" href="assets/css/page-system.css?v=20261216-25">
@@ -184,6 +190,6 @@ main > .back:hover{color:#f3ad7f!important}
 <main><a class="back" href="./members.html">← 返回成員列表</a><article id="profile"><p class="empty">正在載入成員資料…</p></article></main>
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js?v=20261216-25"></script>
-<script src="assets/js/youtube-metadata.js?v=20261216-25"></script>
+<script src="assets/js/youtube-metadata.js?v=20261216-25"></script>\n<script src="assets/js/podcast-metadata.js?v=20261216-25"></script>
 <script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261216-25"></script>
 </body></html>
