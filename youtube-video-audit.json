@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T12:38:00.807Z",
+  "generatedAt": "2026-12-16T13:48:29.235Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 214,
-  "uniqueVideoCount": 213,
+  "linkedRecordCount": 217,
+  "uniqueVideoCount": 216,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4408,6 +4408,81 @@
         ],
         "categoryId": "10",
         "duration": "PT4M32S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-01",
+      "recordTitle": "鐵血公主",
+      "recordType": "music",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "lWwtfa9PYlY",
+      "videoUrl": "https://www.youtube.com/watch?v=lWwtfa9PYlY",
+      "youtube": {
+        "title": "舒子晨 Nikita[鐵血公主] 高畫質MV",
+        "description": "舒子晨首支數位單曲【鐵血公主】，歌詞內容講述現代女生的勇敢愛情觀〝想愛就來，不愛就掰掰〞，嗆辣宣言成為女性感情新代言人。\n中文詞： 平雨晨      \n曲：Staytuned A / Staytuned B / Ahn Young-Min\n \n\nshake it up………….\nShake it down………….\nNikita（say my name）\n\nIt must be party time\n\n灑脫 問候 就是要你猜不透\n叛逆蠢蠢欲動 break it down\n\n血液 流動 與生俱來的尊榮\n東方美人讓倔強掀起潮流\n\n優雅展現自在 無與倫比坦率\nHey you何德何能擁抱我的愛\n\n經典貌美身段 全球限量姿態\n白富美自己來 閒雜人別管\n\n＊mimimi…mister\n給我最狠的溫柔\n品嘗這絕版誘惑\n\nmimimi….mister\n不怕那些舊傷口\n鐵打的公主沒錯\n\nLa…\n\n愛誰 恨誰 獨家消息別錯過\n賀爾蒙在追蹤 catch me now\n\n分手 牽手 不妨日子照常過\n準備飛上枝頭 姊妹全出動\n\n無病呻吟別來 正面能量滿滿\n太多女孩只會抱怨討拍拍\n\n獨一無二精彩 世界圍繞你轉\n簡單就是愛最極緻的舞台\n\nRaper》Yes sir you know I’am heroine\nSpecial for love  that so nature\n自成一派獨立風格 bang bang bang 男人投降定格\nSomething crazy to do with you and fall in deep love\n遇見你是我的榮幸 就決定讓你屬於我\n\n如果全世界沒有一個人了解我\n不用懷疑我會愛上我\n\n堅強迎接暴風破曉的鐵血公主\n幸福由自己掌握\n\n優雅展現自在 無與倫比坦率\nHey you何德何能擁抱我的愛\n\n經典貌美身段 全球限量姿態\n白富美自己來 閒雜人別管\n\nMimimi…mister\n給我最狠的溫柔\n品嘗這絕版誘惑\n\nmimimi….mister\n不怕那些舊傷口\n鐵打的公主沒錯",
+        "channelTitle": "B2 Studio",
+        "channelId": "UCPZJZQyKnQ0BGX8fggZchEA",
+        "publishedAt": "2016-02-01T12:00:01Z",
+        "tags": [
+          "鐵血公主、舒子晨、NIKITA、",
+          "夏語心、茵茵、騷臀舞"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M47S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-02",
+      "recordTitle": "RED ANGEL",
+      "recordType": "music",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "JER-DTV1D2w",
+      "videoUrl": "https://www.youtube.com/watch?v=JER-DTV1D2w",
+      "youtube": {
+        "title": "舒子晨 Nikita【RED ANGEL】舞蹈版MV Official MV Dance Ver  Full HD",
+        "description": "",
+        "channelTitle": "Dark Arts Black Magic",
+        "channelId": "UCngl8a9l6U0zRdRYAfeaV2w",
+        "publishedAt": "2025-08-20T02:24:20Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT4M7S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-03",
+      "recordTitle": "長照症",
+      "recordType": "music",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "8vq1eC_fM54",
+      "videoUrl": "https://www.youtube.com/watch?v=8vq1eC_fM54",
+      "youtube": {
+        "title": "舒子晨《長照症》Official Music Video",
+        "description": "#舒子晨 #長照 #請支援舒贏\n\n是一個妻子陪伴丈夫住院的溫馨故事。\n\n【音樂製作團隊 Music Crew】\n歌手 Artist｜舒子晨https://www.instagram.com/nikita.hsu\n製作人 Producer｜QC https://www.instagram.com/cua.c__  、潤少 https://www.instagram.com/litzangboy\n編曲 Music Arrangement｜QC\n歌詞 Lyrics ｜潤少、舒子晨、YoungLee https://www.instagram.com/younglee_337\n錄音工程師 Recording Engineer｜QC\n錄音工作室 Recording Studio｜QC STUDIO\n混音師 Mixing Engineer｜itsgaga https://www.instagram.com/itsgaga907\n母帶工程師 Mastering Engineer｜itsgaga\n母帶錄音室 Mastering Studio｜QC STUDIO\n\n【影像製作團隊 Film Crew】\n影像製作 Production｜烏鴉影像 https://www.instagram.com/ravenstudio170111\n導演 Director｜烏鴉 https://www.instagram.com/sen4106\n主演 Starring｜舒子晨 許美中 https://www.instagram.com/swsllowy12\n特別演出 Special Appearance｜泡泡 https://www.instagram.com/djbubbletw 林宣佑 吳政勳 張哲瑋\n執行製片 Line Producer｜張哲瑋\n攝影師 Director of Photography｜蔡岳鋒、李英豪\n攝影大助 Focus Puller｜吳政勳\n攝影二助 2st Assistant Camera｜孫明翰\n燈光師 Gaffer｜陳德瑋\n燈光組 Lighting Crews｜謝一帆 蕭煊哲\n剪接師 Editor｜烏鴉\n調光師 Colorist｜蔡岳鋒\n劇照 Still photography｜江亨利 https://www.instagram.com/henry_bro58 林庭羽\n編舞choreographer｜ Nicole https://www.instagram.com/nicole___teng\n服裝fashion designer｜ Ivanka Hua https://www.instagram.com/ivankahua\n舞者Dancer｜ Luxy Girls 美式啦啦隊 https://www.instagram.com/luxygirlcrew ｜Nicole, Mita https://www.instagram.com/mita.___u, Clara https://www.instagram.com/clara62555 , Shirley https://www.instagram.com/shirley_01_12 , Ollie https://www.instagram.com/jie_ollie214 , Natalia https://www.instagram.com/natali.manikhina , Xixi https://www.instagram.com/xixi.0118 , Qiyana https://www.instagram.com/_kaiqi29_\n場地贊助｜景美景興太子宮https://www.instagram.com/jngmmijingxingtaizitemple  、木柵忠順廟 https://www.instagram.com/muzhazhongshun\n特別感謝｜嘉仕美整形外科診所https://www.instagram.com/justmake_plastic_clinic  、八弟蕭志瑋  https://www.instagram.com/afunnywii           \n焰陽特技劇團https://www.instagram.com/yanyangdramaworkshop2016 、金姐、Jason、何妮妮、雅雅、小容、亮吟、紫芸、鈴木、珮榛、瑀宸、珉妤、小楊、小包、秉勳、蟾蜍\n\n【出品Presented by】\n 太舒服有限公司 Hsupercomfy Co.,Ltd\n\n【歌詞】\n牛郎和織女一年只見一面\n而我現在每天陪在你病床邊\n天上的鳥 水裡的魚 都有夢想追\n不能和你游 我顧到要升天\n現在每天 骨科病房輪椅都沒有得借\n每天照 每天顧 好想哭 但我忍住\n但現在 你需要 什麼一句話我會\n還要等你好了再努力練習到場上起飛\n                       \n \n走路慢半拍 像在拍電影\n贊安諾吃下去怎麼叫都叫不醒\n顧到太無聊甚至偷吃你一顆 柔拍\n原來ㄍㄧㄥ過想睡的後面是會嗨啊\n \n照顧你很累 一台電視 越看越無聊\n那個誰又不好笑 看了三秒就轉掉\n不能幫我撥蝦子沒心情去吃海底撈\n倒尿壺我還要 開玩笑 叫你全shot掉\n \n \n病房好像臺北的夜店\n你能不能好快一點\n隔壁阿公阿嬤在派對\n以為這裡暢飲無限\n病房好像臺北的夜店（快一點好 快一點好 再顧下去可能是我倒）\n你能不能再好快一點（快一點好 快一點好 膝蓋你整天沒有在凹）\n隔壁阿公阿嬤在排隊（快一點好 燒什麼好香 還要幫你洗香香的澡）\n當這裡是VIP暢飲無限（快一點好 哪有一個病房會有辣妹穿得那麼的少）\n \n \n藥仔吃沒 藥仔甘吃了？\n要是我沒煮菜 你甘譕能吃？\n顧我爸媽 顧你 還要顧誰\n攏譕人甲問我這樣甘會累\n安內甘會累 只有我自己才知\n顧到有幾次 我想要說bye\n聽話就對了啦 你盡量別哀\n好了出去玩 手等下給我牽\n問你三次 你擱共你知道\n五分之後 又問我幾點\n你邊笑邊說 我有你就好了\n我說只要你健康就好了\n問你三次 你擱共你知道\n五分之後 又問我幾點\n你邊笑邊說 我有你就好了\n我說只要你健康就好了\n \n \n病房好像臺北的夜店\n你能不能好快一點\n隔壁阿公阿嬤在派對\n以為這裡暢飲無限\n病房好像臺北的夜店（快一點好 快一點好 再顧下去可能是我倒）\n你能不能再好快一點（快一點好 快一點好 膝蓋你整天沒有在凹）\n隔壁阿公阿嬤在排隊（快一點好 燒什麼好香 還要幫你洗香香的澡）\n當這裡是VIP暢飲無限（快一點好 哪有一個病房會有辣妹穿得那麼的少）\n\n© 太舒服有限公司 Hsupercomfy Co.,Ltd",
+        "channelTitle": "舒子晨 Nikita",
+        "channelId": "UCowNDKjYFuA4djZ81DUlj1A",
+        "publishedAt": "2026-11-11T11:52:55Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M21S",
         "defaultLanguage": "zh-TW",
         "liveBroadcastContent": "none"
       }
