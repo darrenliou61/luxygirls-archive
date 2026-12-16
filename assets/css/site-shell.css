@@ -34,8 +34,6 @@
  .podcast-card,.archive-card,.podcast-series,.event-category,.data-card,.detail-card,.experience-row,.work-card,.media-card,.site-map-card{background:#101010!important;color:#f3f1ee!important;border-color:#45413d!important;box-shadow:none!important}
  .podcast-card h2,.podcast-card h3,.archive-card h2,.archive-card h3,.event-category h2{color:#f3f1ee!important}
  .podcast-card p,.archive-card p,.event-category p{color:#c8c5c0!important}
- .archive-tabs button,.podcast-tabs button{font-size:14px!important;color:#c8c5c0!important}
- .archive-tabs button[aria-pressed=true],.podcast-tabs button[aria-pressed=true]{color:#e58b55!important;border-color:#e58b55!important}
  .gallery-fallback,.member-visual,.portrait,.photo-placeholder,.portrait-placeholder{background:#1c1b1a!important;border-color:#45413d!important}
  .gallery-overlay{background:rgba(5,5,5,.82)!important}
  .gallery-overlay h2,.gallery-overlay h3{font-size:18px!important;color:#fff!important}
@@ -271,17 +269,6 @@ body:not(.home-page) .podcast-tools input{
 body:not(.home-page) input::placeholder,
 body:not(.home-page) textarea::placeholder{
  color:#8f8982!important;
-}
-body:not(.home-page) .archive-tabs button,
-body:not(.home-page) .podcast-tabs button{
- background:#111!important;
- color:#c8c2bb!important;
- border-color:#45413d!important;
-}
-body:not(.home-page) .archive-tabs button[aria-pressed=true],
-body:not(.home-page) .podcast-tabs button[aria-pressed=true]{
- color:#e58b55!important;
- border-color:#e58b55!important;
 }
 body:not(.home-page) .empty,
 body:not(.home-page) .archive-empty,
