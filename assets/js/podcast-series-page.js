@@ -44,7 +44,8 @@ function thumbnail(ep){
     const episodeDate=ep.date||ep.resolvedDate||'';
     const meta=[series.title,ep.episode,ep.part,episodeDate?window.LuxyYouTubeMetadata.formatDate(episodeDate):'日期待確認'].filter(Boolean).join(' · ');
     const image=thumbnail(ep);
-    return '<a class="episode-card" href="podcast-detail.html?id='+encodeURIComponent(ep.id)+'"><div class="gallery-fallback"><span class="gallery-kind">PODCAST EPISODE</span><span class="gallery-mark">LUXY</span></div>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div></a>';
+    const externalURL=[ep.videoUrl,ep.audioUrl,...(ep.sources||[]),...(ep.videoVersions||[]).map(v=>v.url),...(ep.audioVersions||[]).map(v=>v.url)].find(u=>String(u||'').startsWith('http'))||'';
+    return '<a class="episode-card" href="'+esc(externalURL||'#')+'"'+(externalURL?' target="\_blank" rel="noopener noreferrer"':'')+'><div class="gallery-fallback"><span class="gallery-kind">PODCAST EPISODE</span><span class="gallery-mark">LUXY</span></div>'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div></a>';
    }).join(''):'<div class="episode-empty">找不到符合標題的單集。</div>';
   }
   searchInput.addEventListener('input',renderEpisodes);
