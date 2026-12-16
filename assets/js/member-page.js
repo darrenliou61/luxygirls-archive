@@ -63,12 +63,12 @@ ${performances.length?`<section class="content-section"><div class="section-head
   const meta=card.querySelector('.work-gallery-overlay small');
   if(!heading||!meta)return;
   const storedDate=card.dataset.recordDate||'';
-  const program=card.dataset.programName||'YouTube';
+  const program=card.dataset.programName||'';
   const result=await window.LuxyYouTubeMetadata.fetch(link);
   if(result.title)heading.textContent=result.title;
   if(result.channelImage&&!card.querySelector('.work-gallery-image')){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=result.channelImage;img.alt=(result.author||'Podcast')+' 頻道圖片';img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
   const date=storedDate||result.date||'';
-  meta.textContent=program+' · '+(date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認');
+  meta.textContent=(result.author||program||'YouTube')+' · '+(date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認');
  }));
 }
 applyYouTubeTitles();
