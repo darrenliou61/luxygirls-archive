@@ -434,18 +434,7 @@ body.archive-group-page .official-social > a{
 }
 </style>
 
-<style id="group-history-index-boundary">
-/* Group page only: the history section top rule meets the pinned
-   quick-index bottom rule and forms one continuous scroll boundary. */
-body.archive-group-page #history.timeline-section{
-  border-top:1px solid #45413d!important;
-  margin-top:-1px!important;
-  position:relative!important;
-  z-index:0!important;
-  background:#050505!important;
-  box-sizing:border-box!important;
-}
-</style>
+
 
 </head>
 <body class="archive-group-page">
@@ -507,7 +496,7 @@ body.archive-group-page #history.timeline-section{
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 LuxyData.load('./members.json',{expected:'array'}).then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
 </script>
-<script src="assets/js/common.js?v=20261216-21-boundary-desktop-boundary"></script>
+<script src="assets/js/common.js?v=20261216-21-boundary-desktop-boundary-scroll-mask"></script>
 </body></html>
 
 
