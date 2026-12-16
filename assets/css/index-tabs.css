@@ -15,6 +15,8 @@ body .lga-page-index,
 body .lga-page-subindex,
 body .archive-subtabs,
 body .secondary-category-index,
+body .work-category-filters,
+body .music-subcategory-filters,
 body [data-lga-index-level="primary"],
 body [data-lga-index-level="secondary"]{
   box-sizing:border-box!important;
@@ -34,6 +36,8 @@ body .lga-page-index > button,
 body .lga-page-subindex > button,
 body .archive-subtabs > button,
 body .secondary-category-index > button,
+body .work-category-filters > button,
+body .music-subcategory-filters > button,
 body [data-lga-index-level="primary"] > button,
 body [data-lga-index-level="secondary"] > button{
   box-sizing:border-box!important;
@@ -66,6 +70,8 @@ body .lga-page-index > button[aria-pressed="true"],
 body .lga-page-subindex > button[aria-pressed="true"],
 body .archive-subtabs > button[aria-pressed="true"],
 body .secondary-category-index > button[aria-pressed="true"],
+body .work-category-filters > button[aria-pressed="true"],
+body .music-subcategory-filters > button[aria-pressed="true"],
 body [data-lga-index-level="primary"] > button[aria-pressed="true"],
 body [data-lga-index-level="secondary"] > button[aria-pressed="true"]{
   color:var(--lga-index-orange)!important;
@@ -79,6 +85,8 @@ body .lga-page-index > button:hover:not(:disabled):not([aria-pressed="true"]),
 body .lga-page-subindex > button:hover:not(:disabled):not([aria-pressed="true"]),
 body .archive-subtabs > button:hover:not(:disabled):not([aria-pressed="true"]),
 body .secondary-category-index > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .work-category-filters > button:hover:not(:disabled):not([aria-pressed="true"]),
+body .music-subcategory-filters > button:hover:not(:disabled):not([aria-pressed="true"]),
 body [data-lga-index-level="primary"] > button:hover:not(:disabled):not([aria-pressed="true"]),
 body [data-lga-index-level="secondary"] > button:hover:not(:disabled):not([aria-pressed="true"]){
   color:#e0dcd6!important;
@@ -107,6 +115,7 @@ body .work-category-filters{
   margin:0 0 15px!important;
 }
 
+body .music-subcategory-filters:not([hidden]),
 body .lga-page-subindex:not([hidden]),
 body .archive-subtabs:not([hidden]),
 body .secondary-category-index:not([hidden]),
@@ -119,6 +128,7 @@ body [data-lga-index-level="secondary"]:not([hidden]){
   margin:0 0 15px!important;
   gap:0!important;
 }
+body .music-subcategory-filters:not([hidden]) > *,
 body .lga-page-subindex:not([hidden]) > *,
 body .archive-subtabs:not([hidden]) > *,
 body .secondary-category-index:not([hidden]) > *,
@@ -130,6 +140,7 @@ body [data-lga-index-level="secondary"]:not([hidden]) > *{
   max-width:none!important;
   margin:0!important;
 }
+body .music-subcategory-filters:not([hidden]) > a,
 body .lga-page-subindex:not([hidden]) > a,
 body .archive-subtabs:not([hidden]) > a,
 body .secondary-category-index:not([hidden]) > a,
@@ -177,6 +188,8 @@ body .lga-page-index > button:disabled,
 body .lga-page-subindex > button:disabled,
 body .archive-subtabs > button:disabled,
 body .secondary-category-index > button:disabled,
+body .work-category-filters > button:disabled,
+body .music-subcategory-filters > button:disabled,
 body [data-lga-index-level="primary"] > button:disabled,
 body [data-lga-index-level="secondary"] > button:disabled,
 body .archive-tabs > button[aria-disabled="true"],
@@ -186,6 +199,8 @@ body .lga-page-index > button[aria-disabled="true"],
 body .lga-page-subindex > button[aria-disabled="true"],
 body .archive-subtabs > button[aria-disabled="true"],
 body .secondary-category-index > button[aria-disabled="true"],
+body .work-category-filters > button[aria-disabled="true"],
+body .music-subcategory-filters > button[aria-disabled="true"],
 body [data-lga-index-level="primary"] > button[aria-disabled="true"],
 body [data-lga-index-level="secondary"] > button[aria-disabled="true"]{
   color:var(--lga-index-disabled)!important;
@@ -222,6 +237,8 @@ body .work-category-filters.lga-index-pinned{
   body .lga-page-subindex > button,
   body .archive-subtabs > button,
   body .secondary-category-index > button,
+  body .work-category-filters > button,
+  body .music-subcategory-filters > button,
   body [data-lga-index-level="primary"] > button,
   body [data-lga-index-level="secondary"] > button{
     min-height:46px!important;
