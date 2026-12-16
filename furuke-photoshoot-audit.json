@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-16T16:01:06.275Z",
+  "purpose": "Review-only extraction test. Extracted metadata is not written back to works.json.",
+  "source": "FURUKE",
+  "testedMember": "shirley_01_12",
+  "recordCount": 4,
+  "extractedCount": 4,
+  "failedCount": 0,
+  "records": [
+    {
+      "recordId": "work-shirley-photoshoot-01",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "sourceUrl": "https://www.furuke.com/posts/AsiaGirls-1752345554",
+      "current": {
+        "title": "Denim style 牛肉麵沒有牛",
+        "date": "2025-07-13",
+        "image": "https://cdn.furuke.com/img/sub-project-c/25/b0/b0e4462df07945a0ae825fce6885e0b26872aab2.jpg"
+      },
+      "extracted": {
+        "title": "Furuke | Denim style 牛肉麵沒有牛",
+        "date": "2025-07-13",
+        "firstImage": "https://cdn.furuke.com/img/sub-project-c/25/b0/b0e4462df07945a0ae825fce6885e0b26872aab2.jpg"
+      },
+      "status": "extracted-needs-review",
+      "error": ""
+    },
+    {
+      "recordId": "work-shirley-photoshoot-02",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1748867949",
+      "current": {
+        "title": "《約會系列》歡樂野餐時光，碎花洋裝出動！",
+        "date": "2025-06-02",
+        "image": "https://cdn.furuke.com/img/sub-project-c/25/0a/0a02bf0eff644587ba7b1f72c63c7f1c683d9c0f.jpg"
+      },
+      "extracted": {
+        "title": "Furuke | 《約會系列》 歡樂野餐時光，碎花洋裝出動！ 下次服裝就是….😏🤫🤭",
+        "date": "2025-06-02",
+        "firstImage": "https://cdn.furuke.com/img/sub-project-c/25/0a/0a02bf0eff644587ba7b1f72c63c7f1c683d9c0f.jpg"
+      },
+      "status": "extracted-needs-review",
+      "error": ""
+    },
+    {
+      "recordId": "work-shirley-photoshoot-03",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1738505313",
+      "current": {
+        "title": "雪花落在你家 ❄️",
+        "date": "2025-02-02",
+        "image": "https://cdn.furuke.com/img/sub-project-c/25/4c/4c54d3aa5a064846b4a40392227e8b12679f7c7d.jpg"
+      },
+      "extracted": {
+        "title": "Furuke | 雪花落在你家❄️",
+        "date": "2025-02-02",
+        "firstImage": "https://cdn.furuke.com/img/sub-project-c/25/4c/4c54d3aa5a064846b4a40392227e8b12679f7c7d.jpg"
+      },
+      "status": "extracted-needs-review",
+      "error": ""
+    },
+    {
+      "recordId": "work-shirley-photoshoot-04",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1735942162",
+      "current": {
+        "title": "焦糖雪花的首本寫真～",
+        "date": "2025-01-04",
+        "image": "https://cdn.furuke.com/img/sub-project-c/25/c9/c9d378b74e544e3c9fe8c80a7fe7bda76778575c.jpg"
+      },
+      "extracted": {
+        "title": "Furuke | 焦糖雪花の首本寫真～",
+        "date": "2025-01-04",
+        "firstImage": "https://cdn.furuke.com/img/sub-project-c/25/c9/c9d378b74e544e3c9fe8c80a7fe7bda76778575c.jpg"
+      },
+      "status": "extracted-needs-review",
+      "error": ""
+    }
+  ]
+}
