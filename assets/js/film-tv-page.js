@@ -34,7 +34,7 @@ function renderPodcast(){
   return;
  }
  const direction=document.getElementById('guest-sort').value;
- rows=podcastItems.filter(x=>x.category==='guest'||x.legacyCategory==='guest').filter(x=>[x.title,x.audioTitle,x.series,x.episode,x.part,x.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>{const d=String(a.date||'').localeCompare(String(b.date||''));return d?(direction==='oldest'?d:-d):String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true});});
+ rows=podcastItems.filter(x=>x.category==='guest'||x.legacyCategory==='guest').filter(x=>[x.title,x.audioTitle,x.series,x.episode,x.part,x.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>{const d=String(a.date||a.resolvedDate||'').localeCompare(String(b.date||b.resolvedDate||''));return d?(direction==='oldest'?d:-d):String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true});});
  grid.innerHTML=rows.length?rows.map(x=>podcastCard(podcastExternalURL(x)||'#',x.title||x.audioTitle||'未命名單集',[x.series||'Podcast',[x.episode,x.part].filter(Boolean).join(' ')].filter(Boolean).join(' · '),x.date||x.resolvedDate,podcastThumb(x),'PODCAST',!!podcastExternalURL(x))).join(''):'<div class="podcast-empty">目前沒有符合此分類的紀錄。</div>';
 }
 function renderFilm(){
