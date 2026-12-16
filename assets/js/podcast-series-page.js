@@ -10,7 +10,7 @@ function thumbnail(ep){
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="film-tv.html?category=podcast">返回 Podcast 分類</a></div>'; return; }
  try{
   const [seriesList,podcasts,members]=await LuxyData.loadMany([{path:'podcast-groups.json?v=6',options:{expected:'array'}},{path:'podcasts.json?v=13',options:{expected:'array'}},{path:'members.json?v=6',options:{expected:'array'}}]);
-  await window.LuxyPodcastMetadata?.enrich(podcasts,seriesList);\n  const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
+  const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
   if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
   const categoryLabel=series.category==='group'?'團體自製節目':'成員節目';
   const episodes=podcasts.filter(x=>x.category===series.category && (x.seriesId===series.id || x.series===series.title) && x.episode!=='節目');
@@ -55,7 +55,13 @@ function thumbnail(ep){
   $('series-eyebrow').textContent=series.category==='group'?'GROUP PODCAST / SERIES':'MEMBER PODCAST / SERIES';
   $('series').innerHTML='<div class="episode-meta">'+categoryLabel+'</div><h1>'+esc(series.title||'未命名節目')+(series.titleEn?' '+esc(series.titleEn):'')+'</h1><p class="series-description">'+esc(series.description||'')+'</p>'+(hosts.length?'<p class="series-description">共同主持：'+hosts.map(esc).join('、')+'</p>':'')+'<div class="podcast-links">'+(safe(series.youtubePlaylist)?'<a href="'+esc(safe(series.youtubePlaylist))+'" target="_blank" rel="noopener noreferrer">YouTube 播放清單 ↗</a>':'')+(safe(series.appleShow)?'<a href="'+esc(safe(series.appleShow))+'" target="_blank" rel="noopener noreferrer">Apple Podcasts ↗</a>':'')+'</div>';
   $('episode-heading').textContent=series.category==='group'?'節目單集':'單集紀錄';
+  // Render the page immediately; external metadata lookups must never block the series UI.
   renderEpisodes();
+  if(window.LuxyPodcastMetadata && typeof window.LuxyPodcastMetadata.enrich==='function'){
+   window.LuxyPodcastMetadata.enrich(episodes,seriesList)
+    .then(renderEpisodes)
+    .catch(error=>console.warn('Podcast 外部資料補查失敗，保留原始資料：',error));
+  }
   fillMissingEpisodeDates().catch(error=>console.warn('Podcast 日期補查失敗，保留原始資料：',error));
   document.title=(series.title||'團體節目')+'｜LuxyGirls Archive';
  }catch(e){$('episode-count').textContent='資料無法載入';$('episodes').innerHTML='<div class="episode-error">'+esc(e.message||'發生錯誤')+'</div>';}
