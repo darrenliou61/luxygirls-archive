@@ -78,7 +78,7 @@ function thumbnail(ep){
  const id = new URLSearchParams(location.search).get('id');
  if(!id){ $('series').innerHTML='<div class="episode-error">尚未指定節目。<a href="film-tv.html?category=podcast">返回 Podcast 分類</a></div>'; return; }
  try{
-  const [seriesList,podcasts,members]=await LuxyData.loadMany(['podcast-groups.json?v=6','podcasts.json?v=13','members.json?v=6']);
+  const [seriesList,podcasts,members]=await LuxyData.loadMany([{path:'podcast-groups.json?v=6',options:{expected:'array'}},{path:'podcasts.json?v=13',options:{expected:'array'}},{path:'members.json?v=6',options:{expected:'array'}}]);
   const series=seriesList.find(x=>x.id===id && ['group','member'].includes(x.category));
   if(!series){ $('series').innerHTML='<div class="episode-error">找不到這個節目。</div>'; return; }
   const categoryLabel=series.category==='group'?'團體自製節目':'成員節目';
