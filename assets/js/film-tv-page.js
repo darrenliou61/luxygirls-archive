@@ -17,7 +17,7 @@ function podcastCard(href,title,meta,date,image,kind){
  return '<a class="podcast-card" href="'+esc(href)+'">'+(image?'<img class="gallery-image" src="'+esc(image)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback podcast-no-cover"><span class="gallery-kind">PODCAST</span><span class="gallery-mark" title="'+esc(name)+'">'+esc(name||'Podcast')+'</span></div>')+'<div class="gallery-overlay"><h2>'+esc(title)+'</h2><small>'+esc([name,episode,date].filter(Boolean).join(' · '))+'</small></div></a>';
 }
 function renderPodcast(){
- const grid=document.getElementById('grid'),count=document.getElementById('count');
+ const grid=document.getElementById('grid');
  grid.classList.remove('archive-grid');grid.classList.add('podcast-grid');
  const guest=podcastFilter==='guest';
  document.getElementById('guest-search-tools').hidden=!guest;
@@ -26,7 +26,6 @@ function renderPodcast(){
  if(podcastFilter==='group'||podcastFilter==='member'){
   const category=podcastFilter;
   rows=podcastSeries.filter(s=>s.category===category).filter(s=>[s.title,s.titleEn,s.description].join(' ').toLocaleLowerCase().includes(query));
-  count.textContent='目前收錄 '+rows.length+(category==='group'?' 個團體節目':' 個成員節目');
   grid.innerHTML=rows.length?rows.map(series=>{
    const eps=podcastItems.filter(x=>(x.category===category)&&(x.seriesId===series.id||x.series===series.title)&&x.episode!=='節目');
    const related=eps.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
@@ -36,14 +35,12 @@ function renderPodcast(){
  }
  const direction=document.getElementById('guest-sort').value;
  rows=podcastItems.filter(x=>x.category==='guest'||x.legacyCategory==='guest').filter(x=>[x.title,x.audioTitle,x.series,x.episode,x.part,x.description].join(' ').toLocaleLowerCase().includes(query)).sort((a,b)=>{const d=String(a.date||'').localeCompare(String(b.date||''));return d?(direction==='oldest'?d:-d):String(b.episode||'').localeCompare(String(a.episode||''),undefined,{numeric:true});});
- count.textContent='目前顯示 '+rows.length+' 筆成員受訪節目紀錄';
  grid.innerHTML=rows.length?rows.map(x=>podcastCard('podcast-detail.html?id='+encodeURIComponent(x.id),x.title||x.audioTitle||'未命名單集',[x.series||'Podcast',[x.episode,x.part].filter(Boolean).join(' ')].filter(Boolean).join(' · '),x.date,podcastThumb(x),'PODCAST')).join(''):'<div class="podcast-empty">目前沒有符合此分類的紀錄。</div>';
 }
 function renderFilm(){
  const grid=document.getElementById('grid');grid.classList.remove('podcast-grid');grid.classList.add('archive-grid');
  document.getElementById('guest-search-tools').hidden=true;document.getElementById('podcast-tabs').hidden=true;
  const rows=entries.filter(x=>x.bucket===filmFilter);
- document.getElementById('count').textContent='目前收錄 '+rows.length+' 筆精彩影音紀錄';
  grid.innerHTML=rows.length?rows.map(x=>'<article class="archive-card">'+(x.image?'<img class="gallery-image" src="'+esc(x.image)+'" alt="'+esc(x.title)+'" loading="lazy" onerror="this.remove()">':'<div class="gallery-fallback"><span class="gallery-kind">'+esc(x.platform||x.kind)+'</span><span class="gallery-mark">LUXY</span></div>')+'<div class="gallery-overlay"><h2>'+esc(x.title)+'</h2><small>'+esc(x.platform||x.kind)+' · '+esc(x.date||'日期未提供')+(x.members?' · '+esc(x.members):'')+'</small></div>'+(x.url?'<a class="gallery-card-link" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer" aria-label="另開新分頁觀看：'+esc(x.title)+'">'+esc(x.title)+'</a>':'')+'</article>').join(''):'<div class="archive-empty">目前沒有符合此分類的已確認資料。</div>';
 }
 function render(){
@@ -88,7 +85,7 @@ async function load(){
   });
   const seen=new Set();entries=entries.filter(x=>{const key=(x.url||x.id||x.title||'').trim().toLowerCase();if(!key||seen.has(key))return false;seen.add(key);return true;}).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
   updatePodcastTabs();updateFilmTabs();render();
- }catch(error){console.error(error);document.getElementById('count').textContent='資料載入異常';document.getElementById('grid').innerHTML='<div class="archive-empty">精彩影音資料載入失敗，請稍後再試。</div>';}
+ }catch(error){console.error(error);document.getElementById('grid').innerHTML='<div class="archive-empty">精彩影音資料載入失敗，請稍後再試。</div>';}
 }
 document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;filmFilter=b.dataset.filter;window.LuxyIndexState.set('film-tv',filmFilter);document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();});
 document.getElementById('podcast-tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b||b.disabled)return;podcastFilter=b.dataset.filter;window.LuxyIndexState.set('podcasts',podcastFilter);document.querySelectorAll('#podcast-tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderPodcast();});
