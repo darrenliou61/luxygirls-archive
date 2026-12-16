@@ -203,6 +203,36 @@ body [data-lga-index-level="secondary"] > button{
 }
 
 
+/* Unified primary/secondary index stack spacing.
+   A secondary index is part of the primary index block: no search-era
+   margins or padding may create a gap between the two rows. */
+body .lga-page-index:has(+ .lga-page-subindex),
+body .lga-page-index:has(+ [hidden] + .podcast-tabs){
+  margin-bottom:0!important;
+}
+body .lga-page-subindex,
+body .podcast-tabs,
+body .archive-subtabs,
+body .secondary-category-index,
+body .music-subcategory-filters,
+body [data-lga-index-level="secondary"]{
+  margin-top:0!important;
+  margin-bottom:0!important;
+  padding-top:0!important;
+  padding-bottom:0!important;
+}
+body .lga-page-subindex[hidden],
+body .podcast-tabs[hidden],
+body .archive-subtabs[hidden],
+body .secondary-category-index[hidden],
+body .music-subcategory-filters[hidden],
+body [data-lga-index-level="secondary"][hidden]{
+  display:none!important;
+}
+.lga-index-spacer.lga-subindex-spacer{
+  margin:0!important;
+}
+
 /* Site-wide secondary-index contract: every direct item gets an equal Flex share. */
 body .lga-page-subindex:not([hidden]),
 body .podcast-tabs:not([hidden]),
