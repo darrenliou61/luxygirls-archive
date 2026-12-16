@@ -460,8 +460,11 @@
     "date": "2015",
     "category": "音樂作品",
     "sources": [
-      "https://www.cna.com.tw/news/amov/201911100176.aspx"
-    ]
+      "https://www.cna.com.tw/news/amov/201911100176.aspx",
+      "https://youtu.be/lWwtfa9PYlY"
+    ],
+    "videoUrl": "https://youtu.be/lWwtfa9PYlY",
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "work-nikita-02",
@@ -474,8 +477,11 @@
     "date": "2019-10-24",
     "category": "音樂作品",
     "sources": [
-      "https://www.cna.com.tw/news/amov/201911100176.aspx"
-    ]
+      "https://www.cna.com.tw/news/amov/201911100176.aspx",
+      "https://www.youtube.com/watch?v=JER-DTV1D2w"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=JER-DTV1D2w",
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "work-nikita-03",
@@ -486,7 +492,12 @@
     "type": "music",
     "creditStatus": "舒子晨個人單曲；依使用者提供資料收錄，正式發行日期及官方音源待確認。",
     "date": "2026",
-    "category": "音樂作品"
+    "category": "音樂作品",
+    "videoUrl": "https://youtu.be/8vq1eC_fM54",
+    "sources": [
+      "https://youtu.be/8vq1eC_fM54"
+    ],
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "work-ollie-01",
