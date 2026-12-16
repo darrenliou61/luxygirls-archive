@@ -2667,5 +2667,106 @@
     ],
     "verificationStatus": "已核對 Apple Podcasts 單集連結；日期依 Podcast 節目列表記載。",
     "updatedAt": "2026-12-15"
+  },
+  {
+    "id": "podcast-guest-icecream-ivanka-youtube",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "冰淇淋老師＆Ivanka PODCAST",
+    "audioTitle": "冰淇淋老師＆Ivanka PODCAST",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=SfR0WItZq5E",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/SfR0WItZq5E/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "冰淇淋老師與 Ivanka Podcast 單集封面",
+    "description": "依使用者提供的 YouTube 連結及標示收錄；節目正式標題、發布日期及訪談內容待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "aaaicek1205",
+      "ivankahua"
+    ],
+    "guestNames": [
+      "冰淇淋老師 Katrina",
+      "Ivanka"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=SfR0WItZq5E"
+    ],
+    "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "podcast-guest-icecream-katrina-youtube",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "冰淇淋老師 PODCAST",
+    "audioTitle": "冰淇淋老師 PODCAST",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=NffyFoj5pw4",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/NffyFoj5pw4/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "冰淇淋老師 Katrina Podcast 單集封面",
+    "description": "依使用者提供的 YouTube 連結及標示收錄；節目正式標題、發布日期及訪談內容待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "aaaicek1205"
+    ],
+    "guestNames": [
+      "冰淇淋老師 Katrina"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=NffyFoj5pw4"
+    ],
+    "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
+    "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "podcast-guest-zoey-youtube-fjzblplv",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "ZOEY PODCAST",
+    "audioTitle": "ZOEY PODCAST",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=fJZblpLVmhM",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/fJZblpLVmhM/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "Zoey Podcast 單集封面",
+    "description": "依使用者提供的 YouTube 連結及標示收錄；節目正式標題、發布日期及訪談內容待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "guestNames": [
+      "Zoey"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=fJZblpLVmhM"
+    ],
+    "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
+    "updatedAt": "2026-12-16"
   }
 ]
