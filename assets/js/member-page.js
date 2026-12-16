@@ -82,9 +82,8 @@ async function applyExternalSourceMetadata(){
    const api='https://api.microlink.io/?url='+encodeURIComponent(url.href)+'&meta.title=true&meta.date=true&meta.author=true&meta.publisher=true&meta.image=true&filter=title,date,author,publisher,image';
    const response=await fetch(api); if(!response.ok)return; const result=await response.json(); if(result.status!=='success'||!result.data)return;
    const data=result.data; if(data.title)heading.textContent=data.title;
-   if(card.dataset.workCategory==='Podcast'&&data.image?.url){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=data.image.url;img.alt=heading.textContent;img.loading='lazy';img.onerror=()=>img.remove();fallback.replaceWith(img);}}
+   if(card.dataset.workCategory==='Podcast'&&data.image?.url){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback&&!card.querySelector('.work-gallery-image')){const img=document.createElement('img');img.className='work-gallery-image';img.src=data.image.url;img.alt=heading.textContent;img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
    if(card.dataset.workCategory==='Podcast')return;
-   if(card.dataset.workCategory==='Podcast'&&data.image?.url){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=data.image.url;img.alt=heading.textContent;img.loading='lazy';img.onerror=()=>img.remove();fallback.replaceWith(img);}}
    const date=data.date?new Date(data.date):null; const dateText=date&&!Number.isNaN(date.getTime())?date.getFullYear()+'.'+String(date.getMonth()+1).padStart(2,'0')+'.'+String(date.getDate()).padStart(2,'0'):'';
    const sourceName=data.publisher||data.author||url.hostname.replace(/^www\\./,'');
    meta.textContent=sourceName+(dateText?' · '+dateText:' · 日期未提供');
