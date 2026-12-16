@@ -137,7 +137,19 @@ if(workFilters){
  });
  const applySubFilter=selected=>{
   selectedSubcategory=normalizeCategory(selected);
-  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  if(subFilters){
+   const showMusicSubindex=selectedCategory==="音樂作品";
+   subFilters.hidden=!showMusicSubindex;
+   // Keep the secondary index directly attached to the primary index.
+   // Explicit display control prevents shared !important index styles from
+   // making a hidden music subindex appear under unrelated categories.
+   subFilters.style.setProperty("display",showMusicSubindex?"grid":"none","important");
+   subFilters.style.setProperty("grid-template-columns","repeat(3,minmax(0,1fr))","important");
+   subFilters.style.setProperty("gap","8px","important");
+   subFilters.style.setProperty("margin","0","important");
+   subFilters.style.setProperty("overflow","visible","important");
+   subFilters.style.setProperty("width","100%","important");
+  }
   subButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
   let visibleCount=0;
   workCards.forEach(card=>{
