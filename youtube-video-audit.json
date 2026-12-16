@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T11:15:50.382Z",
+  "generatedAt": "2026-12-16T12:10:03.019Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 205,
-  "uniqueVideoCount": 204,
+  "linkedRecordCount": 214,
+  "uniqueVideoCount": 213,
   "missingVideoCount": 0,
   "records": [
     {
@@ -4408,6 +4408,250 @@
         "categoryId": "10",
         "duration": "PT4M32S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-01",
+      "recordTitle": "綠草地上的奇蹟",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "MqQAEr9Vqas",
+      "videoUrl": "https://www.youtube.com/watch?v=MqQAEr9Vqas",
+      "youtube": {
+        "title": "【MV】綠草地上的奇蹟 – Sougen no Kiseki / TPE48",
+        "description": "The official music video of Sougen no Kiseki Chinese version performed by TPE48.\n\nPerforming members:\nLin Chieh, Chiu Pin-han, Abe Maria, Chang Yu-lin, Chen Shih-ya, Tseng Shih-yu, Liu Yu-ching, Liu Jie-ming, Pan Tzu-yi, 1Wang Yi-chia, Li Jia-li, Li Cai-jie, Zhou Jia-yu, Lin Yu-hsin, Po Ling, Tung Zih-syuan, Lau Hiu-ching, Tsai Yi-jou, Lo Jui-ting, Fujii Mayu\n\nOFFICIAL SNS:\nhttps://tpe48.com/\nhttps://facebook.com/TPE48Official\nhttps://instagram.com/TPE48Official\nhttps://twitter.com/TPE48Official\nhttps://youtube.com/@TPE48Official \n\n#TPE48 #綠草地上的奇蹟 #SougennoKiseki #MV",
+        "channelTitle": "TPE48",
+        "channelId": "UCj_8t8TBMCELZMKWUfXwsqw",
+        "publishedAt": "2023-12-29T12:38:54Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT4M10S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-02",
+      "recordTitle": "看見夕陽了嗎？",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "fvRiroJlFrw",
+      "videoUrl": "https://www.youtube.com/watch?v=fvRiroJlFrw",
+      "youtube": {
+        "title": "AKB48 Team TP｜《看見夕陽了嗎？》Official MV",
+        "description": "⭐️ AKB48 Team TP 3rd Single《看見夕陽了嗎？》MV 正式公開 ⭐️\n\n當夕陽\n悄悄地沉沒晚霞一片金黃\n-\n這一天過得怎麼樣\n什麼事特別難忘\n\nAKB48 Team TP 第三張單曲《看見夕陽了嗎？》\n12/25 (三) 聖誕節 實體、數位同步發行✨\n\n數位收聽🎧\n▶️KKBOX：https://kkbox.fm/Ya4vqV\n▶️Spotify：https://spoti.fi/34TN9VJ\n▶️iTunes：https://apple.co/35UYTIO \n▶️Apple Music：https://apple.co/2Snetc8\n▶️MyMusic：https://bit.ly/2PT2rFJ\n▶️friDay音樂：https://bit.ly/2ZmUGez\n\n來電答鈴代碼📱\n🎶看見夕陽了嗎？：159088\n🎶 Only Today：159089\n🎶心型病毒：159090\n\n-中華用戶：手機直撥700→按4→輸入代碼，即可完成\n-台哥大用戶：請上音樂達人網站或手機直接803查詢下載\n-遠傳用戶：請上900來電答鈴網站或手機直接900查詢下載\n-亞太用戶：手機直撥560→按2→按6選擇快速點歌→輸入代碼，即可完成\n-台灣之星用戶：手機直撥700→按4→輸入代碼，即可完成\n\n更多第三張單曲《看見夕陽了嗎？》資訊👉 https://bit.ly/2MnWEG4\n成員初入選單曲選拔心得👉https://bit.ly/2tPbYVT\n\n今年冬天和 AKB48 Team TP 一起，給自己一個溫暖的鼓勵吧！\n#AKB48TeamTP #看見夕陽了嗎 #3rdSingle #TTP3rdSingle\n\n\n「看見夕陽了嗎？」演唱成員　★Center\n陳詩雅、曾詩羽、劉語晴、潘姿怡、劉潔明、冼迪琦、邱品涵(★)、劉曉晴、林倢、林于馨、張羽翎、周佳郁、藤井麻由、蔡亞恩、蔡伊柔、李佳俐\n\n\n◎ 看見夕陽了嗎？\n\n這一天過得怎麼樣　什麼事特別難忘\n走在回家的路上　你沒有想法\n雖然總會失望　恐怕痛苦也不惶多讓\n快樂大於悲傷或許就算還不差\n\n不願看見家人跟身旁　朋友們煩惱牽掛\n為自己放心不下　憂慮的目光\n把情緒壓抑埋藏　硬擠出了微笑說了謊\n其實你真的不必一個人假裝堅強\n\n側耳聆聽　風捎來了季節的消息\n腳邊正靜靜　鋪滿花鮮豔的絢麗\n一點一滴小小相遇　如果能加倍珍惜\n一定可以　感受到幸福溫暖的漣漪\n\n當夕陽　悄悄地沉沒晚霞一片金黃\n你遙望　背影被慢慢拉長　景色唯美得不像話\nYes！　揮一揮手今天已經要退場\n夜即將　叫一切鬆綁　重新開始閃亮\n當匆忙　低著頭趕路變成日常\n你不妨　給鏡子裡的他　大大讚揚大大鼓掌\nHey！　請仔細欣賞那張臉龐\n從不怕　努力的拍打　屬於你的翅膀\n\n應該認真或裝傻　人際關係太繁雜\n然而孤單的恐慌　更難以招架\n不論是誰都一樣　都會脆弱會陷入徬徨\n還沒投降全因為有彼此的肩膀\n\n偶爾輕易　毫不保留隨便地批評\n偶爾無意　卻忍不住任性發脾氣\n一次次誤解懷疑　一遍一遍你不停地碰壁\n仍深信　希望依然蕩漾在心底\n\n當夕陽　悄悄地沉沒晚霞一片金黃\n你遙望　細數此刻和過往　儘管淚再燙　繼續勇敢向前闖\n沿途跌跌撞撞失去的代價\n也終將　被你驕傲倔強　重新緊握在手掌\n當月高掛　昏暗不知不覺爬上了窗\n那星光　描繪出夜的形狀　彷彿一幅璀璨的畫\nHey！　等明天又升起照耀遠方\n先徜徉　好好做一場　屬於你的夢鄉\n\n當夕陽　悄悄地沉沒晚霞一片金黃\n你遙望　背影被慢慢拉長　景色唯美得不像話\nYes！　揮一揮手今天已經要退場\n夜即將　叫一切鬆綁　重新開始閃亮\n當匆忙　低著頭趕路變成日常\n你不妨　給鏡子裡的他　大大讚揚大大鼓掌\nHey！　請仔細欣賞那張臉龐\n從不怕　努力的拍打　屬於你的翅膀\n\n\n\nOT：夕陽を見ているか？ \n作詞：秋元康\n作曲：岡田実音\n編曲：高島智明\n中文詞：天樂\n製作人：陳冠甫\n和聲＆和聲編寫：潘琪妮\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：陳冠甫\n混音室：喜歡音樂錄音室\n\n總製作人：秋元康\n執行製作人：陳子鴻、寺田成昇\n專案製作人：陳冠甫、泉尭之\n-------------------------------------------------------------------------------------------\n✅鎖定更多AKB48 Team TP的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/ \n■ FB： https://bit.ly/2zT812M \n■ IG：https://bit.ly/2zT7oq2 \n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O \n■ Weibo：https://bit.ly/2u6c3RR \n-------------------------------------------------------------------------------------------",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2019-12-20T12:00:12Z",
+        "tags": [
+          "AKB48TeamTP",
+          "AKB48",
+          "TeamTP",
+          "3rdSingle",
+          "TTP3rdSingle",
+          "看見夕陽了嗎"
+        ],
+        "categoryId": "10",
+        "duration": "PT5M1S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-03",
+      "recordTitle": "嗚吼嗚吼吼",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "_RFGvw2nEJo",
+      "videoUrl": "https://www.youtube.com/watch?v=_RFGvw2nEJo",
+      "youtube": {
+        "title": "AKB48 Team TP｜《嗚吼嗚吼吼》Official MV",
+        "description": "⭐️ AKB48 Team TP 4th Single《嗚吼嗚吼吼》MV 正式公開 ⭐️\n\n嗚吼　嗚吼吼　揮舞高舉的拳　Yeah! Yeah! Yeah!\n將晦暗低迷的空氣都吹飛　Yeah! Yeah! Yeah!\n-\nAKB48 Team TP 4th Single《嗚吼嗚吼吼》實體、數位正式發行🔥\n\n數位收聽🎧\n▶️ KKBOX：https://kkbox.fm/ua5s7V\n▶️ Spotify：https://spoti.fi/3mq5sM1\n▶️ iTunes： https://apple.co/3ksJgiF\n▶️ Apple Music：https://apple.co/3ksJgiF\n▶️ MyMusic：https://bit.ly/2E6CJKS\n▶️ friDay音樂：https://bit.ly/2FN1igf\n▶️ LINE MUSIC：https://bit.ly/2H0EPgo\n▶️ QQ音乐：https://bit.ly/3hzJxhH\n▶️ 酷狗音乐：https://bit.ly/3hBxzUL\n▶️ 酷我音乐：https://bit.ly/3hEzqZ8\n▶️ 网易云音乐：https://bit.ly/33yKRwA\n\n來電答鈴代碼📱\n🎶 嗚吼嗚吼吼：159758\n🎶 奔跑吧！企鵝：159759\n🎶 哈囉CENTER：159760\n\n詳細單曲資訊👉 https://bit.ly/3m3DXYy\n成員初入選單曲選拔心得👉 https://bit.ly/3iNgKHO\n\n面對未知的挑戰，我們從不畏懼！和 AKB48 Team TP 一起嗚吼嗚吼吼💪\n#AKB48TeamTP #4thSingle #TTP4thSingle #嗚吼嗚吼吼 #UHHOUHHOHO\n\n\n《嗚吼嗚吼吼》演唱成員　★Center\n陳詩雅、劉語晴、潘姿怡、冼迪琦、邱品涵、劉曉晴、蔡亞恩、林倢、李佳俐、林于馨(★)、周佳郁、藤井麻由、柏靈、李孟純、鄭佳郁、羅瑞婷\n\n\n◎ 嗚吼嗚吼吼\n\n手牽上　手牽上　寂寞沒什麼好慌\n一直放任著沮喪　結果也不能怎樣\n你和他　他和她　各有各自的關卡\n一起奮力開懷的唱　讓熱情飆漲\n\n把傷疤　把害怕　一些不願去回想\n深呼吸從肚子一下　給氣球吃光\n眼看那　眼看那　慢慢滿滿的膨脹\n再突然拿針刺破它　享受這爆炸\n\n失落總難以言喻　可痛的不只是你\n每個人終要經歷　一道道課題\n今晚先盡興　陪我們瘋個　過癮\n\n嗚吼　嗚吼吼　吶喊到響徹天邊\n就不聽勸　不肯退　早決定不停歇\n嗚吼　嗚吼吼　揮舞高舉的拳　Yeah! Yeah! Yeah!\n將晦暗低迷的空氣都吹飛　Yeah! Yeah! Yeah!\n\n\n誰跟誰又吵了架　鬧著彆扭逞著強\n趁現在卸掉武裝　互相聊聊心裡話\n無論它　多複雜　像毛線糾纏交叉\n等理清頭緒解答　真摯會一如往常\n\n生活總難免委屈　可累的不只是你\n沿途少不了崎嶇　一波波來襲\n腦袋先關機　混亂的思緒全刪個　乾淨\n\n嗚吼　嗚吼吼　大叫到掀翻世界\n就拼命追　無所畏　繼續堅持向前\n嗚吼　嗚吼吼　腳步聲正劇烈　Yeah! Yeah! Yeah!\n微不足道的事用不著掛念　Yeah! Yeah! Yeah!\n\n嗚吼　嗚吼　嗚吼　一股感覺澎湃洶湧\n嗚吼　嗚吼　嗚吼　化作勇敢撐住夢（嗚！吼！吼！）\n嗚吼　嗚吼　嗚吼　彷彿炙焰燃燒蓬勃\n嗚吼　嗚吼　嗚吼　凝成一團火球\n\n\n嗚吼　嗚吼吼　吶喊到響徹天邊\n就不聽勸　不肯退　早決定不停歇\n嗚吼　嗚吼吼　揮舞高舉的拳　Yeah! Yeah! Yeah!\n將晦暗低迷的空氣都吹飛　Yeah! Yeah! Yeah!\n\n嗚吼　嗚吼　嗚吼　一種感覺有你有我\n嗚吼　嗚吼　嗚吼　扛起一切沉重（嗚！吼！吼！）\n嗚吼　嗚吼　嗚吼　踏得地表為之震動\n嗚吼　嗚吼　嗚吼　昂首挺胸的走\n\n\n\nOT：ウッホウッホホ\n作詞：秋元康\n作曲：Jupiter\n編曲：Funta7\n中文詞：天樂\n製作人：陳冠甫\n和聲＆和聲編寫：潘琪妮\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：陳冠甫\n混音室：喜歡音樂錄音室\n\n總製作人：秋元康\n執行製作人：陳子鴻、寺田成昇\n專案製作人：陳冠甫、泉尭之\n--------------------------------------------------------------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/ \n■ FB： https://bit.ly/2zT812M \n■ IG：https://bit.ly/2zT7oq2 \n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O \n■ TikTok：https://bit.ly/2THtIg3\n--------------------------------------------------------------------------------------------",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2020-09-17T04:00:11Z",
+        "tags": [
+          "AKB48TeamTP",
+          "AKB48",
+          "TeamTP",
+          "4thSingle",
+          "TTP4thSingle",
+          "嗚吼嗚吼吼",
+          "UHHOUHHOHO"
+        ],
+        "categoryId": "10",
+        "duration": "PT4M4S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-04",
+      "recordTitle": "奔跑吧！企鵝",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "qo90ma6MmZE",
+      "videoUrl": "https://www.youtube.com/watch?v=qo90ma6MmZE",
+      "youtube": {
+        "title": "AKB48 Team TP｜《奔跑吧！企鵝》Official MV",
+        "description": "⭐️ AKB48 Team TP 4th Single《嗚吼嗚吼吼》收錄曲 \"奔跑吧！企鵝\" Official MV 公開 ⭐️\n\nAKB48 Team TP 第四張單曲 收錄曲 ♪\n《奔跑吧！企鵝》MV 正式公開 ٩(๑•̀ω•́๑)۶\n\n陽光、海邊、腳踏車☀️\nUnit Bellflower 小企鵝可愛登場🐧✨\n《奔跑吧！企鵝》MV 刷起來 (╯✧∇✧)╯\n\n⭐️ Cast\nAKB48 Team TP - Unit Bellflower  ★Center\n劉語晴、藤井麻由、邱品涵、林倢、李佳俐、蔡伊柔 (★)、高云珏、王逸嘉、張法法、鄭妤葳、羅瑞婷、周家安\n\n數位收聽🎧\n▶️ KKBOX：https://kkbox.fm/ua5s7V\n▶️ Spotify：https://spoti.fi/3mq5sM1\n▶️ iTunes： https://apple.co/3ksJgiF\n▶️ Apple Music：https://apple.co/3ksJgiF\n▶️ MyMusic：https://bit.ly/2E6CJKS\n▶️ friDay音樂：https://bit.ly/2FN1igf\n▶️ LINE MUSIC：https://bit.ly/2H0EPgo\n▶️ QQ音乐：https://bit.ly/3hzJxhH\n▶️ 酷狗音乐：https://bit.ly/3hBxzUL\n▶️ 酷我音乐：https://bit.ly/3hEzqZ8\n▶️ 网易云音乐：https://bit.ly/33yKRwA\n⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀\n#AKB48TeamTP #4thSingle #TTP4thSingle \n#UnitBellflower #奔跑吧企鵝 #走れペンギン\n\n\n◎ 奔跑吧！企鵝\n\n想你從來沒猜過\n第一個怦然悸動\n被你擄獲　為你失措\n原本是我\n當偶然間聽說\n競爭對手大排長龍\n才害得我　陷入膠著　不敢開口\n\n要我和朋友　互鬥鬧內鬨\n我寧願言不由衷　裝迷惑\n告白的話先反鎖\n不戳破不讓誰彆扭\n就躲進人群之中\n偷偷　的守候\n\n走れ！ペンギン (奔跑吧！企鵝)\n別傻愣在那兒\n為何耽耽擱擱！\n不是也喜歡著？\n走れ！ペンギン (奔跑吧！企鵝)\n若不做下選擇\n哪裡會有轉折\n趕快出發立刻\n走れ！ペンギン (奔跑吧！企鵝)\n還傻愣在那兒\n愛只給　一等獎的角色\n相戀的規則\n請瞄準好center的資格\n\n想排擠掉某某某\n為了接近你身後\n這樣追求　這樣放縱\n不像是我\n跟大家站同一國\n聽心跳噗通噗通\n一起擔憂　一起焦灼\n似乎蠻不錯\n\n呆萌的逗留\n偌大的地球\n卻又一副抱著夢　為什麼\n知道該怎麼游泳\n該怎麼一步一步走\n但提及奔跑的念頭\n馬上沉默\n\n飛べよ！ペンギン (展翅吧！企鵝)\n別再呼呼睡著\n早屬於的可能\n差一點就記得\n飛べよ！ペンギン (展翅吧！企鵝)\n相信辦得到的\n自己都不承認\n未免太遺憾了\n飛べよ！ペンギン (展翅吧！企鵝)\n莫非完全沒轍？\n真遺忘　遙遠的那一刻\n不光曾經奔跑著\n連天空也任憑飛翔翻滾\n\n走れ！ペンギン (奔跑吧！企鵝)\n別傻愣在那兒\n為何耽耽擱擱！\n不是也喜歡著？\n走れ！ペンギン (奔跑吧！企鵝)\n若不做下選擇\n哪裡會有轉折\n趕快出發立刻\n走れ！ペンギン (奔跑吧！企鵝)\n還傻愣在那兒\n愛只給　一等獎的角色\n相戀的規則\n請瞄準好center的資格\n\n\nOT：走れ！ペンギン \n作詞：秋元康　\n作曲：織田哲郎\n製作人：陳冠甫\n編曲：野中“まさ”雄一\n中文詞：天樂\n和聲&和聲編寫：潘琪妮\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：陳冠甫\n混音室：喜歡音樂錄音室\n\n導演｜蘇聖 @ 我的檔期\n燈光器材｜貞寶\n攝影器材｜用力拍電影\n攝影師｜劉威廷\n攝影大助｜黃偉根\n攝影助理｜陳韋鈞，林禹丞\n燈光｜楊景浩 @ 車頭燈工作室\n燈光助理｜藍功民 @ 翔吉工作室\n燈光助理｜宋志威\n製片｜李婷婷\n場務｜唐偉誠\n場務｜張家瑋\n九巴｜廖桑\n--------------------------------------------------------------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/ \n■ FB： https://bit.ly/2zT812M \n■ IG：https://bit.ly/2zT7oq2 \n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O \n■ TikTok：https://bit.ly/2THtIg3\n--------------------------------------------------------------------------------------------",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2021-03-26T12:00:16Z",
+        "tags": [
+          "AKB48TeamTP",
+          "AKB48",
+          "TeamTP",
+          "4thSingle",
+          "TTP4thSingle",
+          "奔跑吧企鵝",
+          "走れペンギン",
+          "UnitBellflower"
+        ],
+        "categoryId": "10",
+        "duration": "PT4M5S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-05",
+      "recordTitle": "無根無據 Rumor",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "Wu2_TnAv3Ng",
+      "videoUrl": "https://www.youtube.com/watch?v=Wu2_TnAv3Ng",
+      "youtube": {
+        "title": "AKB48 Team TP｜《無根無據RUMOR》Official MV",
+        "description": "史上最難的舞蹈編排\n從未有過的最艱辛排練\n首席國民女團AKB48 Team TP\n初次挑戰超高難度酷帥舞曲\n第六張單曲主打歌《無根無據RUMOR》壓軸登場\n\n你印象中的我們是怎樣的呢？\n或許，一切都只是無根無據RUMOR.\n\n🎤演唱成員🎤　★Center\n劉語晴、周佳郁、藤井麻由(★)、冼迪琦、邱品涵、劉曉晴、蔡亞恩、林易沄、林倢\n李佳俐、林于馨、蔡伊柔、鄭佳郁、羅瑞婷、小山美玲、董子瑄、李采潔、周家安\n\n🎵無根無據RUMOR\n\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nCome on, let’s do it all night!\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nKeep that beat coming all night!\nI know，You know\nKeep dancing all night long\n\n不是才隔多久而已\n怎麼快認不得你\n想不到塗上唇彩頗具魅力\n會有人這麼說你…\n當初總是用髮圈緊緊\n把馬尾簡單紮起\n壓根提不了找你攀談的興趣\n乾脆的擦肩遠離\n\n日子剎那飛奔得無聲又無息\n夢想與現實的分界線逐漸模糊不清\n一整顆心（hey）一副身體（hey）全豁出去\n跳到底\n\n你所有\nRumor，Rumor，Rumor，Oh\nI heard the rumor\n請告訴我不過胡說\n若我們能夠徹夜凝視守候\n天亮是否不再困惑\n戀愛中\nRumor，Rumor，Rumor，Oh\nRumor has it that\n反正只是道聽塗說\n雖然明白沒什麼　卻忍不住煩憂\n一旦喜歡哪怕　無根無據 Rumor\n\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nCome on, let’s do it all night!\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nKeep that beat coming all night!\nI know，You know\nKeep dancing all night long\n\n印象關於你的記憶裡\n梳著齊瀏海造型\n裙襬隨風飄揚永遠雀躍不已\n常一路跑個不停\n如今連髮色也變得流行\n你談了幾場愛情\n在舞池和你交錯的瞬間撲鼻\n一陣清馨的香氣\n\n到此為止你經歷哪一些點點滴滴\n或許長大的秘密其實就是這樣的東西\n不可思議（hey）不敢相信（hey）\n美翻了你\n好絢麗\n\n像那種\nRumor，Rumor，Rumor，Oh\nPick up a rumor\n沒完沒了紛擾不休\n一枚一枚鮮紅吻痕赤裸裸\n全是你故事的段落\n所以說\nRumor，Rumor，Rumor，Oh\nMake up a rumor\n不閃不躲我來承受\n有天你會懂我　始終的執著\n管他從前以後　無根無據 Rumor\n\n你所有\nRumor，Rumor，Rumor，Oh\nI heard the rumor\n請告訴我不過胡說\n若我們能夠徹夜凝視守候\n天亮是否不再困惑\n戀愛中\nRumor，Rumor，Rumor，Oh\nRumor has it that\n反正只是道聽塗說\n雖然明白沒什麼　卻忍不住煩憂\n一旦喜歡哪怕　無根無據 Rumor\n\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nCome on, let’s do it all night!\nHey! Whazzup?\nNothing! Nothing! Nothing! Nothing!\nHey! Whazzup?\nKeep that beat coming all night!\nI know，You know\nKeep dancing all night long\n\n-----------------------------------------\n\nOT：根も葉もRumor NEMO HAMO RUMOR\n作詞：秋元康\n作曲：浦島健太、H.SHING\n編曲：今井大介、大野裕一\n中文詞：天樂\n製作人：Rbujo\n和聲＆和聲編寫：陳懷恩 YNot\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：賴威成\n混音室：喜歡音樂錄音室\n\n-----------------------------------------\n\n導演 蘇聖@我的檔期\n導演助理：李芃韻\n攝影師：體育老師/許鈞暐\n攝影大助：吳丞傑/ 李英豪\n攝影助理：劉純穎/林立哲/張哲嘉/劉得生\n燈光：楊景浩/藍功民/陳柏成/洪名洋/\n製片:李婷婷\n場務：黃正達 \n美術 ：何少民\n美術執行：羅宇真\n美術場務：許誌峯/陳崇瑜 \n電腦燈:應奇峰\nGMG:樂天小朱哥\n舞蹈團隊：IP Lockers\n林裕崇/蘇科瑋/黃培峰/陳丕穎/胡宗翰/張祐嘉/沙杰/蕭祥軒\n李虹臻/翁語婕/李哲明/許德勝/林佳儒/嚴政鈞/宋尚霖/楊沛祥\n\n舞蹈經紀：涂芸榛\n攝影器材：旋轉牧馬\n燈光器材：利達影音\n\n-----------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/\n■ FB：https://bit.ly/2zT812M\n■ IG：https://bit.ly/2zT7oq2\n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O\n■ TikTok：https://bit.ly/2THtIg3\n-----------------------------------------\n\nⓒ 2022 Muses and Nymph Entertainment Co.,Ltd. All Rights Reserved.\n\n#AKB48TeamTP #TeamTP #TTP #無根無據RUMOR #根も葉もRumor #Rumor",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2022-09-13T12:00:11Z",
+        "tags": [],
+        "categoryId": "20",
+        "duration": "PT4M35S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-06",
+      "recordTitle": "11月的腳鍊",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "UrQ7cgRhmsw",
+      "videoUrl": "https://www.youtube.com/watch?v=UrQ7cgRhmsw",
+      "youtube": {
+        "title": "AKB48 Team TP｜《11月的腳鍊》Official MV",
+        "description": "AKB48 Team TP\n第七張單曲《11月的腳鍊》\n悠然展現飄逸群美風\n\n夏日湛藍陽光下\n左踝間 閃爍著我們曾有的 約定\n\n🎤演唱成員🎤　★Center\n宮田留佳、劉語晴、潘姿怡、冼迪琦(★)、林亭莉、邱品涵、劉曉晴、蔡亞恩\n林倢、李佳俐、王逸嘉、林于馨、高云珏、小山美玲、翁彤薰、袁子筑\n\n🎵11月的腳鍊\n\nWOW WOW WOW WOW\nWOW WOW WOW Yeah！Yeah！\n\n你輕輕撥亂　翹瀏海　漫溢的微笑在周末緩緩漾開\n好久不見　有些意外　怎麼了嗎約得那麼的突然\n\n海灘小屋　人也太滿\n這季節碰面似乎一點點怪\n一直等不到印象裡　都喜歡　的熱鬆餅攤\n\n故意不自然　舉起左手　無名指上閃著燦爛的戒環\n莫非想說　又不敢　向我坦白你正談\n一場新的戀愛\n（OK！算你夠厲害！）\n\n11月的腳鍊　我對你的眷戀\n到現在還捨不得拆卸\n那是你送的紀念　屬於兩個人的秘密關～聯\n（很抱歉）\n再見了昨天　你好嗎今天\n如果他的確比我～更體貼\n是否可以不後悔　徹底放棄一切　真心祝福你們能永遠\n（我認輸撤退！）\n\nWOW WOW WOW WOW\nWOW WOW WOW Yeah！Yeah！\n\n明明多浪漫　不是應該　替你高興　卻誰都沉默下來\n彷彿在責怪　我的無奈　為什麼沒　試圖挽留你的離開\n\n收起遮陽板　堤岸的露臺\n透著玻璃窗戶眺望遠端\n這樣的天空和海　感覺就像完全失去色彩\n（Miss you！誰不算落敗？）\n\n那年的夏天　我銀白的腳鍊\n也或許是時候告～別\n你脫下鞋跑給浪追　它邊搖晃邊劃出美麗～的弧線\n（I LOVE YOU！）\n一瞬間浮現　記憶的細節\n陽光之中腳踝絢爛～的耀眼\n被你踢濺的海水　沾濕我愣住的臉　不知不覺又一陣糾結\n\n總有一天不得已\n必須好好整理關於你　的回憶\n乾脆故意　通通一併　裝箱快遞到他家去\n\n11月的腳鍊　11月的腳鍊\n左腳踝間　注定無解　遺憾的心願\n\n11月的腳鍊　我對你的眷戀\n到現在還捨不得拆卸\n那是你送的紀念　屬於兩個人的秘密關～聯\n（很抱歉）\n再見了昨天　你好嗎今天\n如果他的確比我～更體貼\n是否可以不後悔　徹底放棄一切　真心祝福你們能永遠\n\nWOW WOW WOW WOW\nWOW WOW WOW Yeah！Yeah！\nWOW WOW WOW WOW\nWOW WOW WOW Yeah！Yeah！\n\n-----------------------------------------\n\nOT：11月のアンクレット 11GATSU NO ANKLET\n作詞：秋元康\n作曲：丸谷マナブ\n編曲：APAZZI\n中文詞：天樂\n製作人：Rbujo\n和聲＆和聲編寫：潘琪妮 Penny、Rbujo\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：賴威成\n混音室：喜歡音樂錄音室\n\n-----------------------------------------\n\n導演｜蘇聖\n攝影師｜游凱迪Kedy\n製片｜李婷婷\n攝影大助｜楊家哲\n攝影助理｜丘澤杰/童冠毓/蕭仕豪\n燈光師｜李奇祥\n燈光大助｜宋兆生\n燈光助理｜陳錫銓\n燈光助理｜王建銘\n美術｜楊鈺銘\n執行美術｜陳顥元\n美術助理｜黃弘輝\n場務｜黃正達/程鎮岳/葉鍵濤\n美術場務｜余家寶/呂鴻昌\n燈光器材｜貞寶企業/阿榮影業\n攝影器材｜好好拍影業有限公司\n場務器材/搖臂｜力榮/誠 王 祥\n九巴｜廖桑車隊\n特別感謝｜交通部觀光局北海岸及觀音山國家風景區管理處\n新北市政府新聞局協助影視拍攝與發展中心\n\n-----------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/\n■ FB：https://bit.ly/2zT812M\n■ IG：https://bit.ly/2zT7oq2\n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O\n■ TikTok：https://bit.ly/2THtIg3\n-----------------------------------------\n\nⓒ 2023 Muses and Nymph Entertainment Co.,Ltd. All Rights Reserved.\n\n#AKB48TeamTP #TeamTP #TTP #11月的腳鍊 #11月のアンクレット",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2023-06-13T12:00:16Z",
+        "tags": [],
+        "categoryId": "20",
+        "duration": "PT4M36S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-07",
+      "recordTitle": "夢之路",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "XRN_wI5TvuE",
+      "videoUrl": "https://www.youtube.com/watch?v=XRN_wI5TvuE",
+      "youtube": {
+        "title": "AKB48 Team TP｜《夢之河》Official MV",
+        "description": "《夢之河》是由陳詩雅親自挑選的畢業歌曲，並邀請團內11位成員與她一起合唱，做為她獻給粉絲們最真誠的禮物，除了感謝在偶像生涯中守護著她和AKB48 Team TP的朋友們，也藉此曲向所有成員致上誠摯的感謝與祝福。\n\n🎤演唱成員🎤　★Center\n陳詩雅(★)、劉語晴、潘姿怡、冼迪琦、邱品涵、劉曉晴\n蔡亞恩、林　倢、李佳俐、林于馨、國興瑀、張羽翎\n\n🎵夢之河\n\n我在哪　這是什麼角落\n抬起頭　仰望著渴求的那枚星斗\n   \n不太懂究竟什麼時候\n就這麼一個人和大家走丟\n別惶恐任何曲折顛簸\n縱然說即將自此分手\n一直都　一直都\n恍若我們仍如昨\n依舊陪伴你左右\n   \n夢之河上飄流　小船蕩漾著餘波\n黎明前悄然靠岸停泊　當光朦朧\n展開了探索　踏出未知的遼闊\n那是我義無反顧的諾\n   \n再微弱　側耳仔細感受\n或許就能夠聽見風彼端的寄託\n   \n無論多艱辛痛苦脆弱\n肯定有誰總是默默溫暖守候\n灰濛濛濃霧深鎖之中\n點一抹照亮路的燈火\n相信我　相信我\n等穿透黑夜的盡頭\n目標在拂曉綻爍\n   \n夢之河上飄流　小船緩緩的晃動\n漸行漸遠模糊了輪廓　強忍顫抖\n不安的焦灼　\n看著你背影隱沒\n勇氣　在我胸口翻湧\n   \n揮別不捨糾結　請珍重再見\n就相約彼此重逢的那一天\n寂寞無聲蔓延 擦乾淚 堆起笑臉\n讓我好好送你這一回\n   \n夢之河上飄流　小船蕩漾著餘波\n黎明前悄然靠岸停泊　當光朦朧\n由我來破風　踏出未知的遼闊\n向前走　帶著執著\n   \n夢之河潺潺流　從過去朝我掠過\n轉眼又匆匆奔往以後　不止不休\n每個人通通　抓牢希望的船舵\n不放手　努力划向初衷\n你如果握住了夢　我會來迎接你走\n\n-----------------------------------------\n\nOT：夢の河 YUME NO KAWA\n作詞：秋元康\n作曲：杉山勝彥\n編曲：杉山勝彦・有木竜郎\n中文詞：天樂\n製作人：Rbujo\n配唱製作：南穎Fiona\n和聲＆和聲編寫：陳懷恩 YNot\n錄音師：賴威成\n錄音室：喜歡音樂錄音室\n混音師：賴威成\n混音室：喜歡音樂錄音室\n\n-----------------------------------------\n\n導演｜蘇聖SuZan@我的檔期\n導演助理｜李芃韻Pengyun Li\n\n製片｜莎賓涂 Sebine.\n執行製片｜葉信孝Aniki\n製片助理 | 阿元\n\n攝影｜體育老師 ZC ＠我的檔期\n攝大助 | 吳丞傑 Wu Cheng Jie\n攝影助理｜劉得生 De Sheng Liu、劉純穎 Liou Chun-Ying\n\n燈光師｜郭欣錡 Richard  BK\n燈光大助 | 賴威仁 Wilson\n\n剪接 Editor＆調光Colorist & 後期CFX｜蘇聖SuZan\n\n攝影器材｜旋轉牧馬有限公司 Merry Go Round Inc.\n燈光器材｜倢光工作坊\n特別感謝｜交通部觀光局日月潭國家風景區管理處、南投縣政府新聞及行政處\n\n-----------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/\n■ FB：https://bit.ly/2zT812M\n■ IG：https://bit.ly/2zT7oq2\n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O\n■ TikTok：https://bit.ly/2THtIg3\n-----------------------------------------\n\nⓒ 2022 Muses and Nymph Entertainment Co.,Ltd. All Rights Reserved.\n\n#AKB48TeamTP #TeamTP #TTP #陳詩雅 #夢之河 #夢の河",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2022-07-27T12:00:11Z",
+        "tags": [],
+        "categoryId": "20",
+        "duration": "PT4M38S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-08",
+      "recordTitle": "Go Now",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "oKYM7J8C9q0",
+      "videoUrl": "https://www.youtube.com/watch?v=oKYM7J8C9q0",
+      "youtube": {
+        "title": "AKB48 Team TP｜《Go Now》MV",
+        "description": "由成員所創作的《Go Now》\n是大家送給詩雅的驚喜禮物\n\n詩雅 畢業快樂 \n放膽去飛吧\n\n\n🎵Go Now\n\n作詞：王逸嘉、林潔心\n作曲：林潔心\n編曲： jd rome\n混音：昱儒 Lulu\n\n往下個目標的列車就即將啟動\n夕陽照射著窗口倒映著妳的溫柔\n收拾好一切行囊的妳在想什麼\n想破了頭 還是沒一個結果\n我知道妳就即將要離別\n可我就是還沒有做好準備\n因為在未來妳能飛更遠\n即使不捨還是必須說再見\n\n勇敢地向前衝 就別再回過頭\n就算有再多大雨打在妳的面孔\n要知道都在你的身後 就放心遨遊\n讓眼神堅定且閃爍\n\nSo baby can we go now? 前方燎原星火\n當櫻花飄落 就不該回首\n衝破那框架 別限制想像\n一切會輝煌\n帶上他們的愛 Go Now\n\n緩緩倒退的風景全都是經過\n獨自在座位上的你是否有些落寞\n一起在多少泥濘摔落\n你說都會過 眼眸藏有世界的寬闊\n顛簸道路成為最美意義\n能遇見你 就是最大的奇蹟\n以為能永遠躺在綠草地\n以為可以永遠唱著我愛你\n\n勇敢地向前衝 就別再回過頭\n就算有再多大雨打在妳的面孔\n要知道都在你的身後 就放心遨遊\n讓眼神堅定且閃爍\n\nSo baby can we go now? 前方燎原星火\n當櫻花飄落 就不該回首 (會聽見風的寄託)\n衝破那框架 別限制想像\n一切會輝煌\n帶上他們的愛 Go Now\n\n是呀就向前衝 就別再回過頭\n謝謝你一直用盡全力呵護著夢\n要知道都在你的身後 就放心遨遊\n讓眼神堅定且閃爍\n\nSo baby can we go now? 前方燎原星火\n當櫻花飄落 就不該回首\n放聲歌唱直到世界盡頭\n絢爛的花朵\n帶上他們的愛Go Now\n\n-----------------------------------------\n✅ 鎖定更多 AKB48 Team TP 的最新消息，請至以下網站\n■ 官方網站：https://www.akb48teamtp.com/\n■ FB：https://bit.ly/2zT812M\n■ IG：https://bit.ly/2zT7oq2\n■ YouTube：https://bit.ly/2OFTAHQ\n■ Twitter：https://bit.ly/2QRPb1O\n■ TikTok：https://bit.ly/2THtIg3\n-----------------------------------------\n\nⓒ 2022 Muses and Nymph Entertainment Co.,Ltd. All Rights Reserved.\n\n#AKB48TeamTP #TeamTP #TTP #陳詩雅 #GoNow #畢業禮物",
+        "channelTitle": "TPE48",
+        "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+        "publishedAt": "2022-08-05T10:00:29Z",
+        "tags": [],
+        "categoryId": "20",
+        "duration": "PT3M13S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-ollie-09",
+      "recordTitle": "機會的順序",
+      "recordType": "music",
+      "memberIds": [
+        "jie_ollie214"
+      ],
+      "hostIds": [],
+      "videoId": "iGXF9liOZzc",
+      "videoUrl": "https://www.youtube.com/watch?v=iGXF9liOZzc",
+      "youtube": {
+        "title": "機會的順序",
+        "description": "Provided to YouTube by 喜歡唱片股份有限公司\n\n機會的順序 · AKB48 Team TP\n\n一秒一秒約好\n\n℗ 新禧未來音樂股份有限公司\n\nReleased on: 2021-10-15\n\nComposer: 小西裕子\nLyricist: 秋元康\nLyricist: 天樂\n\nAuto-generated by YouTube.",
+        "channelTitle": "TPE48 - Topic",
+        "channelId": "UCUXnPQ1QnmZ3BlquLZ2IUgA",
+        "publishedAt": "2022-04-30T10:04:32Z",
+        "tags": [
+          "AKB48 Team TP",
+          "一秒一秒約好",
+          "機會的順序"
+        ],
+        "categoryId": "10",
+        "duration": "PT4M17S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
