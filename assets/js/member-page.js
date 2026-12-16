@@ -1,0 +1,192 @@
+const params=new URLSearchParams(location.search),handle=params.get('handle'),profile=document.getElementById('profile');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate=s=>String(s||'').replace(/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/,'$1.$2.$3');
+function englishName(display){const parts=String(display||'').trim().split(/\s+/);return parts.length>1?parts.slice(1).join(' '):'';}
+function sourceLabel(url){try{const host=new URL(url).hostname.replace(/^www\\./,'');const names={'instagram.com':'Instagram','youtube.com':'YouTube','facebook.com':'Facebook','jkforum.net':'JKF 捷克論壇','ctinews.com':'中天新聞','ettoday.net':'ETtoday','mirrormedia.mg':'鏡週刊','furuke.com':'Furuke','jvid.com':'JVID','tvbs.com.tw':'TVBS','ftvnews.com.tw':'民視新聞','nownews.com':'NOWnews 今日新聞','wdragons.com':'味全龍官方網站','justmake.tw':'Just Make'};return names[host]||host;}catch(e){return '原始來源';}}
+function formatExperienceDate(value){
+ const raw=String(value||'未註明').trim();
+ if(/^\d{4}-\d{2}-\d{2}$/.test(raw)||/^\d{4}-\d{2}$/.test(raw))return raw.replace(/-/g,'.');
+ return raw;
+}
+function cleanExperienceDescription(description,date){
+ let text=String(description||'').trim();
+ const raw=String(date||'').trim();
+ if(!raw)return text;
+ const variants=[raw,raw.replace(/-/g,'/'),raw.replace(/-/g,'.')];
+ for(const prefix of variants){
+  if(!text.startsWith(prefix))continue;
+  let rest=text.slice(prefix.length);
+  if(/^\s*[:：、-]\s*/.test(rest)){text=rest.replace(/^\s*[:：、-]\s*/,'');break;}
+ }
+ return text;
+}
+function expList(items,sources,showSources=true){
+ if(!items.length)return '<p class="empty">目前尚無已整理的公開資料。</p>';
+ return '<div class="experience-list">'+items.map(x=>{
+  const refs=showSources?(x.sourceIds||[]).map(id=>sources.find(s=>s.id===id)).filter(Boolean):[];
+  const date=formatExperienceDate(x.date);
+  const description=cleanExperienceDescription(x.description,x.date);
+  const sourceHtml=refs.length?'<div class="item-sources">'+refs.map(s=>'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">參考資料「'+esc(s.title||sourceLabel(s.url))+'」 ↗</a>').join('')+'</div>':'';
+  return '<article class="experience-item"><time class="experience-date">'+esc(date)+'</time><div class="experience-description">'+esc(description)+'</div>'+sourceHtml+'</article>';
+ }).join('')+'</div>';
+}
+function isIDanceWork(w){return String(w.programName||"").trim()==="iDance Studio"||w.id==="work-idance-zoey-2020"||/^(work-idance-zoeycho--|work-idance-cutewa555-|work-idance-nicole-teng-)/.test(String(w.id||""));}
+function workCategory(w){
+ if(isIDanceWork(w))return "舞蹈作品";
+ const map={
+  "film-tv":"影視","film":"影視","drama":"影視",
+  "mv":"MV","music-video":"MV",
+  "program":"節目","tv-show":"節目","podcast":"Podcast",
+  "photo-feature":"寫真拍攝","photoshoot":"寫真拍攝",
+  "music":"音樂作品","group-music":"音樂作品",
+  "video":"舞蹈作品","dance-video":"舞蹈作品",
+  "影視":"影視","MV":"MV","節目":"節目","Podcast":"Podcast",
+  "寫真拍攝":"寫真拍攝","寫真／圖文":"寫真拍攝",
+  "音樂作品":"音樂作品","舞蹈作品":"舞蹈作品","舞蹈／影片":"舞蹈作品","舞蹈影片":"舞蹈作品",
+  "其他作品":"其他作品"
+ };
+ return map[String(w.category||"").trim()]||map[String(w.type||"").trim()]||"其他作品";
+}
+function show(m,worksList,experiences,sources,podcasts){document.title=`${m.display}｜LuxyGirls Archive`;const photo=m.image||m.photo||m.avatar||'';const en=englishName(m.display);const zh=String(m.display||'').trim().split(/\s+/)[0]||m.display;const social=m.socials||{};const instagramUrl=typeof social.instagram==='string'&&social.instagram.trim()?social.instagram.trim():'';const links=Object.entries(social).filter(([k,v])=>k.toLowerCase()!=='instagram'&&typeof v==='string'&&v.trim()).map(([k,v])=>`<a href="${esc(v)}" target="_blank" rel="noopener">${esc(k.toUpperCase())} ↗</a>`).join('');const memberExperiences=experiences.filter(x=>x.memberId===m.handle);const personal=memberExperiences.filter(x=>x.category==='personal').sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));const group=memberExperiences.filter(x=>x.category==='group').sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));const notes=memberExperiences.filter(x=>x.category==='note');const linkedWorks=worksList.filter(w=>Array.isArray(w.memberIds)&&w.memberIds.includes(m.handle));const memberPodcasts=['acat0324'].includes(m.handle)?[]:podcasts.filter(p=>p.series!=='Luxy黑白宮'&&p.seriesEn!=='The White House'&&((p.hostIds||[]).includes(m.handle)||(p.memberIds||[]).includes(m.handle))).map(p=>({id:'work-'+p.id,title:p.title||p.audioTitle||'未命名 Podcast',memberIds:[m.handle],type:'podcast',category:'Podcast',date:p.date||'',image:p.image||'',videoUrl:p.videoUrl||'',audioUrl:p.audioUrl||'',sources:p.sources||[],podcastId:p.id,podcastRole:(p.hostIds||[]).includes(m.handle)?'主持':'參與／來賓'}));const works=[...new Map([...linkedWorks,...memberPodcasts].map(w=>[w.id,w])).values()].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));const facts=[['生日',m.birthday?m.birthday.replace('-',' / '):'尚未公開'],['身高',m.height?m.height+' cm':'尚未公開'],['團內職務',m.role||'尚未確認'],['加入時間',m.joinDate||'尚未確認'],['所屬團體',m.group||'LuxyGirls'],['資料更新',m.updatedAt||'']];const groupLinks=(m.groupIds||[]).map(id=>`<a href="./groups.html#${encodeURIComponent(id)}">${esc(id==='luxygirls'?'LuxyGirls':id)}</a>`).join('');
+profile.innerHTML=`<section class="profile-hero"><div class="portrait">${photo?`<img src="${esc(photo)}" alt="${esc(m.display)}" onerror="this.style.display='none'">`:`<div class="portrait-placeholder">${esc((m.display||'L').replace(/[^A-Za-z\u4e00-\u9fff]/g,'').slice(0,1)||'L')}</div>`}<div class="portrait-caption">LUXYGIRLS · CURRENT MEMBER</div></div><div class="intro"><div><div class="eyebrow">CURRENT MEMBER · LUXYGIRLS</div><h1>${esc(zh)}${en?` <span class="english-name-inline">${esc(en)}</span>`:''}</h1><div class="handle">${instagramUrl?`<a href="${esc(instagramUrl)}" target="_blank" rel="noopener noreferrer">@${esc(m.handle||'')} ↗</a>`:`@${esc(m.handle||'')}`}</div><p class="bio">${esc(m.bio||'人物介紹資料持續整理中，後續將依本人或官方公開資訊補充。')}</p>${links?`<div class="quick-links">${links}</div>`:'' }</div><div class="hero-foot"><span>MEMBER PROFILE</span></div></div></section><div class="signature">${esc(en||m.display)}</div>
+<section class="content-section"><div class="section-heading"><h2>基本資料</h2><span>PROFILE DETAILS</span></div><dl class="facts">${facts.map(([k,v])=>`<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>
+<section class="content-section"><div class="section-heading"><h2>個人經歷</h2><span>PERSONAL EXPERIENCE</span></div>${expList(personal,sources,false)}</section>
+<section class="content-section"><div class="section-heading"><h2>團體經歷</h2><span>GROUP EXPERIENCE</span></div>${expList(group,sources,false)}</section>${notes.length?`<section class="content-section"><div class="section-heading"><h2>資料備註</h2><span>EDITORIAL NOTES</span></div>${expList(notes,sources,false)}</section>`:''}
+<section class="content-section"><div class="section-heading"><h2>作品紀錄</h2><span>WORKS</span></div><nav class="lga-page-index work-category-filters" aria-label="作品分類"><button type="button" data-work-filter="影視">影視</button><button type="button" data-work-filter="MV">MV</button><button type="button" data-work-filter="節目">節目</button><button type="button" data-work-filter="Podcast">Podcast</button><button type="button" data-work-filter="寫真拍攝">寫真拍攝</button><button type="button" data-work-filter="音樂作品">音樂作品</button><button type="button" data-work-filter="舞蹈作品">舞蹈作品</button><button type="button" data-work-filter="其他作品">其他作品</button></nav>${m.handle==="acat0324" ? '<nav class="lga-page-subindex music-subcategory-filters" aria-label="音樂作品次分類" hidden><button type="button" data-music-subfilter="個人創作">個人創作</button><button type="button" data-music-subfilter="FEAT.">FEAT.</button><button type="button" data-music-subfilter="COVER">COVER</button></nav>' : ''}<div class="work-gallery" id="member-work-gallery">${works.map(w=>{const cat=workCategory(w);const target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');const media=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy" onerror="this.remove()">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||"")+'" data-program-name="'+esc(w.programName||"")+'" data-record-date="'+esc(w.date||"")+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(cat)+' · '+esc(w.date?fmtDate(w.date):'日期待確認')+'</small></div></a>';}).join('')}</div></section><section class="content-section"><div class="section-heading"><h2>所屬團體</h2><span>GROUP AFFILIATION</span></div><div class="group-links">${groupLinks||'<p class="empty">尚未建立團體關聯。</p>'}</div></section>
+`;async function applyYouTubeTitles(){
+ const cards=[...profile.querySelectorAll('.work-gallery-card')];
+ if(!window.LuxyYouTubeMetadata)return;
+ await Promise.all(cards.map(async card=>{
+  const link=card.getAttribute('href')||'';
+  if(!window.LuxyYouTubeMetadata.videoId(link))return;
+  const heading=card.querySelector('.work-gallery-overlay h3');
+  const meta=card.querySelector('.work-gallery-overlay small');
+  if(!heading||!meta)return;
+  const storedDate=card.dataset.recordDate||'';
+  const program=card.dataset.programName||'YouTube';
+  const result=await window.LuxyYouTubeMetadata.fetch(link);
+  if(result.title)heading.textContent=result.title;
+  const date=storedDate||result.date||'';
+  meta.textContent=program+' · '+(date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認');
+ }));
+}
+applyYouTubeTitles();
+async function applyExternalSourceMetadata(){
+ const cards=[...profile.querySelectorAll('.work-gallery-card')];
+ await Promise.all(cards.map(async card=>{
+  const link=card.getAttribute('href')||''; let url; try{url=new URL(link,location.href);}catch(error){return;}
+  if(url.hostname==='youtu.be'||url.hostname.endsWith('youtube.com')||url.hostname.endsWith('youtube-nocookie.com'))return;
+  const heading=card.querySelector('.work-gallery-overlay h3'),meta=card.querySelector('.work-gallery-overlay small'); if(!heading||!meta)return;
+  try{
+   const api='https://api.microlink.io/?url='+encodeURIComponent(url.href)+'&meta.title=true&meta.date=true&meta.author=true&meta.publisher=true&filter=title,date,author,publisher';
+   const response=await fetch(api); if(!response.ok)return; const result=await response.json(); if(result.status!=='success'||!result.data)return;
+   const data=result.data; if(data.title)heading.textContent=data.title;
+   const date=data.date?new Date(data.date):null; const dateText=date&&!Number.isNaN(date.getTime())?date.getFullYear()+'.'+String(date.getMonth()+1).padStart(2,'0')+'.'+String(date.getDate()).padStart(2,'0'):'';
+   const sourceName=data.publisher||data.author||url.hostname.replace(/^www\\./,'');
+   meta.textContent=sourceName+(dateText?' · '+dateText:' · 日期未提供');
+  }catch(error){}
+ }));
+}
+applyExternalSourceMetadata();
+
+const workFilters=profile.querySelector(".work-category-filters");
+if(workFilters){
+ const workCards=[...profile.querySelectorAll(".work-gallery-card")];
+ const gallery=profile.querySelector("#member-work-gallery");
+ const subFilters=profile.querySelector(".music-subcategory-filters");
+ let emptyNotice=profile.querySelector("#work-filter-empty");
+ if(!emptyNotice&&gallery){
+  emptyNotice=document.createElement("p");
+  emptyNotice.id="work-filter-empty";
+  emptyNotice.className="empty";
+  emptyNotice.textContent="目前尚無已整理的作品紀錄。";
+  emptyNotice.hidden=true;
+  gallery.insertAdjacentElement("afterend",emptyNotice);
+ }
+ const normalizeCategory=value=>String(value||"").normalize("NFC").trim();
+ const stateKey="lga:member-index:"+String(handle||"");
+ const readState=()=>{try{return JSON.parse(localStorage.getItem(stateKey)||"{}");}catch(error){return {};}};
+ const savedState=readState();
+ let selectedCategory="";
+ let selectedSubcategory="";
+ let restoring=true;
+ let saveFrame=0;
+ const saveState=()=>{
+  if(restoring)return;
+  try{localStorage.setItem(stateKey,JSON.stringify({category:selectedCategory,subcategory:selectedSubcategory,scrollY:window.scrollY}));}catch(error){}
+ };
+ const scheduleSave=()=>{
+  if(saveFrame)return;
+  saveFrame=requestAnimationFrame(()=>{saveFrame=0;saveState();});
+ };
+ const buttons=[...workFilters.querySelectorAll("button[data-work-filter]")];
+ const available=buttons.filter(button=>workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter)));
+ buttons.forEach(button=>{
+  const enabled=available.includes(button);
+  button.disabled=!enabled;
+  button.setAttribute("aria-disabled",String(!enabled));
+  button.title=enabled?"":"此分類目前沒有已整理的作品";
+  button.setAttribute("aria-pressed","false");
+ });
+ const subButtons=subFilters?[...subFilters.querySelectorAll("button[data-music-subfilter]")]:[];
+ subButtons.forEach(button=>{
+  const hasWorks=workCards.some(card=>normalizeCategory(card.dataset.workCategory)==="音樂作品"&&normalizeCategory(card.dataset.workSubcategory)===normalizeCategory(button.dataset.musicSubfilter));
+  button.disabled=!hasWorks;
+  button.setAttribute("aria-disabled",String(!hasWorks));
+  button.title=hasWorks?"":"此分類目前沒有已整理的作品";
+ });
+ const applySubFilter=selected=>{
+  selectedSubcategory=normalizeCategory(selected);
+  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  subButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
+  let visibleCount=0;
+  workCards.forEach(card=>{
+   const matchesPrimary=normalizeCategory(card.dataset.workCategory)===selectedCategory;
+   const matchesSub=!selectedSubcategory||normalizeCategory(card.dataset.workSubcategory)===selectedSubcategory;
+   const matches=matchesPrimary&&(!selectedSubcategory||matchesSub);
+   card.hidden=!matches;
+   card.style.display=matches?"block":"none";
+   card.setAttribute("aria-hidden",String(!matches));
+   if(matches)visibleCount++;
+  });
+  if(emptyNotice)emptyNotice.hidden=visibleCount!==0;
+  if(gallery)gallery.dataset.visibleCount=String(visibleCount);
+ };
+ const applyWorkFilter=selected=>{
+  selectedCategory=normalizeCategory(selected);
+  if(selectedCategory!=="音樂作品")selectedSubcategory="";
+  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===selectedCategory)));
+  applySubFilter(selectedCategory==="音樂作品"?selectedSubcategory:"");
+ };
+ workFilters.addEventListener("click",event=>{
+  const button=event.target.closest("button[data-work-filter]");
+  if(!button||!workFilters.contains(button)||button.disabled)return;
+  applyWorkFilter(button.dataset.workFilter);
+  saveState();
+ });
+ if(subFilters)subFilters.addEventListener("click",event=>{
+  const button=event.target.closest("button[data-music-subfilter]");
+  if(!button||!subFilters.contains(button))return;
+  applySubFilter(button.dataset.musicSubfilter);
+  saveState();
+ });
+ const initialButton=available.find(button=>normalizeCategory(button.dataset.workFilter)===normalizeCategory(savedState.category))||available[0];
+ if(initialButton){
+  selectedSubcategory=normalizeCategory(savedState.subcategory);
+  if(!subButtons.some(button=>normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory))selectedSubcategory="";
+  applyWorkFilter(initialButton.dataset.workFilter);
+ }else if(emptyNotice)emptyNotice.hidden=false;
+ if(savedState.category&&Number.isFinite(Number(savedState.scrollY))){
+  const targetY=Math.max(0,Number(savedState.scrollY));
+  const restore=()=>{
+   window.scrollTo(0,targetY);
+   requestAnimationFrame(()=>{window.scrollTo(0,targetY);restoring=false;});
+  };
+  requestAnimationFrame(()=>requestAnimationFrame(restore));
+ }else{restoring=false;}
+ window.addEventListener("scroll",scheduleSave,{passive:true});
+ window.addEventListener("pagehide",saveState);
+}
+}
+if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}},{path:'./experiences.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./sources.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./podcasts.json',options:{expected:'array'}}]).then(([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}show(m,works,experiences,sources,podcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
