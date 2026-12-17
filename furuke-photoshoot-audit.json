@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T01:16:55.770Z",
-  "purpose": "Dynamic review-only audit of every FURUKE source URL found in works.json. Extracted metadata is not written back to works.json.",
+  "generatedAt": "2026-12-17T01:23:57.018Z",
+  "purpose": "Dynamically scan every FURUKE source and sync metadata only when all fields are successfully extracted and unambiguous.",
   "source": "FURUKE Open Graph",
   "selection": {
     "worksScanned": 191,
@@ -12,6 +12,13 @@
     "title": "og:title; remove only the leading 'Furuke |' prefix.",
     "cover": "og:image; preserve the complete content URL exactly.",
     "date": "article:published_time / og:published_time / datePublished, then JSON-LD, time[datetime], visible date."
+  },
+  "sync": {
+    "updated": 0,
+    "unchanged": 4,
+    "skippedIncomplete": 0,
+    "skippedAmbiguous": 0,
+    "skippedMissingRecord": 0
   },
   "recordCount": 4,
   "completeCount": 4,
@@ -39,7 +46,8 @@
         "cover": "extracted"
       },
       "status": "complete-needs-review",
-      "error": ""
+      "error": "",
+      "syncStatus": "unchanged"
     },
     {
       "recordId": "work-shirley-photoshoot-02",
@@ -63,7 +71,8 @@
         "cover": "extracted"
       },
       "status": "complete-needs-review",
-      "error": ""
+      "error": "",
+      "syncStatus": "unchanged"
     },
     {
       "recordId": "work-shirley-photoshoot-03",
@@ -87,7 +96,8 @@
         "cover": "extracted"
       },
       "status": "complete-needs-review",
-      "error": ""
+      "error": "",
+      "syncStatus": "unchanged"
     },
     {
       "recordId": "work-shirley-photoshoot-04",
@@ -111,7 +121,8 @@
         "cover": "extracted"
       },
       "status": "complete-needs-review",
-      "error": ""
+      "error": "",
+      "syncStatus": "unchanged"
     }
   ]
 }
