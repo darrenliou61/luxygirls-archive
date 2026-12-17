@@ -626,3 +626,8 @@
 - 欄位缺漏、擷取失敗、同一作品多來源 metadata 不一致或對應作品不存在時，保留原資料並記錄略過狀態；不會以空值覆蓋。
 - 更新紀錄的 `updatedAt`，保留來源網址與其他作品欄位；外部 FURUKE CDN 圖片仍以原始網址引用。
 - Workflow 同步提交 `works.json` 與稽核報告，並排除 Actions bot 自身 push 事件以避免循環。
+
+## 2026-12-17｜幻晞六筆 Dcard 寫真封面補齊
+- 依各篇 Dcard 文章網址與使用者逐筆整理的文章／封面對應，補齊 `work-xixi-photoshoot-01` 至 `-06` 六筆作品的 `image`。
+- 統一採用各篇原始 HTML `imageSrcSet` 的高解析度 `1280.webp`，保留 `sources`、作品標題、日期及其他欄位；不依圖片清單順序猜測配對。
+- Dcard 伺服器端自動擷取仍受 HTTP 403 限制；本次六筆封面是依已確認的文章對應資料寫入，不能將此結果誤認為 GitHub Actions 已能自動讀取 Dcard。
