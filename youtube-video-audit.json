@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T06:56:07.500Z",
+  "generatedAt": "2026-12-17T07:01:24.540Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 245,
-  "uniqueVideoCount": 232,
+  "linkedRecordCount": 246,
+  "uniqueVideoCount": 233,
   "missingVideoCount": 0,
   "records": [
     {
@@ -2242,6 +2242,44 @@
         "categoryId": "24",
         "duration": "PT37M44S",
         "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-clara-program-c1CFPEa3uo4",
+      "recordTitle": "節目影片",
+      "recordType": "program",
+      "memberIds": [
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "c1CFPEa3uo4",
+      "videoUrl": "https://www.youtube.com/watch?v=c1CFPEa3uo4",
+      "youtube": {
+        "title": "【綜藝大集合】瓜哥挖洞給自己跳跪地求饒！？堵住所有道路全軍覆沒？阿翔被瓜哥打飛一點都不尊師重道 ！？顏佑庭把Mika壓進水裡！？  雲林麥寮 2025.9.14",
+        "description": "主持人：#胡瓜 #阿翔 #籃籃 #郭忠祐 #賴慧如 \n本集來賓：#洪毛 #佩德羅 #顏佑庭 #唐彥景 #UNA #劉心語 #Mika #塵疑雲 #Clara\n\n00:00:00 精彩搶先看\n00:10:25 人體保齡球 －洪毛+阿翔+劉心語+UNA+顏佑庭+Mika+郭忠祐+塵疑雲+Clara+唐彥景\n00:18:58 跪地球饒 －胡瓜+洪毛+佩德羅+顏佑庭+唐彥景+劉心語+Mika\n00:30:26 要在衣起嗎 －佩德羅\n00:31:20 要在衣起嗎 －洪毛\n00:33:43 要在衣起嗎 －胡瓜\n00:37:49 超級盪力士 －籃籃+郭忠祐\n00:45:40 超級盪力士 －Una+唐彥景\n00:49:22 超級盪力士 －Clara+顏佑庭\n00:55:20 踢出一片天 －塵疑雲\n00:56:54 踢出一片天 －劉心語\n00:58:52 踢出一片天 －籃籃 \n01:00:47 踢出一片天 －佩德羅\n01:01:48 踢出一片天 －郭忠祐\n01:02:42 頭捶加碼賽 －顏佑庭\n01:03:24 頭捶加碼賽 －佩德羅\n01:08:19 雙雙對對站起來 －郭忠祐+Una\n01:10:26 雙雙對對站起來 －阿翔+劉心語\n01:13:00 雙雙對對站起來 －洪毛+塵疑雲\n01:19:30 雙雙對對站起來 －Mika+顏佑庭\n\n\n以上節目由安美諾美白修護霜冠名贊助播出\n\n❣️5週讓妳好看！ #安美諾美白修護霜\n✔美白✔淡斑✔撫紋✔保濕✔抗老\n❣️全館優惠詳情：https://amiino.vip/x1wN9\n\n\n🔶《綜藝大集合 正片》\n【週一 12：15】https://youtube.com/playlist?list=PLi0ZZWlxtL4HAiQjwZ6djimZBm7uW8jOf\n🔶《大集合精華》\n【週四 19：00】https://youtube.com/playlist?list=PLi0ZZWlxtL4EtB60wFzSwvKnLSjauwzJe\n\n#綜藝大集合 #zhongyidajihe #综艺大集合 #综艺大集会 #大集合",
+        "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+        "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+        "publishedAt": "2025-09-15T04:15:03Z",
+        "tags": [
+          "胡瓜",
+          "阿翔",
+          "籃籃",
+          "郭忠祐",
+          "賴慧如",
+          "米威",
+          "Eason",
+          "阿本",
+          "曾芑豪",
+          "妖嬌",
+          "宜芳",
+          "塵疑雲",
+          "小Call"
+        ],
+        "categoryId": "24",
+        "duration": "PT1H22M59S",
+        "defaultLanguage": "zh-TW",
         "liveBroadcastContent": "none"
       }
     },
