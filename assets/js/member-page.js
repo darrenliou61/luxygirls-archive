@@ -101,6 +101,15 @@ if(workFilters){
  const workCards=[...profile.querySelectorAll(".work-gallery-card")];
  const gallery=profile.querySelector("#member-work-gallery");
  const subFilters=profile.querySelector(".music-subcategory-filters");
+ let cuteWaSubFilters=null;
+ if(handle==="cutewa555"){
+  cuteWaSubFilters=document.createElement("nav");
+  cuteWaSubFilters.className="lga-page-index cute-wa-subcategory-filters";
+  cuteWaSubFilters.setAttribute("aria-label","其他作品次分類");
+  cuteWaSubFilters.hidden=true;
+  cuteWaSubFilters.innerHTML='<button type="button" data-work-subfilter="專訪">專訪</button><button type="button" data-work-subfilter="小龍女嗨賴">小龍女嗨賴</button>';
+  workFilters.insertAdjacentElement("afterend",cuteWaSubFilters);
+ }
  let emptyNotice=profile.querySelector("#work-filter-empty");
  if(!emptyNotice&&gallery){
   emptyNotice=document.createElement("p");
@@ -135,20 +144,26 @@ if(workFilters){
   button.title=enabled?"":"此分類目前沒有已整理的作品";
   button.setAttribute("aria-pressed","false");
  });
- const subButtons=subFilters?[...subFilters.querySelectorAll("button[data-music-subfilter]")]:[];
- subButtons.forEach(button=>{
+ const musicSubButtons=subFilters?[...subFilters.querySelectorAll("button[data-music-subfilter]")]:[];
+ const cuteWaSubButtons=cuteWaSubFilters?[...cuteWaSubFilters.querySelectorAll("button[data-work-subfilter]")]:[];
+ const subButtons=[...musicSubButtons,...cuteWaSubButtons];
+ musicSubButtons.forEach(button=>{
   const hasWorks=workCards.some(card=>normalizeCategory(card.dataset.workCategory)==="音樂作品"&&normalizeCategory(card.dataset.workSubcategory)===normalizeCategory(button.dataset.musicSubfilter));
   button.disabled=!hasWorks;
   button.setAttribute("aria-disabled",String(!hasWorks));
   button.title=hasWorks?"":"此分類目前沒有已整理的作品";
  });
+ cuteWaSubButtons.forEach(button=>{
+  button.disabled=false;
+  button.setAttribute("aria-disabled","false");
+  button.title="次分類已建立，作品待補充";
+ });
  const applySubFilter=selected=>{
   selectedSubcategory=normalizeCategory(selected);
-  if(subFilters){
-   const showMusicSubindex=selectedCategory==="音樂作品";
-   subFilters.hidden=!showMusicSubindex;
-  }
-  subButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
+  if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  if(cuteWaSubFilters)cuteWaSubFilters.hidden=selectedCategory!=="其他作品";
+  musicSubButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory)));
+  cuteWaSubButtons.forEach(button=>button.setAttribute("aria-pressed",String(normalizeCategory(button.dataset.workSubfilter)===selectedSubcategory)));
   let visibleCount=0;
   workCards.forEach(card=>{
    const matchesPrimary=normalizeCategory(card.dataset.workCategory)===selectedCategory;
@@ -166,8 +181,9 @@ if(workFilters){
   selectedCategory=normalizeCategory(selected);
   if(selectedCategory!=="音樂作品")selectedSubcategory="";
   if(subFilters)subFilters.hidden=selectedCategory!=="音樂作品";
+  if(cuteWaSubFilters)cuteWaSubFilters.hidden=selectedCategory!=="其他作品";
   buttons.forEach(button=>button.setAttribute("aria-pressed",String(!button.disabled&&normalizeCategory(button.dataset.workFilter)===selectedCategory)));
-  applySubFilter(selectedCategory==="音樂作品"?selectedSubcategory:"");
+  applySubFilter((selectedCategory==="音樂作品"||selectedCategory==="其他作品")?selectedSubcategory:"");
  };
  workFilters.addEventListener("click",event=>{
   const button=event.target.closest("button[data-work-filter]");
@@ -181,10 +197,16 @@ if(workFilters){
   applySubFilter(button.dataset.musicSubfilter);
   saveState();
  });
+ if(cuteWaSubFilters)cuteWaSubFilters.addEventListener("click",event=>{
+  const button=event.target.closest("button[data-work-subfilter]");
+  if(!button||!cuteWaSubFilters.contains(button))return;
+  applySubFilter(button.dataset.workSubfilter);
+  saveState();
+ });
  const initialButton=available.find(button=>normalizeCategory(button.dataset.workFilter)===normalizeCategory(savedState.category))||available[0];
  if(initialButton){
   selectedSubcategory=normalizeCategory(savedState.subcategory);
-  if(!subButtons.some(button=>normalizeCategory(button.dataset.musicSubfilter)===selectedSubcategory))selectedSubcategory="";
+  if(!subButtons.some(button=>normalizeCategory(button.dataset.musicSubfilter||button.dataset.workSubfilter)===selectedSubcategory))selectedSubcategory="";
   applyWorkFilter(initialButton.dataset.workFilter);
  }else if(emptyNotice)emptyNotice.hidden=false;
  if(savedState.category&&Number.isFinite(Number(savedState.scrollY))){
