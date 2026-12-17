@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-17T01:56:32.569Z",
-  "purpose": "Scan all Dcard source URLs and sync verified og:image covers only.",
-  "rule": "Use exact og:image content URL only when host is megapx-assets.dcard.tw and path matches /images/<UUID>/1280.jpeg.",
+  "generatedAt": "2026-12-17T03:17:25.138Z",
+  "purpose": "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
+  "rule": "Prefer preload imageSrcSet, then Open Graph/Twitter metadata, image src/srcset/data attributes, then any embedded matching Dcard CDN URL. Prefer 1280.webp; validate the image URL before syncing.",
+  "articleAccess": "Article HTML retrieval is independent of image URL parsing and may fail with HTTP 403.",
   "selection": {
     "worksScanned": 191,
     "dcardSourceCount": 6,
@@ -16,7 +17,7 @@
   },
   "recordCount": 6,
   "completeCount": 0,
-  "failedCount": 6,
+  "articleFetchFailedCount": 6,
   "records": [
     {
       "recordId": "work-xixi-photoshoot-01",
@@ -24,10 +25,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238507820",
-      "currentImage": "",
+      "currentImage": "https://megapx-assets.dcard.tw/images/7a0082da-25fe-42e1-9ab9-b7a7ed4584cb/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-02",
@@ -35,10 +37,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/239079698",
-      "currentImage": "https://megapx-assets.dcard.tw/images/0ccb8cbd-7bdb-424a-bc6d-953992326717/1280.jpeg",
+      "currentImage": "https://megapx-assets.dcard.tw/images/0ccb8cbd-7bdb-424a-bc6d-953992326717/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-03",
@@ -46,10 +49,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/239176145",
-      "currentImage": "https://megapx-assets.dcard.tw/images/5b321a5d-25f3-4b85-ab6d-4b9c2f99cd37/1280.jpeg",
+      "currentImage": "https://megapx-assets.dcard.tw/images/5b321a5d-25f3-4b85-ab6d-4b9c2f99cd37/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-04",
@@ -57,10 +61,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238876080",
-      "currentImage": "",
+      "currentImage": "https://megapx-assets.dcard.tw/images/0f628616-8a5a-4463-9973-64e825476a7c/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-05",
@@ -68,10 +73,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238744668",
-      "currentImage": "https://megapx-assets.dcard.tw/images/f2a9d07e-53f5-4ad8-9800-349e7db0be85/1280.jpeg",
+      "currentImage": "https://megapx-assets.dcard.tw/images/f2a9d07e-53f5-4ad8-9800-349e7db0be85/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-06",
@@ -79,10 +85,11 @@
         "xixi.0118"
       ],
       "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238425459",
-      "currentImage": "",
+      "currentImage": "https://megapx-assets.dcard.tw/images/da018bda-7d25-4991-a083-2ff3104ea764/1280.webp",
+      "candidates": [],
       "extractedCover": "",
-      "status": "fetch-failed",
-      "error": "HTTP 403"
+      "status": "article-fetch-failed",
+      "error": "article HTTP 403"
     }
   ]
 }
