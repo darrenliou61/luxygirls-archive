@@ -205,3 +205,10 @@ python -m http.server 8000
 - 封面直接讀取 `og:image`，不再以頁面中任意第一張 `<img>` 取代。
 - 日期依序讀取發布時間 metadata、JSON-LD、`time[datetime]` 及頁面可見日期；無法辨識時保留空值並標示缺漏。
 - 擷取結果只寫入 `furuke-photoshoot-audit.json` 供人工核對，不會自動覆蓋 `works.json`。此階段只驗證四筆樣本，不代表已通過全面導入。
+
+
+## 2026-12-17｜FURUKE metadata 全作品來源自動掃描
+- `scripts/audit-furuke-photoshoots.mjs` 改為每次讀取完整 `works.json`，逐筆掃描所有 `sources` 網址；主網域 `furuke.com`、`www.furuke.com` 及其子網域均自動納入，不再使用固定作品 ID。
+- 每一個符合條件的 FURUKE 來源網址各自擷取 `og:title`、`og:image` 及發布日期；圖片路徑與檔名完全動態讀取，不限制 CDN 資料夾或雜湊格式。
+- 稽核報告 `furuke-photoshoot-audit.json` 記錄掃描作品數、FURUKE 來源數、唯一網址數、擷取結果及缺漏／失敗狀態。
+- 維持 review-only：只產生稽核報告，不自動覆寫 `works.json`；圖片仍使用 FURUKE 外部 CDN，不下載至網站。
