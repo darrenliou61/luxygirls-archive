@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:09:49.670Z",
+  "generatedAt": "2026-12-17T07:19:22.405Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 248,
-  "uniqueVideoCount": 235,
+  "linkedRecordCount": 250,
+  "uniqueVideoCount": 237,
   "missingVideoCount": 0,
   "records": [
     {
@@ -5379,6 +5379,57 @@
         "categoryId": "10",
         "duration": "PT4M32S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-natalia-program-E47MF1EhvY0",
+      "recordTitle": "節目影片",
+      "recordType": "program",
+      "memberIds": [
+        "natali.manikhina"
+      ],
+      "hostIds": [],
+      "videoId": "E47MF1EhvY0",
+      "videoUrl": "https://www.youtube.com/watch?v=E47MF1EhvY0",
+      "youtube": {
+        "title": "《俄國人間芭比在台引起旋風》 Luxy Girl From Russia",
+        "description": "不要鬧粉絲團: https://goo.gl/YGbHmr​​\n請訂閱不要鬧: https://goo.gl/5Yx5cE​​\n訂閱第二頻道: https://goo.gl/KZ1QU1​​\nNatalia IG: https://bit.ly/3LfqIDd\nLuxy Girls IG: https://bit.ly/3mJUS7i\nLuxy Girls YT: https://bit.ly/3l3aTVx",
+        "channelTitle": "Stopkiddinstudio",
+        "channelId": "UCBgdVDkSsiPBVop4-Ms0ihQ",
+        "publishedAt": "2023-03-12T13:00:15Z",
+        "tags": [
+          "stopkiddinstudio",
+          "stopkiddin playground"
+        ],
+        "categoryId": "19",
+        "duration": "PT1M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-natalia-program-HL2k-6oapo4",
+      "recordTitle": "節目影片",
+      "recordType": "program",
+      "memberIds": [
+        "natali.manikhina"
+      ],
+      "hostIds": [],
+      "videoId": "HL2k-6oapo4",
+      "videoUrl": "https://www.youtube.com/watch?v=HL2k-6oapo4",
+      "youtube": {
+        "title": "外國人在台灣#1｜跟Luxy Girls的俄羅斯美女Natalia過一天！",
+        "description": "我一直很好奇其他外國人在台灣每天都幹嘛？他們在這裡有什麼樣的生活？如果你們也想知道，那你們找到了最適合的影片🎉。從這個影片開始【外國人在台灣】的series! 會給大家看不同國家的人、他們的工作、生活、愛好等所以我們一起來看看這些外國人在台灣到底過的爽嗎？\n🔥記得訂閱這個頻道就可以一起看我的series🔥\n我的Instagram account: https://www.instagram.com/mashafrtkv/",
+        "channelTitle": "Hi,我是Masha",
+        "channelId": "UCMnaia5IiCH5r7H1RRusm-A",
+        "publishedAt": "2023-08-02T12:00:21Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT8M4S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
