@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:48:28.338Z",
+  "generatedAt": "2026-12-17T12:42:36.721Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 260,
-  "uniqueVideoCount": 247,
+  "linkedRecordCount": 286,
+  "uniqueVideoCount": 273,
   "missingVideoCount": 0,
   "records": [
     {
@@ -5464,6 +5464,808 @@
         "categoryId": "22",
         "duration": "PT38M28S",
         "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-2I8AwtpO0DQ",
+      "recordTitle": "愷琪舞蹈作品 20",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "2I8AwtpO0DQ",
+      "videoUrl": "https://www.youtube.com/watch?v=2I8AwtpO0DQ",
+      "youtube": {
+        "title": "[1998 KPOP IN PUBLIC] NewJeans (뉴진스) - ‘Ditto (BanHeesoo Ver.)’Dance cover by Peachü from Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nHanni - 邵奕玫 米米 MIMI SHAO（ https://instagram.com/0925_mi?igshid=YmMyMTA2M2Y= )\nHaerin - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=YmMyMTA2M2Y= )\nHyein - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nDanielle - 書蘊 Shuyun ( https://instagram.com/shuuuyun_1025 )\nMinji - 心心 Judy  ( https://instagram.com/yuoxin )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ 📹 ］\nAPPLE (https://instagram.com/apple_no_o0ppa?igshid=YmMyMTA2M2Y=)\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #Newjeans #Ditto #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-04-10T12:00:11Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M34S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-6YhT9zvfBkA",
+      "recordTitle": "愷琪舞蹈作品 24",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "6YhT9zvfBkA",
+      "videoUrl": "https://www.youtube.com/watch?v=6YhT9zvfBkA",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] TWICE (트와이스) - ‘Talk that Talk’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nNayeon - 心心 Judy ( https://instagram.com/yuoxin )\nTzuyu - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nJihyo - 楊楊 Yyang ( https://instagram.com/yn.ag_ )\nMomo - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nDahyun - 書蘊 Shuyun ( https://instagram.com/shuuuyun_1025 )\nSana - 田田 Bujon ( https://instagram.com/bujon__ )\nMina - Alissa ( https://instagram.com/lyalisssa )\n\n[ Special Thanks ]\nJeongyeon - 妞妞 Naomi ( https://www.instagram.com/naomi_9018 )\nChaeyoung - Karen ( https://instagram.com/dodo____yi )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #TWICE #트와이스 #TalkthatTalk #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2022-11-02T12:00:10Z",
+        "tags": [
+          "KPOP IN PUBLIC",
+          "TWICE",
+          "트와이스",
+          "Talk that Talk dance cover",
+          "Talk that Talk cover",
+          "Talk that Talk taiwan dance cover",
+          "twice dance cover",
+          "Talk that Talk taiwan",
+          "Talk that Talk taiwan dance",
+          "Talk that Talk",
+          "Nayeon",
+          "Peachü dance cover",
+          "Peachü taiwan",
+          "kpop dance cover",
+          "Talk that Talk IN PUBLIC",
+          "so dream",
+          "dazzling",
+          "keyme",
+          "zoomin",
+          "peachu cover",
+          "peachu"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M6S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-7sk1SwxpAX4",
+      "recordTitle": "愷琪舞蹈作品 22",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "7sk1SwxpAX4",
+      "videoUrl": "https://www.youtube.com/watch?v=7sk1SwxpAX4",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] NewJeans (뉴진스) - ‘OMG’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nHaerin - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928 )\nMinji - 心心 Judy ( https://instagram.com/yuoxin )\nDanielle - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nHyein - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nHanni - 田田 Bujon ( https://instagram.com/bujon__ )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #Newjeans #OMG #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-02-06T10:00:07Z",
+        "tags": [
+          "[KPOP IN PUBLIC",
+          "NewJeans omg cover",
+          "뉴진스",
+          "omg cover",
+          "NewJeans omg",
+          "NewJeans cover",
+          "hype boy",
+          "dance cover",
+          "kpop dance cover",
+          "kpop",
+          "kpop cover",
+          "hanni",
+          "haerin",
+          "peachu",
+          "peachu dance cover",
+          "omg"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M52S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-7yS1pcbv3N0",
+      "recordTitle": "愷琪舞蹈作品 08",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "7yS1pcbv3N0",
+      "videoUrl": "https://www.youtube.com/watch?v=7yS1pcbv3N0",
+      "youtube": {
+        "title": "[DANCE IN PUBLIC] PiXXiE - ‘TOXIQUE’ Dance Cover By Peachü 🍑 From Taiwan #พิกซี่ @PiXXiE_official",
+        "description": "Hello!! I Peach you. We are Peachü🍑 Peachyou COVER\n \n[ Members ]\nMabelz - Alissa ( https://www.instagram.com/lyalisssa)\nIngkho - 愷琪 Kaiqi ( https://www.instagram.com/_kaiqi29_)\nPimma - 楊楊 Yang（https://www.instagram.com/yn2gii）\n\n[ Follow Us! ]\nInstagram : say_peachu （https://www.instagram.com/say_peachu）\nTikTok : say_peachu (https://www.tiktok.com/@say_peachu)\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#PiXXiE #พิกซี่ #TOXIQUE #PiXXiE_TOXIQUE #Mabelz #Pimma #Ingkho #TPOP #THAI #THAIPOP #thailand \n\n[THAI/ROM/ENG] PiXXiE - ไม่ได้ก็ไม่เอา (Whatever) feat. Zom marie [LYRICS]\nอิงโกะกับภารกิจเกสต์สุดพิเศษใน \"GULF Eternal Fancon\nPiXXiE - FEAT | OFFICIAL M/V\nPiXXiE - ไม่ได้ก็ไม่เอา (Whatever) feat. Zom Marie | Visualizer Video\n#PiXXiE #ไม่ได้ก็ไม่เอา\n#PiXXiE_BLOOM\nPiXXiE - DEJAYOU | OFFICIAL M/V\nPiXXiE - HUH? | OFFICIAL M/V\n\nPEACHU",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2025-06-19T12:00:06Z",
+        "tags": [
+          "pixxie mabelz",
+          "PIXXIE",
+          "PiXXiE",
+          "TOXIQUE",
+          "Pixxie Ingkho",
+          "pixxie pimma",
+          "พิกซี่",
+          "TPOP",
+          "THAI",
+          "THAIPOP",
+          "thailand",
+          "PEACHU",
+          "Peachyou COVER"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M23S",
+        "defaultLanguage": "th",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-B7aRSMS2Ygg",
+      "recordTitle": "愷琪舞蹈作品 16",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "B7aRSMS2Ygg",
+      "videoUrl": "https://www.youtube.com/watch?v=B7aRSMS2Ygg",
+      "youtube": {
+        "title": "[Kpop in Public] IVE Fan Concert in Taipei - 'Kitsch' dance cover by Peachü from Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nRei - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?i... )\nLiz - 心心 Judy ( https://instagram.com/yuoxin )\nGaeul - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nLeeseo - 田田 Bujon ( https://instagram.com/bujon__ )\nWonyoung - 楊楊 Yyang ( https://instagram.com/yn.ag_ )\nYujin - 筱雯 Melody ( https://instagram.com/cx_moon_ )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #IVE #아이브 # 키치 #kitsch #アイヴ #iveconcert #dancecover #Peachü #taiwandancecover #taiwan #taipei",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-06-28T10:00:10Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M32S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-C4C6SL3ZAMs",
+      "recordTitle": "愷琪舞蹈作品 13",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "C4C6SL3ZAMs",
+      "videoUrl": "https://www.youtube.com/watch?v=C4C6SL3ZAMs",
+      "youtube": {
+        "title": "[Kpop in Public | ONE TAKE] BABYMONSTER (베이비몬스터)- ‘2NE1 Mash Up’ dance cover by Peachü from Taiwan",
+        "description": "Hello!! I peach you. We are Peachü 🍑 \n\n#kpopinpublic #dancecover #babymonster #2ne1 \n\n[Members]\n\nPharita —田田 Bujon ( https://instagram.com/bujon__?igshid=MzRlODBiNWFlZA== )\n\nRuka —采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=MjEwN2IyYWYwYw== )\n\nAhyeon —愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n\n Haram —筱雯 Melody ( https://instagram.com/cx_moon_ )\n\nRora - 心心 Xin Xin ( https://instagram.com/yuoxin )\n\nAsa — Alissa ( https://instagram.com/lyalisssssssa?igshid=MzRlODBiNWFlZA== )\n\n[ Special Thanks ]\nChiquita — Mona ( https://instagram.com/liz_shiun?igshid=MzRlODBiNWFlZA== )\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]\nDM or Email\ntobeapeachu@gmail.com\n\n#kpopinpublic #dancecover #babymonster #2ne1mashup #iamthebest  #fire  #yg  #ruka #ahyeon #chiquita #asa #haram  #pharita #rora #taiwan #taipei #kpop",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-08-29T10:00:07Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT2M41S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-CX5tI6MAZ4E",
+      "recordTitle": "愷琪舞蹈作品 25",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "CX5tI6MAZ4E",
+      "videoUrl": "https://www.youtube.com/watch?v=CX5tI6MAZ4E",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] NMIXX (엔믹스) - ‘DICE’ Dance Cover By Peachü From Taiwan Feat. CLASSIC",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nJiwoo - 心心 Judy ( https://instagram.com/yuoxin )\nBae - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nKyujin - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nHaewon - 肉瑄 RX ( https://instagram.com/_kbbn_12 )\n\n[ Special Thanks ]\nJinni - 勻榕 Yoon ( https://www.instagram.com/yoon__0717 )\nLily - 一七 Katherine ( https://www.instagram.com/ichin.17 )\nSullyoon - 璨瑢 Tsan ( https://www.instagram.com/tsan_818 )\nFrom CLASSIC\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n[ 📷 ]\nEric ( https://www.instagram.com/rja.lee/ )\n難有視角影像工作室 ( https://www.instagram.com/hard.angle.studio )\n\n#KPOPINPUBLIC #nmixx #엔믹스 #dice #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2022-10-16T10:00:16Z",
+        "tags": [
+          "NMIXX",
+          "DICE dance cover",
+          "dice taiwan dance cover",
+          "dice cover",
+          "dice dance",
+          "dice",
+          "nmixx cover",
+          "nmixx taiwan cover",
+          "jyp",
+          "[KPOP IN PUBLIC",
+          "nmixx cover taiwan",
+          "kpop dance cover taiwan",
+          "peachu",
+          "Peachü dance cover",
+          "Peachü dance crew",
+          "Peachü",
+          "dice cover taiwan",
+          "엔믹스",
+          "so dream",
+          "classic"
+        ],
+        "categoryId": "22",
+        "duration": "PT2M58S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-D6P9WAQ2Ar8",
+      "recordTitle": "愷琪舞蹈作品 26",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "D6P9WAQ2Ar8",
+      "videoUrl": "https://www.youtube.com/watch?v=D6P9WAQ2Ar8",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC | ONE TAKE] NewJeans (뉴진스) - ‘Hype Boy’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\n00:00 Intro\n00:19 Haerin - 肉瑄 RX ( https://instagram.com/_kbbn_12 )\n00:29 Hanni - 田田 Bujon ( https://instagram.com/bujon__ )\n00:34 Danielle - 書蘊 Shuyun ( https://instagram.com/shuuuyun_1025 )\n00:40 Hyein - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n00:49 Minji - 心心 Judy ( https://instagram.com/yuoxin )\n\n[ Follow Us! ]\nInstagram : @say_peachu ( https://instagram.com/say_peachu )\nTikTok : @say_peachu (https://www.tiktok.com/@say_peachu )\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n[ 📷 ]\nEric ( https://www.instagram.com/rja.lee )\n難有視角影像工作室 ( https://www.instagram.com/hard.angle.studio )\n\n#KPOPINPUBLIC #NewJeans #뉴진스 #HypeBoy #NewJeans_HypeBoy #dancecover #커버댄스 #Peachü #onetake #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2022-10-04T12:00:17Z",
+        "tags": [
+          "KPOP IN PUBLIC",
+          "ONE TAKE",
+          "NewJeans",
+          "KPOP DANCE COVER",
+          "Hype Boy dance cover",
+          "Hype Boy",
+          "so dream",
+          "new jeans cover",
+          "keyme",
+          "dazzling",
+          "hype boy cover",
+          "hype boy taiwan",
+          "taiwan hype boy",
+          "hype boy one take",
+          "hype boy cover taiwan"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M25S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-DntSSOqGIwA",
+      "recordTitle": "愷琪舞蹈作品 03",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "DntSSOqGIwA",
+      "videoUrl": "https://www.youtube.com/watch?v=DntSSOqGIwA",
+      "youtube": {
+        "title": "Kpop in Public | 아이오아이 (I.O.I)  너무너무너무 (Very Very Very) 10th anniversary🍑 Dance Cover by Peachü",
+        "description": "Peachü Members🍑\nyuoxin https://www.instagram.com/yuoxin/ 0:42\nAlissa https://www.instagram.com/lyalisssa/ 0:33\nBujon https://www.instagram.com/bujon__/ 1:00\nYang https://www.instagram.com/yn2gii/ 1:10\nKaiqi https://www.instagram.com/_kaiqi29_/ 1:29\nSpecial Thanks ☀️\n羅優 https://www.instagram.com/juiccc25/ 1:48\nAnn https://www.instagram.com/ann032633/ (from KEYME) 0:51\n𝙎𝙤 https://www.instagram.com/ej_0325/ (from KEYME) 0:11\nWinnie https://www.instagram.com/_unining/ (from KAZE) 1:38\npeichen https://www.instagram.com/peichen.___/ 1:19\nWendy https://www.instagram.com/wen.iii_/ 2:34\n-------------------------------------------------------------------------------------------\nFilm&EDITED https://www.instagram.com/netidol_taiwan/\n-------------------------------------------------------------------------------------------\n[Follow us]\nInstagram:   / say_peachu  \nTikTok:   / say_peachu  \n[Contact us]🍑 與我們合作\nDM or Email\ntobeapeachu@gmail.com\n\n\n#IOI #veryveryvery  #아이오아이  #너무너무너무 #IOI10TH #JEONSOMI #kimsejeong #choiyoojung #chungha #kimsohye #jieqiong #jungchaeyeon #doyeon #nayoung #kangmina #yeonjung  #KPOPINPUBLIC #KPOP #KPOPCOVER #KPOPDANCECOVER #BAPPURI #BELGIUM",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-07-31T10:00:06Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT3M48S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-drBZ1dA47XA",
+      "recordTitle": "愷琪舞蹈作品 09",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "drBZ1dA47XA",
+      "videoUrl": "https://www.youtube.com/watch?v=drBZ1dA47XA",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC | ONE TAKE] aespa (에스파) - ‘Armageddon’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nKarina - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928 )\nNingning - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nWinter - 肉瑄 RX ( https://instagram.com/_kbbn_12 )\nGiselle - Alissa ( https://instagram.com/lyalisssa )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #aespa #armageddon #giselle #winter #ningning #karina #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2024-06-23T10:00:06Z",
+        "tags": [
+          "Aespa",
+          "Armageddon",
+          "Armageddon cover",
+          "Armageddon dance",
+          "Aespa Armageddon cover",
+          "Armageddon dance cover",
+          "Aespa dance cover",
+          "Aespa cover",
+          "Aespa karina",
+          "Aespa dance",
+          "Aespa supernova",
+          "Aespa dance in public",
+          "Winter",
+          "Ningning",
+          "Giselle",
+          "Giselle dance cover",
+          "Dance in public",
+          "One take cover",
+          "One take",
+          "Taiwan",
+          "Taiwan dance cover",
+          "PEACHU"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M17S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-IiBZBxDtA88",
+      "recordTitle": "愷琪舞蹈作品 15",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "IiBZBxDtA88",
+      "videoUrl": "https://www.youtube.com/watch?v=IiBZBxDtA88",
+      "youtube": {
+        "title": "[Kpop in Public] NewJeans (뉴진스)- ‘Super Shy’ dance cover by Peachü from Taiwan",
+        "description": "Hello!! I peach you. We are Peachü 🍑 \n\n[Members]\n\nHanni —田田 Bujon ( https://instagram.com/bujon__?igshid=MzRlODBiNWFlZA== )\n\nDanielle —采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=MzRlODBiNWFlZA== )\n\nHyein —愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n\nHaerin —筱雯 Melody ( https://instagram.com/cx_moon_ )\n\nMinji - 心心 Xin Xin ( https://instagram.com/yuoxin )\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]\nDM or Email\ntobeapeachu@gmail.com\n\n#kpopinpublic #dancecover #newjeans #supershy #newjeans_supershy #haerin #hyein  #hanni #danielle #minji #bonnies #supershychallenge #taipei",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-07-16T12:00:08Z",
+        "tags": [
+          "kpop",
+          "newjeans",
+          "supershy",
+          "kpopdance",
+          "kpopcover",
+          "peachu",
+          "hanni",
+          "hyein",
+          "haerin",
+          "danielle",
+          "minji",
+          "newjeans supershy",
+          "supershy cover",
+          "kpop dance cover",
+          "taiwan",
+          "taiwan cover",
+          "Newjeans",
+          "hybe",
+          "ador",
+          "newjeans famcam",
+          "newjeans fanmeeting",
+          "dance challenge",
+          "kpop in public"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-KxhtRd4T7k8",
+      "recordTitle": "愷琪舞蹈作品 11",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "KxhtRd4T7k8",
+      "videoUrl": "https://www.youtube.com/watch?v=KxhtRd4T7k8",
+      "youtube": {
+        "title": "[Kpop in Public | ONE TAKE] XG- ‘Puppet Show’ dance cover by Peachü from Taiwan",
+        "description": "#kpopinpublic #XG #puppetshow #dancecover\n\nHello!! I peach you. We are Peachü 🍑 \n\n[Members]\n\nHinata—田田 Bujon ( https://instagram.com/bujon__?igshid=MzRlODBiNWFlZA== )\n\nCocona—采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=MjEwN2IyYWYwYw== )\n\nChisa—愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n\nHarvey —筱雯 Melody ( https://instagram.com/cx_moon_ )\n\nJuria- 心心 Xin Xin ( https://instagram.com/yuoxin )\n\nMaya — Alissa ( https://instagram.com/lyalisssssssa?igshid=MzRlODBiNWFlZA== )\n\nJurin — Emily ( https://instagram.com/iml630?igshid=OGQ5ZDc2ODk2ZA== )\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]\nDM or Email\ntobeapeachu@gmail.com\n\n#kpopinpublic #dancecover #XG #puppetshow #엑스지 #maya #jurin #cocona #harvey #juria #chisa #hinata  #xg #dance #taiwan #taipei #kpop #xgalx #alphaz",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-11-07T10:00:09Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT3M57S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-LP-0r9nCZG4",
+      "recordTitle": "愷琪舞蹈作品 18",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "LP-0r9nCZG4",
+      "videoUrl": "https://www.youtube.com/watch?v=LP-0r9nCZG4",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] LE SSERAFIM (르세라핌) - ‘UNFORGIVEN’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nSakura - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=YmMyMTA2M2Y= )\nEunchae - 心心 Judy ( https://instagram.com/yuoxin )\nKazuha - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nChaewon - 田田 Bujon ( https://instagram.com/bujon__ )\nYunjin - Alissa ( https://instagram.com/lyalisssa )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #Lesserafim #르세라핌 #unforgiven #dancecover #Peachü #taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-06-13T10:00:08Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M24S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-M8V4J8Zm2Tk",
+      "recordTitle": "愷琪舞蹈作品 10",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "M8V4J8Zm2Tk",
+      "videoUrl": "https://www.youtube.com/watch?v=M8V4J8Zm2Tk",
+      "youtube": {
+        "title": "[Kpop in Public | ONE TAKE] LE SSERAFIM(르세라핌) - ‘Perfect Night’ dance cover by Peachu from Taiwan ❄️",
+        "description": "#kpopinpublic #lesserafim #perfectnight #dancecover\n\nHello!! I peach you. We are Peachü 🍑 \n\n[ Members ]\n\nKazuha — 采翎 Tsai Ling ( https://www.instagram.com/tsai_ling0928/ )\n\nSakura — 心心 Xin Xin ( https://www.instagram.com/yuoxin/ )\n\nYunjin — 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_/ )\n\nChaewon — 田田 Bujon ( https://www.instagram.com/bujon__/ )\n\nEunchae — Alissa ( https://instagram.com/lyalisssa/ )\n\n[ Follow us! ]\nInstagram：https://instagram.com/say_peachu/\nTikTok：https://www.tiktok.com/@say_peachu\n\n[ Contact us ]\nDM or Email\ntobeapeachu@gmail.com\n\n#KPOPINPUBLIC #Lesserafim #르세라핌 #perfectnight  #dancecover #dance #taiwan #taipei #kpop #kazuha #sakura #yunjin #chaewon #eunchae #kpopcover #fearnot #xmas",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-12-14T10:00:12Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT3M21S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-mbmWeRuzXFk",
+      "recordTitle": "愷琪舞蹈作品 04",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "mbmWeRuzXFk",
+      "videoUrl": "https://www.youtube.com/watch?v=mbmWeRuzXFk",
+      "youtube": {
+        "title": "[TPOP IN PUBLIC ] TOBII - ‘BANANA’| FULL DANCE COVER🍑  by Peachü X KEYME From Taiwan #대만 #TAIWAN",
+        "description": "tell me tell me do you really want this !\n希望大家會喜歡這次美女們的大突破~\n-影片被黃標拉~請大家多多分享\n\n0:00 https://www.instagram.com/tang0612/\n0:24 https://www.instagram.com/ej_0325/\n0:33 https://www.instagram.com/lyalisssa/\n0:52 https://www.instagram.com/yjcap17_/\n1:11 https://www.instagram.com/_kaiqi29_/\n\n@keyme_intoyou @say_peachu\n\n💖MAIN : @yjcap17_ @ej_0325 @lyalisssa @tang0612 @_kaiqi29_\n——\n💖DANCER:\n @yuoxin @yn2gii @2sinyu3 @liu_meii_\n@yzy__9.19 @zikyumi @tzutii_ @liuziying_youtuber\n@s919ing_ @cinyu__pcy @pinxza\n@letitia._.0207 @ai.michelle_ @chhensmin\n@0118_chen @pi_yu_huan0401\n@guliahao_0418 @ch._.zzzzz\n@s.hux_ @hsuan2hsu__\n@ting___yun @chiiii77___ @mitsuiruban\n——————\nFilm : https://www.instagram.com/my.sone_0215_carat/\nEDIT: https://www.instagram.com/lyalisssa/ \nEDIT2: https://www.instagram.com/yjcap17_/\n\n💖C @earth_prompen @onefourofive\n\n💘Original: @kannudee_ @belleits @katisocute @thepatchax @dreammwoll\n\n#BANANA #TOBII #ONEFOUROFIVE #DefJamTH #BANANA_TOBII  #BANANA_CHALLENGE #台北 #南港  #Banana #Tobii #DefJamTH Tobii - Banana (Official Music Video) #2K #cover #viral #trending #shorts   #TPOP #THAIHIPHOP #THAIPOP  #KPOPDANCECOVER   #kpopdance #bananatobiimirror\n\n🎶 @tressatobii\n\nThe purpose of this content is artistic dance performance and fan engagement.",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-05-24T10:00:06Z",
+        "tags": [
+          "banana",
+          "PEACHU",
+          "TOBII"
+        ],
+        "categoryId": "10",
+        "duration": "PT2M27S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-MCcDntZlhmc",
+      "recordTitle": "愷琪舞蹈作品 21",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "MCcDntZlhmc",
+      "videoUrl": "https://www.youtube.com/watch?v=MCcDntZlhmc",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] GFRIEND (여자친구) - ‘Me Gustas Tu’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nYerin - 心心 Judy ( https://instagram.com/yuoxin )\nUmji - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nYuju - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nSinB - 田田 Bujon ( https://instagram.com/bujon__ )\nEunha - 書蘊 Shuyun ( https://instagram.com/shuuuyun_1025 )\n\n[ Special Thanks ]\nSowon - Emily ( https://instagram.com/iml630?igshid=Zjc2ZTc4Nzk= )\nFrom @BREAKIE_Official \n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #GFRIEND #여자친구 #megustastu  #dancecover #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-02-08T10:00:06Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT4M",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-nbBMANBBZDk",
+      "recordTitle": "愷琪舞蹈作品 19",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "nbBMANBBZDk",
+      "videoUrl": "https://www.youtube.com/watch?v=nbBMANBBZDk",
+      "youtube": {
+        "title": "[KPOP IN SEOUL 홍대] FIFTY FIFTY - ‘CUPID’ Dance Cover By Peachü From Taiwan Feat.@KEYMEintoyou1212",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nAran - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nSio - 心心 Judy ( https://instagram.com/yuoxin )\nKeena - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=YmMyMTA2M2Y= )\n              愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nSaena - 肉瑄 RX ( https://instagram.com/_kbbn_12 )\n              田田 Bujon ( https://instagram.com/bujon__ )\n\n[ Special Thanks ]\nAran - 白白 Jia ( https://instagram.com/iiiu.51?igshid=MzRlODBiNWFlZA== )\nSio - 以玟 Wen ( https://instagram.com/ann032633?igshid=MzRlODBiNWFlZA== )\nFrom KEYME\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #fiftyfifty  #피프티피프티 #cupid #dancecover  #Peachü #Koreadancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-05-15T10:00:07Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M32S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-onLCVI-f0IU",
+      "recordTitle": "愷琪舞蹈作品 02",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "onLCVI-f0IU",
+      "videoUrl": "https://www.youtube.com/watch?v=onLCVI-f0IU",
+      "youtube": {
+        "title": "[K-POP DANCE IN PUBLIC ] Girls' Generation 소녀시대 'Oh!' | SNSD 19th Anniversary Dance Cover by Peachü",
+        "description": "Peachü Members🍑\nyuoxin https://www.instagram.com/yuoxin/ \nTsai_ling https://www.instagram.com/tsai_ling0928/\n書蘊 https://www.instagram.com/shuuuyun_1025/\nAlissa https://www.instagram.com/lyalisssa/ \nBujon https://www.instagram.com/bujon__/ \nKaiqi https://www.instagram.com/_kaiqi29_/ \n\nSpecial Thanks ☀️\n\nLaynee https://www.instagram.com/10nee_?igsi=MXFqYzh5aWExZWg4eQ==\nParnee https://www.instagram.com/parnee.a?igsi=ZXkzcDBweDAzZHRp\nWan https://www.instagram.com/_wanwannn__?igsi=ZTRtMGNkamljMnow\n-\n\nFilm 🎥 Editing https://www.instagram.com/my.sone_0215_s2u?igsi=d2dlOTRtM3BmbjRt\n\n[Follow us]\nInstagram:   / say_peachu  \nTikTok:   / say_peachu  \n[Contact us]🍑 與我們合作\nDM or Email\ntobeapeachu@gmail.com \n\n\n#SNSD #oh #FYP #cover #Dancrcover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-08-29T12:00:07Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT3M42S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-qc7W91raYTI",
+      "recordTitle": "愷琪舞蹈作品 06",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "qc7W91raYTI",
+      "videoUrl": "https://www.youtube.com/watch?v=qc7W91raYTI",
+      "youtube": {
+        "title": "[Kpop in Public | TWICE (트와이스) – What is Love?| 🍑 Dance Cover by Peachü From Taiwan  #台北  #演唱會應援",
+        "description": "時隔多年的What is love~ 希望大家喜歡!  #台北 #kpop #演唱會應援 Peachyou COVER\n \nPeachü Members\nNayeon (娜璉): [ https://www.instagram.com/yuoxin/ ]\nTzuyu (子瑜): [ https://www.instagram.com/lyalisssa/ ]\nChaeyoung (彩瑛): [ https://www.instagram.com/bujon__/ ]\nJihyo (志效): [ https://www.instagram.com/yn2gii/]\nMomo (Momo): [ https://www.instagram.com/_kaiqi29_/ ]\n-------------------------------------------------------------------------------------\nSpecial Thanks \nSana (Sana): [ https://www.instagram.com/10nee_/ ] From KEYME\nMina (Mina): [ https://www.instagram.com/0925_mi/ ] \nJeongyeon (定延): [ https://www.instagram.com/liz_shiun/] \nDahyun (多賢): [https://www.instagram.com/hrn1211/ ]\n\n資訊更正： 0:44 名字：BUJON\n#Nayeon #Jeongyeon #Momo #Sana #Jihyo #Mina #Dahyun #Chaeyoung #Tzuyu #KpopCover #KpopDanceCover #DanceCover #KpopDance #TWICECover #KpopChoreography #KpopDancer #DanceChallenge\n#TWICE #THIS_IS_FOR #TWICE_6TH_WORLD_TOUR #TWICE_THIS_IS_FOR #TWICEinTaipei #TWICEinJapan #THISISFOR_WORLD_TOUR\n #fubonangels #fubonguardians #米米 TWICE \"What is Love?\" M/V\nStrategy (feat. Megan Thee Stallion) 西門町彩虹步道  #市府市民廣場 #演唱會應援 #twice演唱會 #台北場 #台北演唱會 #林娜璉 #娜璉 #NAYEON#俞定延 #定延 #JEONGYEON#平井桃 #MOMO #momo#湊崎紗夏 #SANA #sana#朴志效 #志效 #JIHYO#名井南 #MINA #mina#金多賢 #多賢 #DAHYUN#孫彩瑛 #彩瑛 #CHAEYOUNG#周子瑜 #子瑜 #TZUYU",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-03-26T10:30:06Z",
+        "tags": [
+          "PEACHU"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M49S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-qeHFSc6GHNI",
+      "recordTitle": "愷琪舞蹈作品 23",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "qeHFSc6GHNI",
+      "videoUrl": "https://www.youtube.com/watch?v=qeHFSc6GHNI",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] LE SSERAFIM (르세라핌) - ‘ANTIFRAGILE’ Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nYunJin - 筱雯 Melody ( https://instagram.com/cx_moon_ )\nKazuha - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nEunChae - 書蘊 Shuyun ( https://instagram.com/shuuuyun_1025 )\nSakura - 肉瑄 RX ( https://instagram.com/_kbbn_12 )\nChaeWon - 田田 Bujon ( https://instagram.com/bujon__ )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n[ 📷 ]\nEric ( https://www.instagram.com/rja.lee/ )\n難有視角影像工作室 ( https://www.instagram.com/hard.angle.studio )\n\n#KPOPINPUBLIC #LESSERAFIM #르세라핌 #ANTIFRAGILE #dancecover #커버댄스 #Peachü #Taiwandancecover",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2022-11-16T11:00:10Z",
+        "tags": [
+          "LE SSERAFIM cover",
+          "르세라핌",
+          "ANTIFRAGILE cover",
+          "Peachü dance",
+          "peachu cover",
+          "peachu dance",
+          "Peachü taiwan",
+          "Peachü cover",
+          "antifragile dance cover taiwan",
+          "antifragile cover",
+          "antifragile dance",
+          "antifragile",
+          "lesserafim cover"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M17S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-RattkX8BNE0",
+      "recordTitle": "愷琪舞蹈作品 17",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "RattkX8BNE0",
+      "videoUrl": "https://www.youtube.com/watch?v=RattkX8BNE0",
+      "youtube": {
+        "title": "[Kpop in Public] IVE Fan Concert in Taipei - I AM dance cover by Peachü from Taiwan",
+        "description": "Hello!! I Peach you. We are Peachü🍑\n\n[ Members ]\nRei - 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=YmMyMTA2M2Y= )\nLiz - 心心 Judy ( https://instagram.com/yuoxin )\nGaeul - 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nLeeseo - 田田 Bujon ( https://instagram.com/bujon__ )\nWonyoung - 楊楊 Yyang ( https://instagram.com/yn.ag_ )\nYujin - 筱雯 Melody ( https://instagram.com/cx_moon_ )\n\n[ Follow Us! ]\nInstagram :  https://instagram.com/say_peachu\nTikTok : https://www.tiktok.com/@say_peachu\n\n[ Contact ]\nDM or tobeapeachu@gmail.com\n\n#KPOPINPUBLIC #IVE #아이브 #IAM #アイヴ #iveconcert #dancecover #Peachü #taiwandancecover #taiwan #taipei",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-06-27T04:30:11Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M19S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-SCTg_WrOZUI",
+      "recordTitle": "愷琪舞蹈作品 05",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "SCTg_WrOZUI",
+      "videoUrl": "https://www.youtube.com/watch?v=SCTg_WrOZUI",
+      "youtube": {
+        "title": "[Kpop in Public | Hearts2Hearts(하츠투하츠) - 'RUDE!' 🍑 Dance Cover by Peachü From Taiwan #대만 #TAIWAN",
+        "description": "RUDEEEEEEEEEEE Hello!! I Peach you. We are Peachü🍑 Peachyou COVER\n-Filming in heavy rain may result in smaller movements, thank you for your understanding\n\nPeachü Members🍑\nAlissa https://www.instagram.com/lyalisssa/ (Stella)\nyuoxin https://www.instagram.com/yuoxin/ (YEON)\nshuyun https://www.instagram.com/shuuuyun_1025/ (IAN)\nBujon https://www.instagram.com/bujon__/ (JIWOO)\nYang https://www.instagram.com/yn2gii/ (YUHA)\nKaiqi https://www.instagram.com/_kaiqi29_/ (JUUN)\nSpecial Thanks \nHua https://www.instagram.com/hua20__/ (ANNA)\nChi https://www.instagram.com/chiiii77___/ (CARMEN)\n-------------------------------------------------------------------------------------------\nFilm&EDITED https://www.instagram.com/netidol_taiwan/\n-------------------------------------------------------------------------------------------\n[Follow us]\nInstagram:   / say_peachu  \nTikTok:   / say_peachu  \n[Contact us]🍑 與我們合作\nDM or Email\ntobeapeachu@gmail.com\n------------------------------------------------------------------------------------------\n#Kpop #GirlGroup #KpopGirlGroup #KpopIdol #Idol #KpopStan #JIWOO #지우 #HEARTS2HEARTS_JIWOO #H2H_JIWOO #ChoiJiwoo #최지우 #JIWOO_Focus #JIWOO_Visual#CARMEN #카르멘 #HEARTS2HEARTS_CARMEN #H2H_CARMEN #NyomanAyuCarmenita #CARMEN_Vocal #CARMEN_Indonesia#STELLA #스텔라 #HEARTS2HEARTS_STELLA #H2H_STELLA #DahyunKim #StellaKim #STELLA_Vocal #STELLA_English#JUUN #주은 #HEARTS2HEARTS_JUUN #H2H_JUUN #KimJuEun #김주은 #JUUN_Rap #JUUN_Performance#ANA #에이나 #HEARTS2HEARTS_ANA #H2H_ANA #NohYuNa #노유나 #ANA_Visual #ANA_Center#IAN #이안 #HEARTS2HEARTS_IAN #H2H_IAN #JungIan #정이안 #IAN_Center #IAN_Visual#YEON #예온 #HEARTS2HEARTS_YEON #H2H_YEON #KimNaYeon #김나연 #YEON_Maknae #YEON_Vocal#HEARTS2HEARTS #하츠투하츠 #H2H #SMTown #SMGirls #HEARTS2HEARTS_RUDE #RUDE #하츠투하츠_RUDE #H2H_RUDEJIWOO_RUDE #CARMEN_RUDE #STELLA_RUDE #YUHA_RUDE #LEMONTANG #H2HLEMONTANG #H2HCOMEBACK #Hearts2Hearts #STELLA #IAN\n#LemonTang #Hearts2Hearts_LemonTang\n\nPEACHU COVER Peachyou",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-04-22T10:00:06Z",
+        "tags": [
+          "PEACHU",
+          "Peachyou"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M32S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-SfRzdUiC7IM",
+      "recordTitle": "愷琪舞蹈作品 07",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "SfRzdUiC7IM",
+      "videoUrl": "https://www.youtube.com/watch?v=SfRzdUiC7IM",
+      "youtube": {
+        "title": "[Kpop in Public | Hearts2Hearts 하츠투하츠 Pretty Please| 🍑 Dance Cover by Peachü From Taiwan #台北 #kpop",
+        "description": "Hello!! I peach you. We are Peachü 🍑  Peachyou COVER\n=拍攝過程、地點符合規範=\n#kpopinpublic #dancecover #heart2heart  #하츠투하츠 \nAll music belongs to Hearts2Hearts and SM Entertainment.\n\n[Members]🍑 \n\nSTELLA : 田田 Bujon ( https://www.instagram.com/bujon__/ )\nJUUN: 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\nYEON:心心 Xin Xin ( https://instagram.com/yuoxin )\nIAN : Alissa ( https://www.instagram.com/lyalisssa/ )\nJIWOO: YANG (https://www.instagram.com/yn2gii)\n\n[ Special Thanks ]\nANNA:https://www.instagram.com/_wanwannn__/\nYUHA:https://www.instagram.com/tsan_818/ \nCARMEN: https://www.instagram.com/__bettyfan/\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]🍑 與我們合作\nDM or Email\ntobeapeachu@gmail.com\n------------------------------------------------------------------------------------------\n#kpopinpublic #dancecover #taiwan #taipei #kpop#HEART2HEART\n#H2H_HEART2HEART#HEART2HEARTDebut#HEART2HEARTComeback\n#HEART2HEARTStage#HEART2HEARTFancam\n#HEART2HEARTPerformance#HEART2HEARTLive\n#HEART2HEARTStreaming #Hearts2Hearts #STELLA #IAN\n#LemonTang #hearts2hearts_lemontang \n#HEART2HEARTGlobal#HEART2HEARTDance#HEARTS2HEARTSJiwoo\n#JiwooH2H#JiwooDance#하츠투하츠지우#HEARTS2HEARTSCarmen#CarmenH2H\n#carmenh2h \n#하츠투하츠카르멘 #HEARTS2HEARTSYuha\n#YuhaH2H#YuhaDance\n#하츠투하츠유하#HEARTS2HEARTSJuun#JuunH2H\n#JuunDance#HEARTS2HEARTSAna#HEARTS2HEARTSIan#HEARTS2HEARTSYeon\n#YeonH2H#YeonDance#하츠투하츠예온#예온댄스#IanH2H#IanDance\n#하츠투하츠이안#AnaH2H#AnaDance#하츠투하츠에이나#에이나댄스\nHearts2Hearts 하츠투하츠 'STYLE' MV\n아 진짜 이게 팀이 맞을까요?팀원들이 이따위인데승리한 팀은 전원 생존, 패배한 팀은 전원 패배! ✦ʚ Hearts Chase EP.15 ɞ✦\n#Hearts2Hearts_PrettyPlease #FOCUS #Hearts2Hearts_FOCUS",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2026-02-18T04:00:06Z",
+        "tags": [
+          "peach u",
+          "heart2heart"
+        ],
+        "categoryId": "10",
+        "duration": "PT4M3S",
+        "defaultLanguage": "ko",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-sKLalqYE4lU",
+      "recordTitle": "愷琪舞蹈作品 14",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "sKLalqYE4lU",
+      "videoUrl": "https://www.youtube.com/watch?v=sKLalqYE4lU",
+      "youtube": {
+        "title": "[Kpop in Public] NewJeans (뉴진스)- ‘ETA’ dance cover by Peachü from Taiwan",
+        "description": "Hello!! I peach you. We are Peachü 🍑 \n\n[Members]\n\nHanni —田田 Bujon ( https://instagram.com/bujon__?igshid=MzRlODBiNWFlZA== )\n\nDanielle —采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=MzRlODBiNWFlZA== )\n\nHyein —愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n\nHaerin —筱雯 Melody ( https://instagram.com/cx_moon_ )\n\nMinji - 心心 Xin Xin ( https://instagram.com/yuoxin )\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]\nDM or Email\ntobeapeachu@gmail.com\n\n#kpopinpublic #dancecover #newjeans #eta  #newjeans_eta  #haerin #hyein  #hanni #danielle #minji #bonnies #supershychallenge #taipei",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-08-08T09:00:09Z",
+        "tags": [
+          "Kpop",
+          "kpop in public",
+          "Newjeans",
+          "ETA",
+          "dance",
+          "haerin",
+          "hyein",
+          "hanni",
+          "danielle",
+          "minji",
+          "cover",
+          "kpop cover",
+          "peachu",
+          "Taiwan"
+        ],
+        "categoryId": "22",
+        "duration": "PT2M55S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-WDB0M5Imxb4",
+      "recordTitle": "愷琪舞蹈作品 01",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "WDB0M5Imxb4",
+      "videoUrl": "https://www.youtube.com/watch?v=WDB0M5Imxb4",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC | ONE TAKE] A2O LITE (에이투오 라이트) 'NEON' | Dance Cover By JOY HA From Taiwan",
+        "description": "#NEON #A2OLITE #KPOPINPUBLIC\nHi we are Joy Ha from Taiwan, If you enjoyed our video,  subscribe us, share and like ! Hit the alarm icon as well to get our new updates right away.\n\n[ Follow Us ]\n\n#Young \nhttps://www.instagram.com/_kaiqi29_/\n#Himeki   \nhttps://www.instagram.com/lsy_9074/\n#Vora  \nhttps://www.instagram.com/tong0508_/\n#Ayune\nhttps://www.instagram.com/unadz._/\n#Xili \nhttps://www.instagram.com/yunn000.19/\n#Aijing \nhttps://www.instagram.com/joy_.imm/\n#OA \nhttps://www.instagram.com/_12pninp_5/\n#Rada \nhttps://www.instagram.com/lwyy_c/\n#Merci  \nhttps://www.instagram.com/enucliy/ \n\n[Film & Edited ]\n   / jc_jackkkkk  \n [Contact us ]\n合作/商演邀約 | Instagram 小盒子\n   / joy_i.m   \n\n#에이투오라이트#KPOP #KPOPDANCECOVER #DANCECOVER #KPOPINPUBLIC #ONETAKE #A2O #taiwan #ximen \n\nThis video is used only for entertainment purposes. We do not own any of the music or choreography.",
+        "channelTitle": "Joy Ha",
+        "channelId": "UCgug_K3WeJMkcpelkNHC9oA",
+        "publishedAt": "2026-12-04T12:00:09Z",
+        "tags": [],
+        "categoryId": "10",
+        "duration": "PT3M58S",
+        "defaultLanguage": "en",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-kaiqi-dance-wdtX0gwevQs",
+      "recordTitle": "愷琪舞蹈作品 12",
+      "recordType": "dance-video",
+      "memberIds": [
+        "kaiqi29"
+      ],
+      "hostIds": [],
+      "videoId": "wdtX0gwevQs",
+      "videoUrl": "https://www.youtube.com/watch?v=wdtX0gwevQs",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] KISS OF LIFE (키스오브라이프) '쉿 (Shhh)' Dance Cover By Peachü From Taiwan",
+        "description": "Hello!! I peach you. We are Peachü 🍑 \n\n#kpopinpublic #dancecover #kissoflife #shhh\n\n[Members]\n\nBelle— 采翎 Tsai Ling ( https://instagram.com/tsai_ling0928?igshid=MjEwN2IyYWYwYw== )\n\nNatty— 愷琪 Kaiqi ( https://instagram.com/_kaiqi29_ )\n\nHaneul- 心心 Xin Xin ( https://instagram.com/yuoxin )\n\nJulie- 楊楊 Yyang (https://www.instagram.com/yn.ag_/\n\n[Follow us]\nInstagram: https://www.instagram.com/say_peachu/\nTikTok: https://www.tiktok.com/@say_peachu\n\n[Contact us]\nDM or Email\ntobeapeachu@gmail.com\n\n#kpopinpublic #dancecover #kissoflife#shhh#kissoflifeshhh#S2#Haneul#Belle#Natty#Julie #taiwan #taipei #kpop",
+        "channelTitle": "Peachü",
+        "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+        "publishedAt": "2023-10-03T10:00:08Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT3M29S",
+        "defaultLanguage": "en",
         "liveBroadcastContent": "none"
       }
     },
