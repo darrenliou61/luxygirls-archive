@@ -1,5 +1,8 @@
 #!/usr/bin/env node
 import fs from "node:fs/promises";
+import { createRequire } from "node:module";
+
+const require = createRequire(process.cwd() + "/package.json");
 
 const works = JSON.parse(await fs.readFile("works.json", "utf8"));
 if (!Array.isArray(works)) throw new Error("works.json must be an array");
@@ -98,7 +101,7 @@ async function getBrowser() {
   if (browser) return browser;
   if (browserInitError) throw new Error(browserInitError);
   try {
-    ({ chromium } = await import("playwright"));
+    ({ chromium } = require("playwright"));
     browser = await chromium.launch({ headless: true, args: ["--no-sandbox"] });
     return browser;
   } catch (error) {
