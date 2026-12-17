@@ -619,3 +619,10 @@
 - 報告新增全作品掃描數、FURUKE 來源數及唯一網址數；fetch 失敗與欄位缺漏仍標示供人工檢查。
 - 本次仍為 review-only，僅更新 `furuke-photoshoot-audit.json`，不自動修改 `works.json`，不下載或本地化外部圖片。
 - 以目前 GitHub `works.json` 靜態盤點：191 筆作品中找到 4 個 FURUKE 來源網址（4 個唯一網址）；實際全面擷取結果須以更新後 GitHub Actions 報告為準。
+
+
+## 2026-12-17｜FURUKE metadata 通過完整性核對後自動同步
+- 只對標題、日期、`og:image` 全部成功且同一作品多個 FURUKE 來源結果一致的紀錄，自動更新 `works.json` 的 `title`、`date`、`image`。
+- 欄位缺漏、擷取失敗、同一作品多來源 metadata 不一致或對應作品不存在時，保留原資料並記錄略過狀態；不會以空值覆蓋。
+- 更新紀錄的 `updatedAt`，保留來源網址與其他作品欄位；外部 FURUKE CDN 圖片仍以原始網址引用。
+- Workflow 同步提交 `works.json` 與稽核報告，並排除 Actions bot 自身 push 事件以避免循環。
