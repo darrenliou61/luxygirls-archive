@@ -17,6 +17,7 @@ concurrency:
 
 jobs:
   audit:
+    if: github.actor != 'github-actions[bot]' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -30,15 +31,15 @@ jobs:
           node-version: "20"
       - name: Extract public FURUKE metadata for review
         run: node scripts/audit-furuke-photoshoots.mjs
-      - name: Commit review report
+      - name: Commit synced works and audit report
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add furuke-photoshoot-audit.json
+          git add works.json furuke-photoshoot-audit.json
           if git diff --cached --quiet; then
             echo "FURUKE audit report is already up to date."
             exit 0
           fi
-          git commit -m "Refresh FURUKE photoshoot metadata audit"
+          git commit -m "Sync verified FURUKE metadata into works"
           git push origin HEAD:main
