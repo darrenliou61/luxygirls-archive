@@ -2869,5 +2869,38 @@
     ],
     "verificationStatus": "已收錄使用者提供的 Spotify 連結；尚未確認與其他 YouTube Podcast 影片是否為同一集。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "podcast-guest-katrina-icecream-yHPLIe38Yws",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "冰淇淋 PODCAST",
+    "audioTitle": "冰淇淋 PODCAST",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=yHPLIe38Yws",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/yHPLIe38Yws/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "冰淇淋 Podcast 單集封面",
+    "description": "依使用者提供連結收錄；正式節目標題、發布日期及單集內容待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "aaaicek1205"
+    ],
+    "guestNames": [
+      "Katrina Wang／冰淇淋老師"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=yHPLIe38Yws"
+    ],
+    "verificationStatus": "已收錄使用者提供的 YouTube 連結及 Katrina 成員關聯；影片 metadata 尚待核對。",
+    "updatedAt": "2026-12-17"
   }
 ]
