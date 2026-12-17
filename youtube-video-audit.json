@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T07:01:24.540Z",
+  "generatedAt": "2026-12-17T07:07:16.856Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 246,
-  "uniqueVideoCount": 233,
+  "linkedRecordCount": 248,
+  "uniqueVideoCount": 235,
   "missingVideoCount": 0,
   "records": [
     {
@@ -2279,6 +2279,54 @@
         ],
         "categoryId": "24",
         "duration": "PT1H22M59S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-clara-program-dOxIRMQ4Ugw",
+      "recordTitle": "節目影片",
+      "recordType": "program",
+      "memberIds": [
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "dOxIRMQ4Ugw",
+      "videoUrl": "https://www.youtube.com/watch?v=dOxIRMQ4Ugw",
+      "youtube": {
+        "title": "【綜藝大集合】音樂來了瓜哥來一個大跳！？ 董哥太搶戲啦主持都被說完了！？害到隊友檸檬原本計畫不是這樣！阿翔看到學弟妹優秀為之動容！台南安定 2026.01.25",
+        "description": "主持陣容： #胡瓜 #阿翔 #籃籃 #郭忠祐 #賴慧如 \n超強嘉賓： #游書庭 #張棋富 #檸檬 #董至成 #宜芳 #李競 #Clara #張靚靚\n\n🕒 精彩章節快轉\n00:00:00 ⚡️ 本集精彩搶先看！\n00:05:35 🦷誰才是真正的大鋼牙？董至成 正面對決 胡瓜\n00:08:00 😫董哥想篡主持大位\n00:09:55 🤪搖頭晃腦 －游書庭 PK 阿翔\n00:14:26 🍵涼茶喝一杯 －籃籃 PK 賴慧如\n00:18:17 🦌 鹿角鐵頭功 －張棋富 PK郭忠祐\n00:21:33 🎈  風水輪流撞今日誰最衰？\n00:26:46 🎶 音樂一下全場大跳！\n00:38:53 😂 瓜教練上身教你怎麼玩\n00:49:03 😵 瓜哥玩遊戲需要董哥導航\n01:02:19 🌉 幸福外婆橋  －李競+游書庭+Clara+宜芳\n01:08:26 💃🏻  女同學舞技太猛 瓜哥當場道歉\n01:11:02 🌉 幸福外婆橋  －郭忠祐+張棋富+張靚靚+檸檬\n01:19:45 😤 學長不能輸！阿翔在學妹面前大跳\n01:23:06 🏆 幸福外婆橋最終決戰\n\n\n🔥 更多精彩節目不漏接 📺 \n【綜藝大集合】完整版：https://www.youtube.com/playlist?list=PLi0ZZWlxtL4HAiQjwZ6djimZBm7uW8jOf\n👉 每週一 12:30 準時更新，訂閱頻道並開啟小鈴鐺！\n\n⛩️ 【大集合精華】精彩片段：https://youtube.com/playlist?list=PLi0ZZWlxtL4EtB60wFzSwvKnLSjauwzJe\n👉 每週四 19:00 給你最輕鬆的笑料補給！\n\n🎁 特別感謝 本集節目由【台塑石油APP】冠名贊助播出。 \n#綜藝大集合 #胡瓜 #經典綜藝 #台灣綜藝 #FunnyVideo #VarietyShow",
+        "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+        "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+        "publishedAt": "2026-01-26T04:15:06Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT1H27M59S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-clara-program-q36w6_oqyOY",
+      "recordTitle": "節目影片",
+      "recordType": "program",
+      "memberIds": [
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "q36w6_oqyOY",
+      "videoUrl": "https://www.youtube.com/watch?v=q36w6_oqyOY",
+      "youtube": {
+        "title": "【綜藝大集合】 瘋狂熱舞大亂鬥 排隊洗頭慘遭濕身！？2026.04.05",
+        "description": "主持陣容： #胡瓜 #阿翔 #籃籃 #郭忠祐 #賴慧如 \n超強嘉賓：#董至成 #無尊 #RocK #文威登 #刺刺 #宜芳 #張芷緹 #Mika #Clara \n\n00:00:00 🕒 精彩章節快轉\n00:07:44 記憶舞蹈大賽🕺｜刺刺 帥氣飆舞🔥\n00:09:26 記憶舞蹈大賽🕺｜無尊 卡皮巴拉爆笑亂舞🤣\n00:11:07 記憶舞蹈大賽🕺｜無尊+Clara 誰能完美複製舞步？\n00:14:10 記憶舞蹈大賽🕺｜刺刺+張芷緹+RocK\n00:18:03 記憶舞蹈大賽🕺｜董至成 +Mika 偷作弊呀\n00:23:58 排隊洗頭慘遭濕身🎈｜宜芳 慘遭爆頭全濕啦💦\n00:33:36 排隊洗頭慘遭濕身🎈｜董哥 準備接招洗頭啦！無尊 精準命中大破裂🤣\n01:14:36 神木爬爬樂🪵｜籃籃 輕盈滑行速度超快！\n01:15:12 神木爬爬樂🪵｜賴慧如 卯足全力拚了！\n01:16:22 神木爬爬樂🪵｜Mika 奮力往前衝！\n01:18:33 神木爬爬樂🪵｜無尊 意外跌倒慘摔啦🤣\n01:20:47 神木爬爬樂🪵｜文威登 咬緊牙關火速狂飆！\n01:22:03 神木爬爬樂🪵｜刺刺 拚命衝刺！這名字到底怎麼來？\n\n🔥 更多精彩節目不漏接 📺 \n【綜藝大集合】完整版：https://www.youtube.com/playlist?list=PLi0ZZWlxtL4HAiQjwZ6djimZBm7uW8jOf\n👉 每週一 12:30 準時更新，訂閱頻道並開啟小鈴鐺！\n\n⛩️ 【大集合精華】精彩片段：https://youtube.com/playlist?list=PLi0ZZWlxtL4EtB60wFzSwvKnLSjauwzJe\n👉 每週四 19:00 給你最輕鬆的笑料補給！\n\n🎁 特別感謝 本集節目由【台塑石油APP】冠名贊助播出。 \n#綜藝大集合 #胡瓜 #經典綜藝 #台灣綜藝 #FunnyVideo #VarietyShow",
+        "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+        "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+        "publishedAt": "2026-04-06T04:15:04Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT1H28M15S",
         "defaultLanguage": "zh-TW",
         "liveBroadcastContent": "none"
       }
