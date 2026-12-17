@@ -57,18 +57,54 @@ ${performances.length?`<section class="content-section"><div class="section-head
 const portraitCarousel=profile.querySelector("[data-portrait-carousel]");
 if(portraitCarousel){
  const track=portraitCarousel.querySelector(".portrait-track");
- const slides=[...portraitCarousel.querySelectorAll(".portrait-slide")];
+ const originalSlides=[...portraitCarousel.querySelectorAll(".portrait-slide")];
  const dots=[...portraitCarousel.querySelectorAll(".portrait-dot")];
- if(slides.length>1){
-  let active=0,startX=0,currentX=0,dragging=false,moved=false,suppressClick=false;
-  const render=(animate=true,offset=0)=>{track.style.transition=animate?"transform .32s cubic-bezier(.22,.61,.36,1)":"none";track.style.transform="translateX(calc(-"+(active*100)+"% + "+offset+"px))";dots.forEach((dot,i)=>dot.classList.toggle("is-active",i===active));};
-  const move=step=>{active=(active+step+slides.length)%slides.length;render();};
+ if(originalSlides.length>1){
+  const firstClone=originalSlides[0].cloneNode(true);
+  const lastClone=originalSlides[originalSlides.length-1].cloneNode(true);
+  firstClone.classList.add("is-clone");
+  lastClone.classList.add("is-clone");
+  track.insertBefore(lastClone,originalSlides[0]);
+  track.appendChild(firstClone);
+  const slides=[...track.querySelectorAll(".portrait-slide")];
+  let active=1,startX=0,currentX=0,dragging=false,moved=false,suppressClick=false,settling=false;
+  const paintDots=()=>dots.forEach((dot,i)=>dot.classList.toggle("is-active",i===active-1));
+  const render=(animate=true,offset=0)=>{
+   track.style.transition=animate?"transform .32s cubic-bezier(.22,.61,.36,1)":"none";
+   track.style.transform="translate3d(calc(-"+(active*100)+"% + "+offset+"px),0,0)";
+   paintDots();
+  };
+  const settleLoop=()=>{
+   if(active===0||active===slides.length-1){
+    active=active===0?slides.length-2:1;
+    render(false);
+   }
+   settling=false;
+  };
+  track.addEventListener("transitionend",event=>{
+   if(event.target!==track)return;
+   settleLoop();
+  });
+  const move=step=>{
+   if(settling)return;
+   settling=true;
+   active+=step;
+   render(true);
+   if(active>0&&active<slides.length-1){
+    window.setTimeout(()=>{settling=false;},360);
+   }
+  };
   portraitCarousel.querySelector(".portrait-prev")?.addEventListener("click",()=>move(-1));
   portraitCarousel.querySelector(".portrait-next")?.addEventListener("click",()=>move(1));
-  dots.forEach((dot,i)=>dot.addEventListener("click",()=>{active=i;render();}));
+  dots.forEach((dot,i)=>dot.addEventListener("click",()=>{
+   if(settling)return;
+   settling=true;active=i+1;render(true);
+   window.setTimeout(()=>{settling=false;},360);
+  }));
   portraitCarousel.addEventListener("pointerdown",event=>{
    if(event.pointerType==="mouse"&&event.button!==0)return;
    if(event.target.closest("button"))return;
+   if(settling)return;
    startX=event.clientX;currentX=startX;dragging=true;moved=false;
    track.style.transition="none";
    portraitCarousel.setPointerCapture?.(event.pointerId);
@@ -78,23 +114,30 @@ if(portraitCarousel){
    currentX=event.clientX;
    const delta=currentX-startX;
    if(Math.abs(delta)>5)moved=true;
-   const width=portraitCarousel.clientWidth||1;
-   const resistance=(active===0&&delta>0)||(active===slides.length-1&&delta<0)?0.32:1;
-   render(false,delta*resistance);
+   render(false,delta);
   });
   const finishDrag=()=>{
    if(!dragging)return;
    dragging=false;
    const delta=currentX-startX;
    const threshold=Math.max(42,(portraitCarousel.clientWidth||300)*0.16);
-   if(Math.abs(delta)>threshold)active=(active+(delta<0?1:-1)+slides.length)%slides.length;
-   render(true);
-   if(moved){suppressClick=true;setTimeout(()=>{suppressClick=false;},350);}
+   if(Math.abs(delta)>threshold){
+    active+=delta<0?1:-1;
+    settling=true;
+    render(true);
+    window.setTimeout(()=>{settling=false;},380);
+   }else render(true);
+   if(moved){suppressClick=true;window.setTimeout(()=>{suppressClick=false;},350);}
   };
   portraitCarousel.addEventListener("pointerup",finishDrag);
   portraitCarousel.addEventListener("pointercancel",finishDrag);
-  portraitCarousel.addEventListener("click",event=>{if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;}},true);
-  portraitCarousel.addEventListener("keydown",event=>{if(event.key==="ArrowLeft"){event.preventDefault();move(-1);}if(event.key==="ArrowRight"){event.preventDefault();move(1);}});
+  portraitCarousel.addEventListener("click",event=>{
+   if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;}
+  },true);
+  portraitCarousel.addEventListener("keydown",event=>{
+   if(event.key==="ArrowLeft"){event.preventDefault();move(-1);}
+   if(event.key==="ArrowRight"){event.preventDefault();move(1);}
+  });
   render(false);
  }
 }
