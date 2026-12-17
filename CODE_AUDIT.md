@@ -602,3 +602,11 @@
 - 補入學生時期舞蹈背景、2020 年《菱格世代 DD52》、2022/08 Dragon Beauties 練習生、2023 年正式成員／背號 #55、2024 年舞蹈總監，以及 Luxy Girls 團體演出脈絡。
 - 更新既有經歷描述，區分個人發展、Dragon Beauties 職務與 Luxy Girls 團體活動；未確認的加入年份、轉正日期及節目分工保留待核對。
 - 本次未新增任何 `works.json` 作品紀錄或作品卡片。
+
+
+## 2026-12-17｜FURUKE 寫真 metadata 擷取測試程式
+- 沿用既有 `scripts/audit-furuke-photoshoots.mjs` 與 `.github/workflows/furuke-photoshoot-audit.yml`，修正為只測試雪莉四筆 FURUKE 寫真紀錄（work-shirley-photoshoot-01 至 -04）。
+- 標題直接讀取 `og:title`，只移除開頭的 `Furuke |` 網站前綴；保留文章原始標點、空格及 emoji。
+- 封面直接讀取 `og:image`，不再以頁面中任意第一張 `<img>` 取代。
+- 日期依序讀取發布時間 metadata、JSON-LD、`time[datetime]` 及頁面可見日期；無法辨識時保留空值並標示缺漏。
+- 擷取結果只寫入 `furuke-photoshoot-audit.json` 供人工核對，不會自動覆蓋 `works.json`。此階段只驗證四筆樣本，不代表已通過全面導入。
