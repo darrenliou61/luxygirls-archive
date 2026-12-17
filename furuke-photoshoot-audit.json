@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T01:23:57.018Z",
+  "generatedAt": "2026-12-17T04:30:37.547Z",
   "purpose": "Dynamically scan every FURUKE source and sync metadata only when all fields are successfully extracted and unambiguous.",
   "source": "FURUKE Open Graph",
   "selection": {
-    "worksScanned": 191,
+    "worksScanned": 194,
     "furukeSourceCount": 4,
     "uniqueFurukeURLCount": 4,
     "rule": "Every record.sources URL hosted on furuke.com or any subdomain; no fixed record IDs or image path patterns."
