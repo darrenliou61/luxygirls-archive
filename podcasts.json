@@ -2781,9 +2781,9 @@
     "title": "直男微彎：我不是在看啦啦隊，我在學怎麼哄女友才對!!",
     "audioTitle": "直男微彎：我不是在看啦啦隊，我在學怎麼哄女友才對!! | RF105 ft. Zoey",
     "date": "2025-07-08",
-    "platform": "YouTube／Spotify",
+    "platform": "YouTube",
     "videoUrl": "https://www.youtube.com/watch?v=2FXGNuSNguA",
-    "audioUrl": "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE",
+    "audioUrl": "",
     "image": "https://img.youtube.com/vi/2FXGNuSNguA/hqdefault.jpg",
     "imageBackup": "",
     "imageType": "external",
@@ -2799,10 +2799,9 @@
       "Zoey"
     ],
     "sources": [
-      "https://www.youtube.com/watch?v=2FXGNuSNguA",
-      "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE"
+      "https://www.youtube.com/watch?v=2FXGNuSNguA"
     ],
-    "verificationStatus": "YouTube 影片標題、REALFAKE 節目名稱、RF105 集數及發布日期已由公開節目資訊核對；Spotify 連結依使用者提供，對應單集關係待確認。",
+    "verificationStatus": "YouTube 影片標題、REALFAKE 節目名稱、RF105 集數及發布日期已由公開節目資訊核對。Spotify 連結另列為獨立待核紀錄，未假設兩者為同一集。",
     "updatedAt": "2026-12-17"
   },
   {
@@ -2836,6 +2835,39 @@
       "https://www.youtube.com/watch?v=QW7SQyhMmM8"
     ],
     "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "podcast-guest-zoey-spotify-3bkhruevmfpitchx9tkjwe",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "Podcast 單集（標題待核對）",
+    "audioTitle": "Podcast 單集（標題待核對）",
+    "date": "",
+    "platform": "Spotify",
+    "videoUrl": "",
+    "audioUrl": "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "Zoey Spotify Podcast 單集封面",
+    "description": "依使用者提供的 Spotify 單集連結收錄；正式節目名稱、單集標題、發布日期及 Zoey 參與資訊待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "guestNames": [
+      "Zoey"
+    ],
+    "sources": [
+      "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE"
+    ],
+    "verificationStatus": "已收錄使用者提供的 Spotify 連結；尚未確認與其他 YouTube Podcast 影片是否為同一集。",
     "updatedAt": "2026-12-17"
   }
 ]
