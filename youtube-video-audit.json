@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:19:36.995Z",
+  "generatedAt": "2026-12-17T04:30:41.567Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
@@ -10,6 +10,30 @@
   "uniqueVideoCount": 220,
   "missingVideoCount": 0,
   "records": [
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-heart-station-s2ep4",
+      "recordTitle": "不只一種舞台，不只一種身份 feat. 小蛙",
+      "recordType": "guest",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "5-FFda0UOb8",
+      "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
+      "youtube": {
+        "title": "S2EP4：不只一種舞台，不只一種身份 feat.小蛙",
+        "description": "出國時，我最在意的其實是「安全感」\n不用擔心網路、流量或隱私外洩。\nSaily eSIM 內建簡易 VPN、惡意廣告封鎖與網路防護\n人多也穩定不卡，流量一目了然。讓你放心旅行，不必一直低頭擔心手機。\n\n現在就點擊下方資訊欄 https://saily.com/abby\n或輸入夏蕾專屬優惠碼【abby】，首次購買享85折！\n-----------------------------------------------------------------------------------------------------------------------\n有些人生，不是直線。\n而是在不同的選擇裡，一點一點走出來的。\n\n這一集《心靈加油站》，邀請到 小蛙。\n她分享了自己一路走來的經歷\n那些在不同階段做出的選擇\n還有在過程中，對自己一次次的重新理解。\n\n有些時候，我們會懷疑自己的決定\n也會在外界的眼光裡，開始動搖。\n但也正是在這些時刻\n慢慢看見自己真正的想法與方向。\n\n有時候，我們以為人生需要一條明確的路\n但其實，很多答案，都是走著走著才出現的。\n而重要的，也許不是每一步都正確\n而是——\n你有沒有在過程裡，更靠近自己一點。",
+        "channelTitle": "林夏蕾Abby",
+        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+        "publishedAt": "2026-03-24T22:00:12Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT41M21S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-icecream-ivanka-youtube",
@@ -2453,30 +2477,6 @@
         "categoryId": "10",
         "duration": "PT4M37S",
         "defaultLanguage": "zh-TW",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "works.json",
-      "recordId": "work-cute-wa-program-01",
-      "recordTitle": "節目影片（待核對）",
-      "recordType": "program",
-      "memberIds": [
-        "cutewa555"
-      ],
-      "hostIds": [],
-      "videoId": "5-FFda0UOb8",
-      "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
-      "youtube": {
-        "title": "S2EP4：不只一種舞台，不只一種身份 feat.小蛙",
-        "description": "出國時，我最在意的其實是「安全感」\n不用擔心網路、流量或隱私外洩。\nSaily eSIM 內建簡易 VPN、惡意廣告封鎖與網路防護\n人多也穩定不卡，流量一目了然。讓你放心旅行，不必一直低頭擔心手機。\n\n現在就點擊下方資訊欄 https://saily.com/abby\n或輸入夏蕾專屬優惠碼【abby】，首次購買享85折！\n-----------------------------------------------------------------------------------------------------------------------\n有些人生，不是直線。\n而是在不同的選擇裡，一點一點走出來的。\n\n這一集《心靈加油站》，邀請到 小蛙。\n她分享了自己一路走來的經歷\n那些在不同階段做出的選擇\n還有在過程中，對自己一次次的重新理解。\n\n有些時候，我們會懷疑自己的決定\n也會在外界的眼光裡，開始動搖。\n但也正是在這些時刻\n慢慢看見自己真正的想法與方向。\n\n有時候，我們以為人生需要一條明確的路\n但其實，很多答案，都是走著走著才出現的。\n而重要的，也許不是每一步都正確\n而是——\n你有沒有在過程裡，更靠近自己一點。",
-        "channelTitle": "林夏蕾Abby",
-        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
-        "publishedAt": "2026-03-24T22:00:12Z",
-        "tags": [],
-        "categoryId": "22",
-        "duration": "PT41M21S",
-        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
