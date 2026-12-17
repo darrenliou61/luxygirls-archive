@@ -23,13 +23,17 @@
       "xixi.0118"
     ],
     "type": "photo-feature",
-    "creditStatus": "JKF 視覺特選圖文專題；刊載日期依頁面標示為 2022-11-24。",
+    "creditStatus": "圖文來源：jkforum.net",
     "date": "2022-11-24",
     "sources": [
       "https://jkforum.net/thread-15858907-1-1.html"
     ],
     "image": "https://www.mymypic.net/data/attachment/forum/202211/23/151656enp0zmrn8bmbizmb.jpg",
-    "verificationStatus": "JKF 視覺精選圖文專題；標題與刊載日期依使用者提供資料補正。"
+    "verificationStatus": "標題、來源頻道、來源連結及封面依使用者提供資料更新；刊載日期沿用既有紀錄 2022-11-24。",
+    "category": "寫真拍攝",
+    "publisher": "jkforum.net",
+    "author": "jkforum.net",
+    "updatedAt": "2026-12-17"
   },
   {
     "id": "work-xixi-02",
@@ -38,13 +42,17 @@
       "xixi.0118"
     ],
     "type": "photo-feature",
-    "creditStatus": "JKF 視覺特選圖文專題；刊載日期依頁面標示為 2022-11-22。",
+    "creditStatus": "圖文來源：jkforum.net",
     "date": "2022-11-22",
     "sources": [
-      "https://jkforum.net/thread-15849972-1-1.html"
+      "https://jhuphotographer.smugmug.com/Personal-photo/20250909"
     ],
-    "image": "https://www.mymypic.net/data/attachment/forum/202211/21/1716446liitti1t08q58cs.jpeg",
-    "verificationStatus": "JKF 視覺精選圖文專題；標題與刊載日期依使用者提供資料補正。"
+    "image": "https://www.mymypic.net/data/attachment/forum/202211/21/171638mtzz1a6abbila6vp.jpeg",
+    "verificationStatus": "標題、來源頻道、來源連結及封面依使用者本次提供資料更新；刊載日期沿用既有紀錄 2022-11-22。",
+    "category": "寫真拍攝",
+    "publisher": "jkforum.net",
+    "author": "jkforum.net",
+    "updatedAt": "2026-12-17"
   },
   {
     "id": "work-xixi-photoshoot-01",
