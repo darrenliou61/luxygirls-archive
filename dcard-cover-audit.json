@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-17T03:32:12.223Z",
+  "generatedAt": "2026-12-17T03:36:06.837Z",
   "purpose": "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
   "rule": "Prefer preload imageSrcSet, then Open Graph/Twitter metadata, image src/srcset/data attributes, then any embedded matching Dcard CDN URL. Prefer 1280.webp; validate the image URL before syncing.",
-  "articleAccess": "Try standard HTTP first; on 403/429/503, use headless Chromium to render the public article. Do not solve or bypass interactive challenges.",
-  "browserInitError": "",
+  "articleAccess": "Lightweight public HTTP HTML only. No Chromium, browser automation, external rendering service, or challenge handling; blocked articles are marked failed and original covers are preserved.",
   "selection": {
     "worksScanned": 191,
     "dcardSourceCount": 6,
@@ -30,7 +29,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-02",
@@ -42,7 +41,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-03",
@@ -54,7 +53,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-04",
@@ -66,7 +65,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-05",
@@ -78,7 +77,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     },
     {
       "recordId": "work-xixi-photoshoot-06",
@@ -90,7 +89,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "browser navigation HTTP 403"
+      "error": "article HTTP 403"
     }
   ]
 }
