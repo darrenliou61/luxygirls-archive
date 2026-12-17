@@ -3821,5 +3821,39 @@
     "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
     "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
     "publishedAt": "2026-01-26T04:15:06Z"
+  },
+  {
+    "id": "work-natalia-program-E47MF1EhvY0",
+    "title": "節目影片",
+    "memberIds": [
+      "natali.manikhina"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=E47MF1EhvY0",
+    "sources": [
+      "https://www.youtube.com/watch?v=E47MF1EhvY0"
+    ],
+    "verificationStatus": "依使用者指定收錄為 Natalia 節目；YouTube metadata audit 尚未取得影片標題、頻道名稱及發布日期，待自動同步核對。",
+    "creditStatus": "依使用者指定列入 Natalia 節目參與紀錄；實際參與形式待原片確認。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-natalia-program-HL2k-6oapo4",
+    "title": "節目影片",
+    "memberIds": [
+      "natali.manikhina"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=HL2k-6oapo4",
+    "sources": [
+      "https://www.youtube.com/watch?v=HL2k-6oapo4"
+    ],
+    "verificationStatus": "依使用者指定收錄為 Natalia 節目；YouTube metadata audit 尚未取得影片標題、頻道名稱及發布日期，待自動同步核對。",
+    "creditStatus": "依使用者指定列入 Natalia 節目參與紀錄；實際參與形式待原片確認。",
+    "updatedAt": "2026-12-17"
   }
 ]
