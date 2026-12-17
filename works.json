@@ -3531,5 +3531,81 @@
     "creditStatus": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
     "updatedAt": "2026-12-17",
     "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cutewa555-photoshoot-202408142",
+    "title": "美式辣妹寫真",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "JHU photographer",
+    "photographer": "JHU photographer",
+    "creditStatus": "攝影／發布頻道：JHU photographer",
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Personal-photo/202408142"
+    ],
+    "image": "https://photos.smugmug.com/Personal-photo/202408142/i-whRdK4M/0/K3q6HTHrXdB82SmnhB4Xx93sxdR2vL47hVjMvWqs3/X2/JHU%20-263-X2.jpg",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。"
+  },
+  {
+    "id": "work-cutewa555-photoshoot-20240814",
+    "title": "夏日寫真",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "JHU photographer",
+    "photographer": "JHU photographer",
+    "creditStatus": "攝影／發布頻道：JHU photographer",
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Personal-photo/20240814"
+    ],
+    "image": "https://photos.smugmug.com/Personal-photo/20240814/i-cvgNSs9/0/LZ45GwSvDjqwfpfwf8Bb729S7gt4bQQNGDzZFLqSj/X2/JHU%20-68-X2.jpg",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。"
+  },
+  {
+    "id": "work-cutewa555-photoshoot-20240727",
+    "title": "韓雜高級寫真",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "JHU photographer",
+    "photographer": "JHU photographer",
+    "creditStatus": "攝影／發布頻道：JHU photographer",
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Personal-photo/20240727"
+    ],
+    "image": "https://photos.smugmug.com/Personal-photo/20240727/i-bv7DkJz/0/LTQX65NkP6LcC7hqwrFzQ5TXgDzNnnWnXkPBB6qLQ/X2/JHU%E7%B2%89%E8%89%B2-259-X2.jpg",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。"
+  },
+  {
+    "id": "work-cutewa555-photoshoot-202407272",
+    "title": "單人婚紗寫真",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "JHU photographer",
+    "photographer": "JHU photographer",
+    "creditStatus": "攝影／發布頻道：JHU photographer",
+    "sources": [
+      "https://jhuphotographer.smugmug.com/Wedding/202407272"
+    ],
+    "image": "https://photos.smugmug.com/Wedding/202407272/i-jHKzcFW/0/KXTmMDDJChdf9rJGP4QWH98LF9W2Lf7Q75423sZ8f/X2/JHU%E8%97%95%E8%89%B2%E5%A9%9A%E7%B4%97-89-X2.jpg",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。"
   }
 ]
