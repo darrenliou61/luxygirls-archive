@@ -136,7 +136,7 @@ if(workFilters){
   saveFrame=requestAnimationFrame(()=>{saveFrame=0;saveState();});
  };
  const buttons=[...workFilters.querySelectorAll("button[data-work-filter]")];
- const available=buttons.filter(button=>workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter)));
+ const available=buttons.filter(button=>workCards.some(card=>normalizeCategory(card.dataset.workCategory)===normalizeCategory(button.dataset.workFilter))||(handle==="cutewa555"&&normalizeCategory(button.dataset.workFilter)==="其他作品"));
  buttons.forEach(button=>{
   const enabled=available.includes(button);
   button.disabled=!enabled;
