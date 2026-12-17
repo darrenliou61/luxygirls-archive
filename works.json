@@ -3755,5 +3755,22 @@
     "image": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/c3806d143056209.627323a775084.jpg",
     "verificationStatus": "作品名稱、來源頁面、發布者及封面圖片由使用者提供；發布日期未提供，保留空白。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-clara-program-c1CFPEa3uo4",
+    "title": "節目影片",
+    "memberIds": [
+      "clara62555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=c1CFPEa3uo4",
+    "sources": [
+      "https://www.youtube.com/watch?v=c1CFPEa3uo4"
+    ],
+    "verificationStatus": "依使用者指定收錄為克啦啦節目；YouTube 原始頁目前無法讀取，正式節目名稱、影片標題及發布日期待核對。",
+    "creditStatus": "依使用者指定列入克啦啦節目參與紀錄；實際參與形式待原片確認。",
+    "updatedAt": "2026-12-17"
   }
 ]
