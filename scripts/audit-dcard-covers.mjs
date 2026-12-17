@@ -5,8 +5,8 @@ const works = JSON.parse(await fs.readFile("works.json", "utf8"));
 if (!Array.isArray(works)) throw new Error("works.json must be an array");
 
 const UUID = "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}";
-const IMAGE_RE = new RegExp("https?:\\\\/\\\\/megapx-assets\\\\.dcard\\\\.tw\\\\/images\\\\/" + UUID + "\\\\/(?:1280|640)\\\\.(?:webp|jpe?g)", "ig");
-const IMAGE_PATH_RE = new RegExp("^/images/" + UUID + "/(1280|640)\\\\.(webp|jpe?g)$", "i");
+const IMAGE_RE = new RegExp("https?:\\/\\/megapx-assets\\.dcard\\.tw\\/images\\/" + UUID + "\\/(?:1280|640)\\.(?:webp|jpe?g)", "ig");
+const IMAGE_PATH_RE = new RegExp("^/images/" + UUID + "/(1280|640)\\.(webp|jpe?g)$", "i");
 const headers = {
   "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
   "accept": "text/html,application/xhtml+xml,image/avif,image/webp,image/apng,*/*",
@@ -16,19 +16,17 @@ const headers = {
 function isDcardURL(value) {
   try {
     const u = new URL(String(value || ""));
-    const h = u.hostname.toLowerCase().replace(/^www\\./, "");
+    const h = u.hostname.toLowerCase().replace(/^www\./, "");
     return ["dcard.tw", "dcard.cc"].some(root => h === root || h.endsWith("." + root));
   } catch { return false; }
 }
 function decode(value = "") {
   return value.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<").replace(/&gt;/g, ">")
-    .replace(/\\u0026/gi, "&").replace(/\\\\u0026/gi, "&")
-    .replace(/\\\\\//g, "/");
+    .replace(/\\u0026/gi, "&").replace(/\\\//g, "/");
 }
 function attr(tag, name) {
-  const escaped = name.replace(/[.*+?^{}()|[\\]\\\\]/g, "\\\\$&");
-  const m = tag.match(new RegExp("\\\\b" + escaped + "\\\\s*=\\\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\\\s>]+))", "i"));
+  const m = tag.match(new RegExp("\\b" + name + "\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))", "i"));
   return decode(m ? (m[1] ?? m[2] ?? m[3] ?? "") : "");
 }
 function normalizeImage(value, base) {
@@ -41,27 +39,28 @@ function normalizeImage(value, base) {
 function extractCandidates(html, pageURL) {
   const found = new Map();
   const add = (value, source, rank) => {
-    for (const raw of String(value || "").match(IMAGE_RE) || []) {
-      const url = normalizeImage(raw.replace(/\\\\\//g, "/"), pageURL);
+    const text = String(value || "").replace(/\\\//g, "/");
+    for (const raw of text.match(IMAGE_RE) || []) {
+      const url = normalizeImage(raw, pageURL);
       if (url && (!found.has(url) || rank < found.get(url).rank)) found.set(url, { url, source, rank });
     }
-    const direct = normalizeImage(value, pageURL);
+    const direct = normalizeImage(text, pageURL);
     if (direct && (!found.has(direct) || rank < found.get(direct).rank)) found.set(direct, { url: direct, source, rank });
   };
 
   // 1) Responsive preload links, including imageSrcSet/srcset.
-  for (const tag of html.match(/<link\\b[^>]*>/gi) || []) {
-    if ((attr(tag, "rel").toLowerCase().split(/\\s+/).includes("preload")) && attr(tag, "as").toLowerCase() === "image") {
-      add(attr(tag, "imagesrcset") || attr(tag, "imagesrcSet") || attr(tag, "srcset") || attr(tag, "href"), "preload-imageSrcSet", 1);
+  for (const tag of html.match(/<link\b[^>]*>/gi) || []) {
+    if (attr(tag, "rel").toLowerCase().split(/\s+/).includes("preload") && attr(tag, "as").toLowerCase() === "image") {
+      add(attr(tag, "imageSrcSet") || attr(tag, "srcset") || attr(tag, "href"), "preload-imageSrcSet", 1);
     }
   }
   // 2) Open Graph and Twitter image metadata.
-  for (const tag of html.match(/<meta\\b[^>]*>/gi) || []) {
+  for (const tag of html.match(/<meta\b[^>]*>/gi) || []) {
     const key = (attr(tag, "property") || attr(tag, "name") || "").toLowerCase();
     if (["og:image", "og:image:url", "twitter:image", "twitter:image:src"].includes(key)) add(attr(tag, "content"), key, 2);
   }
   // 3) Image source attributes and responsive sets.
-  for (const tag of html.match(/<(?:img|source)\\b[^>]*>/gi) || []) {
+  for (const tag of html.match(/<(?:img|source)\b[^>]*>/gi) || []) {
     add(attr(tag, "srcset") || attr(tag, "src"), "image-src-or-srcset", 3);
     add(attr(tag, "data-src") || attr(tag, "data-original"), "image-data-src", 4);
   }
@@ -72,19 +71,18 @@ function extractCandidates(html, pageURL) {
 }
 function score(value) {
   const u = new URL(value);
-  const m = u.pathname.match(/\\/(1280|640)\\.(webp|jpe?g)$/i);
+  const m = u.pathname.match(/\/(1280|640)\.(webp|jpe?g)$/i);
   return (m?.[1] === "1280" ? 100 : 0) + (m?.[2]?.toLowerCase() === "webp" ? 10 : 0);
 }
 async function imageIsUsable(url) {
-  let response;
   try {
-    response = await fetch(url, { method: "HEAD", headers, redirect: "follow", signal: AbortSignal.timeout(15000) });
-    if (response.ok && /^image\\//i.test(response.headers.get("content-type") || "")) return { ok: true, status: response.status, method: "HEAD" };
+    const response = await fetch(url, { method: "HEAD", headers, redirect: "follow", signal: AbortSignal.timeout(15000) });
+    if (response.ok && /^image\//i.test(response.headers.get("content-type") || "")) return { ok: true, status: response.status, method: "HEAD" };
   } catch {}
   try {
-    response = await fetch(url, { method: "GET", headers: { ...headers, range: "bytes=0-0" }, redirect: "follow", signal: AbortSignal.timeout(15000) });
+    const response = await fetch(url, { method: "GET", headers: { ...headers, range: "bytes=0-0" }, redirect: "follow", signal: AbortSignal.timeout(15000) });
     const type = response.headers.get("content-type") || "";
-    const ok = response.ok && /^image\\//i.test(type);
+    const ok = response.ok && /^image\//i.test(type);
     if (response.body) await response.body.cancel().catch(() => {});
     return { ok, status: response.status, method: "GET", contentType: type };
   } catch (error) {
@@ -139,7 +137,7 @@ for (const [id, items] of byRecord) {
   items.forEach(item => item.syncStatus = changed ? "updated" : "unchanged");
   if (changed) sync.updated++; else sync.unchanged++;
 }
-await fs.writeFile("works.json", JSON.stringify(works, null, 2) + "\\n", "utf8");
+await fs.writeFile("works.json", JSON.stringify(works, null, 2) + "\n", "utf8");
 const report = {
   generatedAt: new Date().toISOString(),
   purpose: "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
@@ -152,5 +150,5 @@ const report = {
   articleFetchFailedCount: results.filter(item => item.status === "article-fetch-failed").length,
   records: results
 };
-await fs.writeFile("dcard-cover-audit.json", JSON.stringify(report, null, 2) + "\\n", "utf8");
+await fs.writeFile("dcard-cover-audit.json", JSON.stringify(report, null, 2) + "\n", "utf8");
 console.log("Scanned " + works.length + " works; " + results.length + " Dcard sources; " + report.completeCount + " usable covers; updated " + sync.updated + ".");
