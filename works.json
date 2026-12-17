@@ -3698,5 +3698,62 @@
     "image": "https://v3-statics.mirrormedia.mg/images/ab238560-ce40-4a24-ba4b-d5d33bde105e.webP",
     "updatedAt": "2026-12-17",
     "verificationStatus": "已核對鏡週刊原始文章標題、刊登日期、作者、攝影及文章封面。"
+  },
+  {
+    "id": "work-clara-photoshoot-behance-143055955",
+    "title": "自來水博物館 – Clara 1",
+    "memberIds": [
+      "clara62555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "Rui Lo",
+    "photographer": "Rui Lo",
+    "creditStatus": "攝影／發布者：Rui Lo",
+    "sources": [
+      "https://www.behance.net/gallery/143055955/-Clara"
+    ],
+    "image": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840/13841b143055955.627321eceb17e.jpg",
+    "verificationStatus": "作品名稱、來源頁面、發布者及封面圖片由使用者提供；發布日期未提供，保留空白。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-clara-photoshoot-behance-143056133",
+    "title": "自來水博物館 – Clara 2",
+    "memberIds": [
+      "clara62555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "Rui Lo",
+    "photographer": "Rui Lo",
+    "creditStatus": "攝影／發布者：Rui Lo",
+    "sources": [
+      "https://www.behance.net/gallery/143056133/-Clara"
+    ],
+    "image": "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/ffaa2c143056133.62732334b36d0.jpg",
+    "verificationStatus": "作品名稱、來源頁面、發布者及封面圖片由使用者提供；發布日期未提供，保留空白。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-clara-photoshoot-behance-143056209",
+    "title": "自來水博物館 – Clara 3",
+    "memberIds": [
+      "clara62555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "Rui Lo",
+    "photographer": "Rui Lo",
+    "creditStatus": "攝影／發布者：Rui Lo",
+    "sources": [
+      "https://www.behance.net/gallery/143056209/-Clara"
+    ],
+    "image": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/c3806d143056209.627323a775084.jpg",
+    "verificationStatus": "作品名稱、來源頁面、發布者及封面圖片由使用者提供；發布日期未提供，保留空白。",
+    "updatedAt": "2026-12-17"
   }
 ]
