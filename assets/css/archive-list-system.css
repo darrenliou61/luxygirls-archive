@@ -158,3 +158,18 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
   white-space:nowrap!important;overflow:visible!important;
 }
 .lga-card-meta-date{font-variant-numeric:tabular-nums!important}
+
+
+/* Member YouTube cards: channel may truncate, date must remain fully visible. */
+.work-gallery-overlay small.lga-card-meta-line{
+  display:flex!important;align-items:center!important;gap:6px!important;
+  width:100%!important;min-width:0!important;max-width:100%!important;
+  overflow:hidden!important;white-space:nowrap!important;
+}
+.work-gallery-overlay small.lga-card-meta-line .lga-card-meta-name{
+  flex:1 1 auto!important;min-width:0!important;overflow:hidden!important;
+  text-overflow:ellipsis!important;white-space:nowrap!important;
+}
+.work-gallery-overlay small.lga-card-meta-line .lga-card-meta-date{
+  flex:0 0 auto!important;min-width:max-content!important;white-space:nowrap!important;
+}
