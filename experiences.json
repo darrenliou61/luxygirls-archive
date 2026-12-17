@@ -2040,5 +2040,77 @@
     "date": "2026",
     "sourceIds": [],
     "certainty": "依使用者提供之 Instagram 貼文截圖記錄賽事名稱與成績；官方成績頁待補。"
+  },
+  {
+    "id": "exp-natali.manikhina-05",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "2016–2018：於俄羅斯 State Ensemble of Song and Dance Russian North 擔任 Ballet Dancer，參與芭蕾及俄羅斯民族舞蹈演出。",
+    "date": "2016–2018",
+    "sourceIds": [],
+    "certainty": "依使用者提供的人物資料整理；正式俄文團名、職務及演出紀錄待官方資料核對。"
+  },
+  {
+    "id": "exp-natali.manikhina-06",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "2019–2020：於花蓮遠雄海洋公園擔任 Dance Artist，參與園區舞台演出。",
+    "date": "2019–2020",
+    "sourceIds": [],
+    "certainty": "依使用者提供的 Facebook 工作經歷截圖日期整理；實際任職起訖日以原始檔案為準。"
+  },
+  {
+    "id": "exp-natali.manikhina-07",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "2020–2022：於高雄義大遊樂世界擔任 Dance Artist，參與園區舞台演出。",
+    "date": "2020–2022",
+    "sourceIds": [],
+    "certainty": "依使用者提供的 Facebook 工作經歷截圖日期整理；實際任職起訖日以原始檔案為準。"
+  },
+  {
+    "id": "exp-natali.manikhina-08",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "曾提供一對一私人訓練，訓練方向包含臀部及下半身肌力、核心穩定、體能與體態雕塑；目前服務狀態、授課地點及期間待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供的 Threads 自我介紹內容整理；現行服務資訊待核。"
+  },
+  {
+    "id": "exp-natali.manikhina-09",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "曾與 LOVFIT STUDIO 合作「俄式力量芭蕾」課程，結合芭蕾動作、核心控制、肌力及身體延展訓練；合作日期與實際授課紀錄待確認。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供的課程資料整理；公告日期、授課次數及合作職務待核。"
+  },
+  {
+    "id": "exp-natali.manikhina-10",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "2024：參與台北國際新車暨新能源車大展相關活動；實際活動名稱、工作角色及日期待補充確認。",
+    "date": "2024",
+    "sourceIds": [],
+    "certainty": "依使用者提供的人物資料整理；活動官方紀錄及具體工作內容待核。"
+  },
+  {
+    "id": "exp-natali.manikhina-11",
+    "memberId": "natali.manikhina",
+    "category": "group",
+    "description": "2026：參與 Luxy Girls 團體單曲〈Luxy Light〉相關演出／作品；個人演唱段落及參與方式待確認。",
+    "date": "2026",
+    "sourceIds": [],
+    "certainty": "依使用者提供的人物資料整理；個人參與形式待核。"
+  },
+  {
+    "id": "exp-natali.manikhina-12",
+    "memberId": "natali.manikhina",
+    "category": "personal",
+    "description": "2026-12：分享參與台灣俄羅斯文化節的經驗，並提及在台生活已超過七年；活動正式名稱及主辦單位待確認。",
+    "date": "2026-12",
+    "sourceIds": [],
+    "certainty": "依使用者提供的社群貼文摘要整理；活動名稱及主辦資訊待核。"
   }
 ]
