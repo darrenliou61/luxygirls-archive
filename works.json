@@ -3678,5 +3678,25 @@
     ],
     "updatedAt": "2026-12-17",
     "verificationStatus": "來源網址由使用者提供；文章標題與發布日期待原始頁面可讀取後補入。"
+  },
+  {
+    "id": "work-xixi-mirrormedia-20260702ent003",
+    "title": "5年很難休一天假　晞晞披露直播主悽慘生活",
+    "memberIds": [
+      "xixi.0118"
+    ],
+    "type": "article",
+    "category": "其他",
+    "date": "2026-07-09",
+    "publisher": "鏡週刊 Mirror Media",
+    "author": "張子萩",
+    "photographer": "蕭志傑",
+    "creditStatus": "鏡週刊專訪報導；文：張子萩，攝影：蕭志傑。",
+    "sources": [
+      "https://www.mirrormedia.mg/story/20260702ent003"
+    ],
+    "image": "https://v3-statics.mirrormedia.mg/images/ab238560-ce40-4a24-ba4b-d5d33bde105e.webP",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "已核對鏡週刊原始文章標題、刊登日期、作者、攝影及文章封面。"
   }
 ]
