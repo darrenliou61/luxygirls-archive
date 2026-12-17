@@ -2112,5 +2112,45 @@
     "date": "2026-12",
     "sourceIds": [],
     "certainty": "依使用者提供的社群貼文摘要整理；活動名稱及主辦資訊待核。"
+  },
+  {
+    "id": "exp-zoeycho_-09",
+    "memberId": "zoeycho_",
+    "category": "personal",
+    "description": "舞蹈教學與編舞：從事舞蹈老師及編舞工作，內容包含 K-Pop、流行舞蹈編排、教學及舞蹈影片。具體任職教室、合作單位與作品日期待補。",
+    "date": "",
+    "certainty": "依使用者提供的人物資料整理；合作單位與個別作品待核實"
+  },
+  {
+    "id": "exp-zoeycho_-10",
+    "memberId": "zoeycho_",
+    "category": "personal",
+    "description": "17LIVE 個人直播：直播名稱「Zoey卓穎🐈」，ID 407458；直播內容包含歌唱、舞蹈及聊天互動。直播起始日期及目前狀態待核實。",
+    "date": "",
+    "certainty": "依使用者提供資料整理；平台頁面及活動紀錄待核實"
+  },
+  {
+    "id": "exp-zoeycho_-11",
+    "memberId": "zoeycho_",
+    "category": "personal",
+    "description": "歌唱與現場演出：從事歌唱表演及駐唱活動，並參與 17LIVE 歌唱活動；使用者提供活動名稱包含「音樂實力派」及「應援歌唱祭」。各活動年份、名次、獎項與駐唱場地待核實。",
+    "date": "",
+    "certainty": "依使用者提供資料整理；活動場次及成果待核實"
+  },
+  {
+    "id": "exp-zoeycho_-12",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "description": "Luxy Girls 團體演出：參與籃球賽事應援及團體舞台演出；使用者提供的活動範圍包含 SBL 彰化柏力力、高雄鋼鐵人及威廉瓊斯盃。個別賽事日期與實際出席場次待逐場核實。",
+    "date": "",
+    "certainty": "依使用者提供資料整理；各場次及成員名單待核實"
+  },
+  {
+    "id": "exp-zoeycho_-13",
+    "memberId": "zoeycho_",
+    "category": "group",
+    "description": "Luxy Girls 團體大型演出：使用者提供的參與線索包含黃明志《大飛機》世界巡迴演唱會（高雄場及澳洲巡演）、第六屆走鐘獎開場表演，以及企業商演與品牌活動。各場次日期、演出名單及 Zoey 個人參與情形待逐項核實。",
+    "date": "",
+    "certainty": "依使用者提供資料整理；場次及個人參與名單待核實"
   }
 ]
