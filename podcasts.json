@@ -951,8 +951,8 @@
     "title": "不只一種舞台，不只一種身份 feat. 小蛙",
     "audioTitle": "S2EP4：不只一種舞台，不只一種身份 feat.小蛙",
     "date": "2026-03-24",
-    "platform": "Apple Podcasts",
-    "videoUrl": "",
+    "platform": "YouTube／Apple Podcasts",
+    "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
     "audioUrl": "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762",
     "image": "",
     "imageBackup": "",
@@ -967,10 +967,11 @@
     ],
     "guestNames": [],
     "sources": [
+      "https://www.youtube.com/watch?v=5-FFda0UOb8",
       "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762"
     ],
-    "verificationStatus": "已核對 Apple Podcasts 單集標題、日期、季數及來賓姓名",
-    "updatedAt": "2026-12-11",
+    "verificationStatus": "YouTube 影片連結依使用者指定移入此 Podcast 單集；Apple Podcasts 單集資料與日期維持原紀錄。",
+    "updatedAt": "2026-12-17",
     "legacyCategory": "guest"
   },
   {
