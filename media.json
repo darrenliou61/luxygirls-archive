@@ -363,5 +363,197 @@
     "sources": [
       "https://news.tvbs.com.tw/entertainment/2058023"
     ]
+  },
+  {
+    "id": "media-cute-wa-iLCMQoP8dLY",
+    "title": "小蛙專訪",
+    "type": "影音專訪",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iLCMQoP8dLY",
+    "description": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=iLCMQoP8dLY"
+    ]
+  },
+  {
+    "id": "media-cute-wa-ArSyx_qyXLA",
+    "title": "小蛙專訪",
+    "type": "影音專訪",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ArSyx_qyXLA",
+    "description": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=ArSyx_qyXLA"
+    ]
+  },
+  {
+    "id": "media-cute-wa-YNX0aUL1YUI",
+    "title": "小蛙小龍女嗨賴",
+    "type": "活動影音",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=YNX0aUL1YUI",
+    "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=YNX0aUL1YUI"
+    ]
+  },
+  {
+    "id": "media-cute-wa-STXJjvHwSmE",
+    "title": "小蛙小龍女嗨賴",
+    "type": "活動影音",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=STXJjvHwSmE",
+    "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=STXJjvHwSmE"
+    ]
+  },
+  {
+    "id": "media-cute-wa-xLMiVluLCfU",
+    "title": "2026 台灣大賽 G2 小龍女嗨賴",
+    "type": "活動影音",
+    "date": "2026-10-18",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xLMiVluLCfU",
+    "description": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G2。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=xLMiVluLCfU"
+    ]
+  },
+  {
+    "id": "media-cute-wa-_thRjw1_5HA",
+    "title": "2026 台灣大賽 G6 小龍女嗨賴",
+    "type": "活動影音",
+    "date": "2026-10-26",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=_thRjw1_5HA",
+    "description": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G6。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=_thRjw1_5HA"
+    ]
+  },
+  {
+    "id": "media-cute-wa-mdh0oslJmik",
+    "title": "小蛙小龍女嗨賴",
+    "type": "活動影音",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=mdh0oslJmik",
+    "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=mdh0oslJmik"
+    ]
+  },
+  {
+    "id": "media-cute-wa-qzqSsDydnb8",
+    "title": "2026/05/30 小龍女比賽嗨賴｜魔女的盛宴",
+    "type": "活動影音",
+    "date": "2026-05-30",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=qzqSsDydnb8",
+    "description": "Dragon Beauties 小龍女比賽嗨賴；依原始影片說明及公開貼文補入。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=qzqSsDydnb8"
+    ]
+  },
+  {
+    "id": "media-cute-wa-90yXLekPoSg",
+    "title": "小蛙小龍女嗨賴",
+    "type": "活動影音",
+    "date": "",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=90yXLekPoSg",
+    "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=90yXLekPoSg"
+    ]
+  },
+  {
+    "id": "media-cute-wa-y9sQO42aMBg",
+    "title": "2026 台灣大賽 G5 小龍女嗨賴",
+    "type": "活動影音",
+    "date": "2026-10-25",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=y9sQO42aMBg",
+    "description": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G5。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=y9sQO42aMBg"
+    ]
+  },
+  {
+    "id": "media-cute-wa-zr6-rFWvNcs",
+    "title": "Dragon Beauties 小龍女《CRUSH》Official MV",
+    "type": "音樂錄影帶",
+    "date": "2025-08-29",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=zr6-rFWvNcs",
+    "description": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=zr6-rFWvNcs"
+    ]
+  },
+  {
+    "id": "media-cute-wa-BIgIue8cx2g",
+    "title": "Dragon Beauties 小龍女《愛的奇蹟》Official MV",
+    "type": "音樂錄影帶",
+    "date": "2024-05-31",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=BIgIue8cx2g",
+    "description": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "eventIds": [],
+    "sources": [
+      "https://www.youtube.com/watch?v=BIgIue8cx2g"
+    ]
   }
 ]
