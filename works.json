@@ -2702,23 +2702,6 @@
     "updatedAt": "2026-12-15"
   },
   {
-    "id": "work-cute-wa-program-01",
-    "title": "節目影片（待核對）",
-    "memberIds": [
-      "cutewa555"
-    ],
-    "type": "program",
-    "category": "節目",
-    "programName": "",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
-    "sources": [
-      "https://www.youtube.com/watch?v=5-FFda0UOb8"
-    ],
-    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube metadata audit 核對。",
-    "updatedAt": "2026-12-15"
-  },
-  {
     "id": "work-ivanka-nikita-program-01",
     "title": "節目影片（待核對）",
     "memberIds": [
