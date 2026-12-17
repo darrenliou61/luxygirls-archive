@@ -954,12 +954,12 @@
     "platform": "YouTube／Apple Podcasts",
     "videoUrl": "https://www.youtube.com/watch?v=5-FFda0UOb8",
     "audioUrl": "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762",
-    "image": "",
+    "image": "https://img.youtube.com/vi/5-FFda0UOb8/hqdefault.jpg",
     "imageBackup": "",
     "imageType": "external",
-    "imageSource": "",
-    "imageStatus": "待確認",
-    "imageAlt": "心靈加油站 S2EP4 小蛙訪談",
+    "imageSource": "YouTube｜5-FFda0UOb8",
+    "imageStatus": "已重新讀取 YouTube 影片封面",
+    "imageAlt": "心靈加油站 S2EP4：不只一種舞台，不只一種身份 feat. 小蛙",
     "description": "節目單集明確邀請小蛙，分享不同階段的選擇、舞台與個人經歷。",
     "hostIds": [],
     "memberIds": [
@@ -970,7 +970,7 @@
       "https://www.youtube.com/watch?v=5-FFda0UOb8",
       "https://podcasts.apple.com/tw/podcast/s2ep4-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%88%9E%E5%8F%B0-%E4%B8%8D%E5%8F%AA%E4%B8%80%E7%A8%AE%E8%BA%AB%E4%BB%BD-feat-%E5%B0%8F%E8%9B%99/id1863297468?i=1000757136762"
     ],
-    "verificationStatus": "YouTube 影片連結依使用者指定移入此 Podcast 單集；Apple Podcasts 單集資料與日期維持原紀錄。",
+    "verificationStatus": "YouTube 影片連結及封面已重新讀取；Apple Podcasts 單集標題與日期維持原紀錄。",
     "updatedAt": "2026-12-17",
     "legacyCategory": "guest"
   },
