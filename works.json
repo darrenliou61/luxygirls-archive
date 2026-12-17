@@ -149,19 +149,23 @@
     "imageSelection": "Dcard 原始文章第一張照片（imageSrcSet 1280.webp）"
   },
   {
-    "id": "work-xixi-photoshoot-07",
+    "id": "work-xixi-photoshoot-20250909",
     "title": "紙飛機韓雜寫真",
     "memberIds": [
       "xixi.0118"
     ],
     "type": "photoshoot",
     "category": "寫真拍攝",
-    "date": "2025-09-09",
+    "date": "",
     "sources": [
       "https://jhuphotographer.smugmug.com/Personal-photo/20250909"
     ],
-    "verificationStatus": "作品名稱與日期依使用者提供資料補正；原始頁面內容待進一步核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。",
+    "updatedAt": "2026-12-17",
+    "publisher": "JHU photographer",
+    "photographer": "JHU photographer",
+    "creditStatus": "攝影／發布頻道：JHU photographer",
+    "image": "https://photos.smugmug.com/photos/n-TsT7C4/i-6DX9mLL/0/NGF4KX5QxLV4s8R3N95kQxV9dzN2nLSKd4hNbq9zc/D/JHZ00339-D.jpg"
   },
   {
     "id": "work-mv-buyaoquclub",
