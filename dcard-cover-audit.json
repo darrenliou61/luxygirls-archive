@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-12-17T01:56:32.569Z",
+  "purpose": "Scan all Dcard source URLs and sync verified og:image covers only.",
+  "rule": "Use exact og:image content URL only when host is megapx-assets.dcard.tw and path matches /images/<UUID>/1280.jpeg.",
+  "selection": {
+    "worksScanned": 191,
+    "dcardSourceCount": 6,
+    "uniqueDcardURLCount": 6
+  },
+  "sync": {
+    "updated": 0,
+    "unchanged": 0,
+    "skippedIncomplete": 6,
+    "skippedAmbiguous": 0,
+    "skippedMissingRecord": 0
+  },
+  "recordCount": 6,
+  "completeCount": 0,
+  "failedCount": 6,
+  "records": [
+    {
+      "recordId": "work-xixi-photoshoot-01",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238507820",
+      "currentImage": "",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    },
+    {
+      "recordId": "work-xixi-photoshoot-02",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/239079698",
+      "currentImage": "https://megapx-assets.dcard.tw/images/0ccb8cbd-7bdb-424a-bc6d-953992326717/1280.jpeg",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    },
+    {
+      "recordId": "work-xixi-photoshoot-03",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/239176145",
+      "currentImage": "https://megapx-assets.dcard.tw/images/5b321a5d-25f3-4b85-ab6d-4b9c2f99cd37/1280.jpeg",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    },
+    {
+      "recordId": "work-xixi-photoshoot-04",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238876080",
+      "currentImage": "",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    },
+    {
+      "recordId": "work-xixi-photoshoot-05",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238744668",
+      "currentImage": "https://megapx-assets.dcard.tw/images/f2a9d07e-53f5-4ad8-9800-349e7db0be85/1280.jpeg",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    },
+    {
+      "recordId": "work-xixi-photoshoot-06",
+      "memberIds": [
+        "xixi.0118"
+      ],
+      "sourceUrl": "https://www.dcard.tw/@steven_nphoto/post/238425459",
+      "currentImage": "",
+      "extractedCover": "",
+      "status": "fetch-failed",
+      "error": "HTTP 403"
+    }
+  ]
+}
