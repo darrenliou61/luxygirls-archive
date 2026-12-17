@@ -70,7 +70,12 @@ async function applyYouTubeTitles(){
   if(result.title&&card.dataset.workCategory!=='Podcast')heading.textContent=result.title;
   if(result.channelImage&&!card.querySelector('.work-gallery-image')){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=result.channelImage;img.alt=(result.author||'Podcast')+' 頻道圖片';img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
   const date=storedDate||result.date||'';
-  meta.textContent=(result.author||program||'YouTube')+' · '+(date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認');
+  const channel=result.author||program||'YouTube';
+  const dateLabel=date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認';
+  // Keep the channel flexible and truncated, while reserving a fixed-width date.
+  // This follows the shared archive-card metadata rule used by Podcast cards.
+  meta.classList.add('lga-card-meta-line');
+  meta.innerHTML='<span class="lga-card-meta-name">'+esc(channel)+'</span><span class="lga-card-meta-date">'+esc(dateLabel)+'</span>';
  }));
 }
 applyYouTubeTitles();
