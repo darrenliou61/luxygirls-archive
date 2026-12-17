@@ -162,7 +162,7 @@ for (const [file, data] of loadedData) {
     }
   }
   if (changed) {
-    await fs.writeFile(file, JSON.stringify(data, null, 2) + "\\n", "utf8");
+    await fs.writeFile(file, JSON.stringify(data, null, 2) + "\n", "utf8");
     changedFiles.push(file);
   }
 }
