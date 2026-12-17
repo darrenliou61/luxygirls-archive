@@ -90,15 +90,52 @@ async function imageIsUsable(url) {
   }
 }
 
+// Article reader is intentionally isolated from image parsing/validation.
+let chromium = null;
+let browser = null;
+let browserInitError = "";
+async function getBrowser() {
+  if (browser) return browser;
+  if (browserInitError) throw new Error(browserInitError);
+  try {
+    ({ chromium } = await import("playwright"));
+    browser = await chromium.launch({ headless: true, args: ["--no-sandbox"] });
+    return browser;
+  } catch (error) {
+    browserInitError = "Playwright browser unavailable: " + (error?.message || String(error));
+    throw new Error(browserInitError);
+  }
+}
+async function readArticleHTML(sourceUrl) {
+  // First try a normal request; use a real headless Chromium page only when blocked.
+  const response = await fetch(sourceUrl, { headers, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  if (response.ok) return { html: await response.text(), method: "http" };
+  if (![403, 429, 503].includes(response.status)) throw new Error("article HTTP " + response.status);
+  const instance = await getBrowser();
+  const page = await instance.newPage({ locale: "zh-TW" });
+  try {
+    const nav = await page.goto(sourceUrl, { waitUntil: "domcontentloaded", timeout: 45000 });
+    await page.waitForLoadState("networkidle", { timeout: 12000 }).catch(() => {});
+    const html = await page.content();
+    const title = await page.title().catch(() => "");
+    const challenge = /checking your browser|just a moment|verify you are human|請稍候|驗證您是真人/i.test(title + " " + html.slice(0, 12000));
+    if (challenge) throw new Error("browser challenge page; no automated challenge solving attempted");
+    if (!nav || !nav.ok()) throw new Error("browser navigation HTTP " + (nav?.status() ?? "unknown"));
+    return { html, method: "playwright-chromium" };
+  } finally {
+    await page.close().catch(() => {});
+  }
+}
+
 const targets = works.flatMap(record => (Array.isArray(record.sources) ? record.sources : [])
   .filter(isDcardURL).map(sourceUrl => ({ record, sourceUrl })));
 const results = [];
 for (const { record, sourceUrl } of targets) {
   const result = { recordId: record.id || "", memberIds: record.memberIds || [], sourceUrl, currentImage: record.image || "", candidates: [], extractedCover: "", status: "pending", error: "" };
   try {
-    const response = await fetch(sourceUrl, { headers, redirect: "follow", signal: AbortSignal.timeout(25000) });
-    if (!response.ok) throw new Error("article HTTP " + response.status);
-    const html = await response.text();
+    const article = await readArticleHTML(sourceUrl);
+    result.articleReadMethod = article.method;
+    const html = article.html;
     result.candidates = extractCandidates(html, sourceUrl);
     if (!result.candidates.length) result.status = "no-matching-image";
     else {
@@ -137,12 +174,14 @@ for (const [id, items] of byRecord) {
   items.forEach(item => item.syncStatus = changed ? "updated" : "unchanged");
   if (changed) sync.updated++; else sync.unchanged++;
 }
+if (browser) await browser.close().catch(() => {});
 await fs.writeFile("works.json", JSON.stringify(works, null, 2) + "\n", "utf8");
 const report = {
   generatedAt: new Date().toISOString(),
   purpose: "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
   rule: "Prefer preload imageSrcSet, then Open Graph/Twitter metadata, image src/srcset/data attributes, then any embedded matching Dcard CDN URL. Prefer 1280.webp; validate the image URL before syncing.",
-  articleAccess: "Article HTML retrieval is independent of image URL parsing and may fail with HTTP 403.",
+  articleAccess: "Try standard HTTP first; on 403/429/503, use headless Chromium to render the public article. Do not solve or bypass interactive challenges.",
+  browserInitError,
   selection: { worksScanned: works.length, dcardSourceCount: targets.length, uniqueDcardURLCount: new Set(targets.map(item => item.sourceUrl)).size },
   sync,
   recordCount: results.length,
