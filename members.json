@@ -411,17 +411,19 @@
     "image": "",
     "birthday": "05-24",
     "height": "",
-    "role": "表演者、歌手",
+    "role": "台灣歌手、Live Band 主唱、現場演唱者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "歌手及表演者，曾參與《超級偶像7》並獲亞軍，後加入 HOt SHOCk 擔任第五代主唱，持續參與現場演出。亦列入 LuxyGirls 現役成員名單；個人及團體經歷分開整理。",
+    "bio": "陳佩潔 P.J CHEN 是台灣歌手及 Live Band 主唱，以歌唱比賽、音樂學習背景、樂團合作與現場演唱為主要職涯方向。2013 年參加《超級偶像7》，以社會組選手身分參賽並獲得亞軍。公開人物資料列有高雄中華藝術學校音樂科、東吳大學音樂學系及國立臺北藝術大學音樂研究所等音樂教育背景；各階段就讀年份、畢業狀態及碩士學位仍待本人或校方資料確認。2020 年加入 HOt SHOCk，擔任第五代主唱，並重新詮釋高慧君歌曲〈若即若離〉；此為樂團重新演繹作品，非個人原創歌曲。她持續參與 Live Band、音樂餐廳駐唱及商業現場演出，演唱曲目涵蓋華語流行、搖滾與流行舞曲。China Pa、桃園 MONSTER 等為目前整理到的演出場域線索，尚不標示為固定駐唱場所。IS0_Band、No Spicy 的合作形式與期間待確認。另列入 LuxyGirls 現役成員名單，團體合作與演出另作團體經歷整理，不取代其原有音樂人身分。",
     "socials": {
       "instagram": "https://www.instagram.com/pjchen0524/"
     },
     "sources": [
-      "https://ctinews.com/news/items/vZWBBPApW7"
+      "https://ctinews.com/news/items/vZWBBPApW7",
+      "https://www.ttv.com.tw/drama12/SuperIdol/idol.asp?DD=0218&PID=24",
+      "https://www.mirrormedia.mg/external/ebc_467989"
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "roleIds": [
       "role-16",
       "role-09"
@@ -429,7 +431,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "歌手與 Live Band 主唱為核心定位；《超級偶像7》及 HOt SHOCk 經歷納入介紹。音樂學歷細節、其他樂團合作及個別演出場次保留待核；LuxyGirls 團體經歷獨立整理。",
     "sourceIds": [
       "source-002"
     ]
