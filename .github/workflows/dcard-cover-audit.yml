@@ -23,6 +23,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - name: Install browser reader
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
       - name: Extract and sync verified Dcard covers
         run: node scripts/audit-dcard-covers.mjs
       - name: Commit synced works and audit report
