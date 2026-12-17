@@ -1,0 +1,36 @@
+name: Dcard cover metadata audit (all works)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "works.json"
+      - "scripts/audit-dcard-covers.mjs"
+      - ".github/workflows/dcard-cover-audit.yml"
+permissions:
+  contents: write
+concurrency:
+  group: dcard-cover-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.actor != 'github-actions[bot]' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Extract and sync verified Dcard covers
+        run: node scripts/audit-dcard-covers.mjs
+      - name: Commit synced works and audit report
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add works.json dcard-cover-audit.json
+          if git diff --cached --quiet; then echo "Dcard cover audit is already up to date."; exit 0; fi
+          git commit -m "Sync verified Dcard og image covers"
+          git push origin HEAD:main
