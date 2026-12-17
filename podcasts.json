@@ -722,15 +722,15 @@
     "title": "那些因為表演而產生的連結 feat. Zoey卓穎",
     "audioTitle": "S5EP3：那些因為表演而產生的連結 feat. Zoey卓穎",
     "date": "2026-10-27",
-    "platform": "Apple Podcasts",
-    "videoUrl": "",
+    "platform": "YouTube／Apple Podcasts",
+    "videoUrl": "https://www.youtube.com/watch?v=0eH6mRE0GLI",
     "audioUrl": "https://podcasts.apple.com/tw/podcast/s5ep3-%E9%82%A3%E4%BA%9B%E5%9B%A0%E7%82%BA%E8%A1%A8%E6%BC%94%E8%80%8C%E7%94%A2%E7%94%9F%E7%9A%84%E9%80%A3%E7%B5%90-feat-zoey%E5%8D%93%E7%A9%8E/id1863297468?i=1000798429544",
-    "image": "",
+    "image": "https://img.youtube.com/vi/0eH6mRE0GLI/hqdefault.jpg",
     "imageBackup": "",
     "imageType": "external",
-    "imageSource": "",
-    "imageStatus": "待確認",
-    "imageAlt": "心靈加油站 S5EP3 Zoey 訪談單集",
+    "imageSource": "YouTube",
+    "imageStatus": "使用 S5EP3 原始 YouTube 影片封面",
+    "imageAlt": "心靈加油站 S5EP3 Zoey 卓穎訪談影片封面",
     "description": "節目單集標題及說明明確標示邀請 Luxy Girls 成員 Zoey 卓穎，訪談舞蹈、編舞、駐唱與團隊經驗。",
     "hostIds": [],
     "memberIds": [
@@ -738,10 +738,11 @@
     ],
     "guestNames": [],
     "sources": [
-      "https://podcasts.apple.com/tw/podcast/s5ep3-%E9%82%A3%E4%BA%9B%E5%9B%A0%E7%82%BA%E8%A1%A8%E6%BC%94%E8%80%8C%E7%94%A2%E7%94%9F%E7%9A%84%E9%80%A3%E7%B5%90-feat-zoey%E5%8D%93%E7%A9%8E/id1863297468?i=1000798429544"
+      "https://podcasts.apple.com/tw/podcast/s5ep3-%E9%82%A3%E4%BA%9B%E5%9B%A0%E7%82%BA%E8%A1%A8%E6%BC%94%E8%80%8C%E7%94%A2%E7%94%9F%E7%9A%84%E9%80%A3%E7%B5%90-feat-zoey%E5%8D%93%E7%A9%8E/id1863297468?i=1000798429544",
+      "https://www.youtube.com/watch?v=0eH6mRE0GLI"
     ],
-    "verificationStatus": "已核對 Apple Podcasts 標題、日期及節目說明",
-    "updatedAt": "2026-12-11",
+    "verificationStatus": "已核對 YouTube 原始影片標題、頻道及發布資訊，並保留 Apple Podcasts 單集資料；YouTube 影片與 Apple Podcasts 音訊合併為同一集。",
+    "updatedAt": "2026-12-17",
     "legacyCategory": "guest"
   },
   {
