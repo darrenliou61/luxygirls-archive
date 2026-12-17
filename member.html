@@ -38,7 +38,7 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 
 
 /* Member portrait carousel */
-.portrait{touch-action:pan-y}
+.portrait{touch-action:pan-y;overflow:hidden;cursor:grab}.portrait:active{cursor:grabbing}.portrait-track{will-change:transform}.portrait-slide{-webkit-user-drag:none;user-select:none}.portrait-slide img{-webkit-user-drag:none;user-select:none;pointer-events:none}
 .portrait-track{position:absolute;inset:0;display:flex;width:100%;height:100%;transition:transform .32s ease}
 .portrait-slide{position:relative;display:block;flex:0 0 100%;width:100%;height:100%;overflow:hidden}
 .portrait-slide img{position:absolute;inset:0}
@@ -256,5 +256,5 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
 <footer class="site-footer">本網站為非官方粉絲資料整理頁，與 LuxyGirls 及其經紀／管理單位無隸屬或背書關係。</footer>
 <script src="assets/js/data.js?v=20261216-25"></script>
 <script src="assets/js/youtube-metadata.js?v=20261216-podcast-titlefix1"></script>\n<script src="assets/js/podcast-metadata.js?v=20261216-ivanka-podcastfilter1"></script>
-<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261217-member-carousel-v1"></script>
+<script src="assets/js/common.js?v=20261216-25"></script><script src="assets/js/member-page.js?v=20261217-member-drag-carousel-v2"></script>
 </body></html>
