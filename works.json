@@ -3607,5 +3607,64 @@
     "image": "https://photos.smugmug.com/Wedding/202407272/i-jHKzcFW/0/KXTmMDDJChdf9rJGP4QWH98LF9W2Lf7Q75423sZ8f/X2/JHU%E8%97%95%E8%89%B2%E5%A9%9A%E7%B4%97-89-X2.jpg",
     "updatedAt": "2026-12-17",
     "verificationStatus": "標題、來源頻道及封面圖片由使用者直接提供；發布日期未提供，保留空白。"
+  },
+  {
+    "id": "work-cutewa555-interview-nownews-6413947",
+    "title": "小龍女專訪／戶頭剩400元！小蛙淚揭《DD52》內幕：不敢跟爸媽說",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "article",
+    "category": "其他作品",
+    "subCategory": "專訪",
+    "date": "2024-04-27",
+    "publisher": "NOWnews 今日新聞",
+    "author": "NOWnews 今日新聞",
+    "creditStatus": "媒體專訪／報導：NOWnews 今日新聞",
+    "sources": [
+      "https://www.nownews.com/news/6413947"
+    ],
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、發布日期及來源依原始文章核對。",
+    "image": "https://media.nownews.com/nn_media/thumbnail/2024/04/1714059839393-f2a399a914374cc3af0b9a1656780ac6-800x450.webp?unShow=false"
+  },
+  {
+    "id": "work-cutewa555-interview-sportz-cute-wa",
+    "title": "〖女神搜查線〗熬過女團選秀壓力測試「小龍女」生力軍小蛙甜笑狂圈粉",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "article",
+    "category": "其他作品",
+    "subCategory": "專訪",
+    "date": "2023-09-06",
+    "publisher": "動誌 Sportz",
+    "author": "動誌 Sportz",
+    "creditStatus": "媒體專訪／報導：動誌 Sportz",
+    "sources": [
+      "https://sportz.im/cute-wa/"
+    ],
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "標題、發布日期及來源依原始文章核對。",
+    "image": "https://cdn.sportz.im/S__88212163.jpg"
+  },
+  {
+    "id": "work-cutewa555-interview-setn-1688418",
+    "title": "小蛙專訪",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "article",
+    "category": "其他作品",
+    "subCategory": "專訪",
+    "date": "",
+    "publisher": "三立新聞網",
+    "author": "三立新聞網",
+    "creditStatus": "媒體專訪／報導：三立新聞網",
+    "sources": [
+      "https://www.setn.com/news/1688418"
+    ],
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "來源網址由使用者提供；文章標題與發布日期待原始頁面可讀取後補入。"
   }
 ]
