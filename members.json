@@ -609,16 +609,16 @@
     "status": "現役",
     "image": "",
     "birthday": "11-26",
-    "height": "",
-    "role": "表演者、模特兒、Show Girl",
+    "height": "168",
+    "role": "舞者、表演者、Show Girl、模特兒、活動接待與品牌推廣",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "LuxyGirls 表演者，公開活動資料亦曾使用 Gin、琳恩、金舞吉及舞吉等名稱。早期有夜店及商業活動紀錄；2024 年官方團體影片及 2026 年 Y2K 企劃均列出 Ginny。正式加入年份待確認。",
+    "bio": "吉吉 Ginny（亦使用琳恩、Gin、金舞吉、舞吉等名稱）是台灣模特兒、舞者及表演者，現為 LuxyGirls 成員。不同工作場合使用不同藝名：參與 LuxyGirls 舞團演出及夜店活動時使用吉吉、金舞吉或舞吉；承接展場 Show Girl、平面模特兒、活動接待及品牌推廣工作時，使用琳恩或 Gin；Ginny 則是個人常用英文名字。曾參與彰化賽車節、SGT 系列車聚、高雄時尚移動城堡車展、重機展及電子機台展等展場活動。亦參與《Luxy黑白宮》等 Podcast 與 YouTube 節目，並分享水肺潛水及海外旅遊生活；提供資料記載持有 AOW 進階開放水域潛水員執照。",
     "socials": {
       "instagram": "https://www.instagram.com/aa0947618960/"
     },
     "sources": [],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "roleIds": [
       "role-16",
       "role-08",
@@ -627,8 +627,12 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
-    "sourceIds": []
+    "profileStatus": "藝名使用情境、展場活動與自媒體經歷依使用者提供資料整理；各活動年份、完整場次及 AOW 執照資料仍待來源逐項核實。身高、體重、三圍、鞋碼及居住地為使用者提供資料。",
+    "sourceIds": [],
+    "weight": "48",
+    "measurements": "32D / 24 / 34",
+    "shoeSize": "24.5",
+    "residence": "台北市"
   },
   {
     "handle": "aaaicek1205",
