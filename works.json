@@ -3942,5 +3942,37 @@
     ],
     "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-fjNWj2YJwA0",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=fjNWj2YJwA0",
+    "sources": [
+      "https://www.youtube.com/watch?v=fjNWj2YJwA0&t=228s"
+    ],
+    "verificationStatus": "依使用者指定收錄為 Zoey 節目；YouTube 正式標題、頻道名稱及發布日期尚未取得，待 metadata audit 自動同步核對。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-QR2fBbeexIA",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=QR2fBbeexIA",
+    "sources": [
+      "https://www.youtube.com/watch?v=QR2fBbeexIA&t=10s"
+    ],
+    "verificationStatus": "依使用者指定收錄為 Zoey 節目；YouTube 正式標題、頻道名稱及發布日期尚未取得，待 metadata audit 自動同步核對。",
+    "updatedAt": "2026-12-17"
   }
 ]
