@@ -212,3 +212,10 @@ python -m http.server 8000
 - 每一個符合條件的 FURUKE 來源網址各自擷取 `og:title`、`og:image` 及發布日期；圖片路徑與檔名完全動態讀取，不限制 CDN 資料夾或雜湊格式。
 - 稽核報告 `furuke-photoshoot-audit.json` 記錄掃描作品數、FURUKE 來源數、唯一網址數、擷取結果及缺漏／失敗狀態。
 - 維持 review-only：只產生稽核報告，不自動覆寫 `works.json`；圖片仍使用 FURUKE 外部 CDN，不下載至網站。
+
+
+## 2026-12-17｜FURUKE metadata 核對通過後自動同步作品資料
+- 只有標題、日期、`og:image` 三項皆成功擷取，且同一作品的多個 FURUKE 來源結果一致時，才自動同步至 `works.json` 的 `title`、`date`、`image`。
+- 欄位缺漏、擷取失敗、來源結果衝突或找不到對應作品時，跳過該筆，不以空值覆蓋既有資料。
+- 同步後更新 `updatedAt`；外部 CDN 圖片網址原樣保存，不下載圖片。
+- GitHub Actions 同次提交 `works.json` 與稽核報告，並排除 Actions bot 自身 push 事件以避免工作流程循環。
