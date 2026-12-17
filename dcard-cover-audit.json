@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-17T03:17:25.138Z",
+  "generatedAt": "2026-12-17T03:25:19.681Z",
   "purpose": "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
   "rule": "Prefer preload imageSrcSet, then Open Graph/Twitter metadata, image src/srcset/data attributes, then any embedded matching Dcard CDN URL. Prefer 1280.webp; validate the image URL before syncing.",
-  "articleAccess": "Article HTML retrieval is independent of image URL parsing and may fail with HTTP 403.",
+  "articleAccess": "Try standard HTTP first; on 403/429/503, use headless Chromium to render the public article. Do not solve or bypass interactive challenges.",
+  "browserInitError": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs",
   "selection": {
     "worksScanned": 191,
     "dcardSourceCount": 6,
@@ -29,7 +30,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     },
     {
       "recordId": "work-xixi-photoshoot-02",
@@ -41,7 +42,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     },
     {
       "recordId": "work-xixi-photoshoot-03",
@@ -53,7 +54,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     },
     {
       "recordId": "work-xixi-photoshoot-04",
@@ -65,7 +66,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     },
     {
       "recordId": "work-xixi-photoshoot-05",
@@ -77,7 +78,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     },
     {
       "recordId": "work-xixi-photoshoot-06",
@@ -89,7 +90,7 @@
       "candidates": [],
       "extractedCover": "",
       "status": "article-fetch-failed",
-      "error": "article HTTP 403"
+      "error": "Playwright browser unavailable: Cannot find package 'playwright' imported from /home/runner/work/luxygirls-archive/luxygirls-archive/scripts/audit-dcard-covers.mjs"
     }
   ]
 }
