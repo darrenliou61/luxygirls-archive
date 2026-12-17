@@ -229,3 +229,8 @@ python -m http.server 8000
 - `scripts/audit-dcard-covers.mjs` 改為依序掃描文章 HTML 的 preload `imageSrcSet`、Open Graph／Twitter metadata、`img/source` 的 `src`／`srcset`／data attributes，以及 HTML 內嵌的 Dcard CDN 圖片網址。
 - 僅接受 `megapx-assets.dcard.tw/images/<UUID>/(1280|640).(webp|jpg|jpeg)`；優先挑選 1280.webp，並以圖片 HEAD／Range GET 驗證可讀取後才同步。
 - 文章 HTML 讀取與圖片 CDN 驗證分開記錄；若 Dcard 文章端回應 403，保留原封面、不以未驗證資料覆蓋。文章存取限制仍待獨立處理。
+
+## 2026-12-17｜Dcard 文章讀取器獨立化
+- Dcard 封面稽核加入獨立文章讀取流程：先使用一般 HTTP；遇到 403／429／503 時改用 Playwright Chromium 載入公開文章並讀取渲染後 HTML。
+- GitHub Actions 安裝 Playwright 與 Chromium。若遇到互動式人機驗證頁，不嘗試自動解題或繞過，記錄失敗並保留原封面。
+- 圖片多來源辨識、CDN 可用性驗證及資料同步邏輯維持獨立，文章讀取方法會記錄於稽核報告。
