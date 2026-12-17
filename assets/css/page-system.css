@@ -131,7 +131,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.archive-members-page .member-info h3{font-size:16px!important}
   body.archive-members-page .member-info p{font-size:11px!important}
   body.archive-member-page .portrait{min-height:360px!important}
-  body.archive-member-page .intro{padding:24px 18px!important}
+  body.archive-member-page .intro{padding:0 18px 30px!important}
   body.archive-member-page .facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}
   body.archive-member-page .timeline-item{grid-template-columns:70px minmax(0,1fr)!important;gap:10px!important}
   body.archive-group-page .timeline-item{grid-template-columns:68px minmax(0,1fr)!important;column-gap:18px!important}
