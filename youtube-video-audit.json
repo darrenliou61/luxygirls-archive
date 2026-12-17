@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-17T07:07:16.856Z",
-  "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
+  "generatedAt": "2026-12-17T07:08:58.324Z",
+  "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
+  "syncedFiles": [
+    "works.json",
+    "media.json",
+    "podcasts.json"
+  ],
   "sourceFiles": [
     "works.json",
     "media.json",
@@ -2248,7 +2253,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-clara-program-c1CFPEa3uo4",
-      "recordTitle": "節目影片",
+      "recordTitle": "【綜藝大集合】瓜哥挖洞給自己跳跪地求饒！？堵住所有道路全軍覆沒？阿翔被瓜哥打飛一點都不尊師重道 ！？顏佑庭把Mika壓進水裡！？  雲林麥寮 2025.9.14",
       "recordType": "program",
       "memberIds": [
         "clara62555"
@@ -2286,7 +2291,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-clara-program-dOxIRMQ4Ugw",
-      "recordTitle": "節目影片",
+      "recordTitle": "【綜藝大集合】音樂來了瓜哥來一個大跳！？ 董哥太搶戲啦主持都被說完了！？害到隊友檸檬原本計畫不是這樣！阿翔看到學弟妹優秀為之動容！台南安定 2026.01.25",
       "recordType": "program",
       "memberIds": [
         "clara62555"
@@ -2310,7 +2315,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-clara-program-q36w6_oqyOY",
-      "recordTitle": "節目影片",
+      "recordTitle": "【綜藝大集合】 瘋狂熱舞大亂鬥 排隊洗頭慘遭濕身！？2026.04.05",
       "recordType": "program",
       "memberIds": [
         "clara62555"
