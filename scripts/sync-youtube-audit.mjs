@@ -114,6 +114,7 @@ const changedFiles = [];
 for (const [file, data] of loadedData) {
   let changed = false;
   for (const record of data) {
+    let recordChanged = false;
     const candidates = [
       record.videoUrl,
       record.url,
@@ -129,12 +130,14 @@ for (const [file, data] of loadedData) {
       if (value && (record[key] === undefined || record[key] === null || record[key] === "")) {
         record[key] = value;
         changed = true;
+        recordChanged = true;
       }
     };
 
     if (video.title && (!record.title || /^(節目影片|YouTube影片|待補|待確認)$/i.test(record.title.trim()))) {
       record.title = video.title;
       changed = true;
+      recordChanged = true;
     }
     setIfEmpty("channelTitle", video.channelTitle);
     setIfEmpty("channelId", video.channelId);
@@ -143,15 +146,17 @@ for (const [file, data] of loadedData) {
     if (!record.date && video.publishedAt) {
       record.date = video.publishedAt.slice(0, 10);
       changed = true;
+      recordChanged = true;
     }
     if (!record.programName && video.title) {
       const match = video.title.match(/^【([^】]+)】/);
       if (match) {
         record.programName = match[1].trim();
         changed = true;
+        recordChanged = true;
       }
     }
-    if (changed && record.type === "program" && video.title) {
+    if (recordChanged && record.type === "program" && video.title) {
       record.verificationStatus =
         "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。";
     }
