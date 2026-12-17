@@ -3322,7 +3322,7 @@
     "id": "work-cute-wa-iLCMQoP8dLY",
     "title": "小蛙專訪",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3333,13 +3333,14 @@
     ],
     "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "專訪"
   },
   {
     "id": "work-cute-wa-ArSyx_qyXLA",
     "title": "小蛙專訪",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3350,13 +3351,14 @@
     ],
     "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "專訪"
   },
   {
     "id": "work-cute-wa-YNX0aUL1YUI",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3367,13 +3369,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-STXJjvHwSmE",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3384,13 +3387,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-xLMiVluLCfU",
     "title": "2026 台灣大賽 G2 小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "2026-10-18",
     "memberIds": [
       "cutewa555"
@@ -3401,13 +3405,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G2。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-_thRjw1_5HA",
     "title": "2026 台灣大賽 G6 小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "2026-10-26",
     "memberIds": [
       "cutewa555"
@@ -3418,13 +3423,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G6。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-mdh0oslJmik",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3435,13 +3441,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-qzqSsDydnb8",
     "title": "2026/05/30 小龍女比賽嗨賴｜魔女的盛宴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "2026-05-30",
     "memberIds": [
       "cutewa555"
@@ -3452,13 +3459,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女比賽嗨賴；依原始影片說明及公開貼文補入。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-90yXLekPoSg",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "",
     "memberIds": [
       "cutewa555"
@@ -3469,13 +3477,14 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-y9sQO42aMBg",
     "title": "2026 台灣大賽 G5 小龍女嗨賴",
     "type": "program",
-    "category": "節目",
+    "category": "其他作品",
     "date": "2026-10-25",
     "memberIds": [
       "cutewa555"
@@ -3486,7 +3495,8 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G5。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "subCategory": "小龍女嗨賴"
   },
   {
     "id": "work-cute-wa-zr6-rFWvNcs",
