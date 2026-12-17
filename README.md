@@ -224,3 +224,8 @@ python -m http.server 8000
 - 依各篇 Dcard 文章網址與使用者逐筆整理的文章／封面對應，補齊 `work-xixi-photoshoot-01` 至 `-06` 六筆作品的 `image`。
 - 統一採用各篇原始 HTML `imageSrcSet` 的高解析度 `1280.webp`，保留 `sources`、作品標題、日期及其他欄位；不依圖片清單順序猜測配對。
 - Dcard 伺服器端自動擷取仍受 HTTP 403 限制；本次六筆封面是依已確認的文章對應資料寫入，不能將此結果誤認為 GitHub Actions 已能自動讀取 Dcard。
+
+## 2026-12-17｜Dcard 多來源封面辨識規則
+- `scripts/audit-dcard-covers.mjs` 改為依序掃描文章 HTML 的 preload `imageSrcSet`、Open Graph／Twitter metadata、`img/source` 的 `src`／`srcset`／data attributes，以及 HTML 內嵌的 Dcard CDN 圖片網址。
+- 僅接受 `megapx-assets.dcard.tw/images/<UUID>/(1280|640).(webp|jpg|jpeg)`；優先挑選 1280.webp，並以圖片 HEAD／Range GET 驗證可讀取後才同步。
+- 文章 HTML 讀取與圖片 CDN 驗證分開記錄；若 Dcard 文章端回應 403，保留原封面、不以未驗證資料覆蓋。文章存取限制仍待獨立處理。
