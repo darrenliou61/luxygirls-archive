@@ -3838,5 +3838,109 @@
     "verificationStatus": "依使用者指定收錄為 Natalia 節目；YouTube metadata audit 尚未取得影片標題、頻道名稱及發布日期，待自動同步核對。",
     "creditStatus": "依使用者指定列入 Natalia 節目參與紀錄；實際參與形式待原片確認。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-MiVrCky-wwo",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=MiVrCky-wwo",
+    "sources": [
+      "https://www.youtube.com/watch?v=MiVrCky-wwo"
+    ],
+    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-kU4IpNzjaBM",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=kU4IpNzjaBM",
+    "sources": [
+      "https://www.youtube.com/watch?v=kU4IpNzjaBM"
+    ],
+    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-p6JrLwBoyBQ",
+    "title": "天才衝衝衝 TCCCC 20261010 潘映竹答題準到離譜 乃哥吹哨懷疑她作弊!",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "2026-10-10",
+    "videoUrl": "https://www.youtube.com/watch?v=p6JrLwBoyBQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=p6JrLwBoyBQ"
+    ],
+    "publisher": "一起看電視",
+    "verificationStatus": "搜尋到的影片資料顯示此標題與日期，但公開來賓名單未列出 Zoey；成員關聯依使用者提供，仍需核對影片內容。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-9D9q-ExVF_Y",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=9D9q-ExVF_Y",
+    "sources": [
+      "https://www.youtube.com/watch?v=9D9q-ExVF_Y"
+    ],
+    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-WX5Xjy0FMQ4",
+    "title": "天才衝衝衝 TCCCC 20260620 暑期輔導正式開課! 乃哥驚現終極代溝!",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "2026-06-20",
+    "videoUrl": "https://www.youtube.com/watch?v=WX5Xjy0FMQ4",
+    "sources": [
+      "https://www.youtube.com/watch?v=WX5Xjy0FMQ4"
+    ],
+    "publisher": "一起看電視",
+    "verificationStatus": "搜尋資料可核對標題、日期及來賓名單含 Zoey。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-program-zoey-LsQ_Gckq3fY",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=LsQ_Gckq3fY",
+    "sources": [
+      "https://www.youtube.com/watch?v=LsQ_Gckq3fY"
+    ],
+    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
+    "updatedAt": "2026-12-17"
   }
 ]
