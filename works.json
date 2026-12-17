@@ -3758,53 +3758,68 @@
   },
   {
     "id": "work-clara-program-c1CFPEa3uo4",
-    "title": "節目影片",
+    "title": "【綜藝大集合】瓜哥挖洞給自己跳跪地求饒！？堵住所有道路全軍覆沒？阿翔被瓜哥打飛一點都不尊師重道 ！？顏佑庭把Mika壓進水裡！？  雲林麥寮 2025.9.14",
     "memberIds": [
       "clara62555"
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2025-09-15",
     "videoUrl": "https://www.youtube.com/watch?v=c1CFPEa3uo4",
     "sources": [
       "https://www.youtube.com/watch?v=c1CFPEa3uo4"
     ],
-    "verificationStatus": "依使用者指定收錄為克啦啦節目；YouTube 原始頁目前無法讀取，正式節目名稱、影片標題及發布日期待核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；成員參與關聯依使用者指定保留。",
     "creditStatus": "依使用者指定列入克啦啦節目參與紀錄；實際參與形式待原片確認。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-17",
+    "programName": "綜藝大集合",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publishedAt": "2025-09-15T04:15:03Z"
   },
   {
     "id": "work-clara-program-q36w6_oqyOY",
-    "title": "節目影片",
+    "title": "【綜藝大集合】 瘋狂熱舞大亂鬥 排隊洗頭慘遭濕身！？2026.04.05",
     "memberIds": [
       "clara62555"
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2026-04-06",
     "videoUrl": "https://www.youtube.com/watch?v=q36w6_oqyOY",
     "sources": [
       "https://www.youtube.com/watch?v=q36w6_oqyOY"
     ],
-    "verificationStatus": "依使用者指定收錄為克啦啦節目；YouTube 搜尋未取得可核實的正式影片標題及發布日期，保留待核。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；成員參與關聯依使用者指定保留。",
     "creditStatus": "依使用者指定列入克啦啦節目參與紀錄；實際參與形式待原片確認。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-17",
+    "programName": "綜藝大集合",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publishedAt": "2026-04-06T04:15:04Z"
   },
   {
     "id": "work-clara-program-dOxIRMQ4Ugw",
-    "title": "節目影片",
+    "title": "【綜藝大集合】音樂來了瓜哥來一個大跳！？ 董哥太搶戲啦主持都被說完了！？害到隊友檸檬原本計畫不是這樣！阿翔看到學弟妹優秀為之動容！台南安定 2026.01.25",
     "memberIds": [
       "clara62555"
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2026-01-26",
     "videoUrl": "https://www.youtube.com/watch?v=dOxIRMQ4Ugw",
     "sources": [
       "https://www.youtube.com/watch?v=dOxIRMQ4Ugw"
     ],
-    "verificationStatus": "依使用者指定收錄為克啦啦節目；YouTube 搜尋未取得可核實的正式影片標題及發布日期，保留待核。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；成員參與關聯依使用者指定保留。",
     "creditStatus": "依使用者指定列入克啦啦節目參與紀錄；實際參與形式待原片確認。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-17",
+    "programName": "綜藝大集合",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publishedAt": "2026-01-26T04:15:06Z"
   }
 ]
