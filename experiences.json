@@ -753,10 +753,10 @@
     "id": "exp-clara62555-07",
     "memberId": "clara62555",
     "category": "personal",
-    "description": "2026-06：參與 HYROX Incheon；2026-08：參與 HYROX Chiba 混合雙人賽。",
-    "date": "2026-06",
+    "description": "2026：參加 HYROX Incheon 賽事，完賽成績 1:41:00；另參加 HYROX Chiba Mixed Doubles JP，完賽成績 1:26:08。",
+    "date": "2026",
     "sourceIds": [],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "依克啦啦 Instagram 貼文截圖記錄賽事名稱與成績；Incheon 賽事確切日期及官方成績頁待補。"
   },
   {
     "id": "exp-natali.manikhina-01",
@@ -2022,5 +2022,32 @@
       "source-002"
     ],
     "certainty": "樂團演出線索待核，暫不標示合作期間。"
+  },
+  {
+    "id": "exp-clara62555-08",
+    "memberId": "clara62555",
+    "category": "personal",
+    "description": "2024：參與「全球極限體能鋼鐵大賽 2024」（Global Power Fitness Grand Prix）；依活動背板年份及克啦啦 Instagram 貼文照片記錄。",
+    "date": "2024",
+    "sourceIds": [],
+    "certainty": "依使用者提供之 Instagram 貼文截圖及活動背板辨識；正式賽事組別、名次與參賽身份待核。"
+  },
+  {
+    "id": "exp-clara62555-09",
+    "memberId": "clara62555",
+    "category": "personal",
+    "description": "2026：參加 HYROX Incheon，Instagram 貼文記載完賽成績 1:41:00。",
+    "date": "2026",
+    "sourceIds": [],
+    "certainty": "依使用者提供之 Instagram 貼文截圖；確切比賽日期及官方成績頁待補。"
+  },
+  {
+    "id": "exp-clara62555-10",
+    "memberId": "clara62555",
+    "category": "personal",
+    "description": "2026：參加 HYROX Chiba Mixed Doubles JP，Instagram 貼文記載完賽時間 1:26:08。",
+    "date": "2026",
+    "sourceIds": [],
+    "certainty": "依使用者提供之 Instagram 貼文截圖記錄賽事名稱與成績；官方成績頁待補。"
   }
 ]
