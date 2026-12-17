@@ -3317,5 +3317,209 @@
     ],
     "verificationStatus": "影片標題與 YouTube Data API 發布日期已核對；成員歸屬依使用者提供資料保留。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-cute-wa-iLCMQoP8dLY",
+    "title": "小蛙專訪",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=iLCMQoP8dLY",
+    "sources": [
+      "https://www.youtube.com/watch?v=iLCMQoP8dLY"
+    ],
+    "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-ArSyx_qyXLA",
+    "title": "小蛙專訪",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ArSyx_qyXLA",
+    "sources": [
+      "https://www.youtube.com/watch?v=ArSyx_qyXLA"
+    ],
+    "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-YNX0aUL1YUI",
+    "title": "小蛙小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=YNX0aUL1YUI",
+    "sources": [
+      "https://www.youtube.com/watch?v=YNX0aUL1YUI"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-STXJjvHwSmE",
+    "title": "小蛙小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=STXJjvHwSmE",
+    "sources": [
+      "https://www.youtube.com/watch?v=STXJjvHwSmE"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-xLMiVluLCfU",
+    "title": "2026 台灣大賽 G2 小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "2026-10-18",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=xLMiVluLCfU",
+    "sources": [
+      "https://www.youtube.com/watch?v=xLMiVluLCfU"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G2。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cute-wa-_thRjw1_5HA",
+    "title": "2026 台灣大賽 G6 小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "2026-10-26",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=_thRjw1_5HA",
+    "sources": [
+      "https://www.youtube.com/watch?v=_thRjw1_5HA"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G6。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cute-wa-mdh0oslJmik",
+    "title": "小蛙小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=mdh0oslJmik",
+    "sources": [
+      "https://www.youtube.com/watch?v=mdh0oslJmik"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-qzqSsDydnb8",
+    "title": "2026/05/30 小龍女比賽嗨賴｜魔女的盛宴",
+    "type": "program",
+    "category": "節目",
+    "date": "2026-05-30",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=qzqSsDydnb8",
+    "sources": [
+      "https://www.youtube.com/watch?v=qzqSsDydnb8"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女比賽嗨賴；依原始影片說明及公開貼文補入。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cute-wa-90yXLekPoSg",
+    "title": "小蛙小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=90yXLekPoSg",
+    "sources": [
+      "https://www.youtube.com/watch?v=90yXLekPoSg"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。"
+  },
+  {
+    "id": "work-cute-wa-y9sQO42aMBg",
+    "title": "2026 台灣大賽 G5 小龍女嗨賴",
+    "type": "program",
+    "category": "節目",
+    "date": "2026-10-25",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=y9sQO42aMBg",
+    "sources": [
+      "https://www.youtube.com/watch?v=y9sQO42aMBg"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G5。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cute-wa-zr6-rFWvNcs",
+    "title": "Dragon Beauties 小龍女《CRUSH》Official MV",
+    "type": "collab-mv",
+    "category": "MV",
+    "date": "2025-08-29",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=zr6-rFWvNcs",
+    "sources": [
+      "https://www.youtube.com/watch?v=zr6-rFWvNcs"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+  },
+  {
+    "id": "work-cute-wa-BIgIue8cx2g",
+    "title": "Dragon Beauties 小龍女《愛的奇蹟》Official MV",
+    "type": "collab-mv",
+    "category": "MV",
+    "date": "2024-05-31",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=BIgIue8cx2g",
+    "sources": [
+      "https://www.youtube.com/watch?v=BIgIue8cx2g"
+    ],
+    "creditStatus": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
+    "updatedAt": "2026-12-17",
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
   }
 ]
