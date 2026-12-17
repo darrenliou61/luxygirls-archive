@@ -470,17 +470,18 @@
     "image": "",
     "birthday": "06-27",
     "height": "",
-    "role": "表演者、舞者、啦啦隊表演者",
+    "role": "俄羅斯舞者、健身教練、模特兒、啦啦隊表演者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "來自俄羅斯，幼年開始學習舞蹈，曾從事民族舞蹈演出，來台後參與 LuxyGirls 團體活動。2023 年因 SBL 場邊應援表演受到媒體關注，2026 年參與官方 Y2K 舞蹈企劃及〈Luxy Light〉演唱。",
+    "bio": "Natalia Manikhina 是來自俄羅斯、長期在台灣發展的舞者、健身教練及模特兒，具有芭蕾與俄羅斯民族舞蹈背景。曾於俄羅斯 State Ensemble of Song and Dance Russian North 擔任舞者，來台後曾在花蓮遠雄海洋公園及高雄義大遊樂世界從事舞台演出，並加入 Luxy Girls 參與啦啦隊應援與團體表演。除舞蹈及表演工作外，也投入私人健身訓練、體態雕塑及芭蕾結合肌力訓練課程合作。",
     "socials": {
-      "instagram": "https://www.instagram.com/natali.manikhina/"
+      "instagram": "https://www.instagram.com/natali.manikhina/",
+      "facebook": "https://www.facebook.com/natalia.manikhina.801492/"
     },
     "sources": [
       "https://www.ftvnews.com.tw/news/detail/2023315W0193"
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "roleIds": [
       "role-16",
       "role-17",
@@ -489,7 +490,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "人物簡介已擴充舞蹈、健身教學、模特兒及在台發展定位；俄羅斯舞團、遊樂園任職期間依提供資料整理；私人教練服務、LOVFIT課程合作及文化活動細節仍待補充來源核對。",
     "sourceIds": [
       "source-011"
     ]
