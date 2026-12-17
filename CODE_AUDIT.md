@@ -610,3 +610,12 @@
 - 封面直接讀取 `og:image`，不再以頁面中任意第一張 `<img>` 取代。
 - 日期依序讀取發布時間 metadata、JSON-LD、`time[datetime]` 及頁面可見日期；無法辨識時保留空值並標示缺漏。
 - 擷取結果只寫入 `furuke-photoshoot-audit.json` 供人工核對，不會自動覆蓋 `works.json`。此階段只驗證四筆樣本，不代表已通過全面導入。
+
+
+## 2026-12-17｜FURUKE metadata 擴大為全作品來源動態掃描
+- 將 `scripts/audit-furuke-photoshoots.mjs` 從四筆雪莉測試 ID 改為動態掃描完整 `works.json`；逐筆讀取每個作品的 `sources`，只要主機名稱為 `furuke.com` 或其子網域即納入。
+- 每個符合條件的 FURUKE 文章連結獨立產生一筆結果；不限制作品 ID、成員、文章路徑、CDN 目錄或圖片雜湊。
+- 保留既有擷取順序與格式：`og:title` 只移除開頭 `Furuke |`；`og:image` 原樣保留；日期依發布時間 metadata、JSON-LD、time 標籤及可見日期擷取。
+- 報告新增全作品掃描數、FURUKE 來源數及唯一網址數；fetch 失敗與欄位缺漏仍標示供人工檢查。
+- 本次仍為 review-only，僅更新 `furuke-photoshoot-audit.json`，不自動修改 `works.json`，不下載或本地化外部圖片。
+- 以目前 GitHub `works.json` 靜態盤點：191 筆作品中找到 4 個 FURUKE 來源網址（4 個唯一網址）；實際全面擷取結果須以更新後 GitHub Actions 報告為準。
