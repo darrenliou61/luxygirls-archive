@@ -105,7 +105,7 @@ if(workFilters){
  let cuteWaSubFilters=null;
  if(handle==="cutewa555"){
   cuteWaSubFilters=document.createElement("nav");
-  cuteWaSubFilters.className="lga-page-index cute-wa-subcategory-filters";
+  cuteWaSubFilters.className="lga-page-subindex cute-wa-subcategory-filters";
   cuteWaSubFilters.setAttribute("aria-label","其他作品次分類");
   cuteWaSubFilters.hidden=true;
   cuteWaSubFilters.innerHTML='<button type="button" data-work-subfilter="專訪">專訪</button><button type="button" data-work-subfilter="小龍女嗨賴">小龍女嗨賴</button>';
