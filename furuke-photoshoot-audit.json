@@ -1,11 +1,16 @@
 {
-  "generatedAt": "2026-12-17T00:31:49.491Z",
-  "purpose": "Four-record Shirley pilot. Review-only: extracted metadata is not written back to works.json.",
+  "generatedAt": "2026-12-17T01:16:55.770Z",
+  "purpose": "Dynamic review-only audit of every FURUKE source URL found in works.json. Extracted metadata is not written back to works.json.",
   "source": "FURUKE Open Graph",
-  "testedMember": "shirley_01_12",
+  "selection": {
+    "worksScanned": 191,
+    "furukeSourceCount": 4,
+    "uniqueFurukeURLCount": 4,
+    "rule": "Every record.sources URL hosted on furuke.com or any subdomain; no fixed record IDs or image path patterns."
+  },
   "rules": {
     "title": "og:title; remove only the leading 'Furuke |' prefix.",
-    "cover": "og:image; do not replace with the first arbitrary page image.",
+    "cover": "og:image; preserve the complete content URL exactly.",
     "date": "article:published_time / og:published_time / datePublished, then JSON-LD, time[datetime], visible date."
   },
   "recordCount": 4,
