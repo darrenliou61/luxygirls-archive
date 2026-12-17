@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:19:22.405Z",
+  "generatedAt": "2026-12-17T07:30:12.572Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -376,6 +376,30 @@
         "tags": [],
         "categoryId": "22",
         "duration": "PT41M21S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-heart-station-s5ep03",
+      "recordTitle": "那些因為表演而產生的連結 feat. Zoey卓穎",
+      "recordType": "guest",
+      "memberIds": [
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "0eH6mRE0GLI",
+      "videoUrl": "https://www.youtube.com/watch?v=0eH6mRE0GLI",
+      "youtube": {
+        "title": "S5EP3：那些因為表演而產生的連結 feat. Zoey卓穎",
+        "description": "有時候，當喜歡的事情變成工作\n我們開始追求更好的表現、承擔更多責任\n卻可能在忙碌中，忘記當初那份單純的快樂。\n\n這一集《心靈加油站》，邀請到 Luxy Girls 成員Zoey卓穎\n\n從舞蹈老師、編舞者，到駐唱歌手、直播主，她用不同的方式，持續做著自己熱愛的表演工作。\n\n從小因為活潑好動而接觸舞蹈，長大後加入 Luxy Girls，逐漸成為團隊中負責舞蹈教學與編排的重要角色。\n\n對細節要求很高的她，總希望每一次演出都能呈現最好的樣子，也因此習慣把團員與整個團隊放在自己前面。\n\n但當責任越來越多，她也慢慢發現，自己似乎忘記了站在舞台上，單純享受跳舞的感覺。\n\n直到開始與其他舞蹈老師分工，她才重新找回那份久違的快樂\n也體會到團隊合作不只是一起努力，更是懂得彼此支持、互相成就。\n\nZoey 分享：\n有時候我們太在意把每件事情做好，反而容易忽略自己的感受。\n\n如果你也總是習慣照顧別人、努力把所有事情做到最好，卻忘了留一點空間給自己，\n\n希望這一集能陪你記得——認真做好喜歡的事情很重要，但別忘了，你也值得享受其中的快樂。",
+        "channelTitle": "林夏蕾Abby",
+        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+        "publishedAt": "2026-10-27T22:00:15Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT37M34S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
@@ -8613,30 +8637,6 @@
         "categoryId": "24",
         "duration": "PT43M51S",
         "defaultLanguage": "zh-TW",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "works.json",
-      "recordId": "work-zoey-program-01",
-      "recordTitle": "節目影片（待核對）",
-      "recordType": "program",
-      "memberIds": [
-        "zoeycho_"
-      ],
-      "hostIds": [],
-      "videoId": "0eH6mRE0GLI",
-      "videoUrl": "https://www.youtube.com/watch?v=0eH6mRE0GLI",
-      "youtube": {
-        "title": "S5EP3：那些因為表演而產生的連結 feat. Zoey卓穎",
-        "description": "有時候，當喜歡的事情變成工作\n我們開始追求更好的表現、承擔更多責任\n卻可能在忙碌中，忘記當初那份單純的快樂。\n\n這一集《心靈加油站》，邀請到 Luxy Girls 成員Zoey卓穎\n\n從舞蹈老師、編舞者，到駐唱歌手、直播主，她用不同的方式，持續做著自己熱愛的表演工作。\n\n從小因為活潑好動而接觸舞蹈，長大後加入 Luxy Girls，逐漸成為團隊中負責舞蹈教學與編排的重要角色。\n\n對細節要求很高的她，總希望每一次演出都能呈現最好的樣子，也因此習慣把團員與整個團隊放在自己前面。\n\n但當責任越來越多，她也慢慢發現，自己似乎忘記了站在舞台上，單純享受跳舞的感覺。\n\n直到開始與其他舞蹈老師分工，她才重新找回那份久違的快樂\n也體會到團隊合作不只是一起努力，更是懂得彼此支持、互相成就。\n\nZoey 分享：\n有時候我們太在意把每件事情做好，反而容易忽略自己的感受。\n\n如果你也總是習慣照顧別人、努力把所有事情做到最好，卻忘了留一點空間給自己，\n\n希望這一集能陪你記得——認真做好喜歡的事情很重要，但別忘了，你也值得享受其中的快樂。",
-        "channelTitle": "林夏蕾Abby",
-        "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
-        "publishedAt": "2026-10-27T22:00:15Z",
-        "tags": [],
-        "categoryId": "22",
-        "duration": "PT37M34S",
-        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     }
