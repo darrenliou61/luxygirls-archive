@@ -1,4 +1,4 @@
-name: FURUKE photoshoot metadata pilot
+name: FURUKE metadata audit (all works)
 
 on:
   workflow_dispatch:
