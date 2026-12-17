@@ -78,7 +78,9 @@ async function applyExternalSourceMetadata(){
  await Promise.all(cards.map(async card=>{
   const link=card.getAttribute('href')||''; let url; try{url=new URL(link,location.href);}catch(error){return;}
   if(url.hostname==='youtu.be'||url.hostname.endsWith('youtube.com')||url.hostname.endsWith('youtube-nocookie.com'))return;
-  
+  // FURUKE metadata has already been verified and stored in works.json.
+  // Keep the curated title/date instead of overwriting them with link-preview metadata.
+  if(url.hostname==='furuke.com'||url.hostname.endsWith('.furuke.com'))return;
   const heading=card.querySelector('.work-gallery-overlay h3'),meta=card.querySelector('.work-gallery-overlay small'); if(!heading||!meta)return;
   try{
    const api='https://api.microlink.io/?url='+encodeURIComponent(url.href)+'&meta.title=true&meta.date=true&meta.author=true&meta.publisher=true&meta.image=true&filter=title,date,author,publisher,image';
