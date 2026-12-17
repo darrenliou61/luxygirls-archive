@@ -3974,5 +3974,421 @@
     ],
     "verificationStatus": "依使用者指定收錄為 Zoey 節目；YouTube 正式標題、頻道名稱及發布日期尚未取得，待 metadata audit 自動同步核對。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-kaiqi-dance-WDB0M5Imxb4",
+    "title": "愷琪舞蹈作品 01",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=WDB0M5Imxb4",
+    "sources": [
+      "https://www.youtube.com/watch?v=WDB0M5Imxb4"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-onLCVI-f0IU",
+    "title": "愷琪舞蹈作品 02",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=onLCVI-f0IU",
+    "sources": [
+      "https://www.youtube.com/watch?v=onLCVI-f0IU"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-DntSSOqGIwA",
+    "title": "愷琪舞蹈作品 03",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=DntSSOqGIwA",
+    "sources": [
+      "https://www.youtube.com/watch?v=DntSSOqGIwA"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-mbmWeRuzXFk",
+    "title": "愷琪舞蹈作品 04",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=mbmWeRuzXFk",
+    "sources": [
+      "https://www.youtube.com/watch?v=mbmWeRuzXFk"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-SCTg_WrOZUI",
+    "title": "愷琪舞蹈作品 05",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=SCTg_WrOZUI",
+    "sources": [
+      "https://www.youtube.com/watch?v=SCTg_WrOZUI"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-qc7W91raYTI",
+    "title": "愷琪舞蹈作品 06",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=qc7W91raYTI",
+    "sources": [
+      "https://www.youtube.com/watch?v=qc7W91raYTI"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-SfRzdUiC7IM",
+    "title": "愷琪舞蹈作品 07",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=SfRzdUiC7IM",
+    "sources": [
+      "https://www.youtube.com/watch?v=SfRzdUiC7IM"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-7yS1pcbv3N0",
+    "title": "愷琪舞蹈作品 08",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=7yS1pcbv3N0",
+    "sources": [
+      "https://www.youtube.com/watch?v=7yS1pcbv3N0"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-drBZ1dA47XA",
+    "title": "愷琪舞蹈作品 09",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=drBZ1dA47XA",
+    "sources": [
+      "https://www.youtube.com/watch?v=drBZ1dA47XA"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-M8V4J8Zm2Tk",
+    "title": "愷琪舞蹈作品 10",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=M8V4J8Zm2Tk",
+    "sources": [
+      "https://www.youtube.com/watch?v=M8V4J8Zm2Tk"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-KxhtRd4T7k8",
+    "title": "愷琪舞蹈作品 11",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=KxhtRd4T7k8",
+    "sources": [
+      "https://www.youtube.com/watch?v=KxhtRd4T7k8"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-wdtX0gwevQs",
+    "title": "愷琪舞蹈作品 12",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=wdtX0gwevQs",
+    "sources": [
+      "https://www.youtube.com/watch?v=wdtX0gwevQs"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-C4C6SL3ZAMs",
+    "title": "愷琪舞蹈作品 13",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=C4C6SL3ZAMs",
+    "sources": [
+      "https://www.youtube.com/watch?v=C4C6SL3ZAMs"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-sKLalqYE4lU",
+    "title": "愷琪舞蹈作品 14",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=sKLalqYE4lU",
+    "sources": [
+      "https://www.youtube.com/watch?v=sKLalqYE4lU"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-IiBZBxDtA88",
+    "title": "愷琪舞蹈作品 15",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=IiBZBxDtA88",
+    "sources": [
+      "https://www.youtube.com/watch?v=IiBZBxDtA88"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-B7aRSMS2Ygg",
+    "title": "愷琪舞蹈作品 16",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=B7aRSMS2Ygg",
+    "sources": [
+      "https://www.youtube.com/watch?v=B7aRSMS2Ygg"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-RattkX8BNE0",
+    "title": "愷琪舞蹈作品 17",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=RattkX8BNE0",
+    "sources": [
+      "https://www.youtube.com/watch?v=RattkX8BNE0"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-LP-0r9nCZG4",
+    "title": "愷琪舞蹈作品 18",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=LP-0r9nCZG4",
+    "sources": [
+      "https://www.youtube.com/watch?v=LP-0r9nCZG4"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-nbBMANBBZDk",
+    "title": "愷琪舞蹈作品 19",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=nbBMANBBZDk",
+    "sources": [
+      "https://www.youtube.com/watch?v=nbBMANBBZDk"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-2I8AwtpO0DQ",
+    "title": "愷琪舞蹈作品 20",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=2I8AwtpO0DQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=2I8AwtpO0DQ"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-MCcDntZlhmc",
+    "title": "愷琪舞蹈作品 21",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=MCcDntZlhmc",
+    "sources": [
+      "https://www.youtube.com/watch?v=MCcDntZlhmc"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-7sk1SwxpAX4",
+    "title": "愷琪舞蹈作品 22",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=7sk1SwxpAX4",
+    "sources": [
+      "https://www.youtube.com/watch?v=7sk1SwxpAX4"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-qeHFSc6GHNI",
+    "title": "愷琪舞蹈作品 23",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=qeHFSc6GHNI",
+    "sources": [
+      "https://www.youtube.com/watch?v=qeHFSc6GHNI"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-6YhT9zvfBkA",
+    "title": "愷琪舞蹈作品 24",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=6YhT9zvfBkA",
+    "sources": [
+      "https://www.youtube.com/watch?v=6YhT9zvfBkA"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-CX5tI6MAZ4E",
+    "title": "愷琪舞蹈作品 25",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=CX5tI6MAZ4E",
+    "sources": [
+      "https://www.youtube.com/watch?v=CX5tI6MAZ4E"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-kaiqi-dance-D6P9WAQ2Ar8",
+    "title": "愷琪舞蹈作品 26",
+    "memberIds": [
+      "kaiqi29"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=D6P9WAQ2Ar8",
+    "sources": [
+      "https://www.youtube.com/watch?v=D6P9WAQ2Ar8"
+    ],
+    "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
+    "updatedAt": "2026-12-17",
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
   }
 ]
