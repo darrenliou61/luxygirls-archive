@@ -115,10 +115,48 @@ for (const item of targets) {
   }
   results.push(result);
 }
+// Apply only records whose FURUKE source metadata is fully available and unambiguous.
+const today = new Date().toISOString().slice(0, 10);
+const byRecord = new Map();
+for (const item of results) {
+  if (!byRecord.has(item.recordId)) byRecord.set(item.recordId, []);
+  byRecord.get(item.recordId).push(item);
+}
+const syncSummary = { updated: 0, unchanged: 0, skippedIncomplete: 0, skippedAmbiguous: 0, skippedMissingRecord: 0 };
+for (const [recordId, items] of byRecord) {
+  const complete = items.filter(item => item.status === "complete-needs-review");
+  if (complete.length !== items.length) {
+    syncSummary.skippedIncomplete += 1;
+    continue;
+  }
+  const signatures = new Set(complete.map(item => JSON.stringify(item.extracted)));
+  if (signatures.size !== 1) {
+    syncSummary.skippedAmbiguous += 1;
+    for (const item of items) item.syncStatus = "skipped-ambiguous";
+    continue;
+  }
+  const record = works.find(item => item.id === recordId);
+  if (!record) {
+    syncSummary.skippedMissingRecord += 1;
+    for (const item of items) item.syncStatus = "skipped-record-not-found";
+    continue;
+  }
+  const extracted = complete[0].extracted;
+  const changed = record.title !== extracted.title || record.date !== extracted.date || record.image !== extracted.cover;
+  record.title = extracted.title;
+  record.date = extracted.date;
+  record.image = extracted.cover;
+  record.updatedAt = today;
+  for (const item of items) item.syncStatus = changed ? "updated" : "unchanged";
+  if (changed) syncSummary.updated += 1;
+  else syncSummary.unchanged += 1;
+}
+await fs.writeFile("works.json", JSON.stringify(works, null, 2) + "\n", "utf8");
+
 const completeCount = results.filter(item => item.status === "complete-needs-review").length;
 const report = {
   generatedAt: new Date().toISOString(),
-  purpose: "Dynamic review-only audit of every FURUKE source URL found in works.json. Extracted metadata is not written back to works.json.",
+  purpose: "Dynamically scan every FURUKE source and sync metadata only when all fields are successfully extracted and unambiguous.",
   source: "FURUKE Open Graph",
   selection: {
     worksScanned: works.length,
@@ -131,11 +169,11 @@ const report = {
     cover: "og:image; preserve the complete content URL exactly.",
     date: "article:published_time / og:published_time / datePublished, then JSON-LD, time[datetime], visible date."
   },
+  sync: syncSummary,
   recordCount: results.length,
   completeCount,
   failedCount: results.filter(item => item.status === "fetch-failed").length,
   records: results
 };
 await fs.writeFile("furuke-photoshoot-audit.json", JSON.stringify(report, null, 2) + "\n", "utf8");
-console.log("Wrote furuke-photoshoot-audit.json: " + completeCount + "/" + report.recordCount +
-  " FURUKE source records complete; " + report.failedCount + " fetch failures. Scanned " + works.length + " works.");
+console.log("Scanned " + works.length + " works; " + report.recordCount + " FURUKE sources; " + completeCount + " complete; updated " + syncSummary.updated + ", unchanged " + syncSummary.unchanged + ", skipped incomplete " + syncSummary.skippedIncomplete + ", ambiguous " + syncSummary.skippedAmbiguous + ".");
