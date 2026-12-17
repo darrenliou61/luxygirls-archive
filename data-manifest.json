@@ -1,6 +1,6 @@
 {
   "version": "2.7",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "rosterCount": 22,
   "activeRosterOnly": true,
   "files": [
@@ -44,7 +44,7 @@
     "countedAsMember": false
   },
   "experienceCount": 145,
-  "workCount": 176,
+  "workCount": 255,
   "eventCount": 0,
   "podcastCount": 86,
   "mediaCount": 23,
@@ -52,7 +52,7 @@
   "sourceCount": 34,
   "roleCount": 21,
   "groupCount": 2,
-  "workMemberRelationCount": 254,
+  "workMemberRelationCount": 335,
   "experienceWithSourceCount": 80,
   "experienceWithoutSourceCount": 65
 }
