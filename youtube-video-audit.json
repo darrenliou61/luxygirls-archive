@@ -1,15 +1,356 @@
 {
-  "generatedAt": "2026-12-17T04:33:42.965Z",
+  "generatedAt": "2026-12-17T04:57:38.098Z",
   "purpose": "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
   "sourceFiles": [
     "works.json",
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 221,
-  "uniqueVideoCount": 220,
+  "linkedRecordCount": 245,
+  "uniqueVideoCount": 232,
   "missingVideoCount": 0,
   "records": [
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-_thRjw1_5HA",
+      "recordTitle": "2026 台灣大賽 G6 小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "_thRjw1_5HA",
+      "videoUrl": "https://www.youtube.com/watch?v=_thRjw1_5HA",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/26 G6 Dragon Beauties小龍女 帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-26T06:57:03Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M54S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-90yXLekPoSg",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "90yXLekPoSg",
+      "videoUrl": "https://www.youtube.com/watch?v=90yXLekPoSg",
+      "youtube": {
+        "title": "【2026比賽嗨賴】09/08  Dragon Beauties 小龍女  帶來精彩的開場舞蹈🌟🌟",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-09-08T10:32:56Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M30S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-ArSyx_qyXLA",
+      "recordTitle": "小蛙專訪",
+      "recordType": "影音專訪",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "ArSyx_qyXLA",
+      "videoUrl": "https://www.youtube.com/watch?v=ArSyx_qyXLA",
+      "youtube": {
+        "title": "#文化起跑線Game On  #小映 #小蛙 應援教學 小球員學習應援樂在其中",
+        "description": "文化起跑線 大巨蛋觀賽。\n#凱基文化藝術基金會 除了帶著孩子們欣賞比賽、體驗主播工作以外，也讓小球員們體驗了台式應援的魅力。\n希望他們在未來能化作彼此人生道路上的安穩力量，逐步成長。\n\n#文化起跑線Gameon\n#讓運動陪伴孩子成長\n\n\n▶️【緯來電視網APP】上線拉~\n點擊下載註冊  https://joy.link/72vlsports\n貼心提醒：【APP】與【YT 頻道會員】為兩個完全獨立的付費平台，需各別付費訂閱。\n▶️【YT加入會員按鈕】\nhttps://www.youtube.com/channel/UC3P83RUWwKbZ4bkhNti4ZuQ/join\n----------------------------------------------------------------------------\n【YouTube會員賽事直播權益】\n🌟IOS系統會被收取額外手續費🌟\n\n加入「緯來VIP」NT 4800會員🌟\n🏀 專屬福利\n\n⚠ 特別提醒 Special Notice\n🔺加入該等級後，會員同時享有所有較低等級之福利。\nUpon joining this tier, members are also entitled to all benefits of lower tiers.\n🔺部分比賽因版權限制，僅限台灣觀看。\nDue to copyright restrictions, some games are exclusively available in Taiwan.\n🔺部分比賽因版權限制，賽事回放僅限 7 天。\nDue to copyright restrictions, some match replays are available for up to 7 days only.\n🔺建議使用電腦版或網頁版加入會員，避免遭手機系統收取額外手續費。\nIt is recommended to join via the desktop or web version to avoid additional fees charged by mobile systems.\n----------------------------------------------------------------------------\n追蹤 訂閱 緯來體育台相關平台讓你體育消息不間斷\n更多好康有趣的都在這 !\n\n✎緯來體育台Instagram【https://www.instagram.com/vlsports_72/】\n✎緯來體育台官方粉絲團【https://www.facebook.com/vlsports 】\n✎緯來體育台LINE官方帳號【https://goo.gl/bb7hsc 】",
+        "channelTitle": "緯來體育台",
+        "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+        "publishedAt": "2026-05-29T14:37:33Z",
+        "tags": [
+          "緯來體育台",
+          "NBA",
+          "MLB",
+          "中華職棒",
+          "中信兄弟",
+          "味全龍",
+          "樂天桃猿",
+          "富邦悍將",
+          "統一獅",
+          "CPBL",
+          "F1",
+          "棒球",
+          "籃球",
+          "亞運",
+          "體育新聞",
+          "緯來運動STUDIO",
+          "瓊斯盃",
+          "U12",
+          "U18",
+          "世界棒球經典賽",
+          "亞洲棒球錦標賽",
+          "羽球",
+          "網球",
+          "緯來精采台",
+          "緯來電視網",
+          "緯來",
+          "張立群",
+          "張暘",
+          "李秉昇",
+          "高爾夫球",
+          "體操",
+          "撞球",
+          "跳水",
+          "跆拳道",
+          "柔道",
+          "國際賽事",
+          "國內賽事",
+          "李珠恩",
+          "李珠珢",
+          "2025明星賽",
+          "2025中職明星賽",
+          "明星賽"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M16S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-BIgIue8cx2g",
+      "recordTitle": "Dragon Beauties 小龍女《愛的奇蹟》Official MV",
+      "recordType": "音樂錄影帶",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "BIgIue8cx2g",
+      "videoUrl": "https://www.youtube.com/watch?v=BIgIue8cx2g",
+      "youtube": {
+        "title": "【Dragon Beauties小龍女2024全新單曲-愛的奇蹟】",
+        "description": "【Dragon Beauties小龍女2024全新單曲-愛的奇蹟】\n\n「全心全意 為你 全心全意 相信」\n22位小龍女為你應援打氣，讓我們每一天都能贏得勝利。\n在生活中的各個角落、各個時刻，面對調整都能成為你們愛的奇蹟。\n女孩透過熱情歌唱，給所有努力奮鬥的人熱情應援，讓我們在每個重要時刻一同為你加油打氣Never give up。\n\n｜專輯概念\n《愛的奇蹟》是一首充滿熱情與力量的應援單曲，由22位小龍女演唱。這首歌以簡潔而有力的歌詞，傳達出全心全意的支持和無限的信任，激勵大家在每個挑戰面前勇往直前。無論是在球場上還是生活中的各個角落，《愛的奇蹟》能夠陪伴每一位走過自己的重要時刻，拿下勝利。\n\n｜Dragon Beauties \n口水、蘿拉、林襄、張晴、琪琪、米奇、星岑 \n小映、霖霖、小蛙、沛沛、寧寧、李多慧、賴可、心璇 \n馬妹、芮妮、Queena、璦昀、詩雅、小珍奶、小螞蟻 \n \n｜MV團隊 \n發行人 \n味全龍職業棒球隊 \n莉奈文創&莉奈享務所 \n總召集人 \n莉奈Lyna \n肯尼Kenneth \n製作 \n正在製作所有限公司 \n監製 陳奕政 監製助理 賴亭妤 導演 林宏叡 副導演 游珺婷 \n製片 梅致祺 執行製片 郭耀文 生活製片 周昀楓 \n場務組 郭宗哲、葉鑑濤 \nA機攝影師 陳哲昀 B機攝影師 高興萱 攝影大助 簡志宇 攝影助理 嘉宏、怡如 \n素材拍攝支援 周禹丞 移動攝影 樂天影業 \n攝影器材 用力拍電影有限公司 \n燈光師 馬銘財 燈光大助 高煜盛 燈光助理 黃富章、郭耿華、毛福祥 \n電工 李崑山 燈光器材 廣臻實業有限公司 \n \n｜造型師 \nCandice李翊軒 \n\n｜梳化團隊 \n平安Ann、Elsa.K、Ecko、錢錢、宜旻 \n \n｜空拍攝影 \n肯尼飛飛 空拍師 柯奐辰 空拍助理 康覺之 \n\n｜剪接 \n小夏 調光 泓丞 字體設計 子翔 視覺設計 羅筠 \n\n｜九巴司機 \n倪文宏、廖漢文、黃之君、彭政龍 \n\n｜特別感謝 \n新北市協助影視拍攝與發展中心、新北市政府高灘地工程管理處 \n小八、新北市政府、新北市政府新聞局\n \n｜音樂製作 \n曲Composer：林言奕 Andy Lin、舒涵Shellen \n詞Lyricist：舒涵Shellen、林言奕 Andy Lin \n製作人 Producer:林言奕 Andy Lin @上奕音樂、舒涵Shellen＠喜頌音樂 \n編曲 Arrangement：舒涵Shellen \n貝斯 Bass：王建升 Shen Wang \n和聲編寫 Backing Vocal Arrangement：舒涵Shellen \n和聲 Backing Vocal：舒涵Shellen \n配唱製作人 Vocal production：林言奕Andy Lin、舒涵Shellen \n錄音師 Recording Engineer ：彭騰緯、林言奕 Andy Lin \n混音師 Mixing Engineer：林言奕 Andy Lin  \n母帶後期處理工程師 Mastering Engineer：林言奕 Andy Lin\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評×味全龍2024全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2024-05-31T04:00:27Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT4M39S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-iLCMQoP8dLY",
+      "recordTitle": "小蛙專訪",
+      "recordType": "影音專訪",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "iLCMQoP8dLY",
+      "videoUrl": "https://www.youtube.com/watch?v=iLCMQoP8dLY",
+      "youtube": {
+        "title": "小龍女專訪／戶頭剩400元！小蛙淚揭《DD52》內幕：不敢跟爸媽說｜NOWnews",
+        "description": "＃味全龍 ＃DragonBeauties小龍女 ＃中華職棒 ＃CPBL ＃啦啦隊 #小蛙\nIG：cutewa555\n味全龍啦啦隊「小龍女」成員小蛙（洪薏婷），過去曾在偶像選秀節目《菱格世代DD52》嶄露頭角，2022年加入小龍女後人氣迅速暴增，超強的舞功再配上可愛的娃娃臉，更擄獲許多球迷喜愛，女生也通通被她圈粉。事實上，看似人生順遂的小蛙，其實有好長一段時間都沒有收入，她向《NOWnews今日新聞》分享，為了追逐夢想，戶頭一度只剩下400元，但小蛙完全不敢跟爸媽說，每天只能回到房間躲進棉被裡爆哭。\n詳細報導 : https://www.nownews.com/news/6413947\n─【NOWnews今日新聞】─\n🔶訂閱〈NOW娛樂 YT〉▶️ 小編最可愛 https://lihi.cc/xoTgU\n🔶觀看〈NOWnews〉官方網站多元新聞秒接軌 https://www.nownews.com/\n🔶下載今日新聞APP，跟你一起追到底！\nIOS👉 https://reurl.cc/xEWa3z\nandroid👉 https://reurl.cc/AR9p5Z",
+        "channelTitle": "NOWNEWS",
+        "channelId": "UCg8EwsqYmiw7G267xxPyXsg",
+        "publishedAt": "2024-05-21T11:48:31Z",
+        "tags": [
+          "nownews",
+          "新聞",
+          "娛樂",
+          "娛樂新聞",
+          "NOW娛樂",
+          "政治",
+          "鄉民大學問"
+        ],
+        "categoryId": "25",
+        "duration": "PT6M56S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-mdh0oslJmik",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "mdh0oslJmik",
+      "videoUrl": "https://www.youtube.com/watch?v=mdh0oslJmik",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/17 G1 Dragon Beauties 小龍女帶來精彩的開場舞蹈 !",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-17T08:49:59Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M19S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-qzqSsDydnb8",
+      "recordTitle": "2026/05/30 小龍女比賽嗨賴｜魔女的盛宴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "qzqSsDydnb8",
+      "videoUrl": "https://www.youtube.com/watch?v=qzqSsDydnb8",
+      "youtube": {
+        "title": "【2026比賽嗨賴】05/30  魔女的盛宴！小龍女 ft.Monster，帶來精彩的開場舞蹈🌟",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-05-30T09:26:23Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M38S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-STXJjvHwSmE",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "STXJjvHwSmE",
+      "videoUrl": "https://www.youtube.com/watch?v=STXJjvHwSmE",
+      "youtube": {
+        "title": "【2025比賽嗨賴】08/06 小龍女 沛沛＋小蛙＋蘿拉 帶來精彩的中場舞表演✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2025-08-06T12:47:20Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT1M57S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-xLMiVluLCfU",
+      "recordTitle": "2026 台灣大賽 G2 小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "xLMiVluLCfU",
+      "videoUrl": "https://www.youtube.com/watch?v=xLMiVluLCfU",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/18 G2 小龍女全新單曲首發！帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-18T09:09:18Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M42S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-y9sQO42aMBg",
+      "recordTitle": "2026 台灣大賽 G5 小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "y9sQO42aMBg",
+      "videoUrl": "https://www.youtube.com/watch?v=y9sQO42aMBg",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/25 G5 Dragon Beauties小龍女帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-25T08:58:02Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT3M12S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-YNX0aUL1YUI",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "活動影音",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "YNX0aUL1YUI",
+      "videoUrl": "https://www.youtube.com/watch?v=YNX0aUL1YUI",
+      "youtube": {
+        "title": "【2022感謝祭】草地音樂會：小蛙寧寧",
+        "description": "",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2022-11-22T05:47:49Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M48S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "media.json",
+      "recordId": "media-cute-wa-zr6-rFWvNcs",
+      "recordTitle": "Dragon Beauties 小龍女《CRUSH》Official MV",
+      "recordType": "音樂錄影帶",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "zr6-rFWvNcs",
+      "videoUrl": "https://www.youtube.com/watch?v=zr6-rFWvNcs",
+      "youtube": {
+        "title": "2025 DragonBeauties小龍女《CRUSH》Official MV",
+        "description": "2025 Dragon Beauties小龍女全新陣容年度大作．史上最強沒有之一！本周末8/30.31大巨蛋主場首跳登場！\n\n全新的小龍女昇華蛻變，未來時光穿越全新篇章。\n傳統旗袍全新演繹太空旗袍，在這首全新策劃的作品裡，音符像是一場東方賽博的流光幻境。現代音樂宛如城市霓虹般閃爍，與傳統樂器的細膩線條交織，拉出一種既熟悉又陌生的張力。\n這是一種新穎東方的宣言—在傳統與未來的夾縫之間穿越，找到專屬於這世代的自信姿態。冷冽帥氣時尚，卻又迸發炙烈龍魂的小龍女，我們就是獨一無二，也不斷持續進化！\n\n#味全龍 #小龍女 #Dragons #大巨蛋 #啦啦隊\n#李多慧 #權喜原 #金娜妍 #小映 #林襄 #Yuri #菲菲 #霖霖 #賴可 #小蛙 #沛沛 #張晴 #璦昀 #星岑 #口水 #柳柳 #靜靜 #詩雅 #芮妮 #米奇 #群群 #蘿拉 #寧寧 #心璇 #馬妹 #佩霓\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目｜不定期突襲直播｜頻道會員專屬抽獎\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2025-08-29T05:00:06Z",
+        "tags": [
+          "#中華職棒 #CPBL #味全龍 #Dragons"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M19S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-heart-station-s2ep4",
@@ -2482,6 +2823,201 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-cute-wa-_thRjw1_5HA",
+      "recordTitle": "2026 台灣大賽 G6 小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "_thRjw1_5HA",
+      "videoUrl": "https://www.youtube.com/watch?v=_thRjw1_5HA",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/26 G6 Dragon Beauties小龍女 帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-26T06:57:03Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M54S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-90yXLekPoSg",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "90yXLekPoSg",
+      "videoUrl": "https://www.youtube.com/watch?v=90yXLekPoSg",
+      "youtube": {
+        "title": "【2026比賽嗨賴】09/08  Dragon Beauties 小龍女  帶來精彩的開場舞蹈🌟🌟",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-09-08T10:32:56Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M30S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-ArSyx_qyXLA",
+      "recordTitle": "小蛙專訪",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "ArSyx_qyXLA",
+      "videoUrl": "https://www.youtube.com/watch?v=ArSyx_qyXLA",
+      "youtube": {
+        "title": "#文化起跑線Game On  #小映 #小蛙 應援教學 小球員學習應援樂在其中",
+        "description": "文化起跑線 大巨蛋觀賽。\n#凱基文化藝術基金會 除了帶著孩子們欣賞比賽、體驗主播工作以外，也讓小球員們體驗了台式應援的魅力。\n希望他們在未來能化作彼此人生道路上的安穩力量，逐步成長。\n\n#文化起跑線Gameon\n#讓運動陪伴孩子成長\n\n\n▶️【緯來電視網APP】上線拉~\n點擊下載註冊  https://joy.link/72vlsports\n貼心提醒：【APP】與【YT 頻道會員】為兩個完全獨立的付費平台，需各別付費訂閱。\n▶️【YT加入會員按鈕】\nhttps://www.youtube.com/channel/UC3P83RUWwKbZ4bkhNti4ZuQ/join\n----------------------------------------------------------------------------\n【YouTube會員賽事直播權益】\n🌟IOS系統會被收取額外手續費🌟\n\n加入「緯來VIP」NT 4800會員🌟\n🏀 專屬福利\n\n⚠ 特別提醒 Special Notice\n🔺加入該等級後，會員同時享有所有較低等級之福利。\nUpon joining this tier, members are also entitled to all benefits of lower tiers.\n🔺部分比賽因版權限制，僅限台灣觀看。\nDue to copyright restrictions, some games are exclusively available in Taiwan.\n🔺部分比賽因版權限制，賽事回放僅限 7 天。\nDue to copyright restrictions, some match replays are available for up to 7 days only.\n🔺建議使用電腦版或網頁版加入會員，避免遭手機系統收取額外手續費。\nIt is recommended to join via the desktop or web version to avoid additional fees charged by mobile systems.\n----------------------------------------------------------------------------\n追蹤 訂閱 緯來體育台相關平台讓你體育消息不間斷\n更多好康有趣的都在這 !\n\n✎緯來體育台Instagram【https://www.instagram.com/vlsports_72/】\n✎緯來體育台官方粉絲團【https://www.facebook.com/vlsports 】\n✎緯來體育台LINE官方帳號【https://goo.gl/bb7hsc 】",
+        "channelTitle": "緯來體育台",
+        "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+        "publishedAt": "2026-05-29T14:37:33Z",
+        "tags": [
+          "緯來體育台",
+          "NBA",
+          "MLB",
+          "中華職棒",
+          "中信兄弟",
+          "味全龍",
+          "樂天桃猿",
+          "富邦悍將",
+          "統一獅",
+          "CPBL",
+          "F1",
+          "棒球",
+          "籃球",
+          "亞運",
+          "體育新聞",
+          "緯來運動STUDIO",
+          "瓊斯盃",
+          "U12",
+          "U18",
+          "世界棒球經典賽",
+          "亞洲棒球錦標賽",
+          "羽球",
+          "網球",
+          "緯來精采台",
+          "緯來電視網",
+          "緯來",
+          "張立群",
+          "張暘",
+          "李秉昇",
+          "高爾夫球",
+          "體操",
+          "撞球",
+          "跳水",
+          "跆拳道",
+          "柔道",
+          "國際賽事",
+          "國內賽事",
+          "李珠恩",
+          "李珠珢",
+          "2025明星賽",
+          "2025中職明星賽",
+          "明星賽"
+        ],
+        "categoryId": "17",
+        "duration": "PT2M16S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-BIgIue8cx2g",
+      "recordTitle": "Dragon Beauties 小龍女《愛的奇蹟》Official MV",
+      "recordType": "collab-mv",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "BIgIue8cx2g",
+      "videoUrl": "https://www.youtube.com/watch?v=BIgIue8cx2g",
+      "youtube": {
+        "title": "【Dragon Beauties小龍女2024全新單曲-愛的奇蹟】",
+        "description": "【Dragon Beauties小龍女2024全新單曲-愛的奇蹟】\n\n「全心全意 為你 全心全意 相信」\n22位小龍女為你應援打氣，讓我們每一天都能贏得勝利。\n在生活中的各個角落、各個時刻，面對調整都能成為你們愛的奇蹟。\n女孩透過熱情歌唱，給所有努力奮鬥的人熱情應援，讓我們在每個重要時刻一同為你加油打氣Never give up。\n\n｜專輯概念\n《愛的奇蹟》是一首充滿熱情與力量的應援單曲，由22位小龍女演唱。這首歌以簡潔而有力的歌詞，傳達出全心全意的支持和無限的信任，激勵大家在每個挑戰面前勇往直前。無論是在球場上還是生活中的各個角落，《愛的奇蹟》能夠陪伴每一位走過自己的重要時刻，拿下勝利。\n\n｜Dragon Beauties \n口水、蘿拉、林襄、張晴、琪琪、米奇、星岑 \n小映、霖霖、小蛙、沛沛、寧寧、李多慧、賴可、心璇 \n馬妹、芮妮、Queena、璦昀、詩雅、小珍奶、小螞蟻 \n \n｜MV團隊 \n發行人 \n味全龍職業棒球隊 \n莉奈文創&莉奈享務所 \n總召集人 \n莉奈Lyna \n肯尼Kenneth \n製作 \n正在製作所有限公司 \n監製 陳奕政 監製助理 賴亭妤 導演 林宏叡 副導演 游珺婷 \n製片 梅致祺 執行製片 郭耀文 生活製片 周昀楓 \n場務組 郭宗哲、葉鑑濤 \nA機攝影師 陳哲昀 B機攝影師 高興萱 攝影大助 簡志宇 攝影助理 嘉宏、怡如 \n素材拍攝支援 周禹丞 移動攝影 樂天影業 \n攝影器材 用力拍電影有限公司 \n燈光師 馬銘財 燈光大助 高煜盛 燈光助理 黃富章、郭耿華、毛福祥 \n電工 李崑山 燈光器材 廣臻實業有限公司 \n \n｜造型師 \nCandice李翊軒 \n\n｜梳化團隊 \n平安Ann、Elsa.K、Ecko、錢錢、宜旻 \n \n｜空拍攝影 \n肯尼飛飛 空拍師 柯奐辰 空拍助理 康覺之 \n\n｜剪接 \n小夏 調光 泓丞 字體設計 子翔 視覺設計 羅筠 \n\n｜九巴司機 \n倪文宏、廖漢文、黃之君、彭政龍 \n\n｜特別感謝 \n新北市協助影視拍攝與發展中心、新北市政府高灘地工程管理處 \n小八、新北市政府、新北市政府新聞局\n \n｜音樂製作 \n曲Composer：林言奕 Andy Lin、舒涵Shellen \n詞Lyricist：舒涵Shellen、林言奕 Andy Lin \n製作人 Producer:林言奕 Andy Lin @上奕音樂、舒涵Shellen＠喜頌音樂 \n編曲 Arrangement：舒涵Shellen \n貝斯 Bass：王建升 Shen Wang \n和聲編寫 Backing Vocal Arrangement：舒涵Shellen \n和聲 Backing Vocal：舒涵Shellen \n配唱製作人 Vocal production：林言奕Andy Lin、舒涵Shellen \n錄音師 Recording Engineer ：彭騰緯、林言奕 Andy Lin \n混音師 Mixing Engineer：林言奕 Andy Lin  \n母帶後期處理工程師 Mastering Engineer：林言奕 Andy Lin\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評×味全龍2024全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2024-05-31T04:00:27Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT4M39S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-iLCMQoP8dLY",
+      "recordTitle": "小蛙專訪",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "iLCMQoP8dLY",
+      "videoUrl": "https://www.youtube.com/watch?v=iLCMQoP8dLY",
+      "youtube": {
+        "title": "小龍女專訪／戶頭剩400元！小蛙淚揭《DD52》內幕：不敢跟爸媽說｜NOWnews",
+        "description": "＃味全龍 ＃DragonBeauties小龍女 ＃中華職棒 ＃CPBL ＃啦啦隊 #小蛙\nIG：cutewa555\n味全龍啦啦隊「小龍女」成員小蛙（洪薏婷），過去曾在偶像選秀節目《菱格世代DD52》嶄露頭角，2022年加入小龍女後人氣迅速暴增，超強的舞功再配上可愛的娃娃臉，更擄獲許多球迷喜愛，女生也通通被她圈粉。事實上，看似人生順遂的小蛙，其實有好長一段時間都沒有收入，她向《NOWnews今日新聞》分享，為了追逐夢想，戶頭一度只剩下400元，但小蛙完全不敢跟爸媽說，每天只能回到房間躲進棉被裡爆哭。\n詳細報導 : https://www.nownews.com/news/6413947\n─【NOWnews今日新聞】─\n🔶訂閱〈NOW娛樂 YT〉▶️ 小編最可愛 https://lihi.cc/xoTgU\n🔶觀看〈NOWnews〉官方網站多元新聞秒接軌 https://www.nownews.com/\n🔶下載今日新聞APP，跟你一起追到底！\nIOS👉 https://reurl.cc/xEWa3z\nandroid👉 https://reurl.cc/AR9p5Z",
+        "channelTitle": "NOWNEWS",
+        "channelId": "UCg8EwsqYmiw7G267xxPyXsg",
+        "publishedAt": "2024-05-21T11:48:31Z",
+        "tags": [
+          "nownews",
+          "新聞",
+          "娛樂",
+          "娛樂新聞",
+          "NOW娛樂",
+          "政治",
+          "鄉民大學問"
+        ],
+        "categoryId": "25",
+        "duration": "PT6M56S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-mdh0oslJmik",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "mdh0oslJmik",
+      "videoUrl": "https://www.youtube.com/watch?v=mdh0oslJmik",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/17 G1 Dragon Beauties 小龍女帶來精彩的開場舞蹈 !",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-17T08:49:59Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M19S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-cute-wa-program-02",
       "recordTitle": "【Dragon Beauties小龍女 - 琪琪,小蛙,小映,林襄】超爆笑！啦啦隊女孩黑歷史一籮筐，大摔跤、鞋子飛出、NuBra 掉出通通來，印象最深的應援舞台是這個.. | ofiii全免費影視平台",
       "recordType": "program",
@@ -2673,6 +3209,152 @@
         "tags": [],
         "categoryId": "17",
         "duration": "PT1H31M1S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-qzqSsDydnb8",
+      "recordTitle": "2026/05/30 小龍女比賽嗨賴｜魔女的盛宴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "qzqSsDydnb8",
+      "videoUrl": "https://www.youtube.com/watch?v=qzqSsDydnb8",
+      "youtube": {
+        "title": "【2026比賽嗨賴】05/30  魔女的盛宴！小龍女 ft.Monster，帶來精彩的開場舞蹈🌟",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-05-30T09:26:23Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M38S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-STXJjvHwSmE",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "STXJjvHwSmE",
+      "videoUrl": "https://www.youtube.com/watch?v=STXJjvHwSmE",
+      "youtube": {
+        "title": "【2025比賽嗨賴】08/06 小龍女 沛沛＋小蛙＋蘿拉 帶來精彩的中場舞表演✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2025-08-06T12:47:20Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT1M57S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-xLMiVluLCfU",
+      "recordTitle": "2026 台灣大賽 G2 小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "xLMiVluLCfU",
+      "videoUrl": "https://www.youtube.com/watch?v=xLMiVluLCfU",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/18 G2 小龍女全新單曲首發！帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-18T09:09:18Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M42S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-y9sQO42aMBg",
+      "recordTitle": "2026 台灣大賽 G5 小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "y9sQO42aMBg",
+      "videoUrl": "https://www.youtube.com/watch?v=y9sQO42aMBg",
+      "youtube": {
+        "title": "【2026台灣大賽嗨賴】10/25 G5 Dragon Beauties小龍女帶來精彩的開場舞蹈✨",
+        "description": "#中華職棒 #味全龍\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目×不定期突襲直播×頻道會員抽獎福利\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com\n✅ 不定期突襲直播\n立即加入➡️ https://dragons.pse.is/4vs5k2",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2026-10-25T08:58:02Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT3M12S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-YNX0aUL1YUI",
+      "recordTitle": "小蛙小龍女嗨賴",
+      "recordType": "program",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "YNX0aUL1YUI",
+      "videoUrl": "https://www.youtube.com/watch?v=YNX0aUL1YUI",
+      "youtube": {
+        "title": "【2022感謝祭】草地音樂會：小蛙寧寧",
+        "description": "",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2022-11-22T05:47:49Z",
+        "tags": [],
+        "categoryId": "17",
+        "duration": "PT2M48S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-cute-wa-zr6-rFWvNcs",
+      "recordTitle": "Dragon Beauties 小龍女《CRUSH》Official MV",
+      "recordType": "collab-mv",
+      "memberIds": [
+        "cutewa555"
+      ],
+      "hostIds": [],
+      "videoId": "zr6-rFWvNcs",
+      "videoUrl": "https://www.youtube.com/watch?v=zr6-rFWvNcs",
+      "youtube": {
+        "title": "2025 DragonBeauties小龍女《CRUSH》Official MV",
+        "description": "2025 Dragon Beauties小龍女全新陣容年度大作．史上最強沒有之一！本周末8/30.31大巨蛋主場首跳登場！\n\n全新的小龍女昇華蛻變，未來時光穿越全新篇章。\n傳統旗袍全新演繹太空旗袍，在這首全新策劃的作品裡，音符像是一場東方賽博的流光幻境。現代音樂宛如城市霓虹般閃爍，與傳統樂器的細膩線條交織，拉出一種既熟悉又陌生的張力。\n這是一種新穎東方的宣言—在傳統與未來的夾縫之間穿越，找到專屬於這世代的自信姿態。冷冽帥氣時尚，卻又迸發炙烈龍魂的小龍女，我們就是獨一無二，也不斷持續進化！\n\n#味全龍 #小龍女 #Dragons #大巨蛋 #啦啦隊\n#李多慧 #權喜原 #金娜妍 #小映 #林襄 #Yuri #菲菲 #霖霖 #賴可 #小蛙 #沛沛 #張晴 #璦昀 #星岑 #口水 #柳柳 #靜靜 #詩雅 #芮妮 #米奇 #群群 #蘿拉 #寧寧 #心璇 #馬妹 #佩霓\n\n＊＊＊\n⭐ 味全龍官方Youtube頻道會員\n✅ 體驗『龍TV』專屬主播球評Ｘ味全龍全主場賽事\n✅ 獨家直播節目｜不定期突襲直播｜頻道會員專屬抽獎\n✅ 立即加入➡️ https://dragons.pse.is/4vs5k2\n\nhttps://www.facebook.com/WC.DragonBaseball\nhttps://www.instagram.com/wdragons_baseball\n🎟️ https://tix.wdragons.com",
+        "channelTitle": "Dragons味全龍官方頻道",
+        "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+        "publishedAt": "2025-08-29T05:00:06Z",
+        "tags": [
+          "#中華職棒 #CPBL #味全龍 #Dragons"
+        ],
+        "categoryId": "17",
+        "duration": "PT3M19S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
