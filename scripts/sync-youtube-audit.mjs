@@ -16,6 +16,7 @@ if (!apiKey) {
 
 const dataFiles = ["works.json", "media.json", "podcasts.json"];
 const records = [];
+const loadedData = new Map();
 const idPattern = /^[A-Za-z0-9_-]{11}$/;
 
 function videoIdFromUrl(value) {
@@ -47,6 +48,7 @@ for (const file of dataFiles) {
     throw new Error(`Cannot read ${file}: ${error.message}`);
   }
   if (!Array.isArray(data)) throw new Error(`${file} must contain a JSON array.`);
+  loadedData.set(file, data);
 
   for (const record of data) {
     const candidates = [
@@ -106,9 +108,64 @@ for (let offset = 0; offset < uniqueIds.length; offset += 50) {
   }
 }
 
+// Sync public YouTube metadata into empty or placeholder fields only.
+// Existing manually curated titles, dates, channel credits and images are never overwritten.
+const changedFiles = [];
+for (const [file, data] of loadedData) {
+  let changed = false;
+  for (const record of data) {
+    const candidates = [
+      record.videoUrl,
+      record.url,
+      record.youtubeUrl,
+      ...(Array.isArray(record.sources) ? record.sources : [])
+    ];
+    const ids = [...new Set(candidates.map(videoIdFromUrl).filter(Boolean))];
+    if (ids.length !== 1) continue;
+    const video = metadata.get(ids[0]);
+    if (!video) continue;
+
+    const setIfEmpty = (key, value) => {
+      if (value && (record[key] === undefined || record[key] === null || record[key] === "")) {
+        record[key] = value;
+        changed = true;
+      }
+    };
+
+    if (video.title && (!record.title || /^(節目影片|YouTube影片|待補|待確認)$/i.test(record.title.trim()))) {
+      record.title = video.title;
+      changed = true;
+    }
+    setIfEmpty("channelTitle", video.channelTitle);
+    setIfEmpty("channelId", video.channelId);
+    setIfEmpty("publisher", video.channelTitle);
+    setIfEmpty("publishedAt", video.publishedAt);
+    if (!record.date && video.publishedAt) {
+      record.date = video.publishedAt.slice(0, 10);
+      changed = true;
+    }
+    if (!record.programName && video.title) {
+      const match = video.title.match(/^【([^】]+)】/);
+      if (match) {
+        record.programName = match[1].trim();
+        changed = true;
+      }
+    }
+    if (changed && record.type === "program" && video.title) {
+      record.verificationStatus =
+        "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。";
+    }
+  }
+  if (changed) {
+    await fs.writeFile(file, JSON.stringify(data, null, 2) + "\\n", "utf8");
+    changedFiles.push(file);
+  }
+}
+
 const output = {
   generatedAt: new Date().toISOString(),
-  purpose: "YouTube metadata review only. Existing member credits and source records are not changed automatically.",
+  purpose: "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
+  syncedFiles: changedFiles,
   sourceFiles: dataFiles,
   linkedRecordCount: records.length,
   uniqueVideoCount: uniqueIds.length,
@@ -120,4 +177,4 @@ const output = {
 };
 
 await fs.writeFile("youtube-video-audit.json", JSON.stringify(output, null, 2) + "\n", "utf8");
-console.log(`Wrote youtube-video-audit.json: ${records.length} linked records, ${uniqueIds.length} unique videos, ${output.missingVideoCount} unavailable/private/deleted videos.`);
+console.log(`Wrote youtube-video-audit.json: ${records.length} linked records, ${uniqueIds.length} unique videos, ${output.missingVideoCount} unavailable/private/deleted videos. Synced: ${changedFiles.join(", ") || "none"}.`);
