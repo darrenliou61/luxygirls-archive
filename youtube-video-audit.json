@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:42:36.721Z",
+  "generatedAt": "2026-12-17T13:15:20.717Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 286,
-  "uniqueVideoCount": 273,
+  "linkedRecordCount": 287,
+  "uniqueVideoCount": 274,
   "missingVideoCount": 0,
   "records": [
     {
@@ -449,6 +449,45 @@
         "tags": [],
         "categoryId": "22",
         "duration": "PT1H7M25S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-katrina-icecream-yHPLIe38Yws",
+      "recordTitle": "冰淇淋 PODCAST",
+      "recordType": "guest",
+      "memberIds": [
+        "aaaicek1205"
+      ],
+      "hostIds": [],
+      "videoId": "yHPLIe38Yws",
+      "videoUrl": "https://www.youtube.com/watch?v=yHPLIe38Yws",
+      "youtube": {
+        "title": "Ep7. 衝浪女神Katrina來囉！小麥色肌膚+陽光笑容的她，以前竟然是邊緣人？趕快來聽聽她的故事吧！",
+        "description": "冰淇淋IG：https://www.instagram.com/aaaicek1205/\n主持人Simon IG：https://www.instagram.com/simon_peng928/\n\n單集介紹：\n陽光女孩Katrina熱愛衝浪、潛水、游泳各項活動，基本上只要有水的地方，就會有她！\n\n而且她本身也有救生員執照，還到秀姑巒溪受訓過急流救生。\n\n但在18歲之前，冰淇淋老師其實對自己很沒自信，號稱班上邊緣人，但現在的她已經在IG上擁有5萬粉絲，就讓我們來聽聽她的故事吧！\n\n節目介紹：\n\n因為大多數的網美都是以照片為主，比較少用聲音表達自己的想法，我想要透過這個節目，告訴大家網美其實也是很有內涵，夠過這個音頻節目，可以讓更多人認識網美背後的一面。\n\nPodcast收聽：https://bit.ly/morethaneyecandy\n\n歡迎各大網紅網美來參加我們的節目！\n合作邀約來信：morethaneyecandy2020@gmail.com\n\n#我不只是網美 #網紅 #冰淇淋",
+        "channelTitle": "我不只是網美 More Than Eye Candy",
+        "channelId": "UC9zQ4AR_hxhz_ItIPJw_iYA",
+        "publishedAt": "2020-09-10T10:00:13Z",
+        "tags": [
+          "網美",
+          "網紅",
+          "網紅節目",
+          "冰淇淋老師",
+          "JK",
+          "simonpeng",
+          "simon",
+          "採訪",
+          "採訪節目",
+          "網美節目",
+          "網美採訪",
+          "百靈果",
+          "我不只是網美",
+          "podcast"
+        ],
+        "categoryId": "1",
+        "duration": "PT42M50S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
