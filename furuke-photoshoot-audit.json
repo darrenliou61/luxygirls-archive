@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:25:05.358Z",
+  "generatedAt": "2026-12-17T00:31:49.491Z",
   "purpose": "Four-record Shirley pilot. Review-only: extracted metadata is not written back to works.json.",
   "source": "FURUKE Open Graph",
   "testedMember": "shirley_01_12",
@@ -43,7 +43,7 @@
       ],
       "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1748867949",
       "current": {
-        "title": "《約會系列》歡樂野餐時光，碎花洋裝出動！",
+        "title": "《約會系列》 歡樂野餐時光，碎花洋裝出動！ 下次服裝就是….😏🤫🤭",
         "date": "2025-06-02",
         "image": "https://cdn.furuke.com/img/sub-project-c/25/0a/0a02bf0eff644587ba7b1f72c63c7f1c683d9c0f.jpg"
       },
@@ -67,7 +67,7 @@
       ],
       "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1738505313",
       "current": {
-        "title": "雪花落在你家 ❄️",
+        "title": "雪花落在你家❄️",
         "date": "2025-02-02",
         "image": "https://cdn.furuke.com/img/sub-project-c/25/4c/4c54d3aa5a064846b4a40392227e8b12679f7c7d.jpg"
       },
@@ -91,7 +91,7 @@
       ],
       "sourceUrl": "https://www.furuke.com/posts/MR_Double_Chin-1735942162",
       "current": {
-        "title": "焦糖雪花的首本寫真～",
+        "title": "焦糖雪花の首本寫真～",
         "date": "2025-01-04",
         "image": "https://cdn.furuke.com/img/sub-project-c/25/c9/c9d378b74e544e3c9fe8c80a7fe7bda76778575c.jpg"
       },
