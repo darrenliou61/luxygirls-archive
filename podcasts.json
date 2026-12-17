@@ -2770,5 +2770,72 @@
     ],
     "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
     "updatedAt": "2026-12-16"
+  },
+  {
+    "id": "podcast-guest-realfake-rf105-zoey",
+    "category": "guest",
+    "series": "REALFAKE",
+    "seriesEn": "",
+    "episode": "RF105",
+    "part": "",
+    "title": "直男微彎：我不是在看啦啦隊，我在學怎麼哄女友才對!!",
+    "audioTitle": "直男微彎：我不是在看啦啦隊，我在學怎麼哄女友才對!! | RF105 ft. Zoey",
+    "date": "2025-07-08",
+    "platform": "YouTube／Spotify",
+    "videoUrl": "https://www.youtube.com/watch?v=2FXGNuSNguA",
+    "audioUrl": "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE",
+    "image": "https://img.youtube.com/vi/2FXGNuSNguA/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面",
+    "imageAlt": "REALFAKE RF105 Zoey 訪談封面",
+    "description": "Zoey 受邀參與 REALFAKE「直男微彎」單集，分享感情互動與啦啦隊相關話題。",
+    "hostIds": [],
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "guestNames": [
+      "Zoey"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=2FXGNuSNguA",
+      "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE"
+    ],
+    "verificationStatus": "YouTube 影片標題、REALFAKE 節目名稱、RF105 集數及發布日期已由公開節目資訊核對；Spotify 連結依使用者提供，對應單集關係待確認。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "podcast-guest-zoey-youtube-qw7sqyhmmm8",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "ZOEY PODCAST",
+    "audioTitle": "ZOEY PODCAST",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=QW7SQyhMmM8",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/QW7SQyhMmM8/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "Zoey Podcast 單集封面",
+    "description": "依使用者提供連結及分類收錄；節目正式標題、發布日期與頻道待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "guestNames": [
+      "Zoey"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=QW7SQyhMmM8"
+    ],
+    "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
+    "updatedAt": "2026-12-17"
   }
 ]
