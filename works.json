@@ -2732,23 +2732,6 @@
     "updatedAt": "2026-12-15"
   },
   {
-    "id": "work-zoey-program-01",
-    "title": "節目影片（待核對）",
-    "memberIds": [
-      "zoeycho_"
-    ],
-    "type": "program",
-    "category": "節目",
-    "programName": "",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=0eH6mRE0GLI",
-    "sources": [
-      "https://www.youtube.com/watch?v=0eH6mRE0GLI"
-    ],
-    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube metadata audit 核對。",
-    "updatedAt": "2026-12-15"
-  },
-  {
     "id": "work-djbubbletw-mixset-beachside",
     "title": "DJ Bubble's Beachside Mixset in Taiwan",
     "memberIds": [
