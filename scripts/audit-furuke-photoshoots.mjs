@@ -1,13 +1,21 @@
 #!/usr/bin/env node
 /**
- * Review-only FURUKE photoshoot metadata extractor.
- * Reads existing photoshoot records, fetches their public pages, and writes
- * furuke-photoshoot-audit.json. It NEVER edits works.json automatically.
+ * Review-only FURUKE Open Graph metadata pilot.
+ * Tests the four Shirley records only. It never edits works.json.
+ * Title: og:title with only the "Furuke |" site prefix removed.
+ * Cover: og:image, without substituting an arbitrary in-page image.
+ * Date: published-time metadata first, then structured data / time tag / visible date.
  */
 import fs from "node:fs/promises";
 
 const inputFile = "works.json";
 const outputFile = "furuke-photoshoot-audit.json";
+const PILOT_IDS = new Set([
+  "work-shirley-photoshoot-01",
+  "work-shirley-photoshoot-02",
+  "work-shirley-photoshoot-03",
+  "work-shirley-photoshoot-04"
+]);
 const works = JSON.parse(await fs.readFile(inputFile, "utf8"));
 if (!Array.isArray(works)) throw new Error("works.json must be an array.");
 
@@ -26,107 +34,122 @@ function attr(tag, name) {
 function meta(html, key) {
   const tags = html.match(/<meta\b[^>]*>/gi) || [];
   for (const tag of tags) {
-    const name = (attr(tag, "property") || attr(tag, "name") || attr(tag, "itemprop")).toLowerCase();
-    if (name === key.toLowerCase()) return attr(tag, "content");
+    const property = (attr(tag, "property") || attr(tag, "name") || attr(tag, "itemprop")).toLowerCase();
+    if (property === key.toLowerCase()) return attr(tag, "content");
   }
   return "";
 }
-function cleanText(value) {
-  return decode(value.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+function normalizeTitle(value) {
+  return decode(value).replace(/^\s*Furuke\s*\|\s*/i, "").trim();
 }
-function extractTitle(html) {
-  return meta(html, "og:title") ||
-    cleanText((html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/i) || [])[0] || "") ||
-    cleanText((html.match(/<title\b[^>]*>[\s\S]*?<\/title>/i) || [])[0] || "");
+function normalizeDate(value) {
+  const match = String(value || "").match(/(20\d{2})[-/.年](\d{1,2})[-/.月](\d{1,2})/);
+  return match ? `${match[1]}-${match[2].padStart(2, "0")}-${match[3].padStart(2, "0")}` : "";
 }
 function extractDate(html) {
-  const candidates = [
+  const metaDates = [
     meta(html, "article:published_time"),
-    meta(html, "datePublished"),
-    attr((html.match(/<time\b[^>]*>/i) || [""])[0], "datetime")
-  ].filter(Boolean);
-  const text = cleanText(html);
-  const visible = text.match(/20\d{2}[./年-]\s?\d{1,2}[./月-]\s?\d{1,2}日?/);
-  if (visible) candidates.push(visible[0]);
-  for (const candidate of candidates) {
-    const match = candidate.match(/(20\d{2})[-/.年](\d{1,2})[-/.月](\d{1,2})/);
-    if (match) return `${match[1]}-${match[2].padStart(2,"0")}-${match[3].padStart(2,"0")}`;
+    meta(html, "og:published_time"),
+    meta(html, "datePublished")
+  ];
+  for (const value of metaDates) {
+    const date = normalizeDate(value);
+    if (date) return date;
   }
-  return "";
-}
-function imageFromSrcset(value) {
-  if (!value) return "";
-  const choices = value.split(",").map(part => part.trim().split(/\s+/)[0]).filter(Boolean);
-  return choices.at(-1) || "";
-}
-function extractFirstArticleImage(html) {
-  const article = (html.match(/<(?:article|main)\b[^>]*>[\s\S]*?<\/(?:article|main)>/i) || [html])[0];
-  const images = article.match(/<img\b[^>]*>/gi) || [];
-  for (const tag of images) {
-    const url = attr(tag, "data-original") || attr(tag, "data-src") ||
-      attr(tag, "data-lazy-src") || imageFromSrcset(attr(tag, "srcset")) || attr(tag, "src");
-    if (!url || /avatar|logo|icon|emoji|placeholder/i.test(url)) continue;
+
+  const jsonLdBlocks = html.match(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script>/gi) || [];
+  for (const block of jsonLdBlocks) {
+    const raw = block.replace(/^<[\s\S]*?>/, "").replace(/<\/script>$/i, "");
     try {
-      const absolute = new URL(url, "https://www.furuke.com/").href;
-      if (/^https:\/\//i.test(absolute)) return absolute;
-    } catch {}
+      const parsed = JSON.parse(raw);
+      const stack = Array.isArray(parsed) ? [...parsed] : [parsed];
+      while (stack.length) {
+        const item = stack.pop();
+        if (!item || typeof item !== "object") continue;
+        if (item.datePublished) {
+          const date = normalizeDate(item.datePublished);
+          if (date) return date;
+        }
+        stack.push(...Object.values(item).filter(value => value && typeof value === "object"));
+      }
+    } catch { /* Ignore malformed JSON-LD and continue with other date sources. */ }
   }
-  const og = meta(html, "og:image");
-  if (og) {
-    try { return new URL(og, "https://www.furuke.com/").href; } catch {}
-  }
-  return "";
+
+  const timeTag = (html.match(/<time\b[^>]*>/i) || [""])[0];
+  const timeDate = normalizeDate(attr(timeTag, "datetime"));
+  if (timeDate) return timeDate;
+
+  const visible = html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ")
+    .match(/20\d{2}[./年-]\s?\d{1,2}[./月-]\s?\d{1,2}日?/);
+  return visible ? normalizeDate(visible[0]) : "";
 }
 
-const targets = works.filter(record =>
-  record.type === "photoshoot" &&
-  Array.isArray(record.sources) &&
-  record.sources.some(url => {
-    try { return new URL(url).hostname.replace(/^www\./, "") === "furuke.com"; }
-    catch { return false; }
-  })
-);
+const targets = works.filter(record => PILOT_IDS.has(record.id));
+const missingIds = [...PILOT_IDS].filter(id => !targets.some(record => record.id === id));
+if (missingIds.length) throw new Error(`Pilot records missing from works.json: ${missingIds.join(", ")}`);
+
 const results = [];
 for (const record of targets) {
-  const url = record.sources.find(value => {
+  const sourceUrl = (record.sources || []).find(value => {
     try { return new URL(value).hostname.replace(/^www\./, "") === "furuke.com"; }
     catch { return false; }
   });
   const result = {
     recordId: record.id,
     memberIds: record.memberIds || [],
-    sourceUrl: url,
+    sourceUrl: sourceUrl || "",
     current: { title: record.title || "", date: record.date || "", image: record.image || "" },
-    extracted: { title: "", date: "", firstImage: "" },
+    extracted: { title: "", date: "", cover: "" },
+    checks: { title: "not-tested", date: "not-tested", cover: "not-tested" },
     status: "pending",
     error: ""
   };
+
   try {
-    const response = await fetch(url, {
-      headers: { "user-agent": "Mozilla/5.0 (compatible; LuxyGirlsArchiveMetadataAudit/1.0)" },
-      signal: AbortSignal.timeout(20000)
+    if (!sourceUrl) throw new Error("No FURUKE source URL found in this record.");
+    const response = await fetch(sourceUrl, {
+      headers: {
+        "user-agent": "Mozilla/5.0 (compatible; LuxyGirlsArchiveMetadataAudit/1.1)",
+        "accept": "text/html,application/xhtml+xml"
+      },
+      redirect: "follow",
+      signal: AbortSignal.timeout(25000)
     });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const html = await response.text();
-    result.extracted.title = extractTitle(html);
+
+    result.extracted.title = normalizeTitle(meta(html, "og:title"));
     result.extracted.date = extractDate(html);
-    result.extracted.firstImage = extractFirstArticleImage(html);
-    result.status = result.extracted.title || result.extracted.date || result.extracted.firstImage ? "extracted-needs-review" : "no-metadata-found";
+    result.extracted.cover = meta(html, "og:image");
+
+    result.checks.title = result.extracted.title ? "extracted" : "missing";
+    result.checks.date = result.extracted.date ? "extracted" : "missing";
+    result.checks.cover = result.extracted.cover ? "extracted" : "missing";
+    result.status = Object.values(result.checks).every(value => value === "extracted")
+      ? "complete-needs-review"
+      : "partial-needs-review";
   } catch (error) {
     result.status = "fetch-failed";
-    result.error = error.message;
+    result.error = error?.message || String(error);
   }
   results.push(result);
 }
+
+const completeCount = results.filter(item => item.status === "complete-needs-review").length;
 const report = {
   generatedAt: new Date().toISOString(),
-  purpose: "Review-only extraction test. Extracted metadata is not written back to works.json.",
-  source: "FURUKE",
+  purpose: "Four-record Shirley pilot. Review-only: extracted metadata is not written back to works.json.",
+  source: "FURUKE Open Graph",
   testedMember: "shirley_01_12",
+  rules: {
+    title: "og:title; remove only the leading 'Furuke |' prefix.",
+    cover: "og:image; do not replace with the first arbitrary page image.",
+    date: "article:published_time / og:published_time / datePublished, then JSON-LD, time[datetime], visible date."
+  },
   recordCount: results.length,
-  extractedCount: results.filter(x => x.status === "extracted-needs-review").length,
-  failedCount: results.filter(x => x.status === "fetch-failed").length,
+  completeCount,
+  failedCount: results.filter(item => item.status === "fetch-failed").length,
   records: results
 };
 await fs.writeFile(outputFile, JSON.stringify(report, null, 2) + "\n", "utf8");
-console.log(`Wrote ${outputFile}: ${report.extractedCount}/${report.recordCount} pages returned metadata; ${report.failedCount} fetch failures.`);
+console.log(`Wrote ${outputFile}: ${completeCount}/${report.recordCount} records have title, date and og:image; ${report.failedCount} fetch failures.`);
