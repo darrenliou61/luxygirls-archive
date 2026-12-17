@@ -3266,5 +3266,73 @@
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
     ],
     "creditStatus": "旅遊節目主持紀錄；播出日期及主持工作細節待確認。"
+  },
+  {
+    "id": "work-cute-wa-program-02",
+    "title": "小蛙節目｜待核對 01",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=Z97oKmkMtTo",
+    "sources": [
+      "https://www.youtube.com/watch?v=Z97oKmkMtTo"
+    ],
+    "verificationStatus": "依使用者提供之影片連結及成員歸屬先行收錄；影片標題、節目名稱與發布日期待 YouTube metadata audit 核對。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-cute-wa-program-03",
+    "title": "小蛙節目｜待核對 02",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=r5N4BRPI06Q",
+    "sources": [
+      "https://www.youtube.com/watch?v=r5N4BRPI06Q"
+    ],
+    "verificationStatus": "依使用者提供之影片連結及成員歸屬先行收錄；影片標題、節目名稱與發布日期待 YouTube metadata audit 核對。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-cute-wa-program-04",
+    "title": "小蛙節目｜待核對 03",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=FKFihIMYPJU",
+    "sources": [
+      "https://www.youtube.com/watch?v=FKFihIMYPJU"
+    ],
+    "verificationStatus": "依使用者提供之影片連結及成員歸屬先行收錄；影片標題、節目名稱與發布日期待 YouTube metadata audit 核對。",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "work-cute-wa-program-05",
+    "title": "小蛙節目｜待核對 04",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "programName": "",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=DzfHhYbmXbQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=DzfHhYbmXbQ"
+    ],
+    "verificationStatus": "依使用者提供之影片連結及成員歸屬先行收錄；影片標題、節目名稱與發布日期待 YouTube metadata audit 核對。",
+    "updatedAt": "2026-12-17"
   }
 ]
