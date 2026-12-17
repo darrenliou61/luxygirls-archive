@@ -653,34 +653,34 @@
     "id": "exp-pjchen0524-01",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "2013：參加《超級偶像7》，以社會組選手身分參賽並獲得亞軍。",
-    "date": "2013",
+    "description": "2012–2013：參加《超級偶像7》社會組賽事，晉級總決賽並獲得亞軍。",
+    "date": "2012–2013",
     "sourceIds": [
       "source-002"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "參賽期間與名次依先前整理資料記載。"
   },
   {
     "id": "exp-pjchen0524-02",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "2020：加入 HOt SHOCk，擔任第五代主唱。",
+    "description": "2020：加入 HOt SHOCk，擔任第五代主唱；樂團重新詮釋高慧君歌曲〈若即若離〉，此為翻唱／重新演繹，非佩潔個人原創作品。",
     "date": "2020",
     "sourceIds": [
       "source-002"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "樂團加入年份與第五代主唱身分依先前整理資料記載；歌曲為樂團重新演繹。"
   },
   {
     "id": "exp-pjchen0524-03",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "持續參與現場歌唱演出；完整場次及作品清單待補。",
+    "description": "持續參與 Live Band、Live House、音樂餐廳及商業現場演出；China Pa、桃園 MONSTER 為目前整理到的演出場域線索，尚未確認固定駐唱關係及各場次日期。",
     "date": "",
     "sourceIds": [
       "source-002"
     ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
+    "certainty": "演出型態與場域為已整理線索；固定駐唱身分、期間及逐場日期待核。"
   },
   {
     "id": "exp-pjchen0524-04",
@@ -1978,5 +1978,49 @@
       "source-020"
     ],
     "certainty": "官方成員頁可支持其小龍女成員身分；正式轉正日期仍待公告核對。"
+  },
+  {
+    "id": "exp-pjchen0524-06",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "2014：參與電影《里約大冒險2》台灣中文版配音，為角色蓋比配音，並參與中文歌曲〈I Will Survive〉配唱。",
+    "date": "2014",
+    "sourceIds": [
+      "source-002"
+    ],
+    "certainty": "依先前整理資料記載；配音及配唱細節可再以電影正式演職員資料核對。"
+  },
+  {
+    "id": "exp-pjchen0524-07",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "音樂教育背景：曾就讀高雄中華藝術學校音樂科、東吳大學音樂學系及國立臺北藝術大學音樂研究所；各階段就讀年份、畢業狀態及學位取得情形待本人或校方資料確認。",
+    "date": "",
+    "sourceIds": [
+      "source-002"
+    ],
+    "certainty": "學校名稱依先前整理資料；就讀期間與畢業／學位狀態待確認。"
+  },
+  {
+    "id": "exp-pjchen0524-08",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "曾列有 !SO BAND 合作／演出紀錄，並有與成兆 Joey Lo 雙主唱的資料線索；合作形式、起訖年份及正式團體名稱待進一步核對。",
+    "date": "",
+    "sourceIds": [
+      "source-002"
+    ],
+    "certainty": "團體與合作線索待核，暫不標示合作期間。"
+  },
+  {
+    "id": "exp-pjchen0524-09",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "曾有 Power Band 現場演出紀錄；參與形式、合作期間及演出場次待進一步核對。",
+    "date": "",
+    "sourceIds": [
+      "source-002"
+    ],
+    "certainty": "樂團演出線索待核，暫不標示合作期間。"
   }
 ]
