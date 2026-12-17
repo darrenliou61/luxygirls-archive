@@ -107,9 +107,8 @@ if(portraitCarousel){
    if(settling)return;
    startX=event.clientX;currentX=startX;dragging=true;moved=false;
    track.style.transition="none";
-   portraitCarousel.setPointerCapture?.(event.pointerId);
   });
-  portraitCarousel.addEventListener("pointermove",event=>{
+  window.addEventListener("pointermove",event=>{
    if(!dragging)return;
    currentX=event.clientX;
    const delta=currentX-startX;
@@ -129,8 +128,8 @@ if(portraitCarousel){
    }else render(true);
    if(moved){suppressClick=true;window.setTimeout(()=>{suppressClick=false;},350);}
   };
-  portraitCarousel.addEventListener("pointerup",finishDrag);
-  portraitCarousel.addEventListener("pointercancel",finishDrag);
+  window.addEventListener("pointerup",finishDrag);
+  window.addEventListener("pointercancel",finishDrag);
   portraitCarousel.addEventListener("click",event=>{
    if(suppressClick){event.preventDefault();event.stopPropagation();suppressClick=false;}
   },true);
