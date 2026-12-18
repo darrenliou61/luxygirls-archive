@@ -387,6 +387,42 @@
       @media(max-width:480px){
         .lga-shared-hero{padding:23px 18px!important}
         .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{font-size:29px!important}
+      /* Match the compact Group-page typography rhythm across every introduction panel. */
+      .lga-shared-hero{
+        min-height:0!important;
+        padding:4px 40px 4px 0!important;
+        justify-content:flex-start!important;
+        text-align:left!important;
+      }
+      .lga-shared-hero .eyebrow{
+        margin:0 0 4px!important;
+        line-height:1.35!important;
+        text-align:left!important;
+      }
+      .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{
+        margin:0 0 6px!important;
+        line-height:1.15!important;
+        text-align:left!important;
+      }
+      .lga-shared-hero > .archive-intro,.lga-shared-hero > .page-intro,
+      .lga-shared-hero .archive-intro,.lga-shared-hero .page-intro,.lga-shared-hero .hero-copy{
+        display:block!important;
+        width:35em!important;
+        max-width:100%!important;
+        margin:0 0 4px!important;
+        font:400 16px/1.55 "Noto Sans TC",sans-serif!important;
+        text-align:left!important;
+        text-indent:0!important;
+      }
+      .lga-shared-hero .archive-lead{margin-bottom:4px!important}
+      .lga-shared-hero .archive-summary-stats{margin:8px 0 0!important}
+      @media(max-width:760px){
+        .lga-shared-hero{padding:4px 18px!important;min-height:0!important}
+        .lga-shared-hero > .archive-intro,.lga-shared-hero > .page-intro,
+        .lga-shared-hero .archive-intro,.lga-shared-hero .page-intro,.lga-shared-hero .hero-copy{
+          width:100%!important;font-size:15px!important;line-height:1.55!important;
+        }
+      }
       }`;
     document.head.appendChild(style);
   }
