@@ -1058,3 +1058,28 @@ body.archive-member-page .mobile-profile-back{
   body.archive-member-page .section-heading span{font-size:11px!important}
   body.archive-member-page .mobile-profile-back{font-size:16px!important}
 }
+
+
+/* MEMBER PROFILE — compact basic-information cards. */
+body.archive-member-page .facts{
+  gap:10px!important;
+}
+body.archive-member-page .facts .fact{
+  min-height:94px!important;
+  padding:13px 15px 14px!important;
+}
+body.archive-member-page .facts .fact dt{
+  margin-bottom:7px!important;
+  line-height:1.4!important;
+}
+body.archive-member-page .facts .fact dd{
+  line-height:1.55!important;
+}
+@media(max-width:760px){
+  body.archive-member-page .facts{gap:9px!important}
+  body.archive-member-page .facts .fact{
+    min-height:88px!important;
+    padding:12px 13px!important;
+  }
+  body.archive-member-page .facts .fact dt{margin-bottom:6px!important}
+}
