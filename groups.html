@@ -112,6 +112,21 @@ body.archive-group-page > main > .archive-intro-block.lga-shared-hero > .archive
   }
 }
 
+/* Desktop group introduction frame follows a 4:1 banner ratio. */
+body.archive-group-page > main > .archive-intro-block.lga-shared-hero{
+  width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:4 / 1!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:760px){
+  body.archive-group-page > main > .archive-intro-block.lga-shared-hero{
+    aspect-ratio:auto!important;
+    height:auto!important;
+  }
+}
+
 /* Group hero: keep only 4px of vertical inner spacing around eyebrow-to-stats content. */
 body.archive-group-page > main > .archive-intro-block.lga-shared-hero{
   min-height:0!important;
