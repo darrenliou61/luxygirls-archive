@@ -480,6 +480,55 @@
           width:100%!important;font-size:15px!important;line-height:1.55!important;
         }
       }
+
+      /* One shared Group-page typography and color palette for every intro panel. */
+      .lga-shared-hero > .eyebrow,
+      .lga-shared-hero .eyebrow{
+        color:#8fa4b5!important;
+        font:500 11px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;
+        letter-spacing:.16em!important;
+      }
+      .lga-shared-hero > h1,
+      .lga-shared-hero > h2,
+      .lga-shared-hero > .page-heading,
+      .lga-shared-hero h1,
+      .lga-shared-hero h2{
+        color:#e58b55!important;
+        font:700 40px/1.15 "DM Sans","Noto Sans TC",sans-serif!important;
+        letter-spacing:0!important;
+      }
+      .lga-shared-hero > .page-intro,
+      .lga-shared-hero > .archive-intro,
+      .lga-shared-hero .page-intro,
+      .lga-shared-hero .archive-intro,
+      .lga-shared-hero .hero-copy{
+        color:#f5f4f1!important;
+        font:400 16px/1.55 "Noto Sans TC",sans-serif!important;
+      }
+      .lga-shared-hero .archive-summary-stat strong,
+      .lga-shared-hero .stat strong{
+        color:#f5f4f1!important;
+      }
+      .lga-shared-hero .archive-summary-stat span,
+      .lga-shared-hero .stat span{
+        color:#8fa4b5!important;
+      }
+      @media(max-width:760px){
+        .lga-shared-hero > h1,
+        .lga-shared-hero > h2,
+        .lga-shared-hero > .page-heading,
+        .lga-shared-hero h1,
+        .lga-shared-hero h2{
+          font-size:32px!important;line-height:1.15!important;
+        }
+        .lga-shared-hero > .page-intro,
+        .lga-shared-hero > .archive-intro,
+        .lga-shared-hero .page-intro,
+        .lga-shared-hero .archive-intro,
+        .lga-shared-hero .hero-copy{
+          font-size:15px!important;line-height:1.55!important;
+        }
+      }
       }`;
     document.head.appendChild(style);
   }
