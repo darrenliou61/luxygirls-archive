@@ -76,13 +76,13 @@
       body .lga-shared-hero .archive-summary-stat span{color:#8fa4b5!important;font-size:11px!important;letter-spacing:.14em!important}
       /* Group page: number followed by a two-line English label, vertically centered. */
       body.archive-group-page .lga-shared-hero > .archive-summary-stats{
-        display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
-        align-items:center!important;justify-content:stretch!important;column-gap:0!important;row-gap:0!important;width:100%!important;
+        display:grid!important;grid-template-columns:max-content max-content max-content!important;
+        align-items:center!important;justify-content:space-between!important;column-gap:0!important;row-gap:0!important;width:100%!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat{
         display:flex!important;flex:initial!important;flex-direction:row!important;
         align-items:center!important;justify-content:flex-start!important;gap:8px!important;
-        min-width:0!important;width:100%!important;white-space:normal!important;
+        min-width:0!important;width:auto!important;white-space:normal!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
         display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
@@ -103,12 +103,12 @@
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
         /* Mobile group metrics use the same inline number + two-line label layout. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
-          display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
-          align-items:center!important;justify-content:stretch!important;column-gap:0!important;row-gap:0!important;width:100%!important;
+          display:grid!important;grid-template-columns:max-content max-content max-content!important;
+          align-items:center!important;justify-content:space-between!important;column-gap:0!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex-direction:row!important;align-items:center!important;
-          justify-content:flex-start!important;gap:5px!important;min-width:0!important;width:100%!important;white-space:normal!important;
+          justify-content:flex-start!important;gap:5px!important;min-width:0!important;width:auto!important;white-space:normal!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
           display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
