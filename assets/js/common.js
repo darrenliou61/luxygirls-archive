@@ -41,7 +41,7 @@
       }
       body .lga-shared-hero::before{
         content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
-        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center / 100% 100% no-repeat!important;
+        background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.62) 35%,rgba(5,5,5,.24) 68%,rgba(5,5,5,0) 100%),url("${introBannerUrl}") center / 100% 100% no-repeat!important;
       }
       body .lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;padding-left:0!important;text-align:left!important}
       body .lga-shared-hero > .eyebrow{
@@ -72,7 +72,7 @@
       @media(max-width:760px){
         body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
         body .lga-shared-hero::before{
-          background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.72) 52%,rgba(5,5,5,.28) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+          background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.48) 48%,rgba(5,5,5,.12) 82%,rgba(5,5,5,0) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
         }
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
