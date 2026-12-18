@@ -289,7 +289,7 @@
     .side-nav .side-nav-sub-link{display:block;width:100%;padding:7px 8px 9px;color:#aaa39c;text-align:center;font-size:13px}
     .side-nav .side-nav-sub-link:hover,.side-nav .side-nav-sub-link[aria-current=page]{color:var(--accent,#e58b55)}
     .side-nav-group.is-active>.side-nav-parent{color:var(--accent,#e58b55)}
-    @media(max-width:760px){.side-nav-submenu{max-height:none;opacity:1}.side-nav .side-nav-sub-link{padding:5px 8px 8px;font-size:12px}}
+    @media(max-width:760px){.archive-sidebar .brand-title{font-size:26px!important;line-height:1.2!important}.archive-sidebar .brand-subtitle{font-size:18px!important;line-height:1.45!important;margin-top:9px!important}.side-nav-submenu{max-height:none;opacity:1}.side-nav .side-nav-sub-link{padding:5px 8px 8px;font-size:12px}}
   `;
   document.head.appendChild(navStyle);
 
