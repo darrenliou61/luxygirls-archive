@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:54:01.023Z",
+  "generatedAt": "2026-12-18T12:07:23.715Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 289,
-  "uniqueVideoCount": 275,
+  "linkedRecordCount": 296,
+  "uniqueVideoCount": 282,
   "missingVideoCount": 0,
   "records": [
     {
@@ -6840,6 +6840,32 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-program-4QmYWS9dvtQ",
+      "recordTitle": "節目影片（名稱待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "shirley_01_12",
+        "ivankahua",
+        "lenna4726"
+      ],
+      "hostIds": [],
+      "videoId": "4QmYWS9dvtQ",
+      "videoUrl": "https://www.youtube.com/watch?v=4QmYWS9dvtQ",
+      "youtube": {
+        "title": "《星光歡樂城×星城Online》新遊戲頂上功夫艾融接水接到瑟瑟發抖，菲菲完美下腰表演一滴不漏全場歡呼（莉莉安、Lenna、倚禎、Ivanka、沐妍、泡泡）│S6EP35",
+        "description": "▶️星光歡樂城IG →https://reurl.cc/8yvM6X​\n▶️星光歡樂城FB →https://reurl.cc/o9R2p3​\n💎下載星城Online→ https://reurl.cc/7y0QY9\n\n本集來賓：#莉莉安、#Lenna、#倚禎、#Ivanka、#沐妍、#泡泡\n遊藝至尊：#徐乃麟​ #乃哥​ #乃至尊​\n女神助理主持：#艾融 #最美MC​ ​#菲菲​ #電眼甜心\n\n《#星光歡樂城​》每週四到周日晚間10點 #狼谷育樂台​ 首播 \n📺有線電視 ch168  📺中華電信 MOD ch210 \n\nCopyright © 2021 狼谷娛樂 版權所有 \nCopyright © 2021 Wolves Valley Entertainment Co., Lt",
+        "channelTitle": "麻將之星",
+        "channelId": "UCX8lX90Fu3a08lvhCYH2beA",
+        "publishedAt": "2021-10-02T14:00:12Z",
+        "tags": [],
+        "categoryId": "24",
+        "duration": "PT48M48S",
+        "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-program-5zsxQuj_Kzo",
       "recordTitle": "節目影片（標題待核對）",
       "recordType": "program",
@@ -7810,6 +7836,87 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-shirley-dance-E5uUg9oNXHY",
+      "recordTitle": "舞蹈作品（名稱待核對）",
+      "recordType": "dance-video",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "E5uUg9oNXHY",
+      "videoUrl": "https://www.youtube.com/watch?v=E5uUg9oNXHY",
+      "youtube": {
+        "title": "TWICE 트와이스  - “ What is Love ? “ DANCE COVER by Eelin Girl from Taiwan",
+        "description": "期待已久的eelin girl又帶來了新的cover舞蹈!\nTWICE - What is Love?\n這次女孩們換上小禮服來呈現這支舞蹈\n一起來看看這支COVER舞蹈吧!\n\n裴頡Jasmine Perry https://goo.gl/T5KNjW\n袁子筑 Julie https://goo.gl/zTYbwD\nVanessa李濰萱 https://goo.gl/dKx689\n馮詩涵 zoe https://goo.gl/yaQPGJ\n劉倚禎Adela https://goo.gl/t9jFjg\n陳泑伶yoyo https://goo.gl/MfSwHT\n\nEelin Entertainment official site 👉 https://bit.ly/2xQPSnj\n加入Eelin FACEBOOK INSTAGRAM 看更多model、藝人動態\nFACEBOOK👉https://bit.ly/2kUvDvV\nINSTAGRAM👉http://bit.ly/2swdatC\n\n2018伊林璀璨之星 5/9開始報名✨ \n本屆有 模特兒組 演藝組 花漾少男少女組 \n趕快呼朋引伴來報名參加伊林璀璨之星! \n報名網址👉 http://star.eelin.com.tw/ \n\n#EELINSTAR \n#伊林璀璨之星7 \n#DesignYourLife \n#中華航空亞洲不限航點來回機票 \n#威剛科技\n #XPG \n#立萬利 \n#䳯鵬億極iROC \n#麗寶樂園渡假區 \n#momo購物網 \n#醒吾科技大學",
+        "channelTitle": "Eelin Cue 模們",
+        "channelId": "UCigHrcfBSy4bChuDsIcdCqg",
+        "publishedAt": "2018-06-06T08:28:41Z",
+        "tags": [
+          "twice",
+          "eelin",
+          "girl",
+          "dance"
+        ],
+        "categoryId": "22",
+        "duration": "PT3M28S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-dance-Wi_dyBAp_5M",
+      "recordTitle": "舞蹈作品（名稱待核對）",
+      "recordType": "dance-video",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "Wi_dyBAp_5M",
+      "videoUrl": "https://www.youtube.com/watch?v=Wi_dyBAp_5M",
+      "youtube": {
+        "title": "ITZY《MAFIA In The Morning》Dance Cover By 紀欣妤Betty(艾莉兒)、紀欣伶Cindy、翊喬Celiea、怡倩Yichein、倚禎Jhen",
+        "description": "哈嘍 我是紀欣妤Betty 也是艾莉兒❤️\n這次拍攝舞蹈作品是ITZY的MAFIA In The Morning\n希望大家喜歡！有任何建議歡迎在底下友善留言😚\n\n有想要看什麼內容歡迎在下面留言告訴我\n也要記得訂閱開啟小鈴鐺🔔\n固定週五晚上6點上片 (允許偷懶的那種)\n\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n剪輯：紀欣妤\n( https://instagram.com/bettychi620 )\n\n平面攝影/動態攝影/燈光：高啟翔\n( https://instagram.com/xiang1203_ )\n\n拍攝場地：Maybo.\n\n\nYeji/ 欣妤 Betty\n( https://instagram.com/bettychi620 )\n\nYuna/ 欣伶 Cindy\n( https://instagram.com/cindychi106 )\n\nRyujin/ 翊喬 Celiea\n( https://instagram.com/celieachiao )\n\nChaeryeong/ 怡倩Yichein\n( https://instagram.com/yi_chien_0130  )\n\nLia/ 倚禎Jhen\n( https://instagram.com/jhen_01_12  )\n\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n《DiAMOND》線上看/線上聽🎵\n｜全球數位平台下載｜https://rock-mobile.lnk.to/bcd\n｜滾石移動頻道 歌詞版本｜https://youtu.be/zKMU9E0vFWg\n｜官方舞蹈版MV｜https://www.youtube.com/watch?v=2uCN4nL8QqI\n｜官方歌詞版MV｜https://www.youtube.com/watch?v=8VnoBPCMw1o\n｜拍攝幕後花絮｜https://www.youtube.com/watch?v=RJIoqNv1kAQ&t=449s\n｜練習室舞蹈版｜https://www.youtube.com/watch?v=h6NacoE-wco\n\n＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿\n\n🎁贊助/業配 信箱：littleblack@gtv.com.tw\n\n👇🏼歡迎追蹤我的👇🏼\n\n【Instagram】IG帳號：@bettychi620\nhttps://www.instagram.com/bettychi620\n\n【FaceBook】粉絲專業：紀欣妤Betty 艾莉兒\nhttps://m.facebook.com/bettychi620x/\n\n【TikTok】紀欣妤Betty (艾莉兒) 💕 @bettychi620\nhttps://vt.tiktok.com/MNc5qE/\n\n【抖音】紀欣妤Betty-艾莉兒 @bettychi620\nhttps://v.douyin.com/d6SL7ye/\n\n【Weibo】微博：紀欣妤Betty-艾莉兒\nhttps://www.weibo.com/betty0620",
+        "channelTitle": "艾莉兒🎀 ( #紀欣妤 #Betty )",
+        "channelId": "UCW4oeAeWY3DEgYNaS6thXjg",
+        "publishedAt": "2021-09-10T10:00:10Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT2M57S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-dance-zTS5ioaFQmw",
+      "recordTitle": "舞蹈作品（名稱待核對）",
+      "recordType": "dance-video",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "zTS5ioaFQmw",
+      "videoUrl": "https://www.youtube.com/watch?v=zTS5ioaFQmw",
+      "youtube": {
+        "title": "[KPOP IN PUBLIC] ITZY 달라달라 DALLA DALLA Dance Cover by EelinGirl",
+        "description": "#EelinGirl #Dance #Cover #ITZY #DALLA \n#伊林女孩 \n\n裴頡Jasmine https://goo.gl/66VPME \n袁子筑 Julie https://goo.gl/xGpFh1\n馮詩涵 April https://reurl.cc/lN2vE\n曾苡晴 Kimmy https://goo.gl/PbHzkL \n劉倚禎 Adela https://reurl.cc/6jMN5\n\nEelin Entertainment 伊林娛樂\nofficial website 👉 https://bit.ly/2xQPSnj \n加入Eelin FACEBOOK INSTAGRAM 看更多model、藝人動態 FACEBOOK👉https://bit.ly/2kUvDvV \nINSTAGRAM👉https://goo.gl/kFwKgU #YESorYes",
+        "channelTitle": "Eelin Cue 模們",
+        "channelId": "UCigHrcfBSy4bChuDsIcdCqg",
+        "publishedAt": "2019-04-02T09:11:02Z",
+        "tags": [
+          "itzy",
+          "dalla",
+          "dance"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M24S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-shirley-mv-pvvxaovpnno",
       "recordTitle": "MV（作品名稱待補）",
       "recordType": "mv",
@@ -7856,6 +7963,68 @@
         "categoryId": "10",
         "duration": "PT4M11S",
         "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-mv-QtVTGXYlnAw",
+      "recordTitle": "MV（名稱待核對）",
+      "recordType": "mv",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "QtVTGXYlnAw",
+      "videoUrl": "https://www.youtube.com/watch?v=QtVTGXYlnAw",
+      "youtube": {
+        "title": "車輪表---成就別人的老婆(official video)",
+        "description": "車輪表IG  https://www.instagram.com/qwe96325411/\n車輪表FB https://www.facebook.com/profile.php?id=100006233822581\n\n(男主角)何書瑋IG https://www.instagram.com/johnny.930/\n(女主角)劉倚禎IG https://www.instagram.com/adela.jj/\n\n(導演&攝影)吳東縉IG https://www.instagram.com/dongchinwu/\n(導演&攝影)賴弘甫IG https://www.instagram.com/hongfulai/\n\n\n歌詞:\n\nVERS1\n都說愛情來的太快就像龍捲風\n天生的多情種子難免深入其中\n回過頭\n才發現我原來撲了場空\n金子銀子房子車子堆積成的愛\n等你梭哈完了他才說你不是他的菜\n隨時上演\n現在連談戀都商業\n\nHOOK\n我愛的人他其實並不愛我\n(怎麼會不愛我)\n我又成就了別人的老婆\n(哀  到底在做甚麼)\n\nVERS2\n為他做的事情啊 劈哩啪啦多\n曾經夜裡也為她哭得唏哩嘩啦過\n但最後\n你卻看著她跟別人走\n暖男當到他媽的壓縮機壞掉\n我不想再當一個最中央的空調\n我不想再當一齣悲劇的男主角\n\nHOOK\n我愛的人他其實並不愛我  (怎麼會不愛我)\n我又成就了別人的老婆  (哀到底在做甚麼)\n真的滿腹委屈\n但說不出口\n天長地久不過一場夢\n感情慢慢退色\n連心都灰了\n還能怎麼辦呢\n我拿他沒轍\n\n\n媽媽說的其實並沒有錯 (媽媽說的沒錯)\n付出太多是幫別人養老婆（到底在想什麼）\n\nHOOK\n我愛的人他其實並不愛我 (怎麼會不愛我)\n我又成就了別人的老婆 (哀 到底在做甚麼)\n真的滿腹委屈\n但說不出口\n天長地久不過一場夢\n感情慢慢退色\n連心都灰了\n還能怎麼辦呢\n我拿他沒轍\n\n\n詞曲 / Lyrics & Composers：車輪表\n編曲 / Beat Arrangement： Instrumental beat\n錄音 / Recording Engineer：車輪表\n混音 / Mixed：車輪表\n製作 / Produced：車輪表\n\n導演 / Director：吳東縉 & 賴泓甫\n攝影 / Photography：吳東縉 & 賴泓甫\n後製 / Post system：吳東縉 & 賴泓甫",
+        "channelTitle": "車輪表",
+        "channelId": "UCtgXQ0Rfufo5iwhtxK6A0AA",
+        "publishedAt": "2019-04-13T11:59:36Z",
+        "tags": [
+          "成就別人的老婆 車輪表 老婆 饒舌 r&b 地下 失戀 背多分"
+        ],
+        "categoryId": "10",
+        "duration": "PT3M19S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-podcast-e9v_LIaFs4s",
+      "recordTitle": "Podcast（節目名稱待核對）",
+      "recordType": "podcast",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "e9v_LIaFs4s",
+      "videoUrl": "https://www.youtube.com/watch?v=e9v_LIaFs4s",
+      "youtube": {
+        "title": "嗨角伊樂園_EP7 誰是裝熟王 | 好好聽FM | hhtFM",
+        "description": "寶萱 國民雞婆女孩 \n艾庭 未來之星\n倚禎 時裝模特兒\n尚儒 時尚model\n梓揚 伊林璀璨之星\n誰是裝熟王?考驗大家是否辨識出很多國際上面或者演藝圈上面的人物\n請鎖定每周6中午12點準時收看 嗨角伊樂園\n線上快速贊助好好聽FM👉  https://www.provoice.tw/host/donate/ytprovoice/\n-----------------------------------------------------------------\n★ 如果喜歡本頻道內容，請記得訂閱跟分享讓更多人喲，謝謝！\n★如果你想為自己的作品上架平臺，甚至作全球發行/或者有任何合作或推廣，請聯繫本頻道Gmail郵箱：hymt2445439612@gmail.com\n★ 封面為輔助圖像，版權歸攝影師所有。\n🔹好好聽FM，全球華人知識型PODCAST平台🔹\n訂閱【好好聽FM】現在就加入》https://is.gd/WQQ6Ir\n🔹【好好聽FM】 快速選單:\n【每週精選】 https://is.gd/vOjfln\n【抗疫新生活】https://is.gd/wwENEE\n【水晶歐妮韓流通 | 王宜安】https://is.gd/xvv1o2\n【蔡祥的異想世界 | 寵物話題】 https://is.gd/MNPPmh\n【值星官報到 | 楊鎮全】 https://is.gd/R56dhq\n【凱哥財經生活大小事｜鄧凱銘】https://is.gd/i50iyf\n【No Music No Life | 蔡少鋒】https://is.gd/myFRQp\n【肉腳的跑步人蔘 | 趙心屏】https://is.gd/7FtuUF\n【好好聽FM|秒懂心理學】https://is.gd/wOFoND\n⭐️挺【好好聽FM】買起來: 六十年老配方－紅燒牛油醬拌麵-台麵https://is.gd/qq4PbS\n【恩記】牛肉麵禮盒(1盒2包入) https://is.gd/YMZYjm\n⭐️支持【好好聽FM】快來52唯一指定電商平台-好好聽商城https://is.gd/amMyl3\n★直接贊助 [ 好好聽FM ]\n💵線上快速贊助[【好好聽FM】 專用連結(綠界金流/可用信用卡、ATM) 👉 Donate: https://www.provoice.tw/host/donate/ytprovoice/\n🏧ATM：\n💵玉山銀行 東林口分行 總行代號：808  帳號：1436-940-005600  戶名：好好聽文創傳媒股份有限公司\n💵外幣: E.SUN Commercial Bank, Ltd. 帳號: 1436-879-026467\n🏦Swift Code：ESUNTWTP   A/C NAME: ProVoice Culture Media Co.,Ltd\n【好好聽FM FB粉絲團】https://www.facebook.com/hhtfm\n⚠️未經著作權人事先書面同意，勿將內容用於商業性質之分享、連結。\n⚠️如有任何營業使用，必須事先取得書面同意。\n●下載【好好聽FM】  立即下載👉https://onelink.to/94hhtfm\n●【好好聽FM官網】👉：https://www.Provoice.Tw",
+        "channelTitle": "好好聽FM | hhtFM",
+        "channelId": "UCHlzw6wsuvuplEesqCzFfMw",
+        "publishedAt": "2021-08-14T04:00:10Z",
+        "tags": [
+          "好好聽FM",
+          "生活誌",
+          "好好聽文創傳媒",
+          "好好聽",
+          "蔡祥",
+          "王宜安",
+          "水晶",
+          "PodCast",
+          "hhtfm",
+          "嗨角伊樂園",
+          "健康滑步舞"
+        ],
+        "categoryId": "25",
+        "duration": "PT22M44S",
+        "defaultLanguage": "zh-TW",
         "liveBroadcastContent": "none"
       }
     },
@@ -7942,6 +8111,49 @@
         ],
         "categoryId": "17",
         "duration": "PT33M41S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-program-o0oY5P36TW0",
+      "recordTitle": "節目影片（名稱待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "o0oY5P36TW0",
+      "videoUrl": "https://www.youtube.com/watch?v=o0oY5P36TW0",
+      "youtube": {
+        "title": "卡通大亂鬥！曲羿、袁子筑荒謬裝扮嚇翻眾人！究竟籃籃是一拳超人還是蛋黃哥呢？碰碰車激鬥場面一度失去控制？｜李懿、巫苡萱、倪暄、陳詩雅、Wendy、歐斯卡、倚禎 ｜20220412｜懿想天開 N-EP64",
+        "description": "卡通大亂鬥(下)：https://youtu.be/Jal769FZYLc\n女孩們扮演的角色你認得幾個？\n超荒謬卡通大亂鬥來啦！\n伊林女孩首登場要來和懿姊ＰＫ啦～\n超萌歐斯卡玩碰碰車竟答我沒有駕照！笑翻大家\n\n\n　　\n【Youtube會員限定活動】\n鎖定4/13(三)下集播出節目就能參加動漫前哨戰的一番賞抽獎喔～\n活動詳情請見下集節目留言處\n　　\n更多完整懿想天開👉https://bit.ly/3iSkkje\n加入頻道會員👉https://bit.ly/3qaBzU5\n　　\n特別感謝\n埔心牧場",
+        "channelTitle": "懿想天開",
+        "channelId": "UCQl8DrNuVXDZW-sJpR5X2VQ",
+        "publishedAt": "2022-04-12T13:30:12Z",
+        "tags": [
+          "李懿",
+          "懿想天開",
+          "體驗",
+          "李易",
+          "異想天開",
+          "意想天開",
+          "卡通",
+          "動漫",
+          "藍藍",
+          "苡暄",
+          "尼暄",
+          "曲意",
+          "歐思卡",
+          "海賊王",
+          "一番賞",
+          "埔心牧場",
+          "反骨",
+          "孫生女友"
+        ],
+        "categoryId": "24",
+        "duration": "PT31M16S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
