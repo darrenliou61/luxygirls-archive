@@ -104,7 +104,7 @@
         /* Mobile group metrics use the same inline number + two-line label layout. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
           display:grid!important;grid-template-columns:max-content max-content max-content!important;
-          align-items:center!important;justify-content:start!important;column-gap:6px!important;row-gap:0!important;width:100%!important;
+          align-items:center!important;justify-content:start!important;column-gap:8px!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex-direction:row!important;align-items:center!important;
