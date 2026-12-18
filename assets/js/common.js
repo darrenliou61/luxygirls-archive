@@ -112,24 +112,23 @@
         }
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
-        /* Mobile group metrics: match the shared typography scale and keep all three readable. */
+        /* Mobile group metrics: restore previous inline layout and spacing, retain updated font sizes. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
-          display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
-          align-items:start!important;justify-content:stretch!important;column-gap:10px!important;row-gap:0!important;
-          width:100%!important;margin-top:12px!important;
+          display:grid!important;grid-template-columns:max-content max-content max-content!important;
+          align-items:center!important;justify-content:start!important;column-gap:8px!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
-          display:flex!important;flex-direction:column!important;align-items:flex-start!important;
-          justify-content:flex-start!important;gap:4px!important;min-width:0!important;width:auto!important;white-space:normal!important;
+          display:flex!important;flex-direction:row!important;align-items:center!important;
+          justify-content:flex-start!important;gap:5px!important;min-width:0!important;width:auto!important;white-space:normal!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
-          display:block!important;flex:0 0 auto!important;white-space:nowrap!important;
+          display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
           font:600 22px/1.2 "DM Sans","Noto Sans TC",sans-serif!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat span{
-          display:block!important;flex:0 1 auto!important;width:auto!important;max-width:100%!important;
+          display:block!important;flex:0 0 48px!important;width:48px!important;max-width:48px!important;
           white-space:normal!important;font:400 11px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;
-          letter-spacing:.08em!important;text-align:left!important;
+          letter-spacing:.05em!important;text-align:left!important;
         }
         /* Members page: keep each English label directly after its number. */
         body.archive-members-page .lga-shared-hero > .archive-summary-stats{
