@@ -82,22 +82,22 @@
         }
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
-        /* Group page: keep all three metric blocks on one horizontal row. */
+        /* Group page: each English metric label follows its number on the same line. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
-          display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
-          grid-auto-flow:column!important;align-items:start!important;gap:12px!important;
-          flex-wrap:nowrap!important;width:100%!important;
+          display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;
+          justify-content:flex-start!important;gap:12px 18px!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
-          display:flex!important;flex-direction:column!important;align-items:flex-start!important;
-          min-width:0!important;white-space:normal!important;
+          display:flex!important;flex:0 0 auto!important;flex-direction:row!important;
+          align-items:baseline!important;gap:6px!important;min-width:0!important;white-space:nowrap!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
-          white-space:nowrap!important;font-size:clamp(16px,4.7vw,25px)!important;
+          display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
+          font-size:clamp(18px,5vw,25px)!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat span{
-          display:block!important;white-space:nowrap!important;font-size:clamp(7px,2vw,10px)!important;
-          letter-spacing:.08em!important;
+          display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
+          font-size:clamp(8px,2.2vw,10px)!important;letter-spacing:.08em!important;
         }
         /* Members page: keep each English label directly after its number. */
         body.archive-members-page .lga-shared-hero > .archive-summary-stats{
