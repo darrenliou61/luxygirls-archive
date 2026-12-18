@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:11:57.348Z",
+  "generatedAt": "2026-12-18T17:15:58.368Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -467,6 +467,31 @@
         ],
         "categoryId": "24",
         "duration": "PT21M39S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-good-teacher-friends-ep07",
+      "recordTitle": "【EP07】Luxy Girls「食」力超堅強？！從台上往下看有這種大場",
+      "recordType": "guest",
+      "memberIds": [
+        "ivankahua",
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "rQUN4iWWr5k",
+      "videoUrl": "https://www.youtube.com/watch?v=rQUN4iWWr5k",
+      "youtube": {
+        "title": "【EP07】Luxy Girls「食」力超堅強？！從台上往下看有這種大場面？！啦啦隊收入居然只有x位數？！｜李進良醫師／許英傑律師｜良師律友｜podcast 啦啦隊 職籃 舒子晨 Ivanka 一字馬",
+        "description": "來賓：Luxy Girls 團長Ivanka、隊長 舒子晨\nLuxy Girls「食」力超堅強？！\n從台上往下看有這種大場面？！\n啦啦隊收入居然只有x位數？！\n良師律友帶你看私底下的Luxy Girls 女孩有多可愛！\n#podcast   #啦啦隊 #職籃  #LuxyGirls #舒子晨  #Ivanka  #一字馬\n\n00:00 Luxy Girls團長Ivanka、隊長 舒子晨來啦❤️\n02:04 Luxy Girls開始跳啦啦隊的起源🏀💡\n04:17 「一字馬」事件被拿去地檢署檢舉？！🧑‍⚖️\n06:40以前去夜店就是要開酒跟放照片🍻\n08:15 Luxy Girls出單曲還送整組小卡🫧✨\n09:10表演豐富實力扎實，不管白天夜晚都精彩👍\n13:34 台上居然看得到粉絲在吃炸雞？！🍗\n15:23 女孩食力超堅強？！吃不夠還拿球員的菜狂吃！🍽️\n16:52 職籃vs 職棒啦啦隊居然差在這？！🏀⚾️\n19:49 商演遇到的那些失控大場面！\n21:55 家長都超想送小孩去Luxy Girls練習？！💃\n24:07  Luxy Girls入選標準居然必看xx?! 不綁合約團員都自由之身！\n28:18  收到私密照居然可以報案？！👮🚨\n32:20 啦啦隊收入居然是x位數？！💰",
+        "channelTitle": "良師律友",
+        "channelId": "UC6xYfXlEqJGD5LtpYU9RvsQ",
+        "publishedAt": "2026-10-28T12:00:26Z",
+        "tags": [],
+        "categoryId": "22",
+        "duration": "PT38M28S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
@@ -5592,31 +5617,6 @@
         "tags": [],
         "categoryId": "22",
         "duration": "PT2M15S",
-        "defaultLanguage": "zh-Hant",
-        "liveBroadcastContent": "none"
-      }
-    },
-    {
-      "sourceFile": "works.json",
-      "recordId": "work-ivanka-nikita-program-01",
-      "recordTitle": "節目影片（待核對）",
-      "recordType": "program",
-      "memberIds": [
-        "ivankahua",
-        "nikita.hsu"
-      ],
-      "hostIds": [],
-      "videoId": "rQUN4iWWr5k",
-      "videoUrl": "https://www.youtube.com/watch?v=rQUN4iWWr5k",
-      "youtube": {
-        "title": "【EP07】Luxy Girls「食」力超堅強？！從台上往下看有這種大場面？！啦啦隊收入居然只有x位數？！｜李進良醫師／許英傑律師｜良師律友｜podcast 啦啦隊 職籃 舒子晨 Ivanka 一字馬",
-        "description": "來賓：Luxy Girls 團長Ivanka、隊長 舒子晨\nLuxy Girls「食」力超堅強？！\n從台上往下看有這種大場面？！\n啦啦隊收入居然只有x位數？！\n良師律友帶你看私底下的Luxy Girls 女孩有多可愛！\n#podcast   #啦啦隊 #職籃  #LuxyGirls #舒子晨  #Ivanka  #一字馬\n\n00:00 Luxy Girls團長Ivanka、隊長 舒子晨來啦❤️\n02:04 Luxy Girls開始跳啦啦隊的起源🏀💡\n04:17 「一字馬」事件被拿去地檢署檢舉？！🧑‍⚖️\n06:40以前去夜店就是要開酒跟放照片🍻\n08:15 Luxy Girls出單曲還送整組小卡🫧✨\n09:10表演豐富實力扎實，不管白天夜晚都精彩👍\n13:34 台上居然看得到粉絲在吃炸雞？！🍗\n15:23 女孩食力超堅強？！吃不夠還拿球員的菜狂吃！🍽️\n16:52 職籃vs 職棒啦啦隊居然差在這？！🏀⚾️\n19:49 商演遇到的那些失控大場面！\n21:55 家長都超想送小孩去Luxy Girls練習？！💃\n24:07  Luxy Girls入選標準居然必看xx?! 不綁合約團員都自由之身！\n28:18  收到私密照居然可以報案？！👮🚨\n32:20 啦啦隊收入居然是x位數？！💰",
-        "channelTitle": "良師律友",
-        "channelId": "UC6xYfXlEqJGD5LtpYU9RvsQ",
-        "publishedAt": "2026-10-28T12:00:26Z",
-        "tags": [],
-        "categoryId": "22",
-        "duration": "PT38M28S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
