@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:18:48.543Z",
+  "generatedAt": "2026-12-18T17:11:57.348Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 296,
-  "uniqueVideoCount": 282,
+  "linkedRecordCount": 299,
+  "uniqueVideoCount": 285,
   "missingVideoCount": 0,
   "records": [
     {
@@ -6591,6 +6591,106 @@
         "categoryId": "22",
         "duration": "PT3M21S",
         "defaultLanguage": "zh-TW",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-drama-life-peach",
+      "recordTitle": "生命桃花源",
+      "recordType": "drama",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "n02PUOEj_78",
+      "videoUrl": "https://www.youtube.com/watch?v=n02PUOEj_78",
+      "youtube": {
+        "title": "[生命桃花源] - 第06集 / Love's Horizons",
+        "description": "呂家父母準備為呂鶴找對象，森佳得知，心裡不是滋味，但卻不知如何向呂鶴表達心意。呂父和呂母不斷灌輸呂鶴，她的家境學歷工作都配不上森佳，要呂鶴死心，呂鶴默默含淚。數珠著急地告知森佳，再不採取行動，呂鶴就要變成別人的了，森佳終於鼓起勇氣向呂鶴告白，衝口說出心底話…\n\n※全劇連結：https://pse.is/GQ2BJ\n※大愛劇場粉絲團：https://goo.gl/CcyXcx\n※大愛劇場搶先看：https://goo.gl/9gzLnF\n(15030006)",
+        "channelTitle": "大愛劇場 DaAiDrama",
+        "channelId": "UCWiS6QxFGFK-LKwwHzSsmHQ",
+        "publishedAt": "2017-08-21T11:30:01Z",
+        "tags": [
+          "大愛電視",
+          "DaAiTV",
+          "大愛劇場",
+          "Daai",
+          "Drama",
+          "生命桃花源",
+          "李森佳",
+          "李晉三",
+          "江俊翰",
+          "黃玉榮",
+          "伊正",
+          "陳慕義",
+          "趙美齡",
+          "yt:cc=on"
+        ],
+        "categoryId": "29",
+        "duration": "PT48M1S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-film-big-tail",
+      "recordTitle": "大尾鱸鰻2",
+      "recordType": "film",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "_2xrVLttIHE",
+      "videoUrl": "https://www.youtube.com/watch?v=_2xrVLttIHE",
+      "youtube": {
+        "title": "《大尾鱸鰻２》 正式預告原音版",
+        "description": "《大尾鱸鰻2》 正式預告「原音重現一字不刪無敵版」發射！ 原班人馬!原汁原味!台港巨星齊聚!只有大尾可以超越大尾!2016猴年讓你全家笑到霸霸霸！ #千萬不要亂拿去剪接嘿\n\n期待榜絕頂升天中 https://goo.gl/j9vy42\n笑一個歡喜過年 https://goo.gl/FDhY6c\n2016年2月5日，過年爽大尾啦\n#大尾鱸鰻 #大尾鱸鰻2  #LZM #春節 #過年 #爽",
+        "channelTitle": "DavidLoman2013",
+        "channelId": "UCZZ-q10cD8jJZXdAti0v9FA",
+        "publishedAt": "2016-01-04T10:47:52Z",
+        "tags": [
+          "豬哥亮",
+          "郭采潔",
+          "楊祐寧",
+          "邱瓈寬",
+          "曾志偉",
+          "苗可麗",
+          "素珠",
+          "林美秀",
+          "王彩樺",
+          "阿西",
+          "康康",
+          "連靜雯"
+        ],
+        "categoryId": "1",
+        "duration": "PT1M58S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-nikita-film-wind",
+      "recordTitle": "風雲高手",
+      "recordType": "film",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "iWnJQJs73EQ",
+      "videoUrl": "https://www.youtube.com/watch?v=iWnJQJs73EQ",
+      "youtube": {
+        "title": "【風雲高手】正式版預告 | 7月8日(五) 狂熱一夏",
+        "description": "【風雲高手】正式版預告 ‪＃‎超狂發布‬\n當化學效應產生作用，世界就不再是圓的！\n就算背著投球，也會進球的那一天！\n輸贏擺一邊 ‪＃‎做自己的風雲高手‬！\n-\n投期待度 ► https://goo.gl/9zHO3u\n前導預告 ► https://goo.gl/Fu8UKt\n風雲十姬篇 ► https://goo.gl/X3Z4Ki\nYouTube ► https://youtu.be/o-z8e0gOw-U\nYahoo版 ► https://goo.gl/7F5T8s\n風雲高手 | 7月8日(五) 狂熱一夏",
+        "channelTitle": "牽猴子電影粉絲俱樂部",
+        "channelId": "UCcp3RXC_w3-rbzqSPODzi7w",
+        "publishedAt": "2016-06-16T04:47:56Z",
+        "tags": [],
+        "categoryId": "1",
+        "duration": "PT2M6S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
