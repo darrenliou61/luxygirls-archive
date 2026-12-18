@@ -43,6 +43,11 @@
         content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
         background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.62) 35%,rgba(5,5,5,.24) 68%,rgba(5,5,5,0) 100%),url("${introBannerUrl}") center / 100% 100% no-repeat!important;
       }
+      /* Match the homepage's fine divider beneath every page introduction. */
+      body .lga-shared-hero::after{
+        content:""!important;position:absolute!important;left:0!important;right:0!important;bottom:0!important;
+        height:1px!important;background:#45413d!important;pointer-events:none!important;z-index:2!important;
+      }
       body .lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;padding-left:0!important;text-align:left!important}
       body .lga-shared-hero > .eyebrow{
         display:block!important;width:100%!important;margin:0 0 4px!important;padding:0!important;color:#8fa4b5!important;
