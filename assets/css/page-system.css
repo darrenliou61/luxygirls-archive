@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Allura&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sacramento&display=swap");
 /* LuxyGirls Archive — shared page system
    Shared tokens and responsive rules. Page-specific content structure stays intact. */
 :root{
@@ -186,7 +186,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     display:block!important;width:100%!important;min-width:0!important;
     margin:0!important;padding:0!important;text-align:left!important;
     align-self:end!important;justify-self:stretch!important;
-    font:400 clamp(27px,7.2vw,32px)/1.18 "Allura",cursive!important;
+    font:400 clamp(27px,7.2vw,32px)/1.18 "Sacramento",cursive!important;
     letter-spacing:0!important;white-space:normal!important;
   }
   body.home-page .archive-sidebar .brand-subtitle,
@@ -226,7 +226,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.home-page .archive-sidebar,
   body:not(.home-page) .archive-sidebar{grid-template-columns:minmax(0,27%) minmax(0,1fr)!important;gap:0 10px!important;padding-inline:14px!important}
   body.home-page .archive-sidebar .brand-title,
-  body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(27px,7vw,30px)!important;font-family:"Allura",cursive!important;font-weight:400!important}
+  body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(27px,7vw,30px)!important;font-family:"Sacramento",cursive!important;font-weight:400!important}
   body.home-page .archive-sidebar .side-nav,
   body:not(.home-page) .archive-sidebar .side-nav{gap:0!important}
   body.home-page .archive-sidebar .side-nav a,
@@ -263,7 +263,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body:not(.home-page) .archive-sidebar .brand-title{
     display:block!important;width:100%!important;margin:0!important;padding:0!important;
     color:#f3f1ee!important;text-align:center!important;
-    font:400 19px/1.4 "Allura",cursive!important;
+    font:400 19px/1.4 "Sacramento",cursive!important;
     letter-spacing:.04em!important;
   }
   body.home-page .archive-sidebar .brand-subtitle,
