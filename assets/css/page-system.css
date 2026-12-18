@@ -781,3 +781,27 @@ body.archive-member-page .content-section + .content-section{
     margin-top:6px!important;
   }
 }
+
+
+/* MEMBERS MOBILE TOOLBAR — keep search and sort side by side at 3:1. */
+@media(max-width:760px){
+  body.archive-members-page .toolbar{
+    display:grid!important;
+    grid-template-columns:minmax(0,3fr) minmax(0,1fr)!important;
+    flex-direction:row!important;
+    align-items:stretch!important;
+    gap:10px!important;
+    width:100%!important;
+    margin:22px auto!important;
+  }
+  body.archive-members-page .toolbar input,
+  body.archive-members-page .toolbar select{
+    box-sizing:border-box!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    min-height:48px!important;
+    margin:0!important;
+    padding:12px 10px!important;
+  }
+}
