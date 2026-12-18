@@ -41,7 +41,7 @@
       }
       body .lga-shared-hero::before{
         content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
-        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center / 100% 100% no-repeat!important;
       }
       body .lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;padding-left:0!important;text-align:left!important}
       body .lga-shared-hero > .eyebrow{
