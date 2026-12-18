@@ -136,16 +136,13 @@ html,body{background:#050505!important;color:#f3f1ee!important}
 }
 
 
-/* Desktop sidebar typography — exact match with group/member pages. */
+/* Desktop sidebar geometry only; typography is managed in one scale below. */
 @media(min-width:761px){
  .archive-sidebar{width:303px!important;min-width:303px!important;max-width:303px!important;padding:33px 29px 40px!important}
  .brand-mark{width:calc(var(--side) * .6)!important;height:auto!important;margin:0 auto 14px!important;display:block!important}
  .brand-mark svg{width:66px!important;height:78px!important}
- .brand-title{font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;line-height:1.4!important;letter-spacing:.04em!important;margin:0!important;padding:0!important}
- .brand-subtitle{font:400 14px/1.8 "Noto Sans TC",sans-serif!important;line-height:1.8!important;margin:9px 0 0!important;padding:0!important}
  .side-nav{display:grid!important;grid-template-columns:1fr!important;gap:0!important;width:100%!important;margin:auto 0!important}
- .side-nav a{display:block!important;font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;line-height:1.6!important;text-align:center!important;padding:14px 9px!important;min-height:54.4px!important;margin:0!important;text-decoration:none!important}
- .side-note{font:400 12px/1.8 "DM Sans","Noto Sans TC",sans-serif!important;line-height:1.8!important}
+ .side-nav a{display:block!important;text-align:center!important;padding:14px 9px!important;min-height:54.4px!important;margin:0!important;text-decoration:none!important}
  .archive-main{margin-left:303px!important}
 }
 .archive-sidebar a,.archive-sidebar .side-note a{
@@ -154,43 +151,48 @@ html,body{background:#050505!important;color:#f3f1ee!important}
 
 .side-nav-group{width:100%;text-align:center}.side-nav-submenu{display:grid;grid-template-columns:1fr;max-height:none;opacity:1;overflow:visible;margin:0 0 5px}.side-nav .side-nav-sub-link{font-size:13px!important;padding:7px 8px 9px 22px!important;color:#aaa39c!important;display:block;width:100%;text-align:center}.side-nav .side-nav-sub-link:hover,.side-nav .side-nav-sub-link[aria-current=page]{color:#e58b55!important}@media(max-width:760px){.side-nav .side-nav-sub-link{font-size:12px!important;padding:5px 8px 8px 22px!important}}
 
-/* Homepage desktop typography — scoped here so mobile and inner pages stay unchanged. */
-@media (min-width:761px){
- body.home-page .page-heading{
-  font-size:clamp(42px,3.4vw,48px)!important;
-  line-height:1.25!important;
- }
- body.home-page .page-intro{
-  font-size:19px!important;
-  line-height:2!important;
-  max-width:760px!important;
-  margin-bottom:38px!important;
- }
- body.home-page .collection-copy h2{
-  font-size:27px!important;
-  line-height:1.5!important;
-  font-weight:600!important;
-  margin-bottom:7px!important;
- }
- body.home-page .collection-copy .date{
-  font-size:16px!important;
-  line-height:1.6!important;
-  margin-bottom:13px!important;
- }
- body.home-page .collection-copy p{
-  font-size:18px!important;
-  line-height:2!important;
- }
- body.home-page .collection-copy .more{
-  font-size:16px!important;
-  line-height:1.8!important;
-  margin-top:15px!important;
- }
-}
 
+
+/* =========================================================
+   HOMEPAGE TYPOGRAPHY — A / Webnode editorial reference
+   One source of truth for desktop and mobile type sizes.
+   Fonts: DM Sans (Latin) + Noto Sans TC (Chinese).
+   ========================================================= */
+body.home-page{font-family:"DM Sans","Noto Sans TC",sans-serif}
+body.home-page .brand-title{font-family:"DM Sans","Noto Sans TC",sans-serif;font-size:19px;font-weight:600;line-height:1.4;letter-spacing:.04em}
+body.home-page .brand-subtitle{font-family:"Noto Sans TC",sans-serif;font-size:14px;font-weight:400;line-height:1.8}
+body.home-page .side-nav a{font-family:"Noto Sans TC",sans-serif;font-size:16px;font-weight:400;line-height:1.6}
+body.home-page .side-note{font-family:"DM Sans","Noto Sans TC",sans-serif;font-size:12px;line-height:1.8}
+body.home-page .page-heading{font-family:"DM Sans","Noto Sans TC",sans-serif;font-size:46px;font-weight:700;line-height:1.25;letter-spacing:.01em}
+body.home-page .page-intro{font-family:"Noto Sans TC",sans-serif;font-size:18px;font-weight:400;line-height:2}
+body.home-page .collection-copy h2{font-family:"Noto Sans TC",sans-serif;font-size:26px;font-weight:600;line-height:1.5}
+body.home-page .collection-copy .date{font-family:"DM Sans",sans-serif;font-size:15px;font-weight:400;line-height:1.6}
+body.home-page .collection-copy p{font-family:"Noto Sans TC",sans-serif;font-size:17px;font-weight:400;line-height:2}
+body.home-page .collection-copy .more{font-family:"DM Sans","Noto Sans TC",sans-serif;font-size:15px;font-weight:500;line-height:1.8}
+body.home-page .image-placeholder .caption{font-family:"DM Sans",sans-serif;font-size:10px;line-height:1.6}
+body.home-page .main-footer{font-family:"DM Sans","Noto Sans TC",sans-serif;font-size:11px;line-height:1.8}
+@media(max-width:760px){
+ body.home-page .brand-title{font-size:18px}
+ body.home-page .brand-subtitle{font-size:13px}
+ body.home-page .side-nav a{font-size:15px}
+ body.home-page .page-heading{font-size:34px;line-height:1.3}
+ body.home-page .page-intro{font-size:16px;line-height:1.9}
+ body.home-page .collection-copy h2{font-size:23px;line-height:1.5}
+ body.home-page .collection-copy .date{font-size:14px}
+ body.home-page .collection-copy p{font-size:15px;line-height:1.9}
+ body.home-page .collection-copy .more{font-size:14px}
+ body.home-page .main-footer{font-size:11px}
+}
+@media(max-width:390px){
+ body.home-page .page-heading{font-size:31px}
+ body.home-page .page-intro{font-size:15px}
+ body.home-page .collection-copy h2{font-size:22px}
+ body.home-page .collection-copy p{font-size:15px}
+ body.home-page .side-nav a{font-size:14px}
+}
 </style>
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261216-25">
-<link rel="stylesheet" href="assets/css/preview-typography.css?v=20261216-25"></head>
+</head>
 <body class="home-page">
 <aside class="archive-sidebar" aria-label="首頁導覽">
  <div class="brand-mark" aria-hidden="true"><img src="https://raw.githubusercontent.com/darrenliou61/luxygirls-archive/main/assets/images/luxygirls-djt-league-logo.png?v=3" alt="" style="width:100%;height:auto;max-width:100%;object-fit:contain;display:block"></div>
