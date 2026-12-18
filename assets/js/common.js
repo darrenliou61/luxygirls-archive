@@ -242,9 +242,64 @@
           font-size:15px!important;
           line-height:1.8!important;
         }
+      }
+
+      /* One identical layout rule for every page introduction. */
+      .lga-shared-hero{
+        display:flex!important;
+        flex-direction:column!important;
+        align-items:flex-start!important;
+        justify-content:center!important;
+        box-sizing:border-box!important;
+        width:100%!important;
+        min-height:260px!important;
+        padding:36px 38px!important;
+        margin:0 auto 30px!important;
+        overflow:hidden!important;
+        position:relative!important;
+        isolation:isolate!important;
+      }
+      .lga-shared-hero h1,
+      .lga-shared-hero h2,
+      .lga-shared-hero .page-heading{
+        color:#e58b55!important;
+        font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+        font-size:clamp(34px,3.2vw,40px)!important;
+        font-weight:700!important;
+        line-height:1.2!important;
+        letter-spacing:0!important;
+        text-align:left!important;
+        margin:0 0 10px!important;
+      }
+      .lga-shared-hero .heading-rule{display:none!important;width:0!important;height:0!important;margin:0!important}
+      .lga-shared-hero .page-intro,
+      .lga-shared-hero .archive-intro{
+        max-width:700px!important;
+        margin:0 0 10px!important;
+        font-family:"Noto Sans TC",sans-serif!important;
+        font-size:16px!important;
+        line-height:1.85!important;
+        text-align:left!important;
+      }
+      .lga-shared-hero .eyebrow{margin:0 0 10px!important}
+      .lga-shared-hero .archive-lead{margin-bottom:10px!important}
+      @media(max-width:760px){
+        .lga-shared-hero{min-height:220px!important;padding:26px 22px!important}
+        .lga-shared-hero h1,
+        .lga-shared-hero h2,
+        .lga-shared-hero .page-heading{font-size:clamp(29px,7vw,34px)!important}
+        .lga-shared-hero .page-intro,
+        .lga-shared-hero .archive-intro{font-size:15px!important;line-height:1.8!important}
       }`;
     document.head.appendChild(style);
   }
+
+  // Mark every page's introduction with one shared hero class before page-specific setup.
+  document.querySelectorAll(
+    'body.home-page .archive-intro-block, body:not(.home-page) .archive-intro-block, .archive-title-panel, main.media-page > .media-heading'
+  ).forEach(function(panel) {
+    panel.classList.add('lga-shared-hero');
+  });
 
   // Homepage has its own navigation; its intro banner is styled above.
   if (page === 'index.html') return;
