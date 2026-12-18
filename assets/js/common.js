@@ -50,7 +50,14 @@
   }
 
   if (page === 'index.html') {
-    addMobileIntroImage(document.querySelector('body.home-page .main-inner > header'));
+    const mobileHomeHeader = document.querySelector('body.home-page .archive-sidebar');
+    if (mobileHomeHeader) {
+      const image = document.createElement('div');
+      image.className = 'lga-mobile-intro-image';
+      image.setAttribute('aria-hidden', 'true');
+      const nav = mobileHomeHeader.querySelector('.side-nav');
+      mobileHomeHeader.insertBefore(image, nav || null);
+    }
     return;
   }
 
