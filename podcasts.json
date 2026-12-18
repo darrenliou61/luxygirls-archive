@@ -2968,5 +2968,104 @@
     ],
     "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；影片 metadata 尚待核對。",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "podcast-guest-nikita-M4P6j6H71ww",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "Podcast 單集（標題待核對）",
+    "audioTitle": "Podcast 單集（標題待核對）",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=M4P6j6H71ww",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/M4P6j6H71ww/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "舒子晨 Podcast 影片封面",
+    "description": "依使用者提供連結收錄；正式節目名稱、單集標題及發布日期待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "guestNames": [
+      "舒子晨 Nikita"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=M4P6j6H71ww"
+    ],
+    "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；metadata 待核對。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "podcast-guest-nikita-q7Hf3dKlXjQ",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "Podcast 單集（標題待核對）",
+    "audioTitle": "Podcast 單集（標題待核對）",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=q7Hf3dKlXjQ",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/q7Hf3dKlXjQ/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "舒子晨 Podcast 影片封面",
+    "description": "依使用者提供連結收錄；正式節目名稱、單集標題及發布日期待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "guestNames": [
+      "舒子晨 Nikita"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=q7Hf3dKlXjQ"
+    ],
+    "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；metadata 待核對。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "podcast-guest-nikita-hakka-486-102355",
+    "category": "guest",
+    "series": "客家電台節目",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "客家電台節目音檔（標題待核對）",
+    "audioTitle": "客家電台節目音檔（標題待核對）",
+    "date": "",
+    "platform": "客家電台",
+    "videoUrl": "",
+    "audioUrl": "https://www.hakkaradio.org.tw/program/play/id/486/audioId/102355",
+    "image": "",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "",
+    "imageStatus": "待確認",
+    "imageAlt": "舒子晨客家電台節目音檔",
+    "description": "依使用者提供的客家電台節目音檔連結收錄；正式節目名稱、單集標題、播出日期及舒子晨參與內容待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "guestNames": [
+      "舒子晨 Nikita"
+    ],
+    "sources": [
+      "https://www.hakkaradio.org.tw/program/play/id/486/audioId/102355"
+    ],
+    "verificationStatus": "依使用者提供音檔連結及舒子晨成員歸屬收錄；節目 metadata 待核對。",
+    "updatedAt": "2026-12-19"
   }
 ]
