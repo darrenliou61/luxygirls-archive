@@ -24,7 +24,35 @@
   };
 
   const page = window.location.pathname.split('/').pop() || 'index.html';
-  if (page === 'index.html') return;
+
+  // Shared mobile introduction visual. Desktop layouts remain unchanged.
+  const introImageUrl = 'assets/images/media/custom/IMG_8287.jpeg';
+  if (!document.getElementById('lga-mobile-intro-image-style')) {
+    const style = document.createElement('style');
+    style.id = 'lga-mobile-intro-image-style';
+    style.textContent = `
+      .lga-mobile-intro-image{display:none}
+      @media(max-width:760px){
+        .lga-mobile-intro-image{
+          display:block;width:100%;aspect-ratio:3/2;max-height:190px;
+          margin:0 0 22px;overflow:hidden;
+          background:#101010 url("${introImageUrl}") center 48%/cover no-repeat;
+        }
+      }`;
+    document.head.appendChild(style);
+  }
+  function addMobileIntroImage(target) {
+    if (!target || target.querySelector(':scope > .lga-mobile-intro-image')) return;
+    const image = document.createElement('div');
+    image.className = 'lga-mobile-intro-image';
+    image.setAttribute('aria-hidden', 'true');
+    target.insertBefore(image, target.firstChild);
+  }
+
+  if (page === 'index.html') {
+    addMobileIntroImage(document.querySelector('body.home-page .main-inner > header'));
+    return;
+  }
 
   const pageClass = {
     'groups.html': 'archive-group-page',
@@ -59,6 +87,11 @@
   });
   const mediaHeading = document.querySelector('main.media-page > .media-heading');
   if (mediaHeading) mediaHeading.classList.add('archive-title-panel');
+
+  // Apply the same image treatment to every shared page-introduction frame.
+  document.querySelectorAll(
+    '.archive-intro-block, .archive-title-panel'
+  ).forEach(addMobileIntroImage);
 
   const navItems = [
     ['首頁', 'index.html'],
