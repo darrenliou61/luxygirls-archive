@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:05:37.134Z",
+  "generatedAt": "2026-12-18T18:05:55.585Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
