@@ -729,7 +729,9 @@
   if (mediaHeading) mediaHeading.classList.add('archive-title-panel');
 
   // Add the canonical class after dynamic title-panel creation.
-  document.querySelectorAll('.archive-title-panel, main.media-page > .media-heading').forEach(function(panel) {
+  document.querySelectorAll(
+    '.archive-title-panel, .archive-intro-block, main.media-page > .media-heading, body.home-page .main-inner > header'
+  ).forEach(function(panel) {
     panel.classList.add('archive-title-panel', 'lga-shared-hero');
   });
 
