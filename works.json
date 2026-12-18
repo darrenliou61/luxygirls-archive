@@ -1,5 +1,113 @@
 [
   {
+    "id": "work-program-4QmYWS9dvtQ",
+    "title": "節目影片（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12",
+      "ivankahua",
+      "lenna4726"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://youtu.be/4QmYWS9dvtQ",
+    "sources": [
+      "https://youtu.be/4QmYWS9dvtQ"
+    ],
+    "creditStatus": "依使用者指定，收錄於雪莉 Shirley、艾雲 Ivanka、雅琳 Lenna 個人介紹；節目名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-program-o0oY5P36TW0",
+    "title": "節目影片（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://youtu.be/o0oY5P36TW0",
+    "sources": [
+      "https://youtu.be/o0oY5P36TW0"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；節目名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-mv-QtVTGXYlnAw",
+    "title": "MV（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "mv",
+    "category": "MV",
+    "artist": "雪莉 Shirley",
+    "videoUrl": "https://youtu.be/QtVTGXYlnAw",
+    "sources": [
+      "https://youtu.be/QtVTGXYlnAw"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；作品名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-dance-Wi_dyBAp_5M",
+    "title": "舞蹈作品（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=Wi_dyBAp_5M",
+    "sources": [
+      "https://www.youtube.com/watch?v=Wi_dyBAp_5M"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；影片名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-dance-E5uUg9oNXHY",
+    "title": "舞蹈作品（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=E5uUg9oNXHY",
+    "sources": [
+      "https://www.youtube.com/watch?v=E5uUg9oNXHY"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；影片名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-dance-zTS5ioaFQmw",
+    "title": "舞蹈作品（名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "dance-video",
+    "category": "舞蹈作品",
+    "videoUrl": "https://www.youtube.com/watch?v=zTS5ioaFQmw",
+    "sources": [
+      "https://www.youtube.com/watch?v=zTS5ioaFQmw"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；影片名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "work-shirley-podcast-e9v_LIaFs4s",
+    "title": "Podcast（節目名稱待核對）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "podcast",
+    "category": "Podcast",
+    "videoUrl": "https://youtu.be/e9v_LIaFs4s",
+    "sources": [
+      "https://youtu.be/e9v_LIaFs4s"
+    ],
+    "creditStatus": "依使用者指定收錄於雪莉 Shirley 個人介紹；節目名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
     "id": "work-shirley-mv-pvvxaovpnno",
     "title": "MV（作品名稱待補）",
     "memberIds": [
