@@ -26,7 +26,7 @@
   const page = window.location.pathname.split('/').pop() || 'index.html';
 
   // Shared editorial hero banner: fixed visual frame with readable left-side copy.
-  const introBannerUrl = 'assets/images/luxygirls-header-banner 5x2.png';
+  const introBannerUrl = 'assets/images/luxygirls-header-banner 4x1.png';
   if (!document.getElementById('lga-intro-banner-style')) {
     const style = document.createElement('style');
     style.id = 'lga-intro-banner-style';
