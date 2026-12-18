@@ -505,28 +505,6 @@ body.archive-members-page .section{
   margin-left:auto!important;
   margin-right:auto!important;
 }
-body.archive-group-page .archive-title-panel .hero-inner{
-  box-sizing:border-box!important;
-  width:100%!important;
-  max-width:100%!important;
-  margin:0!important;
-  padding:0!important;
-}
-body.archive-members-page .archive-title-panel > div:first-child{
-  width:100%!important;
-  max-width:700px!important;
-  min-width:0!important;
-}
-body.archive-members-page .archive-title-panel > div:first-child > p,
-body.archive-group-page .archive-title-panel .hero-copy{
-  width:100%!important;
-  max-width:700px!important;
-  margin:0!important;
-  color:var(--lga-body)!important;
-  font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
-  letter-spacing:0!important;
-  text-align:left!important;
-}
 body.archive-group-page .about-copy,
 body.archive-group-page .timeline-heading > p,
 body.archive-member-page .bio{
