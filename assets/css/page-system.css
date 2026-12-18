@@ -1070,12 +1070,18 @@ body.archive-member-page .facts .fact dt{
   body.archive-member-page .facts .fact dt{font-size:15px!important}
 }
 
-/* Keep the signature outside the hero border and visually attached to portrait. */
+/* Optical alignment: move only the visible signature glyphs toward
+   the portrait frame; keep the external signature element and document flow. */
 body.archive-member-page main > .signature{
-  margin-top:-40px!important;
+  margin-top:-1px!important;
+  position:relative!important;
+  top:-58px!important;
 }
 @media(max-width:760px){
-  body.archive-member-page main > .signature{margin-top:-20px!important}
+  body.archive-member-page main > .signature{
+    margin-top:-1px!important;
+    top:-42px!important;
+  }
 }
 
 
