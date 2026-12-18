@@ -3204,8 +3204,12 @@
     "date": "2015",
     "creditStatus": "舒子晨參與演出；角色資料依使用者提供為彤彤，待核對正式演職員表。",
     "sources": [
+      "https://youtube.com/playlist?list=PLIx8QniXH-rFOJSLqLF1cypbSNBAaVZC7",
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
-    ]
+    ],
+    "videoUrl": "https://youtube.com/playlist?list=PLIx8QniXH-rFOJSLqLF1cypbSNBAaVZC7",
+    "image": "https://scontent.fkhh1-2.fna.fbcdn.net/v/t39.30808-6/894691341_1493816469522116_8710114301271488789_n.avif?stp=dst-jpg_tt6&cstp=mx2897x1447&ctp=s2897x1447&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=e1v7YaX0NjUQ7kNvwHwVWSO&_nc_oc=Adr41QCiqFFt-AfudVpVuz33PZDbITx7T99T47SYlDibS5Nj_DddkKzBMwLrhP4R9ss&_nc_zt=23&_nc_ht=scontent.fkhh1-2.fna&_nc_gid=wlzwqBKYOv151t2YZKiDVA&_nc_ss=7a3a8&oh=00_AQVcecU9dtUo5m1upNha2zPC9VwmnYm_-Qx9tveLbkYxIA&oe=6B2B22CB",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "work-nikita-drama-life-peach",
@@ -3218,8 +3222,11 @@
     "date": "2017",
     "creditStatus": "舒子晨參與演出；角色資料依使用者提供為李數珠，待核對正式演職員表。",
     "sources": [
+      "https://youtu.be/n02PUOEj_78",
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
-    ]
+    ],
+    "videoUrl": "https://youtu.be/n02PUOEj_78",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "work-nikita-film-wind",
@@ -3232,8 +3239,11 @@
     "date": "2016",
     "creditStatus": "舒子晨參與電影演出；角色資料依使用者提供為女籃隊員竹，背號 17，待核對正式片尾名單。",
     "sources": [
+      "https://youtu.be/iWnJQJs73EQ",
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
-    ]
+    ],
+    "videoUrl": "https://youtu.be/iWnJQJs73EQ",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "work-nikita-film-big-tail",
@@ -3246,8 +3256,11 @@
     "date": "2016",
     "creditStatus": "舒子晨參與電影演出；角色名稱待確認。",
     "sources": [
+      "https://www.youtube.com/watch?v=_2xrVLttIHE",
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
-    ]
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=_2xrVLttIHE",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "work-nikita-photobook-2017",
