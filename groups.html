@@ -83,6 +83,29 @@ body.archive-group-page .about-copy .official-link{display:inline-block;margin-t
 body.archive-group-page .about-copy .official-link:hover{color:#f2a16e}
 @media(max-width:760px){body.archive-group-page .about-copy .official-link{font-size:16px;margin-top:18px}}
 
+/* Group intro copy: align each paragraph to the title edge and wrap at about 35 full-width characters. */
+body.archive-group-page > main > .archive-intro-block > p.page-intro{
+  display:block!important;
+  width:35em!important;
+  max-width:100%!important;
+  margin-left:0!important;
+  margin-right:auto!important;
+  text-align:left!important;
+  text-indent:0!important;
+  font-size:16px!important;
+  line-height:1.95!important;
+}
+body.archive-group-page > main > .archive-intro-block > p.archive-lead{
+  margin-bottom:10px!important;
+}
+@media(max-width:760px){
+  body.archive-group-page > main > .archive-intro-block > p.page-intro{
+    width:100%!important;
+    font-size:15px!important;
+    line-height:1.9!important;
+  }
+}
+
 /* Official social accounts sit directly beneath the About heading. */
 body.archive-group-page .official-socials{display:grid;gap:10px;margin-top:22px}
 body.archive-group-page .official-social{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;font-family:"Noto Sans TC",sans-serif;font-size:15px;line-height:1.8}
