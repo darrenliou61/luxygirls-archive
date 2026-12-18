@@ -83,6 +83,14 @@ body.archive-group-page .about-copy .official-link{display:inline-block;margin-t
 body.archive-group-page .about-copy .official-link:hover{color:#f2a16e}
 @media(max-width:760px){body.archive-group-page .about-copy .official-link{font-size:16px;margin-top:18px}}
 
+/* Group hero: keep only 4px of vertical inner spacing around eyebrow-to-stats content. */
+body.archive-group-page > main > .archive-intro-block.lga-shared-hero{
+  min-height:0!important;
+  padding-top:4px!important;
+  padding-bottom:4px!important;
+  justify-content:flex-start!important;
+}
+
 /* Align the entire group hero content to the About section's left edge. */
 body.archive-group-page > main > .archive-intro-block.lga-shared-hero{
   padding-left:0!important;
