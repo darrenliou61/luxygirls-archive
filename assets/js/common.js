@@ -76,11 +76,46 @@
       body .lga-shared-hero .archive-summary-stat span{color:#8fa4b5!important;font-size:11px!important;letter-spacing:.14em!important}
       @media(max-width:760px){
         body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
+        /* Mobile: restore a full-banner gradient overlay; desktop keeps its original left-to-right fade. */
         body .lga-shared-hero::before{
-          background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.48) 48%,rgba(5,5,5,.12) 82%,rgba(5,5,5,0) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+          background:linear-gradient(180deg,rgba(5,5,5,.56) 0%,rgba(5,5,5,.34) 48%,rgba(5,5,5,.56) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
         }
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
+        /* Group page: keep all three metric blocks on one horizontal row. */
+        body.archive-group-page .lga-shared-hero > .archive-summary-stats{
+          display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+          grid-auto-flow:column!important;align-items:start!important;gap:12px!important;
+          flex-wrap:nowrap!important;width:100%!important;
+        }
+        body.archive-group-page .lga-shared-hero .archive-summary-stat{
+          display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+          min-width:0!important;white-space:normal!important;
+        }
+        body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
+          white-space:nowrap!important;font-size:clamp(16px,4.7vw,25px)!important;
+        }
+        body.archive-group-page .lga-shared-hero .archive-summary-stat span{
+          display:block!important;white-space:nowrap!important;font-size:clamp(7px,2vw,10px)!important;
+          letter-spacing:.08em!important;
+        }
+        /* Members page: keep each English label directly after its number. */
+        body.archive-members-page .lga-shared-hero > .archive-summary-stats{
+          display:flex!important;flex-wrap:nowrap!important;align-items:baseline!important;
+          justify-content:flex-start!important;gap:clamp(14px,4vw,24px)!important;width:100%!important;
+        }
+        body.archive-members-page .lga-shared-hero .archive-summary-stat{
+          display:flex!important;flex:0 1 auto!important;flex-direction:row!important;
+          align-items:baseline!important;gap:6px!important;min-width:0!important;white-space:nowrap!important;
+        }
+        body.archive-members-page .lga-shared-hero .archive-summary-stat strong{
+          display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
+          font-size:clamp(22px,6vw,30px)!important;
+        }
+        body.archive-members-page .lga-shared-hero .archive-summary-stat span{
+          display:inline-block!important;flex:0 1 auto!important;white-space:nowrap!important;
+          font-size:clamp(8px,2.4vw,11px)!important;letter-spacing:.1em!important;
+        }
       }
 `;
     document.head.appendChild(style);
