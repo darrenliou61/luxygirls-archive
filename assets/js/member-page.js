@@ -1,4 +1,6 @@
 const params=new URLSearchParams(location.search),handle=params.get('handle'),profile=document.getElementById('profile');
+if("scrollRestoration" in history)history.scrollRestoration="manual";
+window.scrollTo(0,0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtDate=s=>String(s||'').replace(/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/,'$1.$2.$3');
 function englishName(display){const parts=String(display||'').trim().split(/\s+/);return parts.length>1?parts.slice(1).join(' '):'';}
@@ -221,7 +223,7 @@ if(workFilters){
  let saveFrame=0;
  const saveState=()=>{
   if(restoring)return;
-  try{localStorage.setItem(stateKey,JSON.stringify({category:selectedCategory,subcategory:selectedSubcategory,scrollY:window.scrollY}));}catch(error){}
+  try{localStorage.setItem(stateKey,JSON.stringify({category:selectedCategory,subcategory:selectedSubcategory}));}catch(error){}
  };
  const scheduleSave=()=>{
   if(saveFrame)return;
@@ -301,16 +303,9 @@ if(workFilters){
   if(!subButtons.some(button=>normalizeCategory(button.dataset.musicSubfilter||button.dataset.workSubfilter)===selectedSubcategory))selectedSubcategory="";
   applyWorkFilter(initialButton.dataset.workFilter);
  }else if(emptyNotice)emptyNotice.hidden=false;
- if(savedState.category&&Number.isFinite(Number(savedState.scrollY))){
-  const targetY=Math.max(0,Number(savedState.scrollY));
-  const restore=()=>{
-   window.scrollTo(0,targetY);
-   requestAnimationFrame(()=>{window.scrollTo(0,targetY);restoring=false;});
-  };
-  requestAnimationFrame(()=>requestAnimationFrame(restore));
- }else{restoring=false;}
+ restoring=false;
  window.addEventListener("scroll",scheduleSave,{passive:true});
  window.addEventListener("pagehide",saveState);
 }
 }
-if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}},{path:'./experiences.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./sources.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./podcasts.json',options:{expected:'array'}}]).then(async ([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}const relatedPodcasts=podcasts.filter(p=>(p.hostIds||[]).includes(handle)||(p.memberIds||[]).includes(handle));await window.LuxyPodcastMetadata?.enrich(relatedPodcasts,[]);show(m,works,experiences,sources,relatedPodcasts)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
+if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}},{path:'./experiences.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./sources.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./podcasts.json',options:{expected:'array'}}]).then(async ([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}const relatedPodcasts=podcasts.filter(p=>(p.hostIds||[]).includes(handle)||(p.memberIds||[]).includes(handle));await window.LuxyPodcastMetadata?.enrich(relatedPodcasts,[]);show(m,works,experiences,sources,relatedPodcasts);window.scrollTo(0,0)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
