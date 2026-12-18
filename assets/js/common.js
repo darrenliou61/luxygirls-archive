@@ -290,6 +290,37 @@
         .lga-shared-hero .page-heading{font-size:clamp(29px,7vw,34px)!important}
         .lga-shared-hero .page-intro,
         .lga-shared-hero .archive-intro{font-size:15px!important;line-height:1.8!important}
+      }
+
+      /* Canonical intro layout copied from the four reference archive pages. */
+      .archive-title-panel{
+        display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;
+        box-sizing:border-box!important;width:100%!important;max-width:var(--lga-content-width,930px)!important;
+        min-height:320px!important;margin:0 auto 30px!important;padding:38px 40px!important;
+        overflow:hidden!important;position:relative!important;isolation:isolate!important;text-align:left!important;
+      }
+      .archive-title-panel > .eyebrow,.archive-title-panel .eyebrow{
+        width:100%!important;margin:0 0 14px!important;font:500 11px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
+        letter-spacing:.16em!important;text-align:left!important;
+      }
+      .archive-title-panel h1,.archive-title-panel h2,.archive-title-panel .page-heading{
+        width:100%!important;max-width:700px!important;margin:0 0 14px!important;color:#e58b55!important;
+        font:700 40px/1.28 "DM Sans","Noto Sans TC",sans-serif!important;letter-spacing:0!important;text-align:left!important;
+      }
+      .archive-title-panel .heading-rule{display:none!important;width:0!important;height:0!important;margin:0!important}
+      .archive-title-panel > .archive-intro,.archive-title-panel > .page-intro,.archive-title-panel .hero-copy{
+        width:100%!important;max-width:700px!important;margin:0 0 10px!important;
+        font:400 16px/1.95 "Noto Sans TC",sans-serif!important;text-align:left!important;
+      }
+      .archive-title-panel .archive-summary-stats{margin-top:24px!important}
+      @media(max-width:760px){
+        .archive-title-panel{min-height:0!important;margin-bottom:24px!important;padding:26px 22px!important}
+        .archive-title-panel h1,.archive-title-panel h2,.archive-title-panel .page-heading{font-size:32px!important;line-height:1.3!important}
+        .archive-title-panel > .archive-intro,.archive-title-panel > .page-intro,.archive-title-panel .hero-copy{font-size:15px!important;line-height:1.9!important}
+      }
+      @media(max-width:480px){
+        .archive-title-panel{padding:23px 18px!important}
+        .archive-title-panel h1,.archive-title-panel h2,.archive-title-panel .page-heading{font-size:29px!important}
       }`;
     document.head.appendChild(style);
   }
@@ -298,10 +329,10 @@
   document.querySelectorAll(
     'body.home-page .archive-intro-block, body:not(.home-page) .archive-intro-block, .archive-title-panel, main.media-page > .media-heading'
   ).forEach(function(panel) {
-    panel.classList.add('lga-shared-hero');
+    panel.classList.add('archive-title-panel', 'lga-shared-hero');
   });
 
-  // Homepage has its own navigation; its intro banner is styled above.
+  // Homepage already has the shared intro markup; keep its own navigation.
   if (page === 'index.html') return;
 
   const pageClass = {
@@ -342,6 +373,11 @@
   });
   const mediaHeading = document.querySelector('main.media-page > .media-heading');
   if (mediaHeading) mediaHeading.classList.add('archive-title-panel');
+
+  // Add the canonical class after dynamic title-panel creation.
+  document.querySelectorAll('.archive-title-panel, main.media-page > .media-heading').forEach(function(panel) {
+    panel.classList.add('archive-title-panel', 'lga-shared-hero');
+  });
 
   const navItems = [
     ['首頁', 'index.html'],
