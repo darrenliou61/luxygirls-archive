@@ -2935,5 +2935,38 @@
     ],
     "verificationStatus": "已收錄使用者提供的影片連結及泡泡成員關聯；影片 metadata 尚待核對。",
     "updatedAt": "2026-12-17"
+  },
+  {
+    "id": "podcast-guest-nikita-8ZCoXosXnEI",
+    "category": "guest",
+    "series": "外部 Podcast",
+    "seriesEn": "",
+    "episode": "",
+    "part": "",
+    "title": "Podcast 單集（標題待核對）",
+    "audioTitle": "Podcast 單集（標題待核對）",
+    "date": "",
+    "platform": "YouTube",
+    "videoUrl": "https://www.youtube.com/watch?v=8ZCoXosXnEI",
+    "audioUrl": "",
+    "image": "https://img.youtube.com/vi/8ZCoXosXnEI/hqdefault.jpg",
+    "imageBackup": "",
+    "imageType": "external",
+    "imageSource": "YouTube",
+    "imageStatus": "YouTube 封面，待確認",
+    "imageAlt": "舒子晨 Podcast 影片封面",
+    "description": "依使用者提供的 YouTube 影片連結收錄；正式節目名稱、單集標題及發布日期待核對。",
+    "hostIds": [],
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "guestNames": [
+      "舒子晨 Nikita"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=8ZCoXosXnEI"
+    ],
+    "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；影片 metadata 尚待核對。",
+    "updatedAt": "2026-12-19"
   }
 ]
