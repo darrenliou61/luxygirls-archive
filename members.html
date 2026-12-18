@@ -39,7 +39,7 @@
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-25">
-<link rel="stylesheet" href="assets/css/page-system.css?v=20261218-clean-hero">
+<link rel="stylesheet" href="assets/css/page-system.css?v=20261218-group-hero-standard">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261216-25"></head><body class="archive-members-page">
 <main><header class="archive-intro-block">
 <div class="eyebrow">MEMBER ARCHIVE · 2026</div>
@@ -60,5 +60,5 @@ let members=[];const grid=document.getElementById('grid'),search=document.getEle
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function render(){const q=search.value.trim().toLocaleLowerCase();let rows=members.filter(m=>(String(m.display||'')+' '+String(m.handle||'')).toLocaleLowerCase().includes(q));if(sort.value==='name')rows.sort((a,b)=>(a.display||'').localeCompare(b.display||'','zh-Hant'));if(sort.value==='handle')rows.sort((a,b)=>(a.handle||'').localeCompare(b.handle||''));count.textContent=`${rows.length} / ${members.length} MEMBERS`;grid.innerHTML=rows.map((m,i)=>{const photo=m.image||m.photo||m.avatar||(Array.isArray(m.images)&&m.images[0]&&m.images[0].image?m.images[0].image:'');const initial=(m.display||'L').replace(/[^A-Za-z\u4e00-\u9fff]/g,'').slice(0,1)||'L';const image=photo?`<img src="${esc(photo)}" alt="${esc(m.display)}" loading="lazy" onerror="this.remove()">`:`<div class="photo-placeholder" aria-hidden="true">${esc(initial)}</div>`;return `<a class="member-card" href="./member.html?handle=${encodeURIComponent(m.handle||'')}"><div class="member-visual">${image}<span class="member-open" aria-hidden="true">↗</span></div><div class="member-info"><div><h3>${esc(m.display)}</h3><p>@${esc(m.handle||'')}</p></div></div></a>`}).join('')||'<p class="empty">找不到符合條件的成員。</p>';}
 LuxyData.load('./members.json',{expected:'array'}).then(data=>{members=data.filter(m=>m.status==='現役');document.getElementById('total').textContent=members.length;render()}).catch(()=>grid.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json 存在。</p>');search.addEventListener('input',render);sort.addEventListener('change',render);
-</script><script src="assets/js/common.js?v=20261218-clean-hero"></script>
+</script><script src="assets/js/common.js?v=20261218-group-hero-standard"></script>
 </body></html>
