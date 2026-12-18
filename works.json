@@ -3255,8 +3255,13 @@
     "date": "2017-04-18",
     "creditStatus": "個人寫真出版作品；出版社尖端，拍攝地點依使用者提供為日本沖繩。",
     "sources": [
+      "https://youtube.com/playlist?list=PLnlxELhPKUCv4iW8a_P_UFTjkE6mP8KYX",
       "https://www.cite.com.tw/publisher/authors/28361"
-    ]
+    ],
+    "videoUrl": "https://youtube.com/playlist?list=PLnlxELhPKUCv4iW8a_P_UFTjkE6mP8KYX",
+    "image": "https://i.ytimg.com/vi/IMou0Ngbd08/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGEMgPCh_MA8=",
+    "verificationStatus": "寫真集書名及出版資料沿用既有紀錄；YouTube 播放清單與封面圖片依使用者提供資料更新。",
+    "updatedAt": "2026-12-19"
   },
   {
     "id": "work-nikita-program-college",
