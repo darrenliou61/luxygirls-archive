@@ -565,208 +565,58 @@
         }
       }
 
-      /* FINAL SOURCE OF TRUTH: copy the Group page's complete intro layout to every page. */
-      body .lga-shared-hero{
-        display:flex!important;flex-direction:column!important;align-items:flex-start!important;
-        justify-content:flex-start!important;box-sizing:border-box!important;width:100%!important;
-        height:auto!important;min-height:0!important;aspect-ratio:4 / 1!important;
-        margin:0 auto 30px!important;padding:4px 0!important;overflow:hidden!important;
-        position:relative!important;isolation:isolate!important;text-align:left!important;
+      /* Canonical Group hero: higher specificity than legacy page-system rules. */
+      body .lga-shared-hero.lga-shared-hero{
+        display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;
+        box-sizing:border-box!important;width:100%!important;max-width:930px!important;height:auto!important;min-height:0!important;
+        aspect-ratio:4 / 1!important;margin:0 auto 30px!important;padding:4px 0!important;overflow:hidden!important;
+        position:relative!important;isolation:isolate!important;text-align:left!important;background:transparent!important;border:0!important;box-shadow:none!important;
+      }
+      body .lga-shared-hero.lga-shared-hero::before{
+        content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;pointer-events:none!important;
+        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+      }
+      body .lga-shared-hero.lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;padding-left:0!important;text-align:left!important}
+      body .lga-shared-hero.lga-shared-hero > .eyebrow{
+        display:block!important;width:100%!important;margin:0 0 4px!important;padding:0!important;color:#8fa4b5!important;
+        font:500 11px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;letter-spacing:.18em!important;text-transform:uppercase!important;
+      }
+      body .lga-shared-hero.lga-shared-hero > .page-heading,
+      body .lga-shared-hero.lga-shared-hero > h1,body .lga-shared-hero.lga-shared-hero > h2{
+        display:block!important;width:100%!important;max-width:100%!important;margin:0 0 6px!important;padding:0!important;
+        color:#e58b55!important;font:700 clamp(34px,3.2vw,42px)/1.15 "DM Sans","Noto Sans TC",sans-serif!important;letter-spacing:.02em!important;text-align:left!important;
+      }
+      body .lga-shared-hero.lga-shared-hero > .heading-rule{display:none!important}
+      body .lga-shared-hero.lga-shared-hero > p.page-intro,
+      body .lga-shared-hero.lga-shared-hero > .archive-intro,body .lga-shared-hero.lga-shared-hero > .hero-copy{
+        display:block!important;width:35em!important;max-width:100%!important;margin:0 0 4px!important;padding:0!important;
+        color:#f5f4f1!important;font:400 16px/1.55 "Noto Sans TC",sans-serif!important;text-align:left!important;text-indent:0!important;
+      }
+      body .lga-shared-hero.lga-shared-hero > .archive-lead{margin:0 0 4px!important}
+      body .lga-shared-hero.lga-shared-hero > .archive-summary-stats{
+        display:flex!important;flex-wrap:wrap!important;align-items:flex-start!important;gap:22px 48px!important;margin:8px 0 0!important;
+        padding:0!important;text-align:left!important;background:transparent!important;border:0!important;
+      }
+      body .lga-shared-hero.lga-shared-hero .archive-summary-stat{
+        display:flex!important;flex-direction:column!important;gap:7px!important;min-width:0!important;margin:0!important;padding:0!important;
         background:transparent!important;border:0!important;
       }
-      body .lga-shared-hero::before{
-        content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
-        pointer-events:none!important;
-        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+      body .lga-shared-hero.lga-shared-hero .archive-summary-stat strong{color:#f5f4f1!important;font:600 clamp(22px,3vw,30px)/1.2 "DM Sans","Noto Sans TC",sans-serif!important}
+      body .lga-shared-hero.lga-shared-hero .archive-summary-stat span{color:#8fa4b5!important;font-size:11px!important;letter-spacing:.14em!important}
+      /* Homepage intro is nested inside .main-inner, not a direct child of main. */
+      body.home-page main .main-inner > header.archive-intro-block.lga-shared-hero,
+      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero,
+      body:not(.home-page) main > .archive-intro-block.lga-shared-hero,
+      body:not(.home-page) main > .archive-title-panel.lga-shared-hero{
+        margin-left:auto!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important;
       }
-      body .lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;text-align:left!important}
-      body .lga-shared-hero > .eyebrow{
-        display:block!important;width:100%!important;margin:0 0 4px!important;color:#617b8a!important;
-        font:500 12px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;letter-spacing:.25em!important;text-transform:uppercase!important;
-      }
-      body .lga-shared-hero > .page-heading,
-      body .lga-shared-hero > h1,body .lga-shared-hero > h2{
-        display:block!important;width:100%!important;max-width:100%!important;margin:0 0 6px!important;
-        color:#e58b55!important;font:700 clamp(34px,3.2vw,42px)/1.15 "DM Sans","Noto Sans TC",sans-serif!important;
-        letter-spacing:.02em!important;text-align:left!important;
-      }
-      body .lga-shared-hero > .heading-rule{display:none!important}
-      body .lga-shared-hero > p.page-intro,
-      body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{
-        display:block!important;width:35em!important;max-width:100%!important;margin:0 0 4px!important;
-        color:#f5f4f1!important;font:400 16px/1.55 "Noto Sans TC",sans-serif!important;
-        text-align:left!important;text-indent:0!important;
-      }
-      body .lga-shared-hero > .archive-lead{margin:0 0 4px!important}
-      body .lga-shared-hero > .archive-summary-stats{margin:8px 0 0!important;text-align:left!important}
-      body .lga-shared-hero .archive-summary-stat strong,body .lga-shared-hero .stat strong{color:#f5f4f1!important}
-      body .lga-shared-hero .archive-summary-stat span,body .lga-shared-hero .stat span{color:#8fa4b5!important}
       @media(max-width:760px){
-        body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
-        body .lga-shared-hero::before{
+        body .lga-shared-hero.lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
+        body .lga-shared-hero.lga-shared-hero::before{
           background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.72) 52%,rgba(5,5,5,.28) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
         }
-        body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
-        body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
-      }
-
-      /* Alignment override: defeat legacy page-system padding on title panels. */
-      body.home-page main > header.archive-intro-block.lga-shared-hero,
-      body:not(.home-page) main > .archive-title-panel.lga-shared-hero,
-      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero,
-      body:not(.home-page) main > .archive-intro-block.lga-shared-hero{
-        box-sizing:border-box!important;
-        width:100%!important;
-        max-width:var(--lga-content-width,930px)!important;
-        min-height:0!important;
-        height:auto!important;
-        aspect-ratio:4 / 1!important;
-        margin-left:auto!important;
-        margin-right:auto!important;
-        padding-left:0!important;
-        padding-right:0!important;
-        padding-top:4px!important;
-        padding-bottom:4px!important;
-        align-items:flex-start!important;
-        justify-content:flex-start!important;
-        text-align:left!important;
-      }
-      body.home-page main > header.archive-intro-block.lga-shared-hero > *,
-      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > *,
-      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > *,
-      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > *{
-        margin-left:0!important;
-        padding-left:0!important;
-        text-align:left!important;
-      }
-      body.home-page main > header.archive-intro-block.lga-shared-hero > .page-heading,
-      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-heading,
-      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-heading,
-      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-heading{
-        width:100%!important;
-        max-width:100%!important;
-        margin-top:0!important;
-        margin-right:0!important;
-        margin-bottom:6px!important;
-        margin-left:0!important;
-      }
-      body.home-page main > header.archive-intro-block.lga-shared-hero > .page-intro,
-      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-intro,
-      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-intro,
-      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-intro{
-        width:35em!important;
-        max-width:100%!important;
-        margin-left:0!important;
-        padding-left:0!important;
-      }
-      @media(max-width:760px){
-        body.home-page main > header.archive-intro-block.lga-shared-hero,
-        body:not(.home-page) main > .archive-title-panel.lga-shared-hero,
-        body:not(.home-page) main > header.archive-intro-block.lga-shared-hero,
-        body:not(.home-page) main > .archive-intro-block.lga-shared-hero{
-          aspect-ratio:auto!important;
-          min-height:0!important;
-          padding:4px 0!important;
-        }
-        body.home-page main > header.archive-intro-block.lga-shared-hero > .page-intro,
-        body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-intro,
-        body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-intro,
-        body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-intro{
-          width:100%!important;
-        }
-      }
-
-      /* Page-specific structural reset: homepage intro is nested in .main-inner;
-         member intro is a direct child of main. Match the real DOM, not old selectors. */
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero{
-        display:flex!important;
-        flex-direction:column!important;
-        align-items:flex-start!important;
-        justify-content:flex-start!important;
-        box-sizing:border-box!important;
-        position:relative!important;
-        isolation:isolate!important;
-        width:100%!important;
-        max-width:var(--lga-content-width,930px)!important;
-        min-width:0!important;
-        min-height:0!important;
-        height:auto!important;
-        aspect-ratio:4 / 1!important;
-        margin:0 auto 30px!important;
-        padding:4px 0 4px 0!important;
-        overflow:hidden!important;
-        text-align:left!important;
-        background:transparent!important;
-        border:0!important;
-        box-shadow:none!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > *,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero > *,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > *{
-        box-sizing:border-box!important;
-        margin-left:0!important;
-        padding-left:0!important;
-        text-align:left!important;
-        align-self:flex-start!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > .eyebrow,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero > .eyebrow,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > .eyebrow{
-        margin:0 0 4px!important;
-        color:#617b8a!important;
-        font:500 12px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;
-        letter-spacing:.25em!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > .page-heading,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero > .page-heading,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > .page-heading{
-        display:block!important;width:100%!important;max-width:100%!important;
-        margin:0 0 6px!important;padding:0!important;
-        color:#e58b55!important;
-        font:700 clamp(34px,3.2vw,42px)/1.15 "DM Sans","Noto Sans TC",sans-serif!important;
-        letter-spacing:.02em!important;text-align:left!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > .heading-rule,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero > .heading-rule,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > .heading-rule{display:none!important}
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > p.page-intro,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero > p.page-intro,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > p.page-intro{
-        display:block!important;width:35em!important;max-width:100%!important;
-        margin:0 0 4px!important;padding:0!important;
-        color:#f5f4f1!important;font:400 16px/1.55 "Noto Sans TC",sans-serif!important;
-        text-align:left!important;text-indent:0!important;
-      }
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero > p.archive-lead{
-        margin:0 0 4px!important;font-size:16px!important;font-weight:400!important;line-height:1.55!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero::before,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero::before,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero::before{
-        content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
-        pointer-events:none!important;
-        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
-      }
-      body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero .archive-summary-stats,
-      body.archive-members-page main > header.archive-intro-block.lga-shared-hero .archive-summary-stats,
-      body.archive-group-page main > header.archive-intro-block.lga-shared-hero .archive-summary-stats{
-        margin:8px 0 0!important;
-      }
-      @media(max-width:760px){
-        body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero,
-        body.archive-members-page main > header.archive-intro-block.lga-shared-hero,
-        body.archive-group-page main > header.archive-intro-block.lga-shared-hero{
-          aspect-ratio:auto!important;height:auto!important;min-height:0!important;
-          padding:4px 0!important;margin-bottom:24px!important;
-        }
-        body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > .page-heading,
-        body.archive-members-page main > header.archive-intro-block.lga-shared-hero > .page-heading,
-        body.archive-group-page main > header.archive-intro-block.lga-shared-hero > .page-heading{font-size:34px!important;line-height:1.3!important}
-        body.home-page main.archive-main > .main-inner > header.archive-intro-block.lga-shared-hero > p.page-intro,
-        body.archive-members-page main > header.archive-intro-block.lga-shared-hero > p.page-intro,
-        body.archive-group-page main > header.archive-intro-block.lga-shared-hero > p.page-intro{width:100%!important;font-size:15px!important;line-height:1.9!important}
+        body .lga-shared-hero.lga-shared-hero > .page-heading,body .lga-shared-hero.lga-shared-hero > h1,body .lga-shared-hero.lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
+        body .lga-shared-hero.lga-shared-hero > p.page-intro,body .lga-shared-hero.lga-shared-hero > .archive-intro,body .lga-shared-hero.lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
       }
       }`;
     document.head.appendChild(style);
