@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
 /* LuxyGirls Archive — shared page system
    Shared tokens and responsive rules. Page-specific content structure stays intact. */
 :root{
@@ -186,7 +185,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     display:block!important;width:100%!important;min-width:0!important;
     margin:0!important;padding:0!important;text-align:left!important;
     align-self:end!important;justify-self:stretch!important;
-    font:400 clamp(33px,8vw,38px)/1.18 "Parisienne",cursive!important;
+    font:700 clamp(27px,7.2vw,32px)/1.18 "DM Sans","Noto Sans TC",sans-serif!important;
     letter-spacing:0!important;white-space:normal!important;
   }
   body.home-page .archive-sidebar .brand-subtitle,
@@ -263,7 +262,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body:not(.home-page) .archive-sidebar .brand-title{
     display:block!important;width:100%!important;margin:0!important;padding:0!important;
     color:#f3f1ee!important;text-align:center!important;
-    font:400 24px/1.4 "Parisienne",cursive!important;
+    font:600 19px/1.4 "DM Sans","Noto Sans TC",sans-serif!important;
     letter-spacing:.04em!important;
   }
   body.home-page .archive-sidebar .brand-subtitle,
