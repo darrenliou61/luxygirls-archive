@@ -2870,24 +2870,6 @@
     "updatedAt": "2026-12-15"
   },
   {
-    "id": "work-ivanka-nikita-program-01",
-    "title": "節目影片（待核對）",
-    "memberIds": [
-      "ivankahua",
-      "nikita.hsu"
-    ],
-    "type": "program",
-    "category": "節目",
-    "programName": "",
-    "date": "",
-    "videoUrl": "https://www.youtube.com/watch?v=rQUN4iWWr5k",
-    "sources": [
-      "https://www.youtube.com/watch?v=rQUN4iWWr5k"
-    ],
-    "verificationStatus": "成員歸屬依使用者提供；節目名稱、影片標題及發布日期待 YouTube metadata audit 核對。",
-    "updatedAt": "2026-12-15"
-  },
-  {
     "id": "work-djbubbletw-mixset-beachside",
     "title": "DJ Bubble's Beachside Mixset in Taiwan",
     "memberIds": [
