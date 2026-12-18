@@ -2,6 +2,17 @@
 (function () {
   'use strict';
 
+  // On refresh, keep the current page and saved category, but always start at the page top.
+  // Do not interfere with normal back/forward scroll restoration.
+  try {
+    const navigation = performance.getEntriesByType('navigation')[0];
+    if (navigation && navigation.type === 'reload') {
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      window.scrollTo(0, 0);
+      window.addEventListener('pageshow', function () { window.scrollTo(0, 0); }, { once: true });
+    }
+  } catch (error) {}
+
   // Load the shared equal-width index and active-state rules after page styles.
   if (!document.querySelector('link[data-lga-index-tabs]')) {
     const indexStyles = document.createElement('link');
