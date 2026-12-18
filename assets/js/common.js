@@ -77,11 +77,11 @@
       /* Group page: number followed by a two-line English label, vertically centered. */
       body.archive-group-page .lga-shared-hero > .archive-summary-stats{
         display:grid!important;grid-template-columns:1.2fr 1fr 1fr!important;
-        align-items:center!important;justify-content:stretch!important;gap:clamp(10px,2vw,24px)!important;width:100%!important;
+        align-items:center!important;justify-content:space-between!important;column-gap:clamp(18px,3vw,34px)!important;row-gap:0!important;width:100%!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat{
         display:flex!important;flex:initial!important;flex-direction:row!important;
-        align-items:center!important;justify-content:flex-start!important;gap:8px!important;
+        align-items:center!important;justify-content:flex-start!important;gap:12px!important;
         min-width:0!important;white-space:normal!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
@@ -104,11 +104,11 @@
         /* Mobile group metrics use the same inline number + two-line label layout. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
           display:grid!important;grid-template-columns:1.2fr 1fr 1fr!important;
-          align-items:center!important;gap:8px!important;width:100%!important;
+          align-items:center!important;justify-content:space-between!important;column-gap:10px!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex-direction:row!important;align-items:center!important;
-          justify-content:flex-start!important;gap:5px!important;min-width:0!important;white-space:normal!important;
+          justify-content:flex-start!important;gap:7px!important;min-width:0!important;white-space:normal!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
           display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
