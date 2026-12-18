@@ -25,88 +25,44 @@
 
   const page = window.location.pathname.split('/').pop() || 'index.html';
 
-  // Shared mobile introduction visual. Desktop layouts remain unchanged.
-  const introImageUrl = 'assets/images/media/custom/IMG_8287.jpeg';
-  if (!document.getElementById('lga-mobile-intro-image-style')) {
+  // Shared page-introduction banner. The same background is used on desktop and mobile.
+  const introBannerUrl = 'assets/images/luxygirls-header-banner.png';
+  if (!document.getElementById('lga-intro-banner-style')) {
     const style = document.createElement('style');
-    style.id = 'lga-mobile-intro-image-style';
+    style.id = 'lga-intro-banner-style';
     style.textContent = `
-      .lga-mobile-intro-image{display:none}
+      .archive-title-panel,
+      .archive-intro-block,
+      main.media-page > .media-heading,
+      body.home-page .main-inner > header{
+        position:relative!important;
+        isolation:isolate!important;
+      }
+      .archive-title-panel::before,
+      .archive-intro-block::before,
+      main.media-page > .media-heading::before,
+      body.home-page .main-inner > header::before{
+        content:"";
+        position:absolute;
+        inset:0;
+        z-index:-1;
+        pointer-events:none;
+        background:
+          linear-gradient(90deg,rgba(5,5,5,.82) 0%,rgba(5,5,5,.62) 58%,rgba(5,5,5,.42) 100%),
+          url("${introBannerUrl}") center/cover no-repeat;
+      }
       @media(max-width:760px){
-        .lga-mobile-intro-image{
-          display:block;width:100%;aspect-ratio:3/2;max-height:190px;
-          margin:0 0 22px;overflow:hidden;
-          background:#101010 url("${introImageUrl}") center 48%/cover no-repeat;
+        .archive-title-panel::before,
+        .archive-intro-block::before,
+        main.media-page > .media-heading::before,
+        body.home-page .main-inner > header::before{
+          background:
+            linear-gradient(90deg,rgba(5,5,5,.78) 0%,rgba(5,5,5,.60) 100%),
+            url("${introBannerUrl}") center/cover no-repeat;
         }
-        body.home-page .archive-sidebar .lga-mobile-intro-image{
-          grid-column:1 / -1;grid-row:3;width:100%;max-height:150px;
-          aspect-ratio:3/2;margin:14px 0 0;
-        }
-        body.home-page .archive-sidebar .side-nav{grid-row:4!important;margin-top:10px!important;}
       }`;
     document.head.appendChild(style);
   }
-  function addMobileIntroImage(target) {
-    if (!target || target.querySelector(':scope > .lga-mobile-intro-image')) return;
-    const image = document.createElement('div');
-    image.className = 'lga-mobile-intro-image';
-    image.setAttribute('aria-hidden', 'true');
-    target.insertBefore(image, target.firstChild);
-  }
-
-  if (page === 'index.html') {
-    const mobileHomeHeader = document.querySelector('body.home-page .archive-sidebar');
-    if (mobileHomeHeader) {
-      const image = document.createElement('div');
-      image.className = 'lga-mobile-intro-image';
-      image.setAttribute('aria-hidden', 'true');
-      const nav = mobileHomeHeader.querySelector('.side-nav');
-      mobileHomeHeader.insertBefore(image, nav || null);
-    }
-    return;
-  }
-
-  const pageClass = {
-    'groups.html': 'archive-group-page',
-    'members.html': 'archive-members-page',
-    'member.html': 'archive-member-page'
-  }[page];
-  if (pageClass) document.body.classList.add(pageClass);
-
-
-  // The group and member landing heroes are title panels too.
-  // Apply the same shared heading frame used by the archive subpages.
-  if (document.body.classList.contains('archive-group-page') || document.body.classList.contains('archive-members-page')) {
-    const landingHero = document.querySelector('main > .hero');
-    if (landingHero) landingHero.classList.add('archive-title-panel');
-  }
-
-  // Use one title-panel treatment where pages have a title and intro pair.
-  const archiveMain = document.querySelector('main.archive-page');
-  if (archiveMain) {
-    const first = archiveMain.children[0], second = archiveMain.children[1], third = archiveMain.children[2];
-    if (first && first.classList.contains('eyebrow') && second && second.tagName === 'H1' && third && third.classList.contains('archive-intro')) {
-      const panel = document.createElement('section'); panel.className = 'archive-title-panel';
-      archiveMain.insertBefore(panel, first); panel.append(first, second, third);
-    }
-  }
-  document.querySelectorAll('main.page').forEach(function(main) {
-    const first = main.children[0], second = main.children[1];
-    if (first && first.tagName === 'H1' && second && second.classList.contains('page-intro')) {
-      const panel = document.createElement('section'); panel.className = 'archive-title-panel';
-      main.insertBefore(panel, first); panel.append(first, second);
-    }
-  });
-  const mediaHeading = document.querySelector('main.media-page > .media-heading');
-  if (mediaHeading) mediaHeading.classList.add('archive-title-panel');
-
-  // Apply the same image treatment to every shared page-introduction frame.
-  document.querySelectorAll(
-    '.archive-intro-block, .archive-title-panel'
-  ).forEach(function(target) {
-    // The group-history page does not use the shared mobile intro image.
-    if (page !== 'groups.html') addMobileIntroImage(target);
-  });
 
   const navItems = [
     ['首頁', 'index.html'],
