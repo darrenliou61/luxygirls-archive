@@ -1022,48 +1022,18 @@ body.archive-member-page .experience-item .item-sources{margin-top:3px!important
 }
 
 
-/* MEMBER PROFILE — signature is anchored to the portrait edge,
-   outside the hero border and removed from normal document flow. */
-body.archive-member-page .profile-hero{
-  position:relative!important;
-  overflow:visible!important;
-  margin-bottom:108px!important;
-}
-body.archive-member-page .profile-hero > .signature{
-  position:absolute!important;
-  left:0!important;
-  top:100%!important;
+/* MEMBER PROFILE — signature sits outside the complete hero frame,
+   aligned directly beneath the portrait column. */
+body.archive-member-page main > .signature{
   display:block!important;
   width:47.5%!important;
   box-sizing:border-box!important;
-  margin:0!important;
+  margin:-1px 0 0!important;
   padding:0 0 4px!important;
   font:italic 500 clamp(48px,6.5vw,86px)/1.05 "Playfair Display",serif!important;
   letter-spacing:-.045em!important;
   text-align:left!important;
   pointer-events:none!important;
-}
-body.archive-member-page .section-heading h2{
-  font:600 30px/1.35 "Noto Sans TC",sans-serif!important;
-}
-body.archive-member-page .section-heading span{
-  font:500 13px/1.5 "DM Sans",sans-serif!important;
-  letter-spacing:.14em!important;
-}
-body.archive-member-page .mobile-profile-back{
-  font-size:16px!important;
-  line-height:1.7!important;
-  font-weight:600!important;
-}
-@media(max-width:760px){
-  body.archive-member-page .profile-hero{margin-bottom:82px!important}
-  body.archive-member-page .profile-hero > .signature{
-    width:100%!important;
-    font-size:clamp(44px,12vw,64px)!important;
-  }
-  body.archive-member-page .section-heading h2{font-size:27px!important}
-  body.archive-member-page .section-heading span{font-size:11px!important}
-  body.archive-member-page .mobile-profile-back{font-size:16px!important}
 }
 /* MEMBER PROFILE — compact basic-information cards. */
 body.archive-member-page .facts{
