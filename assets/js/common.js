@@ -38,6 +38,11 @@
           margin:0 0 22px;overflow:hidden;
           background:#101010 url("${introImageUrl}") center 48%/cover no-repeat;
         }
+        body.home-page .archive-sidebar .lga-mobile-intro-image{
+          grid-column:1 / -1;grid-row:3;width:100%;max-height:150px;
+          aspect-ratio:3/2;margin:14px 0 0;
+        }
+        body.home-page .archive-sidebar .side-nav{grid-row:4!important;margin-top:10px!important;}
       }`;
     document.head.appendChild(style);
   }
