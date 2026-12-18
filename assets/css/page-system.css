@@ -1020,3 +1020,41 @@ body.archive-member-page .experience-item .item-sources{margin-top:3px!important
   body.archive-member-page .section-heading{margin-bottom:12px!important}
   body.archive-member-page .experience-item{padding:8px 0!important;border:0!important}
 }
+
+
+/* MEMBER PROFILE — signature anchored directly below the portrait. */
+body.archive-member-page .portrait-column{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-width:0!important;
+}
+body.archive-member-page .portrait-column .signature{
+  width:100%!important;
+  margin:10px 0 0!important;
+  padding:0 0 4px!important;
+  font:italic 500 clamp(48px,6.5vw,86px)/1.05 "Playfair Display",serif!important;
+  letter-spacing:-.045em!important;
+  text-align:left!important;
+}
+body.archive-member-page .section-heading h2{
+  font:600 30px/1.35 "Noto Sans TC",sans-serif!important;
+}
+body.archive-member-page .section-heading span{
+  font:500 13px/1.5 "DM Sans",sans-serif!important;
+  letter-spacing:.14em!important;
+}
+body.archive-member-page .mobile-profile-back{
+  font-size:16px!important;
+  line-height:1.7!important;
+  font-weight:600!important;
+}
+@media(max-width:760px){
+  body.archive-member-page .portrait-column .signature{
+    margin-top:8px!important;
+    font-size:clamp(44px,12vw,64px)!important;
+  }
+  body.archive-member-page .section-heading h2{font-size:27px!important}
+  body.archive-member-page .section-heading span{font-size:11px!important}
+  body.archive-member-page .mobile-profile-back{font-size:16px!important}
+}
