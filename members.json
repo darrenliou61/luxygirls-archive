@@ -5,11 +5,11 @@
     "status": "現役",
     "image": "",
     "birthday": "01-12",
-    "height": "",
+    "height": 170,
     "role": "表演者、模特兒、舞者、啦啦隊表演者",
-    "joinDate": "",
+    "joinDate": "2023-06",
     "group": "LuxyGirls",
-    "bio": "模特兒、舞者及啦啦隊表演者。曾參與《菱格世代 DD52》雪鑽石組、伊林娛樂模特兒相關工作及桃園雲豹電豹女活動；目前列入 LuxyGirls 現役成員名單。正式加入年月及部分工作起訖仍待確認。",
+    "bio": "模特兒、舞者及啦啦隊表演者。曾參與《菱格世代 DD52》雪鑽石組、伊林娛樂模特兒相關工作及桃園雲豹電豹女活動；目前列入 LuxyGirls 現役成員名單。2023 年 6 月加入 LuxyGirls。",
     "socials": {
       "instagram": "https://www.instagram.com/shirley_01_12/",
       "youtube": "https://www.youtube.com/@shirley_01_12",
@@ -23,7 +23,7 @@
       "https://www.youtube.com/@shirley_01_12",
       "https://17.live/zh-Hant/profile/r/28100269"
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "roleIds": [
       "role-16",
       "role-08",
@@ -57,7 +57,8 @@
         "image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/809209159_18620445604060440_7892948021318637611_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4ODk4MjcyMTQzMDkwOTgwNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjAwMC5zZHIucmVndWxhcl9waG90by5DMy5CUyJ9&_nc_ohc=lvY59p1FCuMQ7kNvwHughuj&_nc_oc=AdrQDOKgBrYrPSVVJu4EY5f_btt_dMqgpt51aheyrKmj7FxuMaFtn86XZJXmgnEfp-iTIODcl8Zxie25zWKoyVCu&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=L6If86gPmaMfyhtNUT-PHw&_nc_ss=7a7a8&oh=00_AQXyEJcxqKSHtPZNoOYeR7fys37C9fxgjuHPRYYWRHagug&oe=6B29CBDA",
         "link": "https://www.instagram.com/shirley_01_12/p/Dddk7DkDwf3/"
       }
-    ]
+    ],
+    "weight": 57
   },
   {
     "handle": "xixi.0118",
