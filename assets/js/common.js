@@ -173,6 +173,75 @@
       .archive-intro-block .eyebrow,
       .archive-title-panel .eyebrow{
         margin-bottom:10px!important;
+      }
+
+      /* Final shared overrides: homepage and every inner-page hero use one visual language. */
+      body.home-page .archive-intro-block,
+      body.archive-group-page .archive-intro-block,
+      body.archive-members-page .archive-intro-block,
+      body:not(.home-page) .archive-title-panel{
+        min-height:260px!important;
+        padding:36px 38px!important;
+        justify-content:center!important;
+      }
+      body.home-page .archive-intro-block .page-heading,
+      body.archive-group-page .archive-intro-block .page-heading,
+      body.archive-members-page .archive-intro-block .page-heading,
+      body:not(.home-page) .archive-title-panel h1,
+      body:not(.home-page) .archive-title-panel h2{
+        color:#e58b55!important;
+        font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+        font-size:clamp(34px,3.2vw,40px)!important;
+        font-weight:700!important;
+        line-height:1.2!important;
+        letter-spacing:0!important;
+        margin:0 0 10px!important;
+      }
+      body.home-page .archive-intro-block .heading-rule,
+      body.archive-group-page .archive-intro-block .heading-rule,
+      body.archive-members-page .archive-intro-block .heading-rule,
+      body:not(.home-page) .archive-title-panel .heading-rule{
+        display:none!important;
+        width:0!important;height:0!important;margin:0!important;
+      }
+      body.home-page .archive-intro-block .page-intro,
+      body.archive-group-page .archive-intro-block .page-intro,
+      body.archive-members-page .archive-intro-block .page-intro,
+      body:not(.home-page) .archive-title-panel .page-intro,
+      body:not(.home-page) .archive-title-panel .archive-intro{
+        max-width:700px!important;
+        margin:0 0 10px!important;
+        font-family:"Noto Sans TC",sans-serif!important;
+        font-size:16px!important;
+        line-height:1.85!important;
+        text-align:left!important;
+      }
+      body.archive-group-page .archive-intro-block .archive-lead{
+        margin-bottom:10px!important;
+      }
+      @media(max-width:760px){
+        body.home-page .archive-intro-block,
+        body.archive-group-page .archive-intro-block,
+        body.archive-members-page .archive-intro-block,
+        body:not(.home-page) .archive-title-panel{
+          min-height:220px!important;
+          padding:26px 22px!important;
+        }
+        body.home-page .archive-intro-block .page-heading,
+        body.archive-group-page .archive-intro-block .page-heading,
+        body.archive-members-page .archive-intro-block .page-heading,
+        body:not(.home-page) .archive-title-panel h1,
+        body:not(.home-page) .archive-title-panel h2{
+          font-size:clamp(29px,7vw,34px)!important;
+        }
+        body.home-page .archive-intro-block .page-intro,
+        body.archive-group-page .archive-intro-block .page-intro,
+        body.archive-members-page .archive-intro-block .page-intro,
+        body:not(.home-page) .archive-title-panel .page-intro,
+        body:not(.home-page) .archive-title-panel .archive-intro{
+          font-size:15px!important;
+          line-height:1.8!important;
+        }
       }`;
     document.head.appendChild(style);
   }
