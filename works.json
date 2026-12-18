@@ -1,5 +1,21 @@
 [
   {
+    "id": "work-shirley-mv-pvvxaovpnno",
+    "title": "MV（作品名稱待補）",
+    "memberIds": [
+      "shirley_01_12"
+    ],
+    "type": "mv",
+    "category": "MV",
+    "artist": "雪莉 Shirley",
+    "videoUrl": "https://youtu.be/PVvXaOVpnno",
+    "sources": [
+      "https://youtu.be/PVvXaOVpnno"
+    ],
+    "creditStatus": "依使用者提供連結新增至雪莉個人作品紀錄；影片名稱及發布日期待核對。",
+    "updatedAt": "2026-12-18"
+  },
+  {
     "id": "work-group-luxy-light",
     "title": "Luxy Light",
     "memberIds": [
