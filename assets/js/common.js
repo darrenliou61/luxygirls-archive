@@ -564,6 +564,51 @@
           font-size:15px!important;line-height:1.9!important;
         }
       }
+
+      /* FINAL SOURCE OF TRUTH: copy the Group page's complete intro layout to every page. */
+      body .lga-shared-hero{
+        display:flex!important;flex-direction:column!important;align-items:flex-start!important;
+        justify-content:flex-start!important;box-sizing:border-box!important;width:100%!important;
+        height:auto!important;min-height:0!important;aspect-ratio:4 / 1!important;
+        margin:0 auto 30px!important;padding:4px 0!important;overflow:hidden!important;
+        position:relative!important;isolation:isolate!important;text-align:left!important;
+        background:transparent!important;border:0!important;
+      }
+      body .lga-shared-hero::before{
+        content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
+        pointer-events:none!important;
+        background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+      }
+      body .lga-shared-hero > *{position:relative!important;z-index:1!important;margin-left:0!important;text-align:left!important}
+      body .lga-shared-hero > .eyebrow{
+        display:block!important;width:100%!important;margin:0 0 4px!important;color:#617b8a!important;
+        font:500 12px/1.35 "DM Sans","Noto Sans TC",sans-serif!important;letter-spacing:.25em!important;text-transform:uppercase!important;
+      }
+      body .lga-shared-hero > .page-heading,
+      body .lga-shared-hero > h1,body .lga-shared-hero > h2{
+        display:block!important;width:100%!important;max-width:100%!important;margin:0 0 6px!important;
+        color:#e58b55!important;font:700 clamp(34px,3.2vw,42px)/1.15 "DM Sans","Noto Sans TC",sans-serif!important;
+        letter-spacing:.02em!important;text-align:left!important;
+      }
+      body .lga-shared-hero > .heading-rule{display:none!important}
+      body .lga-shared-hero > p.page-intro,
+      body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{
+        display:block!important;width:35em!important;max-width:100%!important;margin:0 0 4px!important;
+        color:#f5f4f1!important;font:400 16px/1.55 "Noto Sans TC",sans-serif!important;
+        text-align:left!important;text-indent:0!important;
+      }
+      body .lga-shared-hero > .archive-lead{margin:0 0 4px!important}
+      body .lga-shared-hero > .archive-summary-stats{margin:8px 0 0!important;text-align:left!important}
+      body .lga-shared-hero .archive-summary-stat strong,body .lga-shared-hero .stat strong{color:#f5f4f1!important}
+      body .lga-shared-hero .archive-summary-stat span,body .lga-shared-hero .stat span{color:#8fa4b5!important}
+      @media(max-width:760px){
+        body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
+        body .lga-shared-hero::before{
+          background:linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.72) 52%,rgba(5,5,5,.28) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
+        }
+        body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
+        body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
+      }
       }`;
     document.head.appendChild(style);
   }
