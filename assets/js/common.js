@@ -366,7 +366,7 @@
       @media(max-width:480px){
         .lga-shared-hero{padding:23px 18px!important}
         .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{font-size:29px!important}
-      };
+      }`;
     document.head.appendChild(style);
   }
 
