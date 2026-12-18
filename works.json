@@ -4648,5 +4648,61 @@
     "image": "https://iling.com.tw/ueditor/php/upload/image/20201028/1603870233287328.jpg",
     "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-program-ySwSAS1J3t8",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "nikita.hsu",
+      "clara62555",
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=ySwSAS1J3t8",
+    "sources": [
+      "https://www.youtube.com/watch?v=ySwSAS1J3t8"
+    ],
+    "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱、發布日期及成員姓名拼寫待核對。",
+    "creditStatus": "使用者標註：舒子晨、克拉拉、Zoey。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-program-MOwFDM3KtZo",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "acat0324",
+      "zoeycho_",
+      "clara62555"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=MOwFDM3KtZo",
+    "sources": [
+      "https://www.youtube.com/watch?v=MOwFDM3KtZo"
+    ],
+    "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱及發布日期待核對。",
+    "creditStatus": "使用者標註：夏芝、Zoey、克啦啦。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-program-nosB1nqZDs4",
+    "title": "節目影片（標題待核對）",
+    "memberIds": [
+      "zoeycho_",
+      "ivankahua"
+    ],
+    "type": "program",
+    "category": "節目",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=nosB1nqZDs4",
+    "sources": [
+      "https://www.youtube.com/watch?v=nosB1nqZDs4"
+    ],
+    "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱及發布日期待核對。",
+    "creditStatus": "使用者標註：Zoey、Ivanka。",
+    "updatedAt": "2026-12-19"
   }
 ]
