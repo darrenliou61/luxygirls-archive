@@ -77,7 +77,7 @@
       /* Group page: number followed by a two-line English label, vertically centered. */
       body.archive-group-page .lga-shared-hero > .archive-summary-stats{
         display:grid!important;grid-template-columns:max-content max-content max-content!important;
-        align-items:center!important;justify-content:space-between!important;column-gap:0!important;row-gap:0!important;width:100%!important;
+        align-items:center!important;justify-content:start!important;column-gap:12px!important;row-gap:0!important;width:100%!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat{
         display:flex!important;flex:initial!important;flex-direction:row!important;
@@ -104,7 +104,7 @@
         /* Mobile group metrics use the same inline number + two-line label layout. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
           display:grid!important;grid-template-columns:max-content max-content max-content!important;
-          align-items:center!important;justify-content:space-between!important;column-gap:0!important;row-gap:0!important;width:100%!important;
+          align-items:center!important;justify-content:start!important;column-gap:6px!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex-direction:row!important;align-items:center!important;
