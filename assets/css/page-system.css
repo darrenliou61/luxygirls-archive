@@ -805,3 +805,42 @@ body.archive-member-page .content-section + .content-section{
     padding:12px 10px!important;
   }
 }
+
+/* MEMBERS HERO STATS — keep each English label on the same line as its number. */
+body.archive-members-page .archive-summary-stats{
+  display:flex!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:clamp(14px,3vw,30px)!important;
+  width:100%!important;
+  min-width:0!important;
+}
+body.archive-members-page .archive-summary-stat{
+  display:flex!important;
+  flex:0 1 auto!important;
+  flex-direction:row!important;
+  align-items:baseline!important;
+  gap:8px!important;
+  min-width:0!important;
+  white-space:nowrap!important;
+}
+body.archive-members-page .archive-summary-stat strong{
+  display:inline-block!important;
+  flex:0 0 auto!important;
+  margin:0!important;
+  white-space:nowrap!important;
+}
+body.archive-members-page .archive-summary-stat span{
+  display:inline-block!important;
+  flex:0 1 auto!important;
+  margin:0!important;
+  white-space:nowrap!important;
+  letter-spacing:.13em!important;
+}
+@media(max-width:520px){
+  body.archive-members-page .archive-summary-stats{gap:14px!important}
+  body.archive-members-page .archive-summary-stat{gap:6px!important}
+  body.archive-members-page .archive-summary-stat strong{font-size:28px!important}
+  body.archive-members-page .archive-summary-stat span{font-size:9px!important;letter-spacing:.10em!important}
+}
