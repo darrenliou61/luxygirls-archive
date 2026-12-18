@@ -92,6 +92,20 @@
         text-shadow:0 1px 7px rgba(0,0,0,.45);
       }
       @media(max-width:760px){
+        .archive-intro-block h1,
+        .archive-intro-block h2,
+        .archive-title-panel h1,
+        .archive-title-panel h2,
+        main.media-page > .media-heading h1{
+          font-size:30px!important;
+          line-height:1.25!important;
+        }
+        .archive-intro-block .page-intro,
+        .archive-title-panel .page-intro,
+        .archive-title-panel .archive-intro{
+          font-size:15px!important;
+          line-height:1.8!important;
+        }
         .archive-title-panel,
         .archive-intro-block,
         main.media-page > .media-heading,
@@ -127,7 +141,18 @@
       .archive-title-panel h2,
       main.media-page > .media-heading h1{
         color:#e58b55!important;
+        font-family:"DM Sans","Noto Sans TC",sans-serif!important;
+        font-size:clamp(30px,3vw,38px)!important;
+        font-weight:700!important;
+        line-height:1.2!important;
         text-align:left!important;
+      }
+      .archive-intro-block .page-intro,
+      .archive-title-panel .page-intro,
+      .archive-title-panel .archive-intro{
+        font-family:"Noto Sans TC",sans-serif!important;
+        font-size:16px!important;
+        line-height:1.8!important;
       }
       .archive-intro-block .heading-rule,
       .archive-title-panel .heading-rule,
@@ -168,13 +193,20 @@
     if (landingHero) landingHero.classList.add('archive-title-panel');
   }
 
-  // Use one title-panel treatment where pages have a title and intro pair.
+  // Build the same title-panel structure for archive pages, with an optional eyebrow.
   const archiveMain = document.querySelector('main.archive-page');
-  if (archiveMain) {
-    const first = archiveMain.children[0], second = archiveMain.children[1], third = archiveMain.children[2];
-    if (first && first.classList.contains('eyebrow') && second && second.tagName === 'H1' && third && third.classList.contains('archive-intro')) {
-      const panel = document.createElement('section'); panel.className = 'archive-title-panel';
-      archiveMain.insertBefore(panel, first); panel.append(first, second, third);
+  if (archiveMain && !archiveMain.querySelector(':scope > .archive-title-panel')) {
+    const first = archiveMain.children[0];
+    const hasEyebrow = first && first.classList.contains('eyebrow');
+    const title = hasEyebrow ? archiveMain.children[1] : first;
+    const intro = hasEyebrow ? archiveMain.children[2] : archiveMain.children[1];
+    if (title && title.tagName === 'H1' && intro &&
+        (intro.classList.contains('archive-intro') || intro.classList.contains('page-intro'))) {
+      const panel = document.createElement('section');
+      panel.className = 'archive-title-panel';
+      archiveMain.insertBefore(panel, first);
+      if (hasEyebrow) panel.append(first);
+      panel.append(title, intro);
     }
   }
   document.querySelectorAll('main.page').forEach(function(main) {
