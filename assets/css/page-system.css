@@ -910,3 +910,33 @@ body.archive-members-page .archive-summary-stat span{
   }
 }
 
+
+
+/* =========================================================
+   EDITORIAL SPACING CLEANUP — group history + member profiles
+   Reduce stacked section gaps and remove decorative repeat rules.
+   Keep the timeline axis and meaningful information-card borders.
+   ========================================================= */
+body.archive-group-page .about{padding-top:42px!important;padding-bottom:38px!important;border-bottom:0!important}
+body.archive-group-page .timeline-section{padding-top:38px!important;padding-bottom:48px!important}
+body.archive-group-page .timeline-heading{margin-bottom:24px!important}
+body.archive-group-page .timeline-item{padding-bottom:16px!important;margin-bottom:14px!important;border-bottom:0!important}
+body.archive-group-page .timeline-item:last-child{padding-bottom:0!important;margin-bottom:0!important}
+body.archive-group-page .roster{padding-top:42px!important;padding-bottom:48px!important}
+body.archive-member-page .content-section{padding:30px 0!important;border-top:0!important}
+body.archive-member-page .content-section + .content-section{margin-top:8px!important}
+body.archive-member-page .section-heading{padding-bottom:0!important;margin-bottom:18px!important;border-bottom:0!important}
+body.archive-member-page .facts .fact{border-bottom:0!important}
+body.archive-member-page .experience-list{column-gap:40px!important;row-gap:0!important}
+body.archive-member-page .experience-item{padding:12px 0!important;border-bottom:0!important}
+body.archive-member-page .experience-item .item-sources{margin-top:4px!important}
+@media(max-width:760px){
+ body.archive-group-page .about{padding-top:30px!important;padding-bottom:28px!important}
+ body.archive-group-page .timeline-section{padding-top:30px!important;padding-bottom:38px!important}
+ body.archive-group-page .timeline-heading{margin-bottom:20px!important}
+ body.archive-group-page .timeline-item{padding-bottom:13px!important;margin-bottom:12px!important}
+ body.archive-group-page .roster{padding-top:32px!important;padding-bottom:38px!important}
+ body.archive-member-page .content-section{padding:24px 0!important}
+ body.archive-member-page .section-heading{margin-bottom:14px!important}
+ body.archive-member-page .experience-item{padding:10px 0!important}
+}
