@@ -4704,5 +4704,22 @@
     "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱及發布日期待核對。",
     "creditStatus": "使用者標註：Zoey、Ivanka。",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-nikita-other-xZQDKlOMTaM",
+    "title": "其他作品（標題待核對）",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "other",
+    "category": "其他作品",
+    "date": "",
+    "videoUrl": "https://www.youtube.com/watch?v=xZQDKlOMTaM",
+    "image": "https://img.youtube.com/vi/xZQDKlOMTaM/hqdefault.jpg",
+    "sources": [
+      "https://www.youtube.com/watch?v=xZQDKlOMTaM"
+    ],
+    "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；影片正式標題、內容及發布日期待核對。",
+    "updatedAt": "2026-12-19"
   }
 ]
