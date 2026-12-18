@@ -423,6 +423,63 @@
           width:100%!important;font-size:15px!important;line-height:1.55!important;
         }
       }
+      /* Higher-specificity fixes for pages with legacy page-specific typography. */
+      body.home-page .archive-intro-block.lga-shared-hero{
+        padding:4px 40px 4px 0!important;
+        min-height:0!important;
+        justify-content:flex-start!important;
+        text-align:left!important;
+      }
+      body.home-page .archive-intro-block.lga-shared-hero > .eyebrow{
+        margin:0 0 4px!important;line-height:1.35!important;text-align:left!important;
+      }
+      body.home-page .archive-intro-block.lga-shared-hero > .page-heading{
+        max-width:700px!important;margin:0 0 6px!important;
+        font-size:40px!important;line-height:1.15!important;text-align:left!important;
+      }
+      body.home-page .archive-intro-block.lga-shared-hero > .page-intro{
+        display:block!important;width:35em!important;max-width:100%!important;
+        margin:0 0 4px!important;font-size:16px!important;line-height:1.55!important;
+        text-align:left!important;text-indent:0!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero{
+        padding:4px 40px 4px 0!important;
+        min-height:0!important;
+        justify-content:flex-start!important;
+        text-align:left!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero > .eyebrow{
+        margin:0 0 4px!important;line-height:1.35!important;text-align:left!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero > .page-heading{
+        max-width:700px!important;margin:0 0 6px!important;
+        font-size:40px!important;line-height:1.15!important;text-align:left!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero > .heading-rule{
+        display:none!important;width:0!important;height:0!important;margin:0!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero > .page-intro{
+        display:block!important;width:35em!important;max-width:100%!important;
+        margin:0 0 4px!important;font-size:16px!important;line-height:1.55!important;
+        text-align:left!important;text-indent:0!important;
+      }
+      body.archive-members-page .archive-intro-block.lga-shared-hero > .archive-summary-stats{
+        margin:8px 0 0!important;
+      }
+      @media(max-width:760px){
+        body.home-page .archive-intro-block.lga-shared-hero,
+        body.archive-members-page .archive-intro-block.lga-shared-hero{
+          padding:4px 18px!important;min-height:0!important;
+        }
+        body.home-page .archive-intro-block.lga-shared-hero > .page-heading,
+        body.archive-members-page .archive-intro-block.lga-shared-hero > .page-heading{
+          font-size:32px!important;line-height:1.15!important;
+        }
+        body.home-page .archive-intro-block.lga-shared-hero > .page-intro,
+        body.archive-members-page .archive-intro-block.lga-shared-hero > .page-intro{
+          width:100%!important;font-size:15px!important;line-height:1.55!important;
+        }
+      }
       }`;
     document.head.appendChild(style);
   }
