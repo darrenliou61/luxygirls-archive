@@ -103,7 +103,10 @@
   // Apply the same image treatment to every shared page-introduction frame.
   document.querySelectorAll(
     '.archive-intro-block, .archive-title-panel'
-  ).forEach(addMobileIntroImage);
+  ).forEach(function(target) {
+    // The group-history page does not use the shared mobile intro image.
+    if (page !== 'groups.html') addMobileIntroImage(target);
+  });
 
   const navItems = [
     ['首頁', 'index.html'],
