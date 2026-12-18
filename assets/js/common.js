@@ -74,6 +74,23 @@
       }
       body .lga-shared-hero .archive-summary-stat strong{color:#f5f4f1!important;font:600 clamp(22px,3vw,30px)/1.2 "DM Sans","Noto Sans TC",sans-serif!important}
       body .lga-shared-hero .archive-summary-stat span{color:#8fa4b5!important;font-size:11px!important;letter-spacing:.14em!important}
+      /* Group page: number and its English descriptor stay side by side on desktop too. */
+      body.archive-group-page .lga-shared-hero > .archive-summary-stats{
+        display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+        justify-content:flex-start!important;gap:clamp(20px,3vw,42px)!important;width:100%!important;
+      }
+      body.archive-group-page .lga-shared-hero .archive-summary-stat{
+        display:flex!important;flex:0 0 auto!important;flex-direction:row!important;
+        align-items:center!important;gap:8px!important;min-width:0!important;white-space:nowrap!important;
+      }
+      body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
+        display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
+        line-height:1.2!important;
+      }
+      body.archive-group-page .lga-shared-hero .archive-summary-stat span{
+        display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
+        line-height:1.2!important;letter-spacing:.1em!important;
+      }
       @media(max-width:760px){
         body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
         /* Mobile: restore a full-banner gradient overlay; desktop keeps its original left-to-right fade. */
@@ -89,7 +106,7 @@
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex:0 0 auto!important;flex-direction:row!important;
-          align-items:baseline!important;gap:6px!important;min-width:0!important;white-space:nowrap!important;
+          align-items:center!important;gap:6px!important;min-width:0!important;white-space:nowrap!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
           display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
