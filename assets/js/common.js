@@ -323,6 +323,27 @@
         .archive-title-panel h1,.archive-title-panel h2,.archive-title-panel .page-heading{font-size:29px!important}
       }
 
+      /* Site-wide introduction panels use one consistent 4:1 desktop frame. */
+      .lga-shared-hero{
+        aspect-ratio:4 / 1!important;
+        height:auto!important;
+        min-height:0!important;
+        padding-top:4px!important;
+        padding-bottom:4px!important;
+      }
+      .lga-shared-hero .eyebrow{margin-bottom:4px!important;line-height:1.35!important}
+      .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{
+        margin-bottom:6px!important;line-height:1.15!important;
+      }
+      .lga-shared-hero > .archive-intro,.lga-shared-hero > .page-intro,
+      .lga-shared-hero .archive-intro,.lga-shared-hero .page-intro,.lga-shared-hero .hero-copy{
+        margin-bottom:4px!important;line-height:1.55!important;
+      }
+      .lga-shared-hero .archive-summary-stats{margin-top:8px!important}
+      @media(max-width:760px){
+        .lga-shared-hero{aspect-ratio:auto!important;height:auto!important}
+      }
+
       /* Canonical hero: every page introduction follows the Group / Members layout. */
       .lga-shared-hero{
         display:flex!important;flex-direction:column!important;align-items:flex-start!important;
