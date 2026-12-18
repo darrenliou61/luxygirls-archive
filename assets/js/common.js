@@ -56,7 +56,7 @@
       body .lga-shared-hero > .heading-rule{display:none!important}
       body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{
         display:block!important;width:35em!important;max-width:100%!important;margin:0 0 4px!important;padding:0!important;
-        color:#f5f4f1!important;font:400 16px/1.55 "Noto Sans TC",sans-serif!important;text-align:left!important;text-indent:0!important;
+        color:#f5f4f1!important;font:400 16px/1.95 "Noto Sans TC",sans-serif!important;text-align:left!important;text-indent:0!important;
       }
       body .lga-shared-hero > .archive-lead{margin:0 0 4px!important}
       body .lga-shared-hero > .archive-summary-stats{
