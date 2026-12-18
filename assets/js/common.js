@@ -183,13 +183,38 @@
   navStyle.textContent = `
     .side-nav-group{width:100%;text-align:center}
     /* Sidebar hit area hugs the label, not the full navigation row. */
+    .archive-sidebar .side-nav{
+      display:grid!important;
+      justify-items:center!important;
+      align-content:center!important;
+      row-gap:26px!important;
+    }
     .archive-sidebar .side-nav > a,
     .archive-sidebar .side-nav .side-nav-parent,
     .archive-sidebar .side-nav .side-nav-sub-link{
       display:inline-block!important;
       width:max-content!important;
       max-width:100%!important;
+      min-height:0!important;
+      height:auto!important;
+      margin:0!important;
+      padding:0!important;
+      line-height:1.35!important;
       justify-self:center!important;
+    }
+    .archive-sidebar .side-nav-group{
+      display:grid!important;
+      justify-items:center!important;
+      width:max-content!important;
+      max-width:100%!important;
+      margin:0!important;
+      padding:0!important;
+    }
+    .archive-sidebar .side-nav-submenu{
+      justify-items:center!important;
+      width:max-content!important;
+      max-width:100%!important;
+      margin-top:12px!important;
     }
     .archive-sidebar .side-nav a,
     .archive-sidebar .side-nav a:link,
