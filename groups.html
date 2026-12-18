@@ -94,7 +94,7 @@ body.archive-group-page .official-social a:hover{color:#f2a16e}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-25">
-<link rel="stylesheet" href="assets/css/page-system.css?v=20261218-clean-hero">
+<link rel="stylesheet" href="assets/css/page-system.css?v=20261218-group-hero-standard">
 <style id="group-typography-unified">
 /* Group page typography aligned to the homepage/site type system */
 body.archive-group-page{
@@ -527,7 +527,7 @@ body.archive-group-page .official-social > a{
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 LuxyData.load('./members.json',{expected:'array'}).then(items=>{const active=items.filter(m=>m.status==='現役');document.getElementById('member-count').textContent=active.length;document.getElementById('roster').innerHTML=active.map(m=>'<a class="roster-card" href="./member.html?handle='+encodeURIComponent(m.handle)+'"><span>'+esc(m.display)+'</span><small>↗</small></a>').join('')}).catch(()=>document.getElementById('roster').innerHTML='<p>成員名單暫時無法載入。</p>');
 </script>
-<script src="assets/js/common.js?v=20261218-clean-hero"></script>
+<script src="assets/js/common.js?v=20261218-group-hero-standard"></script>
 </body></html>
 
 
