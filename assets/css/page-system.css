@@ -185,7 +185,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     display:block!important;width:100%!important;min-width:0!important;
     margin:0!important;padding:0!important;text-align:left!important;
     align-self:end!important;justify-self:stretch!important;
-    font:700 clamp(23px,6.4vw,30px)/1.18 "DM Sans","Noto Sans TC",sans-serif!important;
+    font:700 clamp(27px,7.2vw,32px)/1.18 "DM Sans","Noto Sans TC",sans-serif!important;
     letter-spacing:0!important;white-space:normal!important;
   }
   body.home-page .archive-sidebar .brand-subtitle,
@@ -194,7 +194,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     display:block!important;width:100%!important;min-width:0!important;
     margin:4px 0 0!important;padding:0!important;text-align:left!important;
     align-self:start!important;justify-self:stretch!important;
-    font:400 clamp(13px,3.8vw,16px)/1.5 "Noto Sans TC",sans-serif!important;
+    font:400 clamp(16px,4.4vw,19px)/1.5 "Noto Sans TC",sans-serif!important;
     white-space:normal!important;
   }
   body.home-page .archive-sidebar .side-nav,
@@ -225,7 +225,7 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   body.home-page .archive-sidebar,
   body:not(.home-page) .archive-sidebar{grid-template-columns:minmax(0,27%) minmax(0,1fr)!important;gap:0 10px!important;padding-inline:14px!important}
   body.home-page .archive-sidebar .brand-title,
-  body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(21px,6vw,25px)!important}
+  body:not(.home-page) .archive-sidebar .brand-title{font-size:clamp(27px,7vw,30px)!important}
   body.home-page .archive-sidebar .side-nav,
   body:not(.home-page) .archive-sidebar .side-nav{gap:0!important}
   body.home-page .archive-sidebar .side-nav a,
