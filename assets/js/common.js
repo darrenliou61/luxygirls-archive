@@ -97,7 +97,7 @@
         body .lga-shared-hero{aspect-ratio:auto!important;height:auto!important;min-height:0!important;padding:4px 0!important;margin-bottom:24px!important}
         /* Mobile: use one even dark overlay (no gradient); desktop keeps its left-to-right fade. */
         body .lga-shared-hero::before{
-          background:linear-gradient(rgba(5,5,5,.48),rgba(5,5,5,.48)),url("${introBannerUrl}") center/cover no-repeat!important;
+          background:linear-gradient(rgba(5,5,5,.53),rgba(5,5,5,.53)),url("${introBannerUrl}") center/cover no-repeat!important;
         }
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
