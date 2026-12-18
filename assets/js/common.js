@@ -25,7 +25,7 @@
 
   const page = window.location.pathname.split('/').pop() || 'index.html';
 
-  // Shared page-introduction banner. The same background is used on desktop and mobile.
+  // Shared editorial hero banner: fixed visual frame with readable left-side copy.
   const introBannerUrl = 'assets/images/luxygirls-header-banner.png';
   if (!document.getElementById('lga-intro-banner-style')) {
     const style = document.createElement('style');
@@ -37,28 +37,17 @@
       body.home-page .main-inner > header{
         position:relative!important;
         isolation:isolate!important;
-        box-sizing:border-box!important;
-        min-height:210px!important;
-        padding:34px 36px!important;
-        margin-bottom:34px!important;
-      }
-      body.home-page .main-inner > header{
         display:flex!important;
         flex-direction:column!important;
         justify-content:center!important;
-        min-height:220px!important;
-        padding:32px 36px!important;
-        margin-bottom:30px!important;
-      }
-      @media(max-width:760px){
-        .archive-title-panel,
-        .archive-intro-block,
-        main.media-page > .media-heading,
-        body.home-page .main-inner > header{
-          min-height:190px!important;
-          padding:25px 22px!important;
-          margin-bottom:26px!important;
-        }
+        align-items:flex-start!important;
+        box-sizing:border-box!important;
+        width:100%!important;
+        min-height:240px!important;
+        padding:34px 38px!important;
+        margin:0 auto 34px!important;
+        overflow:hidden!important;
+        background:transparent!important;
       }
       .archive-title-panel::before,
       .archive-intro-block::before,
@@ -70,17 +59,65 @@
         z-index:-1;
         pointer-events:none;
         background:
-          linear-gradient(90deg,rgba(5,5,5,.82) 0%,rgba(5,5,5,.62) 58%,rgba(5,5,5,.42) 100%),
+          linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),
           url("${introBannerUrl}") center/cover no-repeat;
       }
+      body.home-page .main-inner > header .page-heading,
+      body.home-page .main-inner > header .heading-rule,
+      body.home-page .main-inner > header .page-intro,
+      .archive-title-panel > *,
+      .archive-intro-block > *,
+      main.media-page > .media-heading > *{
+        position:relative!important;
+        z-index:1!important;
+      }
+      body.home-page .main-inner > header .page-heading,
+      .archive-title-panel h1,
+      .archive-intro-block .page-heading{
+        max-width:560px!important;
+        margin:0 0 7px!important;
+        text-align:left!important;
+        text-shadow:0 1px 8px rgba(0,0,0,.35);
+      }
+      body.home-page .main-inner > header .heading-rule{
+        margin:7px 0 14px!important;
+      }
+      body.home-page .main-inner > header .page-intro,
+      .archive-title-panel > .archive-intro,
+      .archive-title-panel > .page-intro,
+      .archive-intro-block .page-intro{
+        max-width:560px!important;
+        margin:0!important;
+        text-align:left!important;
+        text-shadow:0 1px 7px rgba(0,0,0,.45);
+      }
       @media(max-width:760px){
+        .archive-title-panel,
+        .archive-intro-block,
+        main.media-page > .media-heading,
+        body.home-page .main-inner > header{
+          min-height:210px!important;
+          padding:25px 22px!important;
+          margin-bottom:26px!important;
+        }
         .archive-title-panel::before,
         .archive-intro-block::before,
         main.media-page > .media-heading::before,
         body.home-page .main-inner > header::before{
           background:
-            linear-gradient(90deg,rgba(5,5,5,.78) 0%,rgba(5,5,5,.60) 100%),
+            linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.72) 52%,rgba(5,5,5,.28) 100%),
             url("${introBannerUrl}") center/cover no-repeat;
+        }
+        body.home-page .main-inner > header .page-heading,
+        .archive-title-panel h1,
+        .archive-intro-block .page-heading{
+          max-width:100%!important;
+        }
+        body.home-page .main-inner > header .page-intro,
+        .archive-title-panel > .archive-intro,
+        .archive-title-panel > .page-intro,
+        .archive-intro-block .page-intro{
+          max-width:100%!important;
         }
       }`;
     document.head.appendChild(style);
