@@ -609,6 +609,72 @@
         body .lga-shared-hero > .page-heading,body .lga-shared-hero > h1,body .lga-shared-hero > h2{font-size:34px!important;line-height:1.3!important}
         body .lga-shared-hero > p.page-intro,body .lga-shared-hero > .archive-intro,body .lga-shared-hero > .hero-copy{width:100%!important;font-size:15px!important;line-height:1.9!important}
       }
+
+      /* Alignment override: defeat legacy page-system padding on title panels. */
+      body.home-page main > header.archive-intro-block.lga-shared-hero,
+      body:not(.home-page) main > .archive-title-panel.lga-shared-hero,
+      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero,
+      body:not(.home-page) main > .archive-intro-block.lga-shared-hero{
+        box-sizing:border-box!important;
+        width:100%!important;
+        max-width:var(--lga-content-width,930px)!important;
+        min-height:0!important;
+        height:auto!important;
+        aspect-ratio:4 / 1!important;
+        margin-left:auto!important;
+        margin-right:auto!important;
+        padding-left:0!important;
+        padding-right:0!important;
+        padding-top:4px!important;
+        padding-bottom:4px!important;
+        align-items:flex-start!important;
+        justify-content:flex-start!important;
+        text-align:left!important;
+      }
+      body.home-page main > header.archive-intro-block.lga-shared-hero > *,
+      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > *,
+      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > *,
+      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > *{
+        margin-left:0!important;
+        padding-left:0!important;
+        text-align:left!important;
+      }
+      body.home-page main > header.archive-intro-block.lga-shared-hero > .page-heading,
+      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-heading,
+      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-heading,
+      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-heading{
+        width:100%!important;
+        max-width:100%!important;
+        margin-top:0!important;
+        margin-right:0!important;
+        margin-bottom:6px!important;
+        margin-left:0!important;
+      }
+      body.home-page main > header.archive-intro-block.lga-shared-hero > .page-intro,
+      body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-intro,
+      body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-intro,
+      body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-intro{
+        width:35em!important;
+        max-width:100%!important;
+        margin-left:0!important;
+        padding-left:0!important;
+      }
+      @media(max-width:760px){
+        body.home-page main > header.archive-intro-block.lga-shared-hero,
+        body:not(.home-page) main > .archive-title-panel.lga-shared-hero,
+        body:not(.home-page) main > header.archive-intro-block.lga-shared-hero,
+        body:not(.home-page) main > .archive-intro-block.lga-shared-hero{
+          aspect-ratio:auto!important;
+          min-height:0!important;
+          padding:4px 0!important;
+        }
+        body.home-page main > header.archive-intro-block.lga-shared-hero > .page-intro,
+        body:not(.home-page) main > .archive-title-panel.lga-shared-hero > .page-intro,
+        body:not(.home-page) main > header.archive-intro-block.lga-shared-hero > .page-intro,
+        body:not(.home-page) main > .archive-intro-block.lga-shared-hero > .page-intro{
+          width:100%!important;
+        }
+      }
       }`;
     document.head.appendChild(style);
   }
