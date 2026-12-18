@@ -4546,5 +4546,107 @@
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
     "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+  },
+  {
+    "id": "work-acat0324-iling-1133",
+    "title": "【等待微風】韓系優雅大波浪／輕透自然眼妝",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/my-works-detail.php?id=1133"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20220818/1660818161238679.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-acat0324-iling-1134",
+    "title": "【花開茶迷】韓系優雅盤髮／輕透自然眼妝",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/works/detail/1134#article"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20220818/1660818287509545.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-acat0324-iling-1201",
+    "title": "【藍色荼蘼】浪漫波浪半頭編髮／紅棕魅力眼妝",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/works/detail/1201"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20221110/1668066675626797.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-acat0324-iling-1200",
+    "title": "【黑色美人魚】浪漫編髮／清透底妝",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/works/detail/1200"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20221110/1668066417881767.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-cutewa555-iling-838",
+    "title": "【香格里拉】優雅公主頭／花瓣染唇妝",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/works/detail/838"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20201028/1603870377481074.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-cutewa555-iling-837",
+    "title": "【夢幻之心】日系雙丸子頭／可愛減齡妝",
+    "memberIds": [
+      "cutewa555"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "publisher": "iLing",
+    "date": "",
+    "sources": [
+      "https://iling.com.tw/works/detail/837"
+    ],
+    "image": "https://iling.com.tw/ueditor/php/upload/image/20201028/1603870233287328.jpg",
+    "verificationStatus": "作品名稱、來源頻道、作品連結及封面依使用者提供資料收錄；未提供發布日期，保留空白。",
+    "updatedAt": "2026-12-19"
   }
 ]
