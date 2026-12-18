@@ -273,7 +273,8 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
   }
   body.home-page .archive-sidebar .side-nav,
   body:not(.home-page) .archive-sidebar .side-nav{
-    display:grid!important;grid-template-columns:1fr!important;gap:0!important;
+    display:grid!important;grid-template-columns:1fr!important;
+    row-gap:26px!important;column-gap:0!important;
     width:100%!important;margin:auto 0!important;padding:0!important;
   }
   /* Navigation hit area must wrap the label only, not the full row. */
