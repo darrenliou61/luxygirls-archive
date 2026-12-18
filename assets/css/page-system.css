@@ -940,3 +940,83 @@ body.archive-member-page .experience-item .item-sources{margin-top:4px!important
  body.archive-member-page .section-heading{margin-bottom:14px!important}
  body.archive-member-page .experience-item{padding:10px 0!important}
 }
+
+
+/* =========================================================
+   EDITORIAL SPACING SYSTEM — PASS 02
+   Separate spacing rhythm for homepage, group history and member profiles.
+   Keep typography, imagery, content and essential card/timeline structure.
+   ========================================================= */
+
+/* A — Homepage: shorten the vertical rhythm between the six archive entries. */
+body.home-page .page-intro{margin-bottom:18px}
+body.home-page .collection-item{padding:22px 0 24px}
+body.home-page .collection-copy h2{margin:0 0 3px}
+body.home-page .collection-copy .date{margin-bottom:6px}
+body.home-page .collection-copy .more{margin-top:8px}
+body.home-page .main-footer{margin-top:12px;padding-top:14px}
+@media(max-width:760px){
+  body.home-page .page-intro{margin-bottom:16px}
+  body.home-page .collection-item{padding:18px 0 20px}
+  body.home-page .collection-copy .more{margin-top:7px}
+}
+
+/* A — Group history: reduce the gap after the stats and between major sections. */
+body.archive-group-page .archive-intro-block{margin-bottom:22px!important}
+body.archive-group-page .archive-summary-stats{margin-top:20px!important}
+body.archive-group-page .about{
+  padding-top:22px!important;
+  padding-bottom:18px!important;
+  border-bottom:0!important;
+}
+body.archive-group-page .timeline-section{
+  padding-top:18px!important;
+  padding-bottom:30px!important;
+}
+body.archive-group-page .timeline-heading{margin-bottom:18px!important}
+body.archive-group-page .timeline-item{
+  padding-bottom:12px!important;
+  margin-bottom:8px!important;
+  border-bottom:0!important;
+}
+body.archive-group-page .timeline-item:last-child{padding-bottom:0!important;margin-bottom:0!important}
+body.archive-group-page .roster{padding-top:28px!important;padding-bottom:34px!important}
+@media(max-width:760px){
+  body.archive-group-page .archive-intro-block{margin-bottom:18px!important}
+  body.archive-group-page .archive-summary-stats{margin-top:18px!important}
+  body.archive-group-page .about{padding-top:18px!important;padding-bottom:16px!important}
+  body.archive-group-page .timeline-section{padding-top:16px!important;padding-bottom:24px!important}
+  body.archive-group-page .timeline-heading{margin-bottom:14px!important}
+  body.archive-group-page .timeline-item{padding-bottom:10px!important;margin-bottom:6px!important}
+  body.archive-group-page .roster{padding-top:22px!important;padding-bottom:28px!important}
+}
+
+/* B — Member profiles: tighten signature-to-details and section transitions.
+   Keep portrait frame, information cards and section headings; remove only
+   the repeated horizontal rules and per-record separators. */
+body.archive-member-page .signature{margin:8px 0 20px!important}
+body.archive-member-page .content-section{
+  padding:22px 0 24px!important;
+  border:0!important;
+  margin-top:0!important;
+}
+body.archive-member-page .content-section + .content-section{margin-top:0!important}
+body.archive-member-page .section-heading{
+  padding:0!important;
+  margin:0 0 16px!important;
+  border:0!important;
+}
+body.archive-member-page .facts{margin-top:0!important}
+body.archive-member-page .experience-list{column-gap:32px!important;row-gap:0!important}
+body.archive-member-page .experience-item{
+  padding:9px 0!important;
+  border:0!important;
+  margin:0!important;
+}
+body.archive-member-page .experience-item .item-sources{margin-top:3px!important}
+@media(max-width:760px){
+  body.archive-member-page .signature{margin:6px 0 16px!important}
+  body.archive-member-page .content-section{padding:18px 0 20px!important}
+  body.archive-member-page .section-heading{margin-bottom:12px!important}
+  body.archive-member-page .experience-item{padding:8px 0!important;border:0!important}
+}
