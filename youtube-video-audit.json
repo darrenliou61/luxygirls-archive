@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:05:55.585Z",
+  "generatedAt": "2026-12-18T18:09:45.158Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 304,
-  "uniqueVideoCount": 290,
+  "linkedRecordCount": 306,
+  "uniqueVideoCount": 292,
   "missingVideoCount": 0,
   "records": [
     {
@@ -686,6 +686,94 @@
         "categoryId": "22",
         "duration": "PT51M5S",
         "defaultLanguage": "zh",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-nikita-M4P6j6H71ww",
+      "recordTitle": "Podcast 單集（標題待核對）",
+      "recordType": "guest",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "M4P6j6H71ww",
+      "videoUrl": "https://www.youtube.com/watch?v=M4P6j6H71ww",
+      "youtube": {
+        "title": "#靈犬賴希｜EP31.嫁對人連屎都是愛！舒子晨大談荒謬婚姻日常，揭密女星飯局真相！@Morning_hello",
+        "description": "舒子晨暢聊化身「長照天使」的爆笑歷程！\n並且分享單曲《長照症》的創作秘辛與病房熱舞故事\n節目中她公開與排球教練老公閃婚的關鍵，大讚老公「情緒價值」滿分，甚至在她染諾羅時徒手洗髒褲！\n揭露回歸啦啦隊與演藝圈飯局的真實內幕\n本集不容錯過\n\n靈犬賴希IG https://www.instagram.com/gooddog.x2\n徐凱希IG https://www.instagram.com/cathyshyu/\n徐凱希FB https://www.facebook.com/cathyfans\n小賴IG https://www.instagram.com/sunshineelaii/\n小賴FB https://www.facebook.com/XiaoLaiLaiSUNSHINE\n\nPodcast收聽平台：https://portaly.cc/gooddog\n合作邀約洽詢：gooddog@forward.com.tw\n片頭音樂：Ask Rufus by Audionautix http://audionautix.com/\n(CC BY 4.0) https://creativecommons.org/licenses/by/4.0/",
+        "channelTitle": "靈犬賴希",
+        "channelId": "UCMd-Nwfqj_hE8u9wlkhXWYw",
+        "publishedAt": "2026-11-24T04:00:07Z",
+        "tags": [
+          "靈犬賴希",
+          "小賴",
+          "賴晏駒",
+          "凱希",
+          "徐凱希",
+          "天才衝衝衝",
+          "狼人殺",
+          "綜口味",
+          "Podcast",
+          "命運好好玩",
+          "命理",
+          "娛樂百分百",
+          "民俗",
+          "靈異",
+          "星座",
+          "金牛座",
+          "摩羯座",
+          "討好型人格",
+          "反駁型人格",
+          "MBTI",
+          "算命",
+          "舒子晨",
+          "天秤座",
+          "諾羅病毒",
+          "長照日記",
+          "長照症",
+          "LuxyGirls",
+          "啦啦隊",
+          "大學生了沒",
+          "鐵血公主",
+          "超級模王大道"
+        ],
+        "categoryId": "17",
+        "duration": "PT49M10S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "podcasts.json",
+      "recordId": "podcast-guest-nikita-q7Hf3dKlXjQ",
+      "recordTitle": "Podcast 單集（標題待核對）",
+      "recordType": "guest",
+      "memberIds": [
+        "nikita.hsu"
+      ],
+      "hostIds": [],
+      "videoId": "q7Hf3dKlXjQ",
+      "videoUrl": "https://www.youtube.com/watch?v=q7Hf3dKlXjQ",
+      "youtube": {
+        "title": "EP.55｜被酸「塑膠臉」舒子晨：我會先點開他的大頭貼｜ft.舒子晨   @Morning_hello   ｜黃小米&陳又榕",
+        "description": "舒子晨坦言曾因人生低潮與酸民留言陷入容貌焦慮，如今靠著運動與心靈健身找回自信；更甜喊閃婚主因是老公每天誇讚「老婆你怎麼那麼美」，給足情緒價值！\n此外，更分享化解老公晚歸的誤差值溝通法，老公各種爆笑可愛的舉動，幽默化解婚姻危機！\n-\n⏰每週三晚上8點準時更新\n讓我們陪伴大家輕鬆度過每個小週末\n-\n記得先訂閱追蹤起來👇🏻\nIG @humpdayboost\nYouTube🔍小週末開Pod\n-\n🎧Apple Podcast/Spotify/KKBOX同步更新中🎧\n*未經同意請勿轉載\n\n本集由《午秋映像》團隊製作播出",
+        "channelTitle": "小週末開Pod",
+        "channelId": "UCBP23cWI2oBphacBEBMPBBA",
+        "publishedAt": "2026-09-02T12:00:29Z",
+        "tags": [
+          "小週末開Pod",
+          "黃小米",
+          "陳又榕",
+          "Podcast",
+          "舒子晨",
+          "愛情",
+          "醫美"
+        ],
+        "categoryId": "22",
+        "duration": "PT36M6S",
+        "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
     },
