@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:58:49.117Z",
+  "generatedAt": "2026-12-18T18:01:35.690Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 299,
-  "uniqueVideoCount": 285,
+  "linkedRecordCount": 302,
+  "uniqueVideoCount": 288,
   "missingVideoCount": 0,
   "records": [
     {
@@ -7050,6 +7050,117 @@
     },
     {
       "sourceFile": "works.json",
+      "recordId": "work-program-MOwFDM3KtZo",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "acat0324",
+        "zoeycho_",
+        "clara62555"
+      ],
+      "hostIds": [],
+      "videoId": "MOwFDM3KtZo",
+      "videoUrl": "https://www.youtube.com/watch?v=MOwFDM3KtZo",
+      "youtube": {
+        "title": "【完整版】時下最流行的舞步 就是要這樣跳才叫帥!｜2023.03.23 裴頡、連穎、席子淇、夏芝、Zoey、克啦啦、劉新民、陳水豐、唐立杰、許凱皓、張灝、金陽、何美 @我愛小明星大跟班",
+        "description": "主持人：吳宗憲、鹿希派、羽葤\n評審來賓：藍波、AMAY\n藝人來賓：HUR（裴頡、連穎、席子淇）、Luxy Girl（夏芝、Zoey、克啦啦）、土星（劉新民、陳水豐、唐立杰）、許凱皓+張灝+金陽、何美+舒子晨、艾融+倪暄\n\n#小明星大跟班 #吳宗憲 #sandy\n● 電視播出／週一至週五 晚間10點 中天綜合台CH36頻道\n● 影音平台／凌晨0100準時放送 \n▶訂閱YT《小明星大跟班》https://reurl.cc/R1pgW9\n▶按讚FB《小明星大跟班》https://www.facebook.com/SandyandJackyShow\n▶追蹤IG《小明星大跟班》https://www.instagram.com/sandyandjackyshow/\n❤️ 加入會員可享有專屬徽章及貼圖 https://reurl.cc/x0y2p5 ❤️\n\n📢📢📢百萬粉絲站出來，全球華人一起來！\n請加入《中天新聞志工隊》報名推廣下載中天新聞網APP👉https://bit.ly/3lW3xD9\n\n⭐️中天文創【KEEP GOING】專區👉https://bit.ly/3HZIf0p，輸入代碼即可享優惠⭐️\n【中天嚴選】水神微酸性電解次氯酸水生成機--http://bit.ly/3I105Ny\n【中天嚴選】澎湖福朋喜來登海皇干貝XO醬--http://bit.ly/3HRCmPX\n【中天嚴選】夢夢水舒壓飲品--http://bit.ly/3rMLos1\n【中天嚴選】海皇頂級冷壓初榨麻油薑--http://bit.ly/AR272i\n\n💫請關注中天TikTok/抖音💫\n中天新聞          https://www.tiktok.com/@ctinews\n中天新聞速報  https://www.tiktok.com/@ctinews_express\n必POTV            https://www.tiktok.com/@cti_bepotv\n健康我+1          https://www.tiktok.com/@ctihealthyme\n\n✨中天數位媒體【24小時新聞直播】https://youtu.be/_QbRXRnHMVY✨\n💵線上贊助中天👉https://bit.ly/ctidonate (綠界金流/可用信用卡、ATM)\n💵直接贊助中天👉彰化銀行台北分行:009-5012帳號:50128688988600戶名:中天電視股份有限公司 \n🏧ATM：CHANG HWA COMMERCIAL BANK TAIPEI BRANCH(CCBCTWTP501) \n🏦A/C NO:50128688988600 A/C NAME:CTI TELEVISION INCORPORATION\n\n⚠️未經著作權人事先書面同意，勿將內容用於商業性質之分享、連結。 \n⚠️如有任何營業使用，必須事先取得書面同意。",
+        "channelTitle": "我愛小明星大跟班",
+        "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+        "publishedAt": "2023-03-23T17:00:19Z",
+        "tags": [
+          "吳宗憲",
+          "吳姍儒",
+          "小明星大跟班",
+          "Sandy",
+          "Jacky wu",
+          "憲哥",
+          "中天綜合台",
+          "CH36",
+          "中天電視台",
+          "我愛小明星大跟班",
+          "Super Entourage",
+          "Super Fellowers",
+          "variety show",
+          "entertainment program",
+          "ミュージック",
+          "バラエティ番組",
+          "娯楽番組",
+          "entertainment shows",
+          "entertainment",
+          "talk show",
+          "버라이어티 쇼",
+          "台湾综艺",
+          "台湾电视台综艺",
+          "吴宗宪",
+          "吴姍儒",
+          "xiao ming xing da gen ban",
+          "台灣",
+          "綜藝",
+          "中天",
+          "談話性",
+          "節目",
+          "接棒康熙來了",
+          "好笑",
+          "funny",
+          "Taiwan",
+          "藝人",
+          "娛樂",
+          "2016",
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "父女檔",
+          "最新一集",
+          "美食",
+          "星座",
+          "表演",
+          "訪問"
+        ],
+        "categoryId": "24",
+        "duration": "PT45M45S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-nosB1nqZDs4",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "zoeycho_",
+        "ivankahua"
+      ],
+      "hostIds": [],
+      "videoId": "nosB1nqZDs4",
+      "videoUrl": "https://www.youtube.com/watch?v=nosB1nqZDs4",
+      "youtube": {
+        "title": "20240723百變智多星-攻城獅慕獅女孩 V.S LuxyGirls (JOY 張愛 璇璇 舒子晨 ZOEY Ivanka)",
+        "description": "本集來賓：\nJOY、張愛、璇璇、舒子晨、ZOEY、Ivanka\n\n訂閱、關注百變智多星，才不會錯過更多精彩的內容喔!\n\n📌Facebook臉書：https://www.facebook.com/profile.php?id=61553159374301&mibextid=LQQJ4d\n📌Instagram：https://www.instagram.com/100changestar?igsh=MWRtc202bW5idHE5Yw==",
+        "channelTitle": "百變智多星",
+        "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+        "publishedAt": "2024-07-23T14:00:26Z",
+        "tags": [
+          "百變智多星",
+          "台灣孔劉",
+          "梁赫群",
+          "葉欣眉",
+          "JOY",
+          "張愛",
+          "璇璇",
+          "舒子晨",
+          "ZOEY",
+          "Ivanka"
+        ],
+        "categoryId": "23",
+        "duration": "PT48M1S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
       "recordId": "work-program-O3pp8UhyASQ",
       "recordTitle": "節目影片（標題待核對）",
       "recordType": "program",
@@ -7285,6 +7396,35 @@
         "tags": [],
         "categoryId": "24",
         "duration": "PT16M19S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-program-ySwSAS1J3t8",
+      "recordTitle": "節目影片（標題待核對）",
+      "recordType": "program",
+      "memberIds": [
+        "nikita.hsu",
+        "clara62555",
+        "zoeycho_"
+      ],
+      "hostIds": [],
+      "videoId": "ySwSAS1J3t8",
+      "videoUrl": "https://www.youtube.com/watch?v=ySwSAS1J3t8",
+      "youtube": {
+        "title": "當Luxy Girls遇上不適合加油的時機？｜feat.@LUXYGIRLSTAIWANofficial  舒子晨、克拉拉、Zeoy、吳思偉、吳胤頡、詹淨｜《怪客臨門》第2季EP08",
+        "description": "加油好嗎？人氣啦啦隊「Luxy Girls」驚喜現身，還有一位隱藏成員初登場！女孩們帶來模仿秀、歌唱與趣味才藝，點燃全場熱情！「Luxy Girls」的應援女孩們，遇上各種意想不到的荒誕場景，加油？還是不加油？敬請鎖定《怪客臨門》！\n\n🔍客家電視官方網站：https://www.hakkatv.org.tw/\n🔍客家電視YT頻道：https://www.youtube.com/@hakkatv\n🔍客家電視臉書粉專：https://www.facebook.com/hakkatv\n\n#宋明翰 #舒子晨 #克拉拉 #Zeoy #吳思偉 #吳胤頡 #詹淨\n#LUXYGIRLS #啦啦隊 #喜劇 #talkshow #comedy #standup\n#hakka\n#怪客臨門 #客家電視 #hakkatv \n00:00 精彩預告\n01:08 Luxy girls登場？\n05:38 Luxy girls來襲！\n08:00 Luxy girls才藝秀\n09:51 節奏感大PK\n14:55 熱舞time！\n16:03 不適合的加油時機？\n18:30 Luxy girls現場教學…？",
+        "channelTitle": "客家電視 HakkaTV",
+        "channelId": "UCyGUGDvCeXapYlu8FYZHFag",
+        "publishedAt": "2024-12-15T13:00:06Z",
+        "tags": [
+          "客家電視",
+          "HakkaTV"
+        ],
+        "categoryId": "24",
+        "duration": "PT22M26S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
