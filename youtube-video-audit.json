@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:16:11.296Z",
+  "generatedAt": "2026-12-18T11:54:01.023Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [
     "works.json",
@@ -11,8 +11,8 @@
     "media.json",
     "podcasts.json"
   ],
-  "linkedRecordCount": 288,
-  "uniqueVideoCount": 274,
+  "linkedRecordCount": 289,
+  "uniqueVideoCount": 275,
   "missingVideoCount": 0,
   "records": [
     {
@@ -7804,6 +7804,57 @@
         "tags": [],
         "categoryId": "24",
         "duration": "PT4M17S",
+        "defaultLanguage": "zh-Hant",
+        "liveBroadcastContent": "none"
+      }
+    },
+    {
+      "sourceFile": "works.json",
+      "recordId": "work-shirley-mv-pvvxaovpnno",
+      "recordTitle": "MV（作品名稱待補）",
+      "recordType": "mv",
+      "memberIds": [
+        "shirley_01_12"
+      ],
+      "hostIds": [],
+      "videoId": "PVvXaOVpnno",
+      "videoUrl": "https://www.youtube.com/watch?v=PVvXaOVpnno",
+      "youtube": {
+        "title": "積極太陽│ WACKYBOYS  ft. Asiaboy 禁藥王 & Lizi 栗子",
+        "description": "#Asiaboy禁藥王 #Lizi栗子 \n#WACKYBOYS \n《積極太陽》串流平台收聽🎧https://rock-mobile.lnk.to/GGTai-Yang\n\n演唱 Singer｜Asiaboy 禁藥王 / Lizi 栗子 / 酷炫 / 孫生 / 蕾菈\n詞 Lyrics｜Asiaboy 禁藥王 / Lizi 栗子 / 酷炫 / 孫生 / 蕾菈\n曲 Composed｜Asiaboy 禁藥王 / Lizi 栗子 / W. Lin\n製作人 Producer｜W. Lin @奇洱文創\n編曲 Beats｜W. Lin \n錄音師 Recording Engineer｜柯嘉森 Sen Ko\n錄音室 Recording Studio｜強力錄音室 Mega Force Studio\n混音師 Mixing Engineer｜Wayson.H @奇洱文創\n母帶後期 Mastering｜Wayson.H @尾聲母帶工作室\n\n導演 Director｜鄔鶴宏 Wuhe.r\n副導 Assistant Director｜郭子瑛 Anna Kuo\n製片 Producer｜張丁文 Ding-Wen Jang\n執行製片 Line Producer｜胡瑋中 Nio Hu\n製片助理 Producer Assistant｜施承緯 Mark Shi / 林瑋哲 Kerry\n攝影 D.O.P｜孤單山姆 Sam Lonely\n攝影組 Camera Crew｜王奕儒Yi Ru Wang / 林昭汝 Blue\n燈光 Gaffer｜河馬宋 Hippo Sung / 李官彥 Guan Yan Li\n美術 Art Director｜盧宜吟 Lulu\n造型 Stylist ｜王依潔 Koimi Wang / 張雯甯 Wendy Chang / 任哲億 Katrina\n剪輯 Editor｜鄔鶴宏 Wuhe.r / 長江 Chiang Yu\n調光 Colorist｜丸子 Chloe Yu\n\n出品｜有感覺娛樂有限公司\n特別感謝｜淡水行忠堂武聖廟 / 彰化鹿港獅公館工坊\n舞獅演員｜泰羽/冠融\n\n有感覺娛樂藝人經紀｜Julia / 東東\n奇洱文創藝人經紀｜沈蔓妮 Vivi\nLizi 栗子髮型造型｜Berkey\n\nAsiaboy & Lizi Instagram: @asiaboy_lizi_official\n奇洱文創 Instagram: @chill.ent.tw\n\n歌詞\n \nHook：\n我們態度 全都積極太陽\nYT  為了夢想\n從沒道義  為了抱著你睡\n愛的抱抱  我抱整隊\n\n—————————————\n\nAsiaboy：\n要我改變  除非當著我面 \n酸民留言 留了幾遍 \n對天發誓 乾你的妹妹 \n和你的姐姐而且免費 \n\n我沒有頂樓違建\n雙腿濕了到了極點\n我只想脱你的衣服\n用你的內褲給你小費\n\nSup mami? What’s poppin?\n年輕人  愛畫大餅\n我們曉得從零到一 \n都太屌了  不用道理\n辣妹 Okay 快過來 我這邊\n沒有說過二創對\n但花錢都比三創貴\n\n—————————————\n\nHook：\n我們態度 全都積極太陽\nYT  為了夢想\n從沒道義  為了抱著你睡\n愛的抱抱  我抱整隊\n\n—————————————\n\nLizi：\n積極太陽  上班衣服白T\n好累阿姨我不想努力\n真的太硬  太常不能專心\n腦袋黃的沒錢又得綜藝\n\n沒有辦法  不真實的耍\n用點腦袋  YAY才能去爽\n\n為了內內  我要去做YT\n小哥哥栗子才會最愛妳\n\n突然變得 Rich 每餐給我請\n花錢找人陪的生活不容易\n生活變不同  女人是興趣\n回我家裡面  看個 Netflix \n\n看到我要相信  做得到的是命 \n誰想要不分你  Ah栗子公車你的夢  b**ch\n\n—————————————\n\n蕾菈：\n去整晚 Get high\nAre you free tonight  外帶\n積極到太發大  奶整大\nI’m Lyla (I’m Lyla)\n剛塞在路上  積極太陽  喔太陽\n我是不是你愛的模樣  哎唷發浪  I’m Lyla\n\n—————————————\n\n酷炫：\n\n那些臭鮑  想找長飯票\n衣服脫掉  蹲下夾懶覺\n酷又炫是我  知不知道\n反骨 CEO 的車門最屌\n\n很肛  耍ㄎㄧㄤ的\n不要別的  只要 Dollar \n最屌的門  看我開車\n大義滅親  別耍肛了\n\n積極的太陽  像神話的宙斯 \n跟我很像  都蟲蟲 Dope\n基因太優良  像培根很醜\n長大要像我才能夠當 Boss\n\n猴分手後  被我在酒店遇到了  賓狗 \n就點你台  不給愛\n嗑新台幣  拜金愛\n\n人臉辨識  我懂你的意思  找房間開\n婊子聽話我都愛\n去痘痘那邊嗨\n❤️追蹤我們IG►►wackyboys520 ❤️\n==================================\n【工作拍攝聯絡信箱/kevin0204660@gmail.com】",
+        "channelTitle": "WACKYBOYS 反骨男孩",
+        "channelId": "UCEfetJrzg6OcXWWuX8uhdhw",
+        "publishedAt": "2021-05-13T13:00:17Z",
+        "tags": [
+          "WACKYBOYS",
+          "莊酷炫",
+          "WACKYBOYS反骨男孩",
+          "創意",
+          "拍片",
+          "酷炫",
+          "KUSO",
+          "反骨",
+          "wackyboys",
+          "酷炫老師",
+          "孫生",
+          "少安",
+          "蕾菈",
+          "我被開除了",
+          "流行",
+          "喜劇",
+          "開箱",
+          "iphone",
+          "vlog",
+          "旅行",
+          "生活",
+          "語謙",
+          "本本",
+          "瑞絲",
+          "joeman",
+          "整人"
+        ],
+        "categoryId": "10",
+        "duration": "PT4M11S",
         "defaultLanguage": "zh-Hant",
         "liveBroadcastContent": "none"
       }
