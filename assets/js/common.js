@@ -37,6 +37,28 @@
       body.home-page .main-inner > header{
         position:relative!important;
         isolation:isolate!important;
+        box-sizing:border-box!important;
+        min-height:210px!important;
+        padding:34px 36px!important;
+        margin-bottom:34px!important;
+      }
+      body.home-page .main-inner > header{
+        display:flex!important;
+        flex-direction:column!important;
+        justify-content:center!important;
+        min-height:220px!important;
+        padding:32px 36px!important;
+        margin-bottom:30px!important;
+      }
+      @media(max-width:760px){
+        .archive-title-panel,
+        .archive-intro-block,
+        main.media-page > .media-heading,
+        body.home-page .main-inner > header{
+          min-height:190px!important;
+          padding:25px 22px!important;
+          margin-bottom:26px!important;
+        }
       }
       .archive-title-panel::before,
       .archive-intro-block::before,
