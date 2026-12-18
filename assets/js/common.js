@@ -182,6 +182,15 @@
   const navStyle = document.createElement('style');
   navStyle.textContent = `
     .side-nav-group{width:100%;text-align:center}
+    /* Sidebar hit area hugs the label, not the full navigation row. */
+    .archive-sidebar .side-nav > a,
+    .archive-sidebar .side-nav .side-nav-parent,
+    .archive-sidebar .side-nav .side-nav-sub-link{
+      display:inline-block!important;
+      width:max-content!important;
+      max-width:100%!important;
+      justify-self:center!important;
+    }
     .archive-sidebar .side-nav a,
     .archive-sidebar .side-nav a:link,
     .archive-sidebar .side-nav a:visited,
