@@ -89,7 +89,7 @@
         line-height:1.2!important;
       }
       body.archive-group-page .lga-shared-hero .archive-summary-stat span{
-        display:block!important;flex:0 1 76px!important;width:76px!important;max-width:76px!important;
+        display:block!important;flex:0 0 64px!important;width:64px!important;max-width:64px!important;
         white-space:normal!important;overflow-wrap:normal!important;line-height:1.2!important;
         letter-spacing:.1em!important;text-align:left!important;
       }
@@ -115,7 +115,7 @@
           font-size:clamp(15px,4.2vw,22px)!important;line-height:1.2!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat span{
-          display:block!important;flex:0 1 68px!important;width:68px!important;max-width:68px!important;
+          display:block!important;flex:0 0 48px!important;width:48px!important;max-width:48px!important;
           white-space:normal!important;font-size:clamp(7px,1.9vw,9px)!important;
           line-height:1.25!important;letter-spacing:.05em!important;text-align:left!important;
         }
