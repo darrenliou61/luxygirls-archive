@@ -153,6 +153,41 @@ html,body{background:#050505!important;color:#f3f1ee!important}
 }
 
 .side-nav-group{width:100%;text-align:center}.side-nav-submenu{display:grid;grid-template-columns:1fr;max-height:none;opacity:1;overflow:visible;margin:0 0 5px}.side-nav .side-nav-sub-link{font-size:13px!important;padding:7px 8px 9px 22px!important;color:#aaa39c!important;display:block;width:100%;text-align:center}.side-nav .side-nav-sub-link:hover,.side-nav .side-nav-sub-link[aria-current=page]{color:#e58b55!important}@media(max-width:760px){.side-nav .side-nav-sub-link{font-size:12px!important;padding:5px 8px 8px 22px!important}}
+
+/* Homepage desktop typography — scoped here so mobile and inner pages stay unchanged. */
+@media (min-width:761px){
+ body.home-page .page-heading{
+  font-size:clamp(42px,3.4vw,48px)!important;
+  line-height:1.25!important;
+ }
+ body.home-page .page-intro{
+  font-size:19px!important;
+  line-height:2!important;
+  max-width:760px!important;
+  margin-bottom:38px!important;
+ }
+ body.home-page .collection-copy h2{
+  font-size:27px!important;
+  line-height:1.5!important;
+  font-weight:600!important;
+  margin-bottom:7px!important;
+ }
+ body.home-page .collection-copy .date{
+  font-size:16px!important;
+  line-height:1.6!important;
+  margin-bottom:13px!important;
+ }
+ body.home-page .collection-copy p{
+  font-size:18px!important;
+  line-height:2!important;
+ }
+ body.home-page .collection-copy .more{
+  font-size:16px!important;
+  line-height:1.8!important;
+  margin-top:15px!important;
+ }
+}
+
 </style>
 <link rel="stylesheet" href="assets/css/page-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/preview-typography.css?v=20261216-25"></head>
