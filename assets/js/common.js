@@ -115,11 +115,11 @@
         /* Mobile group metrics: restore previous inline layout and spacing, retain updated font sizes. */
         body.archive-group-page .lga-shared-hero > .archive-summary-stats{
           display:grid!important;grid-template-columns:max-content max-content max-content!important;
-          align-items:center!important;justify-content:start!important;column-gap:5px!important;row-gap:0!important;width:100%!important;
+          align-items:center!important;justify-content:start!important;column-gap:12px!important;row-gap:0!important;width:100%!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat{
           display:flex!important;flex-direction:row!important;align-items:center!important;
-          justify-content:flex-start!important;gap:12px!important;min-width:0!important;width:auto!important;white-space:normal!important;
+          justify-content:flex-start!important;gap:5px!important;min-width:0!important;width:auto!important;white-space:normal!important;
         }
         body.archive-group-page .lga-shared-hero .archive-summary-stat strong{
           display:inline-block!important;flex:0 0 auto!important;white-space:nowrap!important;
