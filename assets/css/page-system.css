@@ -1079,3 +1079,22 @@ body.archive-member-page .facts .fact dd{
   }
   body.archive-member-page .facts .fact dt{margin-bottom:6px!important}
 }
+
+
+/* MEMBER PROFILE — match basic-info labels to experience date typography. */
+body.archive-member-page .facts .fact dt{
+  font-size:15px!important;
+  font-weight:600!important;
+  line-height:1.5!important;
+}
+@media(max-width:760px){
+  body.archive-member-page .facts .fact dt{font-size:15px!important}
+}
+
+/* Keep the signature outside the hero border and visually attached to portrait. */
+body.archive-member-page main > .signature{
+  margin-top:-40px!important;
+}
+@media(max-width:760px){
+  body.archive-member-page main > .signature{margin-top:-20px!important}
+}
