@@ -323,85 +323,50 @@
         .archive-title-panel h1,.archive-title-panel h2,.archive-title-panel .page-heading{font-size:29px!important}
       }
 
-      /* Final single source of truth for all seven introduction panels. */
-      body.home-page .archive-intro-block,
-      body.archive-group-page .archive-intro-block,
-      body.archive-members-page .archive-intro-block,
-      body:not(.home-page) .archive-title-panel{
+      /* Canonical hero: every page introduction follows the Group / Members layout. */
+      .lga-shared-hero{
         display:flex!important;flex-direction:column!important;align-items:flex-start!important;
         justify-content:center!important;box-sizing:border-box!important;width:100%!important;
         min-height:320px!important;margin:0 auto 30px!important;padding:38px 40px!important;
         overflow:hidden!important;position:relative!important;isolation:isolate!important;
         background:transparent!important;border:0!important;text-align:left!important;
       }
-      body.home-page .archive-intro-block::before,
-      body.archive-group-page .archive-intro-block::before,
-      body.archive-members-page .archive-intro-block::before,
-      body:not(.home-page) .archive-title-panel::before{
+      .lga-shared-hero::before{
         content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;
         pointer-events:none!important;
         background:linear-gradient(90deg,rgba(5,5,5,.90) 0%,rgba(5,5,5,.78) 34%,rgba(5,5,5,.28) 76%,rgba(5,5,5,.08) 100%),url("${introBannerUrl}") center/cover no-repeat!important;
       }
-      body.home-page .archive-intro-block h1,
-      body.archive-group-page .archive-intro-block h1,
-      body.archive-members-page .archive-intro-block h1,
-      body:not(.home-page) .archive-title-panel h1{
+      .lga-shared-hero > *{position:relative!important;z-index:1!important}
+      .lga-shared-hero .eyebrow{
+        display:block!important;width:100%!important;margin:0 0 14px!important;
+        font:500 11px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
+        letter-spacing:.16em!important;text-align:left!important;
+      }
+      .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{
         width:100%!important;max-width:700px!important;margin:0 0 14px!important;
         color:#e58b55!important;font:700 40px/1.28 "DM Sans","Noto Sans TC",sans-serif!important;
         letter-spacing:0!important;text-align:left!important;
       }
-      body.home-page .archive-intro-block .eyebrow,
-      body.archive-group-page .archive-intro-block .eyebrow,
-      body.archive-members-page .archive-intro-block .eyebrow,
-      body:not(.home-page) .archive-title-panel .eyebrow{
-        width:100%!important;margin:0 0 14px!important;
-        font:500 11px/1.6 "DM Sans","Noto Sans TC",sans-serif!important;
-        letter-spacing:.16em!important;text-align:left!important;
+      .lga-shared-hero .heading-rule{display:none!important;width:0!important;height:0!important;margin:0!important}
+      .lga-shared-hero > .archive-intro,.lga-shared-hero > .page-intro,
+      .lga-shared-hero .archive-intro,.lga-shared-hero .page-intro,.lga-shared-hero .hero-copy{
+        display:block!important;width:35em!important;max-width:100%!important;margin:0 0 10px!important;
+        font:400 16px/1.95 "Noto Sans TC",sans-serif!important;text-align:left!important;
       }
-      body.home-page .archive-intro-block .page-intro,
-      body.archive-group-page .archive-intro-block .page-intro,
-      body.archive-members-page .archive-intro-block .page-intro,
-      body:not(.home-page) .archive-title-panel > .archive-intro,
-      body:not(.home-page) .archive-title-panel > .page-intro{
-        display:block!important;width:40em!important;max-width:100%!important;
-        margin:0 0 10px!important;font:400 16px/1.95 "Noto Sans TC",sans-serif!important;
-        text-align:left!important;
-      }
-      body.home-page .archive-intro-block .heading-rule,
-      body.archive-group-page .archive-intro-block .heading-rule,
-      body.archive-members-page .archive-intro-block .heading-rule,
-      body:not(.home-page) .archive-title-panel .heading-rule{display:none!important}
-      body.home-page .archive-intro-block .archive-summary-stats,
-      body.archive-group-page .archive-intro-block .archive-summary-stats,
-      body.archive-members-page .archive-intro-block .archive-summary-stats,
-      body:not(.home-page) .archive-title-panel .archive-summary-stats{margin-top:24px!important}
+      .lga-shared-hero .archive-lead{margin-bottom:10px!important}
+      .lga-shared-hero .archive-summary-stats{margin-top:24px!important}
       @media(max-width:760px){
-        body.home-page .archive-intro-block,
-        body.archive-group-page .archive-intro-block,
-        body.archive-members-page .archive-intro-block,
-        body:not(.home-page) .archive-title-panel{
-          min-height:0!important;margin-bottom:24px!important;padding:26px 22px!important;
-        }
-        body.home-page .archive-intro-block h1,
-        body.archive-group-page .archive-intro-block h1,
-        body.archive-members-page .archive-intro-block h1,
-        body:not(.home-page) .archive-title-panel h1{
-          font-size:32px!important;line-height:1.3!important;
-        }
-        body.home-page .archive-intro-block .page-intro,
-        body.archive-group-page .archive-intro-block .page-intro,
-        body.archive-members-page .archive-intro-block .page-intro,
-        body:not(.home-page) .archive-title-panel > .archive-intro,
-        body:not(.home-page) .archive-title-panel > .page-intro{
+        .lga-shared-hero{min-height:0!important;margin-bottom:24px!important;padding:26px 22px!important}
+        .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{font-size:32px!important;line-height:1.3!important}
+        .lga-shared-hero > .archive-intro,.lga-shared-hero > .page-intro,
+        .lga-shared-hero .archive-intro,.lga-shared-hero .page-intro,.lga-shared-hero .hero-copy{
           width:100%!important;font-size:15px!important;line-height:1.9!important;
         }
       }
       @media(max-width:480px){
-        body.home-page .archive-intro-block,
-        body.archive-group-page .archive-intro-block,
-        body.archive-members-page .archive-intro-block,
-        body:not(.home-page) .archive-title-panel{padding:23px 18px!important}
-      }`;
+        .lga-shared-hero{padding:23px 18px!important}
+        .lga-shared-hero h1,.lga-shared-hero h2,.lga-shared-hero .page-heading{font-size:29px!important}
+      };
     document.head.appendChild(style);
   }
 
