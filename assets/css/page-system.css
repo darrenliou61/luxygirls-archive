@@ -206,13 +206,19 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     margin:10px 0 0!important;padding:0!important;
     gap:0!important;overflow:visible!important;
   }
-  body.home-page .archive-sidebar .side-nav a,
-  body:not(.home-page) .archive-sidebar .side-nav a{
-    display:flex!important;align-items:center!important;justify-content:center!important;
-    flex:0 0 auto!important;width:auto!important;min-width:0!important;min-height:44px!important;
-    margin:0!important;padding:8px 0!important;
-    font:500 16px/1.5 "Noto Sans TC",sans-serif!important;
-    white-space:nowrap!important;text-align:center!important;
+  body.home-page .archive-sidebar .side-nav > a,
+  body:not(.home-page) .archive-sidebar .side-nav > a,
+  body.home-page .archive-sidebar .side-nav .side-nav-parent,
+  body:not(.home-page) .archive-sidebar .side-nav .side-nav-parent{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    flex:0 0 auto!important;width:max-content!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;margin:0!important;padding:0!important;
+    font:500 16px/1.5 "Noto Sans TC",sans-serif!important;white-space:nowrap!important;text-align:center!important;
+  }
+  body.home-page .archive-sidebar .side-nav-group,
+  body:not(.home-page) .archive-sidebar .side-nav-group{
+    display:grid!important;justify-items:center!important;width:max-content!important;max-width:100%!important;
+    margin:0!important;padding:0!important;
   }
 }
 @media(max-width:390px){
@@ -270,13 +276,35 @@ body.archive-group-page .footer,body.archive-members-page .site-footer,body.arch
     display:grid!important;grid-template-columns:1fr!important;gap:0!important;
     width:100%!important;margin:auto 0!important;padding:0!important;
   }
-  body.home-page .archive-sidebar .side-nav a,
-  body:not(.home-page) .archive-sidebar .side-nav a{
-    display:block!important;width:100%!important;min-height:54.4px!important;
-    margin:0!important;padding:14px 9px!important;
+  /* Navigation hit area must wrap the label only, not the full row. */
+  body.home-page .archive-sidebar .side-nav,
+  body:not(.home-page) .archive-sidebar .side-nav{
+    justify-items:center!important;
+  }
+  body.home-page .archive-sidebar .side-nav > a,
+  body:not(.home-page) .archive-sidebar .side-nav > a,
+  body.home-page .archive-sidebar .side-nav .side-nav-parent,
+  body:not(.home-page) .archive-sidebar .side-nav .side-nav-parent{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    justify-self:center!important;flex:0 0 auto!important;
+    width:max-content!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;
+    margin:0!important;padding:0!important;
     color:#d0ceca!important;text-align:center!important;
     font:400 16.5px/1.6 "Noto Sans TC",sans-serif!important;
-    white-space:normal!important;border:0!important;background:transparent!important;
+    white-space:nowrap!important;border:0!important;background:transparent!important;
+  }
+  body.home-page .archive-sidebar .side-nav-group,
+  body:not(.home-page) .archive-sidebar .side-nav-group{
+    display:grid!important;justify-items:center!important;
+    width:max-content!important;max-width:100%!important;
+    margin:0 auto!important;padding:0!important;
+  }
+  body.home-page .archive-sidebar .side-nav-sub-link,
+  body:not(.home-page) .archive-sidebar .side-nav-sub-link{
+    display:inline-block!important;width:max-content!important;
+    min-height:0!important;height:auto!important;
+    margin:0!important;padding:0!important;
   }
   body.home-page .archive-sidebar .side-nav a:hover,
   body.home-page .archive-sidebar .side-nav a[aria-current="page"],
