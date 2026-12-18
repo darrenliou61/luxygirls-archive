@@ -119,6 +119,35 @@
         .archive-intro-block .page-intro{
           max-width:100%!important;
         }
+      }
+      /* Shared intro typography: orange titles, no decorative rule. */
+      .archive-intro-block h1,
+      .archive-intro-block h2,
+      .archive-title-panel h1,
+      .archive-title-panel h2,
+      main.media-page > .media-heading h1{
+        color:#e58b55!important;
+        text-align:left!important;
+      }
+      .archive-intro-block .heading-rule,
+      .archive-title-panel .heading-rule,
+      main.media-page > .media-heading .heading-rule{
+        display:none!important;
+      }
+      .archive-intro-block .page-heading,
+      .archive-title-panel .page-heading,
+      main.media-page > .media-heading .page-heading{
+        margin:0 0 10px!important;
+      }
+      .archive-intro-block .page-intro,
+      .archive-title-panel .page-intro,
+      .archive-title-panel .archive-intro,
+      main.media-page > .media-heading .page-intro{
+        margin:0!important;
+      }
+      .archive-intro-block .eyebrow,
+      .archive-title-panel .eyebrow{
+        margin-bottom:10px!important;
       }`;
     document.head.appendChild(style);
   }
