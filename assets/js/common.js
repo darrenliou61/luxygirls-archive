@@ -182,6 +182,20 @@
   const navStyle = document.createElement('style');
   navStyle.textContent = `
     .side-nav-group{width:100%;text-align:center}
+    .archive-sidebar .side-nav a,
+    .archive-sidebar .side-nav a:link,
+    .archive-sidebar .side-nav a:visited,
+    .archive-sidebar .side-nav a:hover,
+    .archive-sidebar .side-nav a:focus,
+    .archive-sidebar .side-nav a:focus-visible,
+    .archive-sidebar .side-nav a:active{
+      text-decoration:none!important;
+      text-decoration-line:none!important;
+      text-decoration-color:transparent!important;
+      text-underline-offset:0!important;
+      border-bottom:0!important;
+      box-shadow:none!important;
+    }
     .side-nav-submenu{display:grid;grid-template-columns:1fr;gap:0;max-height:none;opacity:1;overflow:visible;margin:0 0 5px}
     .side-nav .side-nav-sub-link{display:block;width:100%;padding:7px 8px 9px;color:#aaa39c;text-align:center;font-size:13px}
     .side-nav .side-nav-sub-link:hover,.side-nav .side-nav-sub-link[aria-current=page]{color:var(--accent,#e58b55)}
