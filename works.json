@@ -4692,7 +4692,8 @@
     "title": "節目影片（標題待核對）",
     "memberIds": [
       "zoeycho_",
-      "ivankahua"
+      "ivankahua",
+      "nikita.hsu"
     ],
     "type": "program",
     "category": "節目",
@@ -4703,7 +4704,8 @@
     ],
     "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱及發布日期待核對。",
     "creditStatus": "使用者標註：Zoey、Ivanka。",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "programName": "百變智多星"
   },
   {
     "id": "work-nikita-other-xZQDKlOMTaM",
@@ -4721,5 +4723,1195 @@
     ],
     "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；影片正式標題、內容及發布日期待核對。",
     "updatedAt": "2026-12-19"
+  },
+  {
+    "id": "work-nikita-program-Uz1H-dpEnKw",
+    "title": "綜藝玩很大｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=Uz1H-dpEnKw",
+    "image": "https://img.youtube.com/vi/Uz1H-dpEnKw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Uz1H-dpEnKw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-6oHX_HEhBFA",
+    "title": "綜藝玩很大｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=6oHX_HEhBFA",
+    "image": "https://img.youtube.com/vi/6oHX_HEhBFA/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=6oHX_HEhBFA"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-HChJtnRCuvs",
+    "title": "綜藝玩很大｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=HChJtnRCuvs",
+    "image": "https://img.youtube.com/vi/HChJtnRCuvs/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=HChJtnRCuvs"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-MYQR0U-BqWE",
+    "title": "綜藝玩很大｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=MYQR0U-BqWE",
+    "image": "https://img.youtube.com/vi/MYQR0U-BqWE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=MYQR0U-BqWE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-HyFZL7Yb9pQ",
+    "title": "綜藝玩很大｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=HyFZL7Yb9pQ",
+    "image": "https://img.youtube.com/vi/HyFZL7Yb9pQ/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=HyFZL7Yb9pQ"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-bSSQ51DwNE0",
+    "title": "綜藝玩很大｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝玩很大",
+    "videoUrl": "https://www.youtube.com/watch?v=bSSQ51DwNE0",
+    "image": "https://img.youtube.com/vi/bSSQ51DwNE0/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=bSSQ51DwNE0"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-n0ynQEiU-zA",
+    "title": "小明星大跟班｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=n0ynQEiU-zA",
+    "image": "https://img.youtube.com/vi/n0ynQEiU-zA/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=n0ynQEiU-zA"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-OEXsj7FoBfk",
+    "title": "小明星大跟班｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=OEXsj7FoBfk",
+    "image": "https://img.youtube.com/vi/OEXsj7FoBfk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=OEXsj7FoBfk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-mmvDvG_E6nE",
+    "title": "小明星大跟班｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=mmvDvG_E6nE",
+    "image": "https://img.youtube.com/vi/mmvDvG_E6nE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=mmvDvG_E6nE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-p8NofNp4bRg",
+    "title": "小明星大跟班｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=p8NofNp4bRg",
+    "image": "https://img.youtube.com/vi/p8NofNp4bRg/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=p8NofNp4bRg"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Ln6hUjVJwgw",
+    "title": "小明星大跟班｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=Ln6hUjVJwgw",
+    "image": "https://img.youtube.com/vi/Ln6hUjVJwgw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Ln6hUjVJwgw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-aPK6oXUo8dE",
+    "title": "小明星大跟班｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=aPK6oXUo8dE",
+    "image": "https://img.youtube.com/vi/aPK6oXUo8dE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=aPK6oXUo8dE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-rNpWmGQ3CHw",
+    "title": "小明星大跟班｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=rNpWmGQ3CHw",
+    "image": "https://img.youtube.com/vi/rNpWmGQ3CHw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=rNpWmGQ3CHw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program--u934iU6zYk",
+    "title": "小明星大跟班｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=-u934iU6zYk",
+    "image": "https://img.youtube.com/vi/-u934iU6zYk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=-u934iU6zYk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-0mHSZRmumg4",
+    "title": "小明星大跟班｜影片 09",
+    "category": "節目",
+    "type": "program",
+    "programName": "小明星大跟班",
+    "videoUrl": "https://www.youtube.com/watch?v=0mHSZRmumg4",
+    "image": "https://img.youtube.com/vi/0mHSZRmumg4/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=0mHSZRmumg4"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-9NT8N_K76V0",
+    "title": "百變智多星｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=9NT8N_K76V0",
+    "image": "https://img.youtube.com/vi/9NT8N_K76V0/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=9NT8N_K76V0"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-bR9bql6W8gE",
+    "title": "百變智多星｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=bR9bql6W8gE",
+    "image": "https://img.youtube.com/vi/bR9bql6W8gE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=bR9bql6W8gE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-0wAvcR9h0AY",
+    "title": "百變智多星｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=0wAvcR9h0AY",
+    "image": "https://img.youtube.com/vi/0wAvcR9h0AY/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=0wAvcR9h0AY"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Rv0BkBGHuFk",
+    "title": "百變智多星｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=Rv0BkBGHuFk",
+    "image": "https://img.youtube.com/vi/Rv0BkBGHuFk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Rv0BkBGHuFk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-0Dn4v451uHI",
+    "title": "百變智多星｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=0Dn4v451uHI",
+    "image": "https://img.youtube.com/vi/0Dn4v451uHI/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=0Dn4v451uHI"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-OnAOi6jXv5A",
+    "title": "百變智多星｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=OnAOi6jXv5A",
+    "image": "https://img.youtube.com/vi/OnAOi6jXv5A/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=OnAOi6jXv5A"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-YEN_Ky0w2Gk",
+    "title": "百變智多星｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=YEN_Ky0w2Gk",
+    "image": "https://img.youtube.com/vi/YEN_Ky0w2Gk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=YEN_Ky0w2Gk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-r5Fm6E8-4g4",
+    "title": "百變智多星｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "百變智多星",
+    "videoUrl": "https://www.youtube.com/watch?v=r5Fm6E8-4g4",
+    "image": "https://img.youtube.com/vi/r5Fm6E8-4g4/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=r5Fm6E8-4g4"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-T9WC02EpQgU",
+    "title": "小姐不熙娣｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "小姐不熙娣",
+    "videoUrl": "https://www.youtube.com/watch?v=T9WC02EpQgU",
+    "image": "https://img.youtube.com/vi/T9WC02EpQgU/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=T9WC02EpQgU"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-EwN78CKF03g",
+    "title": "小姐不熙娣｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "小姐不熙娣",
+    "videoUrl": "https://www.youtube.com/watch?v=EwN78CKF03g",
+    "image": "https://img.youtube.com/vi/EwN78CKF03g/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=EwN78CKF03g"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-smEHY3ivbwc",
+    "title": "天才衝衝衝｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=smEHY3ivbwc",
+    "image": "https://img.youtube.com/vi/smEHY3ivbwc/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=smEHY3ivbwc"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-wz1WlBL-iVg",
+    "title": "天才衝衝衝｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=wz1WlBL-iVg",
+    "image": "https://img.youtube.com/vi/wz1WlBL-iVg/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=wz1WlBL-iVg"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-jpow8Umszn0",
+    "title": "天才衝衝衝｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=jpow8Umszn0",
+    "image": "https://img.youtube.com/vi/jpow8Umszn0/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=jpow8Umszn0"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-UWvTuUb19Do",
+    "title": "天才衝衝衝｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=UWvTuUb19Do",
+    "image": "https://img.youtube.com/vi/UWvTuUb19Do/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=UWvTuUb19Do"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-fkiGGP2YRog",
+    "title": "天才衝衝衝｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=fkiGGP2YRog",
+    "image": "https://img.youtube.com/vi/fkiGGP2YRog/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=fkiGGP2YRog"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-RpFlVDOlafw",
+    "title": "天才衝衝衝｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=RpFlVDOlafw",
+    "image": "https://img.youtube.com/vi/RpFlVDOlafw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=RpFlVDOlafw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-6Wf7b0q_ujU",
+    "title": "天才衝衝衝｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=6Wf7b0q_ujU",
+    "image": "https://img.youtube.com/vi/6Wf7b0q_ujU/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=6Wf7b0q_ujU"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-sPKRzl3fBh8",
+    "title": "天才衝衝衝｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=sPKRzl3fBh8",
+    "image": "https://img.youtube.com/vi/sPKRzl3fBh8/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=sPKRzl3fBh8"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-guUkxb9L7Rk",
+    "title": "天才衝衝衝｜影片 09",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=guUkxb9L7Rk",
+    "image": "https://img.youtube.com/vi/guUkxb9L7Rk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=guUkxb9L7Rk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-5KsjhPDFZOk",
+    "title": "天才衝衝衝｜影片 10",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=5KsjhPDFZOk",
+    "image": "https://img.youtube.com/vi/5KsjhPDFZOk/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=5KsjhPDFZOk"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Fal7l561_M8",
+    "title": "天才衝衝衝｜影片 11",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=Fal7l561_M8",
+    "image": "https://img.youtube.com/vi/Fal7l561_M8/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Fal7l561_M8"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-jdk3Z-R0xZs",
+    "title": "天才衝衝衝｜影片 12",
+    "category": "節目",
+    "type": "program",
+    "programName": "天才衝衝衝",
+    "videoUrl": "https://www.youtube.com/watch?v=jdk3Z-R0xZs",
+    "image": "https://img.youtube.com/vi/jdk3Z-R0xZs/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=jdk3Z-R0xZs"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-CZe7NPVI_Kw",
+    "title": "綜藝大熱門｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=CZe7NPVI_Kw",
+    "image": "https://img.youtube.com/vi/CZe7NPVI_Kw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=CZe7NPVI_Kw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-yNGYWyJE3CE",
+    "title": "綜藝大熱門｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=yNGYWyJE3CE",
+    "image": "https://img.youtube.com/vi/yNGYWyJE3CE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=yNGYWyJE3CE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-ds4eIZg-_Vc",
+    "title": "綜藝大熱門｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=ds4eIZg-_Vc",
+    "image": "https://img.youtube.com/vi/ds4eIZg-_Vc/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=ds4eIZg-_Vc"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-bWyIX14P42I",
+    "title": "綜藝大熱門｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=bWyIX14P42I",
+    "image": "https://img.youtube.com/vi/bWyIX14P42I/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=bWyIX14P42I"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Xo8s6Rb2UmM",
+    "title": "綜藝大熱門｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=Xo8s6Rb2UmM",
+    "image": "https://img.youtube.com/vi/Xo8s6Rb2UmM/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Xo8s6Rb2UmM"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Xgk_fyQPwSE",
+    "title": "綜藝大熱門｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=Xgk_fyQPwSE",
+    "image": "https://img.youtube.com/vi/Xgk_fyQPwSE/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Xgk_fyQPwSE"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-6XLiZd81u4g",
+    "title": "綜藝大熱門｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=6XLiZd81u4g",
+    "image": "https://img.youtube.com/vi/6XLiZd81u4g/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=6XLiZd81u4g"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-6h2te23mivI",
+    "title": "綜藝大熱門｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=6h2te23mivI",
+    "image": "https://img.youtube.com/vi/6h2te23mivI/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=6h2te23mivI"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program--e0vUmBNekw",
+    "title": "綜藝大熱門｜影片 09",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=-e0vUmBNekw",
+    "image": "https://img.youtube.com/vi/-e0vUmBNekw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=-e0vUmBNekw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-eS18r6wOozs",
+    "title": "綜藝大熱門｜影片 10",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=eS18r6wOozs",
+    "image": "https://img.youtube.com/vi/eS18r6wOozs/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=eS18r6wOozs"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-qPOGcw5NUQI",
+    "title": "綜藝大熱門｜影片 11",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=qPOGcw5NUQI",
+    "image": "https://img.youtube.com/vi/qPOGcw5NUQI/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=qPOGcw5NUQI"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-QNOXxm7Juyc",
+    "title": "綜藝大熱門｜影片 12",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=QNOXxm7Juyc",
+    "image": "https://img.youtube.com/vi/QNOXxm7Juyc/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=QNOXxm7Juyc"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-w630ST4UtMQ",
+    "title": "綜藝大熱門｜影片 13",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=w630ST4UtMQ",
+    "image": "https://img.youtube.com/vi/w630ST4UtMQ/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=w630ST4UtMQ"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-zMLfKVJqN2k",
+    "title": "綜藝大熱門｜影片 14",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=zMLfKVJqN2k",
+    "image": "https://img.youtube.com/vi/zMLfKVJqN2k/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=zMLfKVJqN2k"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-ts6eaYdCUCY",
+    "title": "綜藝大熱門｜影片 15",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=ts6eaYdCUCY",
+    "image": "https://img.youtube.com/vi/ts6eaYdCUCY/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=ts6eaYdCUCY"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-PnyrcLlYKxc",
+    "title": "綜藝大熱門｜影片 16",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大熱門",
+    "videoUrl": "https://www.youtube.com/watch?v=PnyrcLlYKxc",
+    "image": "https://img.youtube.com/vi/PnyrcLlYKxc/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=PnyrcLlYKxc"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-2OfuiQzQl9U",
+    "title": "綜藝大集合｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=2OfuiQzQl9U",
+    "image": "https://img.youtube.com/vi/2OfuiQzQl9U/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=2OfuiQzQl9U"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-3fbQaQiQWTY",
+    "title": "綜藝大集合｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=3fbQaQiQWTY",
+    "image": "https://img.youtube.com/vi/3fbQaQiQWTY/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=3fbQaQiQWTY"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-Q0TrJpQdSy8",
+    "title": "綜藝大集合｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=Q0TrJpQdSy8",
+    "image": "https://img.youtube.com/vi/Q0TrJpQdSy8/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=Q0TrJpQdSy8"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-jTH0MRDsM2c",
+    "title": "綜藝大集合｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=jTH0MRDsM2c",
+    "image": "https://img.youtube.com/vi/jTH0MRDsM2c/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=jTH0MRDsM2c"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-j4a4bbSs9uw",
+    "title": "綜藝大集合｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=j4a4bbSs9uw",
+    "image": "https://img.youtube.com/vi/j4a4bbSs9uw/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=j4a4bbSs9uw"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-dweXeWa3f1U",
+    "title": "綜藝大集合｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=dweXeWa3f1U",
+    "image": "https://img.youtube.com/vi/dweXeWa3f1U/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=dweXeWa3f1U"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-kbt7KM2QkvY",
+    "title": "綜藝大集合｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=kbt7KM2QkvY",
+    "image": "https://img.youtube.com/vi/kbt7KM2QkvY/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=kbt7KM2QkvY"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-QUcvKaa5gPs",
+    "title": "綜藝大集合｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=QUcvKaa5gPs",
+    "image": "https://img.youtube.com/vi/QUcvKaa5gPs/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=QUcvKaa5gPs"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-_hqWylPtFn0",
+    "title": "綜藝大集合｜影片 09",
+    "category": "節目",
+    "type": "program",
+    "programName": "綜藝大集合",
+    "videoUrl": "https://www.youtube.com/watch?v=_hqWylPtFn0",
+    "image": "https://img.youtube.com/vi/_hqWylPtFn0/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=_hqWylPtFn0"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-wzHUEqi0UUs",
+    "title": "週末最強大｜影片 01",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=wzHUEqi0UUs",
+    "image": "https://img.youtube.com/vi/wzHUEqi0UUs/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=wzHUEqi0UUs"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-i3LWgDizxOA",
+    "title": "週末最強大｜影片 02",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=i3LWgDizxOA",
+    "image": "https://img.youtube.com/vi/i3LWgDizxOA/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=i3LWgDizxOA"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-DQlrRZZR6M8",
+    "title": "週末最強大｜影片 03",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=DQlrRZZR6M8",
+    "image": "https://img.youtube.com/vi/DQlrRZZR6M8/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=DQlrRZZR6M8"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-sbBzKhFP20k",
+    "title": "週末最強大｜影片 04",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=sbBzKhFP20k",
+    "image": "https://img.youtube.com/vi/sbBzKhFP20k/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=sbBzKhFP20k"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-xMAOhICxtu4",
+    "title": "週末最強大｜影片 05",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=xMAOhICxtu4",
+    "image": "https://img.youtube.com/vi/xMAOhICxtu4/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=xMAOhICxtu4"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-bcHbRfKcHEY",
+    "title": "週末最強大｜影片 06",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=bcHbRfKcHEY",
+    "image": "https://img.youtube.com/vi/bcHbRfKcHEY/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=bcHbRfKcHEY"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-O7oAX0aezhg",
+    "title": "週末最強大｜影片 07",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=O7oAX0aezhg",
+    "image": "https://img.youtube.com/vi/O7oAX0aezhg/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=O7oAX0aezhg"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-program-U-qF-B04ROg",
+    "title": "週末最強大｜影片 08",
+    "category": "節目",
+    "type": "program",
+    "programName": "週末最強大",
+    "videoUrl": "https://www.youtube.com/watch?v=U-qF-B04ROg",
+    "image": "https://img.youtube.com/vi/U-qF-B04ROg/hqdefault.jpg",
+    "date": "",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "sources": [
+      "https://www.youtube.com/watch?v=U-qF-B04ROg"
+    ],
+    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
   }
 ]
