@@ -657,3 +657,49 @@
 - 手機頁首底線至返回成員列表上方 10px；返回文字下方至照片框上方 10px。此為兩個不同的間距設定。
 - CSS 共用規則以 `assets/css/page-system.css` 維護；`member.html` 保留手機版照片比例與頁首／返回連結的局部規則。修改 CSS 後需同步更新 HTML 資源查詢版本。
 - 本次為程式與設定記錄，不代表已完成所有裝置的視覺／互動驗收。
+
+## 2026-12-20｜全站樣式、資源快取與頁面規則除舊健檢
+
+### 本輪檢查範圍
+- 公開頁面：首頁、團體、成員列表、成員個人頁、精彩影音、綜藝節目系列、Podcast 系列、新聞、活動、商店、作品、媒體、媒體詳細頁、經歷、職務、來源、關於本站及相容轉址頁。
+- 共用資產：`style.css`、`design-system.css`、`site-shell.css`、`page-system.css`、`archive-list-system.css`、`preview-typography.css`、`common.js`。
+- 成員作品卡、Podcast 系列卡、綜藝單集卡的頁面專屬呈現規則。
+
+### 已確認並完成的清理
+1. **移除完全重複的 CSS 規則**
+   - `index.html`：移除 6 組完全相同的重複規則。
+   - `film-tv.html`：移除 8 組完全相同的重複規則。
+   - `page-system.css`：移除 1 組完全相同的重複規則。
+   - 只移除 selector、作用範圍及 declarations 全部相同的規則；不同內容的覆寫不以猜測方式刪除。
+
+2. **移除重複字型請求**
+   - `member.html`、`members.html`、`groups.html` 各移除一個重複的 Google Fonts stylesheet link。
+   - 保留第一個字型載入點及原字體家族。
+
+3. **隔離舒子晨專屬卡片規則**
+   - `archive-list-system.css` 不再放置無頁面限制的 `.lga-card-meta-line` 規則。
+   - 特殊節目副標只作用於 `body.archive-member-page` 下，且同時符合 `data-member-handle="nikita.hsu"` 與 `data-work-category="節目"` 的卡片。
+   - 移除先前追加的全域 `.work-gallery-overlay>small:not(.lga-card-meta-line)` 單行限制，避免其他成員及其他作品類別被套用。
+   - Podcast 系列頁、綜藝系列頁保留各自的 HTML／CSS／JS 呈現結構，不套用舒子晨個人頁規則。
+
+4. **統一資源快取版本**
+   - 20 個根目錄 HTML 頁面及 `admin/index.html` 的本機 CSS／JavaScript 引用統一為 `?v=20261220-26`。
+   - `common.js` 動態載入的 `index-tabs.css` 同步使用相同版本。
+   - 更新 `ASSET_VERSION.md`，明確規定頁面專屬規則不得移入全站共用 selector。
+   - 靜態回讀 21 個 HTML 入口：所有有本機 CSS／JS 引用的頁面只使用 `20261220-26`；無資產引用的相容轉址頁不需版本參數。
+
+5. **成員頁 JavaScript 載入錯誤**
+   - 修正 `member-page.js` 卡片 HTML 組字時的引號錯誤，避免整份成員頁程式無法解析。
+   - 已回讀確認錯誤字串不存在，並確認修正後的屬性字串存在。
+
+### 保留而未刪除的頁面專屬樣式
+- `groups.html` 有多層團體時間軸、年份欄、手機統計及社群連結規則。這些規則 selector 不同且負責不同版面狀態，並非完全重複；在沒有逐尺寸瀏覽器回歸前不刪除，以免破壞已確認的時間軸。
+- `program-series.html`、`podcast-series.html`、`film-tv.html` 的卡片比例、背景與單集資訊結構不同，保留各頁專屬 CSS。
+- `member.html` 的手機頁首間距規則保留，因為它是頁面專屬的行動版修正。
+
+### 本輪靜態驗證與限制
+- 已回讀上述 CSS、HTML、JavaScript 檔案與資源引用。
+- 已確認 21 個 HTML 入口的本機 CSS／JS 引用版本一致。
+- 已確認動態索引 CSS 使用相同快取版本。
+- 本輪沒有刪除人物、作品、經歷、Podcast、新聞、活動或來源 JSON 資料。
+- 尚未執行真實瀏覽器桌面／手機全站視覺回歸，也未執行完整 JavaScript lint、連結可用性或第三方 API 即時測試；不能將靜態檢查描述為完整上線驗收。
