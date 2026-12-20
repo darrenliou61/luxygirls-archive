@@ -65,7 +65,7 @@ function renderMemberWorks(works,handle){
   return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(metaText)+'</small></div></a>';
  };
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
- const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大'];
+ const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
  const grouped=new Map(),others=[];
  works.forEach(w=>{
   if(workCategory(w)==='節目'&&programs.includes(String(w.programName||'').trim())){
@@ -90,7 +90,12 @@ function renderMemberWorks(works,handle){
 '天才衝衝衝':'https://www.cts.com.tw/data/images/3e/26/c3/d1/3e26c3d177614f9060edbca3ae198547.webp',
 '綜藝大熱門':'https://scontent.fkhh1-1.fna.fbcdn.net/v/t39.30808-6/932867982_1712473880911604_5130072341063253956_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=aGGQ3330dBcQ7kNvwF4s7nt&_nc_oc=Adr9WshIn6mbjTxKbq63j8GJ9OIyZPnkce9W6uwXeU8izmqOD7kQ9kcrfNppiQ-z7CI&_nc_zt=23&_nc_ht=scontent.fkhh1-1.fna&_nc_gid=ZV5AbZr9Y1DyBuKQCYQu3g&_nc_ss=7a3a8&oh=00_AQUk79E1wcbPh03BhgMPMnTbFstKhkxxA56WcDq3SrpleQ&oe=6B2D95BD',
 '綜藝大集合':'https://scontent-tpe5-1.cdninstagram.com/v/t51.2885-19/43378329_317394852377741_7570018294585884672_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=GJnmlQKN9G0-qyABAAAAAACIGw5pbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=A1fubdO6R2EQ7kNvwE1LAnW&_nc_oc=AdqGuTfKx_wPC_zuzSxbHZW_8VEANjCFU79onQQDrc4b24ym8wkNGwIW1q7glaT63W8&_nc_zt=24&_nc_ht=scontent-tpe5-1.cdninstagram.com&_nc_ss=7a7a8&_nc_ct=FQQlChUKLDwVAhUCAAAA&oh=00_AQWF4L5V-MIPqKb6EpBxMGYNQGspWLdlQgC2u1XTwgtorQ&oe=6B2D8A95',
-'週末最強大':'https://www.cts.com.tw/data/images/fe/51/e6/18/fe51e6187fb8d33c7350738dea28edf3.webp'
+'週末最強大':'https://www.cts.com.tw/data/images/fe/51/e6/18/fe51e6187fb8d33c7350738dea28edf3.webp',
+ '同學！搞什麼鬼':'https://www.gtv.com.tw/Program/P2017053101/images/preview.jpg',
+ '環遊世界800天':'https://images.kktv.com.tw/resized_covers/0200023901/landscape.jpg',
+ '上班這黨事':'https://material.asset.catchplay.com/TVA-TW-D0057-02/artworks/posters/TVA-TW-D0057-02-P448.jpg?hash=1672981105158',
+ '食尚玩家':'https://scontent.fkhh1-1.fna.fbcdn.net/v/t39.30808-6/674234742_1419271296902834_6402791460253614818_n.avif?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=1&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=a6movQwKS9EQ7kNvwGOmYB0&_nc_oc=AdrCvOYVbNavXaCQD3wqHM8356nyoFaa3HIbRq8pNnQ3Ts_KN5CMpSvfAMUagtLsigU&_nc_zt=23&_nc_ht=scontent.fkhh1-1.fna&_nc_gid=FU-BrOhPQE9IOysuqA3Ohg&_nc_ss=7a3a8&oh=00_AQVGKcYf5z-X0j_AS8IY96zIZsm5Qq5GXaMLF-JGOrhgzA&oe=6B2DA774',
+ '全明星電競女神':'https://yt3.googleusercontent.com/ytc/AIdro_nJrD8mUoGZvWeiWJlo-YirQKFCc31GMWfhVyzDkR3cTg=s900-c-k-c0x00ffffff-no-rj'
 };
 const groupCards=programs.map(name=>{
   const items=grouped.get(name)||[],videos=items.filter(w=>w.videoUrl||w.audioUrl).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
