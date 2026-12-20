@@ -4,7 +4,7 @@ window.scrollTo(0,0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtDate=s=>String(s||'').replace(/^([0-9]{4})-([0-9]{2})-([0-9]{2})$/,'$1.$2.$3');
 function englishName(display){const parts=String(display||'').trim().split(/\s+/);return parts.length>1?parts.slice(1).join(' '):'';}
-function sourceLabel(url){try{const host=new URL(url).hostname.replace(/^www\\./,'');const names={'instagram.com':'Instagram','youtube.com':'YouTube','facebook.com':'Facebook','jkforum.net':'JKF 捷克論壇','ctinews.com':'中天新聞','ettoday.net':'ETtoday','mirrormedia.mg':'鏡週刊','furuke.com':'Furuke','jvid.com':'JVID','tvbs.com.tw':'TVBS','ftvnews.com.tw':'民視新聞','nownews.com':'NOWnews 今日新聞','wdragons.com':'味全龍官方網站','justmake.tw':'Just Make'};return names[host]||host;}catch(e){return '原始來源';}}
+function sourceLabel(url){try{const host=new URL(url).hostname.replace(/^www\./,'');const names={'instagram.com':'Instagram','youtube.com':'YouTube','facebook.com':'Facebook','jkforum.net':'JKF 捷克論壇','ctinews.com':'中天新聞','ettoday.net':'ETtoday','mirrormedia.mg':'鏡週刊','furuke.com':'Furuke','jvid.com':'JVID','tvbs.com.tw':'TVBS','ftvnews.com.tw':'民視新聞','nownews.com':'NOWnews 今日新聞','wdragons.com':'味全龍官方網站','justmake.tw':'Just Make'};return names[host]||host;}catch(e){return '原始來源';}}
 function formatExperienceDate(value){
  const raw=String(value||'未註明').trim();
  if(/^\d{4}-\d{2}-\d{2}$/.test(raw)||/^\d{4}-\d{2}$/.test(raw))return raw.replace(/-/g,'.');
@@ -52,10 +52,10 @@ function workCategory(w){
 
 function renderMemberWorks(works,handle){
  const makeCard=w=>{
-  const cat=workCategory(w),target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\\/\\//i.test(u))||'';
+  const cat=workCategory(w),target=w.videoUrl||w.audioUrl||(w.sources||[]).find(u=>/^https?:\/\//i.test(u))||'';
   const href=w.podcastId?'podcast-detail.html?id='+encodeURIComponent(w.podcastId):target;
-  const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\\.com\\/(watch|shorts|embed)|youtu\\.be\\/)/i.test(u))||'';
-  const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\\.com\\/(?:watch\\?(?:.*&)?v=|shorts\\/|embed\\/)|youtu\\.be\\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';
+  const youtubeUrl=[w.videoUrl,w.audioUrl,...(w.sources||[])].find(u=>typeof u==='string'&&/(youtube\.com\/(watch|shorts|embed)|youtu\.be\/)/i.test(u))||'';
+  const youtubeId=youtubeUrl?(youtubeUrl.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/)||[])[1]:'';
   const cover=w.image||(youtubeId?'https://img.youtube.com/vi/'+youtubeId+'/hqdefault.jpg':'');
   const isPodcast=cat==='Podcast',fallback=isPodcast?'<div class="work-gallery-podcast-fallback" aria-hidden="true"></div>':'';
   const imageReferrerPolicy=String(cover).startsWith('https://cdn.furuke.com/')?' referrerpolicy="no-referrer"':'';
@@ -218,7 +218,7 @@ async function applyExternalSourceMetadata(){
    if(card.dataset.workCategory==='Podcast'&&data.image?.url){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback&&!card.querySelector('.work-gallery-image')){const img=document.createElement('img');img.className='work-gallery-image';img.src=data.image.url;img.alt=heading.textContent;img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
    if(card.dataset.workCategory==='Podcast')return;
    const date=data.date?new Date(data.date):null; const dateText=date&&!Number.isNaN(date.getTime())?date.getFullYear()+'.'+String(date.getMonth()+1).padStart(2,'0')+'.'+String(date.getDate()).padStart(2,'0'):'';
-   const sourceName=data.publisher||data.author||url.hostname.replace(/^www\\./,'');
+   const sourceName=data.publisher||data.author||url.hostname.replace(/^www\./,'');
    meta.textContent=sourceName+(dateText?' · '+dateText:' · 日期未提供');
   }catch(error){}
  }));
