@@ -106,7 +106,10 @@ const groupCards=programs.map(name=>{
   const cardCover=coverByProgram[name]||fallbackCover;
   const thumb=cardCover?'<img class="work-gallery-image" src="'+esc(cardCover)+'" alt="'+esc(name)+'節目封面" loading="lazy" referrerpolicy="no-referrer">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';
   const cardHref='program-series.html?handle='+encodeURIComponent(handle)+'&program='+encodeURIComponent(name);
-  return '<a class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" href="'+esc(cardHref)+'">'+thumb+'<div class="work-gallery-overlay"><h3>'+esc(name)+'</h3><small>'+esc('綜藝節目 · '+items.length+' 筆紀錄'+(latestDate?' · '+fmtDate(latestDate):''))+' · 查看節目列表 ↗</small></div></a>';
+  const cardBody=thumb+'<div class="work-gallery-overlay"><h3>'+esc(name)+'</h3><small>'+esc('綜藝節目 · '+items.length+' 筆紀錄'+(latestDate?' · '+fmtDate(latestDate):''))+( ["綜藝玩很大","小明星大跟班","百變智多星","小姐不熙娣","天才衝衝衝","綜藝大熱門","綜藝大集合","週末最強大"].includes(name)?' · 查看節目列表 ↗':'')+'</small></div>';
+  return ["綜藝玩很大","小明星大跟班","百變智多星","小姐不熙娣","天才衝衝衝","綜藝大熱門","綜藝大集合","週末最強大"].includes(name)
+   ? '<a class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" href="'+esc(cardHref)+'">'+cardBody+'</a>'
+   : '<div class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" aria-disabled="true">'+cardBody+'</div>';
  });
  return [...others.map(makeCard),...groupCards].join('');
 }
