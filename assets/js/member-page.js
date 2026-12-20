@@ -62,7 +62,9 @@ function renderMemberWorks(works,handle){
   const imageHTML=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy"'+imageReferrerPolicy+' onerror="this.remove()">':'';
   const media=isPodcast?fallback+imageHTML:(cover?imageHTML:'<div class="work-gallery-no-image" aria-hidden="true"></div>');
   const metaText=isPodcast?[w.series,w.episode,w.part,w.date?fmtDate(w.date):''].filter(Boolean).join(' · '):[(cat==='寫真拍攝'?'':cat),w.publisher||w.photographer||w.author||'',w.date?fmtDate(w.date):'日期待確認'].filter(Boolean).join(' · ');
-  return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title)+'</h3><small>'+esc(metaText)+'</small></div></a>';
+  // Member work cards show the programme name; the full YouTube title belongs to the episode detail/list.
+  const cardTitle=cat==='節目'?(w.programName||w.title):w.title;
+  return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(cardTitle)+'</h3><small>'+esc(metaText)+'</small></div></a>';
  };
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
  const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
