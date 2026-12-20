@@ -4675,7 +4675,8 @@
     "memberIds": [
       "acat0324",
       "zoeycho_",
-      "clara62555"
+      "clara62555",
+      "nikita.hsu"
     ],
     "type": "program",
     "category": "節目",
@@ -5914,5 +5915,158 @@
       "https://www.youtube.com/watch?v=U-qF-B04ROg"
     ],
     "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+  },
+  {
+    "id": "work-nikita-hsu-program-sjCupmHsTMs",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=sjCupmHsTMs",
+    "sources": [
+      "https://www.youtube.com/watch?v=sjCupmHsTMs"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-nikita-hsu-program-vhy6VuFhVB4",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=vhy6VuFhVB4",
+    "sources": [
+      "https://www.youtube.com/watch?v=vhy6VuFhVB4"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-nikita-hsu-program-x1B-ZXNG2PQ",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=x1B-ZXNG2PQ",
+    "sources": [
+      "https://www.youtube.com/watch?v=x1B-ZXNG2PQ"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-nikita-hsu-program-pOgBaTek_1Q",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=pOgBaTek_1Q",
+    "sources": [
+      "https://www.youtube.com/watch?v=pOgBaTek_1Q"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-nikita-hsu-program-T9PLAW4RqaE",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=T9PLAW4RqaE",
+    "sources": [
+      "https://www.youtube.com/watch?v=T9PLAW4RqaE"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-nikita-hsu-program-iWwgEViigi4",
+    "title": "YouTube影片",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=iWwgEViigi4",
+    "sources": [
+      "https://www.youtube.com/watch?v=iWwgEViigi4"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-acat0324-program-OKA71m9HO2Q",
+    "title": "YouTube影片",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=OKA71m9HO2Q",
+    "sources": [
+      "https://www.youtube.com/watch?v=OKA71m9HO2Q"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-acat0324-program-X9lMll1t8ro",
+    "title": "YouTube影片",
+    "memberIds": [
+      "acat0324"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=X9lMll1t8ro",
+    "sources": [
+      "https://www.youtube.com/watch?v=X9lMll1t8ro"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
+  },
+  {
+    "id": "work-zoeycho--program-xdtciTIyCck",
+    "title": "YouTube影片",
+    "memberIds": [
+      "zoeycho_"
+    ],
+    "type": "program",
+    "category": "節目",
+    "videoUrl": "https://www.youtube.com/watch?v=xdtciTIyCck",
+    "sources": [
+      "https://www.youtube.com/watch?v=xdtciTIyCck"
+    ],
+    "date": "",
+    "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
+    "verificationStatus": "待由 YouTube Data API 核對影片標題、頻道名稱及公開發布日期。",
+    "updatedAt": "2026-12-20"
   }
 ]
