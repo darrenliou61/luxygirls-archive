@@ -93,7 +93,7 @@ function renderMemberWorks(works,handle){
 '週末最強大':'https://www.cts.com.tw/data/images/fe/51/e6/18/fe51e6187fb8d33c7350738dea28edf3.webp'
 };
 const groupCards=programs.map(name=>{
-  const items=grouped.get(name),videos=items.filter(w=>w.videoUrl||w.audioUrl).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+  const items=grouped.get(name)||[],videos=items.filter(w=>w.videoUrl||w.audioUrl).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
   const first=videos[0],id=first?.videoUrl?.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]||'',fallbackCover=first?.image||(id?'https://img.youtube.com/vi/'+id+'/hqdefault.jpg':'');
   const channelUrl=channelByProgram[name]||'';
   const cardCover=coverByProgram[name]||fallbackCover;
