@@ -174,27 +174,9 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
   flex:0 0 auto!important;min-width:max-content!important;white-space:nowrap!important;
 }
 
-/* All archive-card subtitles stay on one line and truncate consistently. */
-body.archive-member-page .work-gallery-overlay>small,
-.work-gallery-overlay>small{
-  display:block!important;
-  width:100%!important;min-width:0!important;max-width:100%!important;
+/* Plain subtitles stay one line; enriched metadata uses the flex row above. */
+.work-gallery-overlay>small:not(.lga-card-meta-line){
+  display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;
   white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
   line-height:1.5!important;
-}
-
-/* Hard override: card metadata is a single clipped row, including JS-enriched spans. */
-html body.archive-member-page #profile .work-gallery-card .work-gallery-overlay>small,
-html body.archive-member-page #profile .work-gallery-card .work-gallery-overlay>small.lga-card-meta-line{
-  display:block!important;position:relative!important;flex:0 1 auto!important;
-  box-sizing:border-box!important;width:100%!important;min-width:0!important;max-width:100%!important;
-  height:1.5em!important;max-height:1.5em!important;min-height:0!important;
-  margin:4px 0 0!important;padding:0!important;
-  overflow:hidden!important;white-space:nowrap!important;text-overflow:ellipsis!important;
-  line-height:1.5!important;
-}
-html body.archive-member-page #profile .work-gallery-card .work-gallery-overlay>small *,
-html body.archive-member-page #profile .work-gallery-card .work-gallery-overlay>small.lga-card-meta-line *{
-  display:inline!important;white-space:nowrap!important;overflow:visible!important;
-  max-width:none!important;min-width:0!important;
 }
