@@ -68,7 +68,7 @@ function updatePodcastTabs(){
 }
 async function load(){
  try{
-  const [works,memberData,audit,pData,sData]=await LuxyData.loadMany([{path:'./works.json?v=film-gallery-7',options:{expected:'array'}},{path:'./members.json?v=film-gallery-7',options:{expected:'array'}},{path:'./youtube-video-audit.json?v=film-gallery-7',options:{expected:'object'}},{path:'./podcasts.json?v=10',options:{expected:'array'}},{path:'./podcast-groups.json?v=7',options:{expected:'array'}}]);
+  const [works,memberData,audit,pData,sData]=await LuxyData.loadMany([{path:'./works.json?v=film-gallery-8',options:{expected:'array'}},{path:'./members.json?v=film-gallery-8',options:{expected:'array'}},{path:'./youtube-video-audit.json?v=film-gallery-8',options:{expected:'object'}},{path:'./podcasts.json?v=10',options:{expected:'array'}},{path:'./podcast-groups.json?v=7',options:{expected:'array'}}]);
   members=memberData;podcastItems=pData.filter(x=>x&&x.id);podcastSeries=sData;await window.LuxyPodcastMetadata?.enrich(podcastItems,podcastSeries);
   const channelByRecordId=new Map((audit.records||[]).filter(r=>r.sourceFile==='works.json'&&r.youtube?.channelTitle).map(r=>[r.recordId,r.youtube.channelTitle]));
   const names=ids=>(ids||[]).map(id=>members.find(m=>m.handle===id)?.display).filter(Boolean).join('、');
@@ -80,7 +80,7 @@ async function load(){
   // 僅限制「精彩影音」頁面的顯示，不刪除或修改 works.json 原始作品資料。
   entries=entries.filter(x=>{
    if(x.bucket==='single')return x.id==='work-group-luxy-light';
-   if(x.bucket==='program')return false;
+   if(x.bucket==='program')return true;
    if(x.bucket==='dance')return x.platform.includes('LUXY GIRLS美式啦啦隊');
    return true;
   });
