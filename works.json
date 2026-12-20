@@ -18,7 +18,9 @@
     "date": "2021-10-02",
     "publishedAt": "2021-10-02T14:00:12Z",
     "channelTitle": "麻將之星",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelId": "UCX8lX90Fu3a08lvhCYH2beA",
+    "publisher": "麻將之星"
   },
   {
     "id": "work-shirley-program-o0oY5P36TW0",
@@ -37,7 +39,9 @@
     "date": "2022-04-12",
     "publishedAt": "2022-04-12T13:30:12Z",
     "channelTitle": "懿想天開",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelId": "UCQl8DrNuVXDZW-sJpR5X2VQ",
+    "publisher": "懿想天開"
   },
   {
     "id": "work-shirley-mv-QtVTGXYlnAw",
@@ -57,7 +61,9 @@
     "date": "2019-04-13",
     "publishedAt": "2019-04-13T11:59:36Z",
     "channelTitle": "車輪表",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCtgXQ0Rfufo5iwhtxK6A0AA",
+    "publisher": "車輪表"
   },
   {
     "id": "work-shirley-dance-Wi_dyBAp_5M",
@@ -76,7 +82,9 @@
     "date": "2021-09-10",
     "publishedAt": "2021-09-10T10:00:10Z",
     "channelTitle": "艾莉兒🎀 ( #紀欣妤 #Betty )",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCW4oeAeWY3DEgYNaS6thXjg",
+    "publisher": "艾莉兒🎀 ( #紀欣妤 #Betty )"
   },
   {
     "id": "work-shirley-dance-E5uUg9oNXHY",
@@ -95,7 +103,9 @@
     "date": "2018-06-06",
     "publishedAt": "2018-06-06T08:28:41Z",
     "channelTitle": "Eelin Cue 模們",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCigHrcfBSy4bChuDsIcdCqg",
+    "publisher": "Eelin Cue 模們"
   },
   {
     "id": "work-shirley-dance-zTS5ioaFQmw",
@@ -114,7 +124,9 @@
     "date": "2019-04-02",
     "publishedAt": "2019-04-02T09:11:02Z",
     "channelTitle": "Eelin Cue 模們",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCigHrcfBSy4bChuDsIcdCqg",
+    "publisher": "Eelin Cue 模們"
   },
   {
     "id": "work-shirley-podcast-e9v_LIaFs4s",
@@ -133,7 +145,9 @@
     "date": "2021-08-14",
     "publishedAt": "2021-08-14T04:00:10Z",
     "channelTitle": "好好聽FM | hhtFM",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCHlzw6wsuvuplEesqCzFfMw",
+    "publisher": "好好聽FM | hhtFM"
   },
   {
     "id": "work-shirley-mv-pvvxaovpnno",
@@ -153,7 +167,9 @@
     "date": "2021-05-13",
     "publishedAt": "2021-05-13T13:00:17Z",
     "channelTitle": "WACKYBOYS 反骨男孩",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。"
+    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "channelId": "UCEfetJrzg6OcXWWuX8uhdhw",
+    "publisher": "WACKYBOYS 反骨男孩"
   },
   {
     "id": "work-group-luxy-light",
@@ -170,7 +186,11 @@
       "https://www.youtube.com/watch?v=LPF9cOHzYUQ",
       "https://cheeronair.com/zh-Hans/people/p-tw-luxy-nikita"
     ],
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-16",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2026-10-09T08:45:09Z"
   },
   {
     "id": "work-xixi-01",
@@ -346,7 +366,10 @@
     "description": "黃明志與羅百吉合作歌曲〈不要去Club〉音樂影像。",
     "updatedAt": "2026-12-15",
     "date": "2020-08-21",
-    "publishedAt": "2020-08-21"
+    "publishedAt": "2020-08-21",
+    "channelTitle": "Namewee",
+    "channelId": "UCFUtqTcgJgRnmZ3tMU6P74Q",
+    "publisher": "Namewee"
   },
   {
     "id": "work-dance-FTWZNHLU24w",
@@ -362,7 +385,11 @@
     "updatedAt": "2026-12-15",
     "creditStatus": "LUXYGIRLS",
     "groupName": "LUXYGIRLS",
-    "date": "2024-09-15"
+    "date": "2024-09-15",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2024-09-15T01:00:08Z"
   },
   {
     "id": "work-dance-s6ar12AcnhU",
@@ -378,7 +405,11 @@
     "updatedAt": "2026-12-15",
     "creditStatus": "LUXYGIRLS",
     "groupName": "LUXYGIRLS",
-    "date": "2026-02-16"
+    "date": "2026-02-16",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2026-02-16T13:00:07Z"
   },
   {
     "id": "work-dance-_Xv6VxnlIJ0",
@@ -394,7 +425,11 @@
     "updatedAt": "2026-12-15",
     "creditStatus": "LUXYGIRLS",
     "groupName": "LUXYGIRLS",
-    "date": "2023-07-01"
+    "date": "2023-07-01",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2023-07-01T13:00:11Z"
   },
   {
     "id": "work-dance-k3AIYXbAq7E",
@@ -410,7 +445,11 @@
     "updatedAt": "2026-12-15",
     "creditStatus": "LUXYGIRLS",
     "groupName": "LUXYGIRLS",
-    "date": "2022-10-09"
+    "date": "2022-10-09",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2022-10-09T13:00:11Z"
   },
   {
     "id": "work-dance-5IDt-xHimy8",
@@ -426,7 +465,11 @@
     "updatedAt": "2026-12-15",
     "creditStatus": "LUXYGIRLS",
     "groupName": "LUXYGIRLS",
-    "date": "2021-11-30"
+    "date": "2021-11-30",
+    "channelTitle": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "channelId": "UCWz7nx4yipr9VNwLXy499uQ",
+    "publisher": "LUXY GIRLS美式啦啦隊📣 TAIWAN Official",
+    "publishedAt": "2021-11-30T13:30:12Z"
   },
   {
     "id": "work-collab-mv-U4nZFn7hJwQ",
@@ -441,7 +484,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2015-10-05",
-    "publishedAt": "2015-10-05"
+    "publishedAt": "2015-10-05",
+    "channelTitle": "Van Ness Wu",
+    "channelId": "UCg1Mq7ivqgrvLDoBl6SdgTw",
+    "publisher": "Van Ness Wu"
   },
   {
     "id": "work-collab-mv-FVAsGIj5ccY",
@@ -456,7 +502,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2016-01-06",
-    "publishedAt": "2016-01-06"
+    "publishedAt": "2016-01-06",
+    "channelTitle": "Matzka",
+    "channelId": "UC_j7cOhGt47UHABgtQ3Nmrg",
+    "publisher": "Matzka"
   },
   {
     "id": "work-collab-mv-HdCq0si14R8",
@@ -471,7 +520,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2014-02-01",
-    "publishedAt": "2014-02-01"
+    "publishedAt": "2014-02-01",
+    "channelTitle": "小鐘Magic",
+    "channelId": "UCxMqJ8TlZH9hLsESj9u5N6Q",
+    "publisher": "小鐘Magic"
   },
   {
     "id": "work-collab-mv-PZp-u7tI_qE",
@@ -486,7 +538,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2011-04-08",
-    "publishedAt": "2011-04-08"
+    "publishedAt": "2011-04-08",
+    "channelTitle": "alankuoVEVO",
+    "channelId": "UCSbtzyW8qjWp7njxkEqBqJw",
+    "publisher": "alankuoVEVO"
   },
   {
     "id": "work-collab-mv-iJPfSSpnR8g",
@@ -501,7 +556,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2016-01-08",
-    "publishedAt": "2016-01-08"
+    "publishedAt": "2016-01-08",
+    "channelTitle": "派偉俊 Patrick Brasca",
+    "channelId": "UCG7BUAJKT3T_YctUf9fNXvQ",
+    "publisher": "派偉俊 Patrick Brasca"
   },
   {
     "id": "work-collab-mv-DoJSq5MIpRE",
@@ -516,7 +574,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2020-08-23",
-    "publishedAt": "2020-08-23"
+    "publishedAt": "2020-08-23",
+    "channelTitle": "Namewee",
+    "channelId": "UCFUtqTcgJgRnmZ3tMU6P74Q",
+    "publisher": "Namewee"
   },
   {
     "id": "work-collab-mv-ryxrje4KOUE",
@@ -531,7 +592,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2020-12-23",
-    "publishedAt": "2020-12-23"
+    "publishedAt": "2020-12-23",
+    "channelTitle": "安妮 Annie Official",
+    "channelId": "UCK_C3Eg7HAkDoRN6lc4zX0g",
+    "publisher": "安妮 Annie Official"
   },
   {
     "id": "work-collab-mv-5cAKl1mQTNQ",
@@ -546,7 +610,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2020-12-13",
-    "publishedAt": "2020-12-13"
+    "publishedAt": "2020-12-13",
+    "channelTitle": "Namewee",
+    "channelId": "UCFUtqTcgJgRnmZ3tMU6P74Q",
+    "publisher": "Namewee"
   },
   {
     "id": "work-collab-mv-tNuAqqq0c2g",
@@ -561,7 +628,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2021-11-14",
-    "publishedAt": "2021-11-14"
+    "publishedAt": "2021-11-14",
+    "channelTitle": "上班不要看 NSFW",
+    "channelId": "UCj_z-Zeqk8LfwVxx0MUdL-Q",
+    "publisher": "上班不要看 NSFW"
   },
   {
     "id": "work-collab-mv-wSd0rpAv33o",
@@ -576,7 +646,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2021-11-23",
-    "publishedAt": "2021-11-23"
+    "publishedAt": "2021-11-23",
+    "channelTitle": "安妮 Annie Official",
+    "channelId": "UCK_C3Eg7HAkDoRN6lc4zX0g",
+    "publisher": "安妮 Annie Official"
   },
   {
     "id": "work-collab-mv-XThOPqouX4I",
@@ -591,7 +664,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2022-01-09",
-    "publishedAt": "2022-01-09"
+    "publishedAt": "2022-01-09",
+    "channelTitle": "Namewee",
+    "channelId": "UCFUtqTcgJgRnmZ3tMU6P74Q",
+    "publisher": "Namewee"
   },
   {
     "id": "work-collab-mv-cNvA_fywQZE",
@@ -606,7 +682,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2024-05-20",
-    "publishedAt": "2024-05-20"
+    "publishedAt": "2024-05-20",
+    "channelTitle": "上班不要看 NSFW",
+    "channelId": "UCj_z-Zeqk8LfwVxx0MUdL-Q",
+    "publisher": "上班不要看 NSFW"
   },
   {
     "id": "work-collab-mv-kVjk1W65B04",
@@ -621,7 +700,10 @@
     "verificationStatus": "已收錄使用者提供的 YouTube 影片；影片標題、發布日期及成員參與名單待核對。",
     "updatedAt": "2026-12-15",
     "date": "2023-06-02",
-    "publishedAt": "2023-06-02"
+    "publishedAt": "2023-06-02",
+    "channelTitle": "Namewee",
+    "channelId": "UCFUtqTcgJgRnmZ3tMU6P74Q",
+    "publisher": "Namewee"
   },
   {
     "id": "work-nikita-01",
@@ -638,7 +720,11 @@
       "https://youtu.be/lWwtfa9PYlY"
     ],
     "videoUrl": "https://youtu.be/lWwtfa9PYlY",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-16",
+    "channelTitle": "B2 Studio",
+    "channelId": "UCPZJZQyKnQ0BGX8fggZchEA",
+    "publisher": "B2 Studio",
+    "publishedAt": "2016-02-01T12:00:01Z"
   },
   {
     "id": "work-nikita-02",
@@ -655,7 +741,11 @@
       "https://www.youtube.com/watch?v=JER-DTV1D2w"
     ],
     "videoUrl": "https://www.youtube.com/watch?v=JER-DTV1D2w",
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-16",
+    "channelTitle": "Dark Arts Black Magic",
+    "channelId": "UCngl8a9l6U0zRdRYAfeaV2w",
+    "publisher": "Dark Arts Black Magic",
+    "publishedAt": "2025-08-20T02:24:20Z"
   },
   {
     "id": "work-nikita-03",
@@ -671,7 +761,11 @@
     "sources": [
       "https://youtu.be/8vq1eC_fM54"
     ],
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-16",
+    "channelTitle": "舒子晨 Nikita",
+    "channelId": "UCowNDKjYFuA4djZ81DUlj1A",
+    "publisher": "舒子晨 Nikita",
+    "publishedAt": "2026-11-11T11:52:55Z"
   },
   {
     "id": "work-ollie-01",
@@ -686,7 +780,12 @@
     "sources": [
       "https://youtu.be/MqQAEr9Vqas"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCj_8t8TBMCELZMKWUfXwsqw",
+    "publisher": "TPE48",
+    "publishedAt": "2023-12-29T12:38:54Z",
+    "programName": "MV"
   },
   {
     "id": "work-ollie-02",
@@ -701,7 +800,11 @@
     "sources": [
       "https://youtu.be/fvRiroJlFrw"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2019-12-20T12:00:12Z"
   },
   {
     "id": "work-ollie-03",
@@ -716,7 +819,11 @@
     "sources": [
       "https://youtu.be/_RFGvw2nEJo"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2020-09-17T04:00:11Z"
   },
   {
     "id": "work-ollie-04",
@@ -731,7 +838,11 @@
     "sources": [
       "https://youtu.be/qo90ma6MmZE"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2021-03-26T12:00:16Z"
   },
   {
     "id": "work-ollie-05",
@@ -746,7 +857,11 @@
     "sources": [
       "https://youtu.be/Wu2_TnAv3Ng"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2022-09-13T12:00:11Z"
   },
   {
     "id": "work-ollie-06",
@@ -761,7 +876,11 @@
     "sources": [
       "https://youtu.be/UrQ7cgRhmsw"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2023-06-13T12:00:16Z"
   },
   {
     "id": "work-ollie-07",
@@ -776,7 +895,11 @@
     "sources": [
       "https://youtu.be/XRN_wI5TvuE"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2022-07-27T12:00:11Z"
   },
   {
     "id": "work-ollie-08",
@@ -791,7 +914,11 @@
     "sources": [
       "https://youtu.be/oKYM7J8C9q0"
     ],
-    "category": "其他作品"
+    "category": "其他作品",
+    "channelTitle": "TPE48",
+    "channelId": "UCajEDiZYhD_9NbFA3nqFYjw",
+    "publisher": "TPE48",
+    "publishedAt": "2022-08-05T10:00:29Z"
   },
   {
     "id": "work-xixi-program-01",
@@ -807,8 +934,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=1qlQUQ_pRVI"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2025-05-05T04:15:01Z"
   },
   {
     "id": "work-xixi-program-02",
@@ -824,8 +955,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=YrNxg8elswc"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2025-12-01T04:15:03Z"
   },
   {
     "id": "work-xixi-program-03",
@@ -841,8 +976,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=jgH6LLJ_p2E"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-08-27T06:50:00Z"
   },
   {
     "id": "work-xixi-program-04",
@@ -858,8 +997,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=9blz59xPChk"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-11-12T06:14:25Z"
   },
   {
     "id": "work-xixi-program-05",
@@ -876,8 +1019,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=cLghIj3Q-ZA"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-06-18T10:00:13Z"
   },
   {
     "id": "work-xixi-program-06",
@@ -893,8 +1040,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=I1sIOOFNU_M"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-08-14T10:00:33Z"
   },
   {
     "id": "work-xixi-program-07",
@@ -910,8 +1061,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=rX2yY2ikAkk"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-08-14T08:30:20Z"
   },
   {
     "id": "work-xixi-program-08",
@@ -927,8 +1082,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=-VbQyxUR9PU"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-02-19T10:00:00Z"
   },
   {
     "id": "work-xixi-program-09",
@@ -949,9 +1108,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=qfYUSKy4Xv4"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2025-03-17T14:00:06Z"
   },
   {
     "id": "work-xixi-program-10",
@@ -972,9 +1135,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=_z6Yj7FmopU"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-12-04T14:00:09Z"
   },
   {
     "id": "work-xixi-program-11",
@@ -992,9 +1159,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=PkRvFXPiSmU"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。"
+    "creditStatus": "依使用者提供之出演者名單補齊成員關聯；原影片標題與節目資訊保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-08-25T14:00:06Z"
   },
   {
     "id": "work-xixi-program-12",
@@ -1010,8 +1181,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=26d1VtlNmXg"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2024-04-05T13:00:07Z"
   },
   {
     "id": "work-xixi-program-13",
@@ -1027,8 +1202,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=46UOwRvvOLQ"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2024-06-14T13:00:07Z"
   },
   {
     "id": "work-xixi-program-14",
@@ -1044,8 +1223,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=4LpGtJ23wLE"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2024-12-20T13:00:06Z"
   },
   {
     "id": "work-xixi-program-15",
@@ -1061,8 +1244,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=CloipOlWZGo"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "緯來體育台",
+    "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+    "publisher": "緯來體育台",
+    "publishedAt": "2024-12-11T05:49:25Z"
   },
   {
     "id": "work-xixi-program-16",
@@ -1078,8 +1265,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=LCaMmrB4h_M"
     ],
-    "verificationStatus": "節目名稱與分類依使用者提供；影片標題及上架日期由 YouTube 資訊讀取。",
-    "updatedAt": "2026-12-14"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-14",
+    "channelTitle": "GM冠名播出",
+    "channelId": "UCyUqsKwOoZjLDIvOZXvrLsw",
+    "publisher": "GM冠名播出",
+    "publishedAt": "2026-03-21T11:51:01Z"
   },
   {
     "id": "work-xixi-program-17",
@@ -1098,9 +1289,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=4REpcxAh3xM"
     ],
-    "verificationStatus": "YouTube 標題列出夏芝、幻晞、Nicole、雪莉；說明欄時間軸另標示雪莉 09:08、Nicole 13:18、幻晞 13:18、夏芝 17:11，成員關聯依影片資料核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。"
+    "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
+    "channelTitle": "型男大主廚 Stylish Man - The Chef",
+    "channelId": "UCs2zOG_RpVt6yOSHTfWKEXw",
+    "publisher": "型男大主廚 Stylish Man - The Chef",
+    "publishedAt": "2026-02-25T12:00:06Z"
   },
   {
     "id": "work-idance-zoeycho--VRBo0AvRi7E",
@@ -1121,7 +1316,11 @@
       "https://www.youtube.com/watch?v=VRBo0AvRi7E"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2025-07-23T11:00:07Z"
   },
   {
     "id": "work-idance-zoeycho--JdYHRSS6cE4",
@@ -1140,7 +1339,11 @@
       "https://www.youtube.com/watch?v=JdYHRSS6cE4"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2018-12-03T14:32:46Z"
   },
   {
     "id": "work-idance-zoeycho--hyN-3uea4zQ",
@@ -1158,7 +1361,11 @@
       "https://www.youtube.com/watch?v=hyN-3uea4zQ"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2019-01-28T06:43:29Z"
   },
   {
     "id": "work-idance-zoeycho--YLLkU2d3BBQ",
@@ -1176,7 +1383,11 @@
       "https://www.youtube.com/watch?v=YLLkU2d3BBQ"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2019-05-16T13:42:32Z"
   },
   {
     "id": "work-idance-zoeycho--A6_UAkk1Hpk",
@@ -1194,7 +1405,11 @@
       "https://www.youtube.com/watch?v=A6_UAkk1Hpk"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-05-15T12:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--ezBj1ZjYMHM",
@@ -1211,7 +1426,11 @@
       "https://www.youtube.com/watch?v=ezBj1ZjYMHM"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-05-13T11:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--c-3AaQtOuDc",
@@ -1229,7 +1448,11 @@
       "https://www.youtube.com/watch?v=c-3AaQtOuDc"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-04-08T11:00:13Z"
   },
   {
     "id": "work-idance-zoeycho--KieLRgRY0L0",
@@ -1247,7 +1470,11 @@
       "https://www.youtube.com/watch?v=KieLRgRY0L0"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-01-22T11:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--A8iv9ZxDnrA",
@@ -1264,7 +1491,11 @@
       "https://www.youtube.com/watch?v=A8iv9ZxDnrA"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-06-12T11:00:12Z"
   },
   {
     "id": "work-idance-zoeycho--pBAIB3mo7eI",
@@ -1281,7 +1512,11 @@
       "https://www.youtube.com/watch?v=pBAIB3mo7eI"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-07-01T11:00:13Z"
   },
   {
     "id": "work-idance-zoeycho--qy5ycpBKrSI",
@@ -1298,7 +1533,11 @@
       "https://www.youtube.com/watch?v=qy5ycpBKrSI"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-10-15T11:00:12Z"
   },
   {
     "id": "work-idance-zoeycho--Pr6C7vOp4uk",
@@ -1315,7 +1554,11 @@
       "https://www.youtube.com/watch?v=Pr6C7vOp4uk"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-10-30T11:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--NvqH8Y4DY6I",
@@ -1335,7 +1578,11 @@
       "https://www.youtube.com/watch?v=NvqH8Y4DY6I"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-01-06T11:00:09Z"
   },
   {
     "id": "work-idance-zoeycho--0lDzkuw9SmQ",
@@ -1352,7 +1599,11 @@
       "https://www.youtube.com/watch?v=0lDzkuw9SmQ"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-01-29T11:00:15Z"
   },
   {
     "id": "work-idance-zoeycho--ufW3OXH1ZgQ",
@@ -1371,7 +1622,11 @@
       "https://www.youtube.com/watch?v=ufW3OXH1ZgQ"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-03-12T11:00:16Z"
   },
   {
     "id": "work-idance-zoeycho--jsPpTCQYt5o",
@@ -1390,7 +1645,11 @@
       "https://www.youtube.com/watch?v=jsPpTCQYt5o"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-04-14T11:00:16Z"
   },
   {
     "id": "work-idance-zoeycho--s-Et2fFIIKQ",
@@ -1407,7 +1666,11 @@
       "https://www.youtube.com/watch?v=s-Et2fFIIKQ"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-04-24T13:00:14Z"
   },
   {
     "id": "work-idance-zoeycho--lrQ4wN1LF7k",
@@ -1427,7 +1690,11 @@
       "https://www.youtube.com/watch?v=lrQ4wN1LF7k"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-06-23T11:00:15Z"
   },
   {
     "id": "work-idance-zoeycho--naP_qZ-ZO3M",
@@ -1445,7 +1712,11 @@
       "https://www.youtube.com/watch?v=naP_qZ-ZO3M"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-11-06T11:00:12Z"
   },
   {
     "id": "work-idance-zoeycho--FCQQCTagaSs",
@@ -1464,7 +1735,11 @@
       "https://www.youtube.com/watch?v=FCQQCTagaSs"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-12-08T11:00:14Z"
   },
   {
     "id": "work-idance-zoeycho--QNg4PMi9r0k",
@@ -1484,7 +1759,11 @@
       "https://www.youtube.com/watch?v=QNg4PMi9r0k"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-12-24T11:00:13Z"
   },
   {
     "id": "work-idance-zoeycho--jV_zrRPogs4",
@@ -1504,7 +1783,11 @@
       "https://www.youtube.com/watch?v=jV_zrRPogs4"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-02-16T11:00:13Z"
   },
   {
     "id": "work-idance-zoeycho--fTgdreGdsrs",
@@ -1524,7 +1807,11 @@
       "https://www.youtube.com/watch?v=fTgdreGdsrs"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-04-23T11:00:12Z"
   },
   {
     "id": "work-idance-zoeycho--GiqHuahPAgk",
@@ -1542,7 +1829,11 @@
       "https://www.youtube.com/watch?v=GiqHuahPAgk"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-05-10T11:00:32Z"
   },
   {
     "id": "work-idance-zoeycho--4o6hxNGTQGg",
@@ -1563,7 +1854,11 @@
       "https://www.youtube.com/watch?v=4o6hxNGTQGg"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-07-29T11:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--mMySiyKhdx8",
@@ -1582,7 +1877,11 @@
       "https://www.youtube.com/watch?v=mMySiyKhdx8"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-08-06T11:00:15Z"
   },
   {
     "id": "work-idance-zoeycho--p9IF9j45TVc",
@@ -1601,7 +1900,11 @@
       "https://www.youtube.com/watch?v=p9IF9j45TVc"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-09-07T11:00:13Z"
   },
   {
     "id": "work-idance-zoeycho--UyBDd2pVbpk",
@@ -1621,7 +1924,11 @@
       "https://www.youtube.com/watch?v=UyBDd2pVbpk"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-09-28T11:03:10Z"
   },
   {
     "id": "work-idance-zoeycho--E3lGGGRz3z8",
@@ -1638,7 +1945,11 @@
       "https://www.youtube.com/watch?v=E3lGGGRz3z8"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-11-30T11:00:09Z"
   },
   {
     "id": "work-idance-zoeycho--EbexVsX7LJo",
@@ -1655,7 +1966,11 @@
       "https://www.youtube.com/watch?v=EbexVsX7LJo"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2022-12-28T11:00:07Z"
   },
   {
     "id": "work-idance-zoeycho--cKgK57LlVt0",
@@ -1673,7 +1988,11 @@
       "https://www.youtube.com/watch?v=cKgK57LlVt0"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-01-14T11:00:10Z"
   },
   {
     "id": "work-idance-zoeycho--t6T1py7eUpk",
@@ -1696,7 +2015,11 @@
       "https://www.youtube.com/watch?v=t6T1py7eUpk"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-03-31T10:00:12Z"
   },
   {
     "id": "work-idance-zoeycho--F5iJQxozDJo",
@@ -1716,7 +2039,11 @@
       "https://www.youtube.com/watch?v=F5iJQxozDJo"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-06-17T10:00:09Z"
   },
   {
     "id": "work-idance-zoeycho--SXitSE9DLyY",
@@ -1734,7 +2061,11 @@
       "https://www.youtube.com/watch?v=SXitSE9DLyY"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-06-28T16:00:21Z"
   },
   {
     "id": "work-idance-zoeycho--oFfpHfA3ZYY",
@@ -1755,7 +2086,11 @@
       "https://www.youtube.com/watch?v=oFfpHfA3ZYY"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-08-12T10:00:09Z"
   },
   {
     "id": "work-idance-zoeycho--A4FA-qdbOSA",
@@ -1772,7 +2107,11 @@
       "https://www.youtube.com/watch?v=A4FA-qdbOSA"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-11-08T10:00:11Z"
   },
   {
     "id": "work-idance-zoeycho--a1LPyWEM8Ns",
@@ -1790,7 +2129,11 @@
       "https://www.youtube.com/watch?v=a1LPyWEM8Ns"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-12-30T10:00:08Z"
   },
   {
     "id": "work-idance-zoeycho--x3lrNJb2Ae4",
@@ -1811,7 +2154,11 @@
       "https://www.youtube.com/watch?v=x3lrNJb2Ae4"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2024-02-02T11:00:08Z"
   },
   {
     "id": "work-idance-zoeycho--bhzMtkl9lnM",
@@ -1832,7 +2179,11 @@
       "https://www.youtube.com/watch?v=bhzMtkl9lnM"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2024-02-16T11:00:08Z"
   },
   {
     "id": "work-idance-zoeycho--JQmmWIJLcY8",
@@ -1853,7 +2204,11 @@
       "https://www.youtube.com/watch?v=JQmmWIJLcY8"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2024-06-24T11:00:08Z"
   },
   {
     "id": "work-idance-zoeycho--C_fudI6LinI",
@@ -1871,7 +2226,11 @@
       "https://www.youtube.com/watch?v=C_fudI6LinI"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2024-08-09T11:00:08Z"
   },
   {
     "id": "work-idance-cutewa555-yIwPEP4Yd6s",
@@ -1889,7 +2248,11 @@
       "https://www.youtube.com/watch?v=yIwPEP4Yd6s"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-04-24T11:00:16Z"
   },
   {
     "id": "work-idance-cutewa555-OuOKGCbgEuU",
@@ -1907,7 +2270,11 @@
       "https://www.youtube.com/watch?v=OuOKGCbgEuU"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-09-03T11:00:13Z"
   },
   {
     "id": "work-idance-cutewa555-XsWbds9su_o",
@@ -1925,7 +2292,11 @@
       "https://www.youtube.com/watch?v=XsWbds9su_o"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-11-10T11:00:11Z"
   },
   {
     "id": "work-idance-cutewa555-lOplkyhiWUE",
@@ -1943,7 +2314,11 @@
       "https://www.youtube.com/watch?v=lOplkyhiWUE"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2021-12-15T11:00:14Z"
   },
   {
     "id": "work-idance-nicole-teng-4q8DrPogZxc",
@@ -1960,7 +2335,11 @@
       "https://www.youtube.com/watch?v=4q8DrPogZxc"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-12-27T10:00:13Z"
   },
   {
     "id": "work-idance-nicole-teng-8QNAsMtnKd8",
@@ -1977,7 +2356,11 @@
       "https://www.youtube.com/watch?v=8QNAsMtnKd8"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-09-17T10:00:12Z"
   },
   {
     "id": "work-idance-nicole-teng-AZPABaP6kPY",
@@ -1994,7 +2377,11 @@
       "https://www.youtube.com/watch?v=AZPABaP6kPY"
     ],
     "verificationStatus": "由使用者提供之 iDance Studio 舞蹈影片；影片標題與發布日期待自動讀取，其他成員參演名單待逐支核對。",
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-14",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2023-10-20T10:00:11Z"
   },
   {
     "id": "work-idance-luxygirls-20200530",
@@ -2019,7 +2406,11 @@
     "creditStatus": "Dancer：泡泡、Becca、克拉拉；Choreography：Zoey。Zoey 僅列編舞，不列入 Dancer 參演名單。",
     "description": "iDance Studio 與 LuxyGirls 合作舞蹈影片。",
     "verificationStatus": "依 YouTube 說明欄 Dancer 名單記錄泡泡、Becca、克拉拉；Zoey 列於 Choreography，獨立記錄編舞身分。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "iDance Studio",
+    "channelId": "UCAbYEVIRjmhiqrBOf56UTkQ",
+    "publisher": "iDance Studio",
+    "publishedAt": "2020-05-30T11:00:11Z"
   },
   {
     "id": "work-vian-youtube-01",
@@ -2037,7 +2428,11 @@
       "https://www.youtube.com/watch?v=fyB2OEIWEG8"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "夏芝Vian",
+    "channelId": "UCE_9w7JUkZqnWVRPp-LVT2g",
+    "publisher": "夏芝Vian",
+    "publishedAt": "2024-11-03T13:15:26Z"
   },
   {
     "id": "work-vian-youtube-02",
@@ -2055,7 +2450,11 @@
       "https://www.youtube.com/watch?v=39R71OAydcM"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "EVE + The Lab - Topic",
+    "channelId": "UCW6Z7WXHqxsQ2tuu7jgIBZQ",
+    "publisher": "EVE + The Lab - Topic",
+    "publishedAt": "2024-03-28T10:03:58Z"
   },
   {
     "id": "work-vian-youtube-03",
@@ -2073,7 +2472,11 @@
       "https://www.youtube.com/watch?v=fgTYGROW7uc"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "夏芝Vian",
+    "channelId": "UCE_9w7JUkZqnWVRPp-LVT2g",
+    "publisher": "夏芝Vian",
+    "publishedAt": "2023-02-14T10:00:11Z"
   },
   {
     "id": "work-vian-youtube-04",
@@ -2091,7 +2494,11 @@
       "https://www.youtube.com/watch?v=trNXEAxf1FY"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；成員歸屬依使用者提供分類。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "海揚創意 Major 7 Creative",
+    "channelId": "UCZxkaYhkuQN-cJHEpeShrnQ",
+    "publisher": "海揚創意 Major 7 Creative",
+    "publishedAt": "2022-05-27T09:00:16Z"
   },
   {
     "id": "work-vian-youtube-05",
@@ -2128,7 +2535,11 @@
       "https://www.youtube.com/watch?v=ukL7VAU6z10"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2021-10-15T13:00:14Z"
   },
   {
     "id": "work-vian-youtube-08",
@@ -2146,7 +2557,11 @@
       "https://www.youtube.com/watch?v=H8nxjA714A8"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2022-01-25T16:00:43Z"
   },
   {
     "id": "work-vian-youtube-09",
@@ -2164,7 +2579,11 @@
       "https://www.youtube.com/watch?v=kHpuSU7gtA0"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2021-11-17T15:00:11Z"
   },
   {
     "id": "work-vian-youtube-10",
@@ -2182,7 +2601,11 @@
       "https://www.youtube.com/watch?v=pfp0aYE_coU"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2022-03-21T15:48:23Z"
   },
   {
     "id": "work-vian-youtube-11",
@@ -2200,7 +2623,11 @@
       "https://www.youtube.com/watch?v=vMFU6l-gfeI"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2022-08-02T14:30:17Z"
   },
   {
     "id": "work-vian-youtube-12",
@@ -2218,7 +2645,11 @@
       "https://www.youtube.com/watch?v=v6ETne_XVoY"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "辰音樂chen music",
+    "channelId": "UCHyLDK7m1CQ6khzBEU2YJgg",
+    "publisher": "辰音樂chen music",
+    "publishedAt": "2022-12-01T13:00:08Z"
   },
   {
     "id": "work-vian-youtube-13",
@@ -2236,7 +2667,11 @@
       "https://www.youtube.com/watch?v=JMDcwshXL-E"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-11-22T13:30:08Z"
   },
   {
     "id": "work-vian-youtube-14",
@@ -2254,7 +2689,11 @@
       "https://www.youtube.com/watch?v=57frh2kvaLY"
     ],
     "creditStatus": "已由 YouTube Data API 核對標題、發布日期及公開說明欄；使用者確認此筆為 COVER。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-11-23T13:30:07Z"
   },
   {
     "id": "work-vian-video-01",
@@ -2272,7 +2711,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-10-02T03:34:40Z"
   },
   {
     "id": "work-vian-video-02",
@@ -2290,7 +2733,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-10-09T15:35:32Z"
   },
   {
     "id": "work-vian-video-03",
@@ -2308,7 +2755,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-11-16T09:17:17Z"
   },
   {
     "id": "work-vian-video-04",
@@ -2326,7 +2777,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2022-12-27T13:00:11Z"
   },
   {
     "id": "work-vian-video-05",
@@ -2344,7 +2799,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "VNU Production",
+    "channelId": "UC4BVedyGGIarzZIKsphEIXQ",
+    "publisher": "VNU Production",
+    "publishedAt": "2023-01-11T06:51:41Z"
   },
   {
     "id": "work-vian-video-06",
@@ -2362,7 +2821,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列為夏芝 Vian 舞蹈作品；YouTube 說明欄明確列出易芝 Vian 飾演 TWICE Tzuyu。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "All enJoy",
+    "channelId": "UCYir02gQjER-xozB5CKg1xg",
+    "publisher": "All enJoy",
+    "publishedAt": "2022-10-22T13:00:11Z"
   },
   {
     "id": "work-vian-video-07",
@@ -2380,7 +2843,11 @@
     ],
     "verificationStatus": "標題與發布日期已由 YouTube Data API 核對；影片說明欄已檢視。",
     "creditStatus": "使用者將此影片列於夏芝 Vian 個人資料的舞蹈作品／MV 清單；影片說明欄未提供足以確認其他 LuxyGirls 成員的名單，不擴增其他成員關聯。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "王泰翔 2000wtx",
+    "channelId": "UC8IrHp6nl0Bm9u14SO7EKmw",
+    "publisher": "王泰翔 2000wtx",
+    "publishedAt": "2023-06-23T11:00:10Z"
   },
   {
     "id": "work-vian-podcast-video-01",
@@ -2397,7 +2864,12 @@
     ],
     "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。",
+    "channelTitle": "白大象漫遊中",
+    "channelId": "UCFosatQ9hldnbDKr7TUEL3Q",
+    "publisher": "白大象漫遊中",
+    "publishedAt": "2023-05-30T11:41:30Z",
+    "programName": "Podcast"
   },
   {
     "id": "work-vian-podcast-video-02",
@@ -2414,7 +2886,11 @@
     ],
     "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。",
+    "channelTitle": "林夏蕾Abby",
+    "channelId": "UCfZWeayrBHF88lsDfYeCG-g",
+    "publisher": "林夏蕾Abby",
+    "publishedAt": "2026-03-03T22:00:02Z"
   },
   {
     "id": "work-vian-podcast-video-03",
@@ -2431,7 +2907,11 @@
     ],
     "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。",
+    "channelTitle": "REALFAKE",
+    "channelId": "UCosbGL8QDp-4iPPswvMeDWw",
+    "publisher": "REALFAKE",
+    "publishedAt": "2026-11-10T10:00:10Z"
   },
   {
     "id": "work-vian-podcast-video-04",
@@ -2448,7 +2928,11 @@
     ],
     "verificationStatus": "標題、發布日期及公開說明欄已由 YouTube Data API 核對。",
     "updatedAt": "2026-12-15",
-    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。"
+    "creditStatus": "依使用者指定收錄於夏芝 Vian 個人頁 Podcast；影片說明欄確認夏芝為本集受訪／參與者。",
+    "channelTitle": "吐在巷口 TTSK",
+    "channelId": "UChpnpFoho4AWovAYypWF0IA",
+    "publisher": "吐在巷口 TTSK",
+    "publishedAt": "2026-12-06T12:00:09Z"
   },
   {
     "id": "work-vian-youtube-15",
@@ -2467,7 +2951,11 @@
     "verificationStatus": "已由 YouTube Data API 核對影片標題、頻道及說明欄；說明欄標示 Released on: 2026-04-02，採用官方發行日期。",
     "creditStatus": "使用者確認此筆為夏芝 Vian 個人創作；YouTube 官方發行資訊列出歌手夏芝 Vian，製作、作曲、作詞為丘暘 Yang Chiu。",
     "updatedAt": "2026-12-15",
-    "subCategory": "個人創作"
+    "subCategory": "個人創作",
+    "channelTitle": "Release - Topic",
+    "channelId": "UCeGtmYPI_Ib8wRRRTOwQmsg",
+    "publisher": "Release - Topic",
+    "publishedAt": "2026-04-01T16:02:53Z"
   },
   {
     "id": "work-vian-program-01",
@@ -2483,9 +2971,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=pzEPyGeyo3k"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-02-09T14:00:06Z"
   },
   {
     "id": "work-vian-program-02",
@@ -2501,9 +2993,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=8JIQKCZ4Hoo"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "痣作人",
+    "channelId": "UCFb7lFjG9giphSf5EZ6g9Iw",
+    "publisher": "痣作人",
+    "publishedAt": "2025-09-29T10:30:04Z"
   },
   {
     "id": "work-vian-program-03",
@@ -2519,9 +3015,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=RrWJU-HugdI"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "來去CHECK IN",
+    "channelId": "UC_5iXjMizQ8gxzbEIV3TKCQ",
+    "publisher": "來去CHECK IN",
+    "publishedAt": "2025-09-20T13:00:06Z"
   },
   {
     "id": "work-vian-program-04",
@@ -2537,9 +3037,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=R2DLzsq2Mog"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-09-11T10:00:54Z"
   },
   {
     "id": "work-vian-program-05",
@@ -2555,9 +3059,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=HFmjoG0lYek"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-09-11T08:11:24Z"
   },
   {
     "id": "work-vian-program-06",
@@ -2573,9 +3081,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=mtK4OjGDFrQ"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2025-06-16T04:15:06Z"
   },
   {
     "id": "work-vian-program-07",
@@ -2591,9 +3103,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=rqxQCXxLVnw"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "FIRE LIVE NATION 火焰音樂現場",
+    "channelId": "UCwJKWKp8XT3W0eWpDf61KcA",
+    "publisher": "FIRE LIVE NATION 火焰音樂現場",
+    "publishedAt": "2024-10-04T08:56:32Z"
   },
   {
     "id": "work-vian-program-08",
@@ -2609,9 +3125,13 @@
     "sources": [
       "https://www.youtube.com/watch?v=Quo9Re29nes"
     ],
-    "verificationStatus": "標題、上架日期與公開說明欄已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "YouTube 影片標題或說明欄明確列出夏芝；依原始說明欄收錄其節目參與紀錄。",
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-15",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2024-03-08T13:00:07Z"
   },
   {
     "id": "work-shirley-photoshoot-01",
@@ -2705,11 +3225,14 @@
     "sources": [
       "https://www.youtube.com/watch?v=cgVZKYqgXh0"
     ],
-    "verificationStatus": "YouTube Data API 稽核已取得影片標題、頻道及發布日期；成員歸屬依使用者提供。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
     "date": "2026-05-28",
     "publishedAt": "2026-05-28T15:38:18Z",
-    "programName": "給約嗎？"
+    "programName": "給約嗎？",
+    "channelTitle": "給約嗎? Blind Dating Show",
+    "channelId": "UCxjtwkZ1e3Dlwzak5DQWjgA",
+    "publisher": "給約嗎? Blind Dating Show"
   },
   {
     "id": "work-shirley-program-02",
@@ -2723,11 +3246,14 @@
     "sources": [
       "https://www.youtube.com/watch?v=w8jZHh9-HDI"
     ],
-    "verificationStatus": "YouTube Data API 稽核已取得影片標題、頻道及發布日期；成員歸屬依使用者提供。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-15",
     "date": "2024-12-14",
     "publishedAt": "2024-12-14T04:05:08Z",
-    "programName": "ㄟˊ猜不到吧！"
+    "programName": "ㄟˊ猜不到吧！",
+    "channelTitle": "緯來體育台",
+    "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+    "publisher": "緯來體育台"
   },
   {
     "id": "work-lenna-film-01",
@@ -2946,13 +3472,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2022-04-15",
     "videoUrl": "https://www.youtube.com/watch?v=xNKTkTOTmn0",
     "sources": [
       "https://www.youtube.com/watch?v=xNKTkTOTmn0"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2022-04-15T13:00:13Z"
   },
   {
     "id": "work-program-XS2gr2hW2qs",
@@ -2962,14 +3492,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "來去婆家",
+    "date": "2024-05-09",
     "videoUrl": "https://www.youtube.com/watch?v=XS2gr2hW2qs",
     "sources": [
       "https://www.youtube.com/watch?v=XS2gr2hW2qs"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2024-05-09T10:00:26Z"
   },
   {
     "id": "work-program-Ru2WL5bMrRs",
@@ -2980,13 +3514,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2021-10-02",
     "videoUrl": "https://www.youtube.com/watch?v=Ru2WL5bMrRs",
     "sources": [
       "https://www.youtube.com/watch?v=Ru2WL5bMrRs"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "DjBubble",
+    "channelId": "UC6FQzt5WqRZtsWQBgApEtyw",
+    "publisher": "DjBubble",
+    "publishedAt": "2021-10-02T11:00:28Z"
   },
   {
     "id": "work-program-5zsxQuj_Kzo",
@@ -2996,14 +3534,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "會員專屬",
+    "date": "2025-07-31",
     "videoUrl": "https://www.youtube.com/watch?v=5zsxQuj_Kzo",
     "sources": [
       "https://www.youtube.com/watch?v=5zsxQuj_Kzo"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-07-31T09:19:22Z"
   },
   {
     "id": "work-program-ZYFOkX3qTRY",
@@ -3013,14 +3555,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "會員專屬",
+    "date": "2025-07-31",
     "videoUrl": "https://www.youtube.com/watch?v=ZYFOkX3qTRY",
     "sources": [
       "https://www.youtube.com/watch?v=ZYFOkX3qTRY"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-07-31T08:59:43Z"
   },
   {
     "id": "work-program-O3pp8UhyASQ",
@@ -3030,14 +3576,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "會員專屬",
+    "date": "2026-02-11",
     "videoUrl": "https://www.youtube.com/watch?v=O3pp8UhyASQ",
     "sources": [
       "https://www.youtube.com/watch?v=O3pp8UhyASQ"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-02-11T11:50:53Z"
   },
   {
     "id": "work-program-pdWfUUx_zFA",
@@ -3048,13 +3598,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-07-10",
     "videoUrl": "https://www.youtube.com/watch?v=pdWfUUx_zFA",
     "sources": [
       "https://www.youtube.com/watch?v=pdWfUUx_zFA"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-07-10T12:01:30Z"
   },
   {
     "id": "work-program-BsFfyd9nD6w",
@@ -3064,14 +3618,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "來去婆家",
+    "date": "2025-04-03",
     "videoUrl": "https://www.youtube.com/watch?v=BsFfyd9nD6w",
     "sources": [
       "https://www.youtube.com/watch?v=BsFfyd9nD6w"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-04-03T10:00:24Z"
   },
   {
     "id": "work-program-zQ-ylmYzSD0",
@@ -3081,14 +3639,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "來去婆家",
+    "date": "2025-07-10",
     "videoUrl": "https://www.youtube.com/watch?v=zQ-ylmYzSD0",
     "sources": [
       "https://www.youtube.com/watch?v=zQ-ylmYzSD0"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-07-10T12:02:01Z"
   },
   {
     "id": "work-program-zRZMsQswDTE",
@@ -3099,13 +3661,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-07-31",
     "videoUrl": "https://www.youtube.com/watch?v=zRZMsQswDTE",
     "sources": [
       "https://www.youtube.com/watch?v=zRZMsQswDTE"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2025-07-31T10:01:37Z"
   },
   {
     "id": "work-program-oeoizJAUC7Q",
@@ -3115,14 +3681,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
-    "date": "",
+    "programName": "來去婆家",
+    "date": "2026-02-26",
     "videoUrl": "https://www.youtube.com/watch?v=oeoizJAUC7Q",
     "sources": [
       "https://www.youtube.com/watch?v=oeoizJAUC7Q"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "東東隆咚鏘",
+    "channelId": "UCBKyaH1-TpSB7m_xE0BojYg",
+    "publisher": "東東隆咚鏘",
+    "publishedAt": "2026-02-26T10:01:13Z"
   },
   {
     "id": "work-program-dKp7IyOud5w",
@@ -3134,13 +3704,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2026-08-04",
     "videoUrl": "https://www.youtube.com/watch?v=dKp7IyOud5w",
     "sources": [
       "https://www.youtube.com/watch?v=dKp7IyOud5w"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-08-04T14:00:06Z"
   },
   {
     "id": "work-program-ZIAUf8H6NoM",
@@ -3156,8 +3730,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=ZIAUf8H6NoM"
     ],
-    "verificationStatus": "成員出演名單依使用者提供；影片標題、節目名稱及發布日期待 YouTube metadata 核對。",
-    "updatedAt": "2026-12-15"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-15",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-01-06T04:00:38Z"
   },
   {
     "id": "work-ollie-09",
@@ -3173,7 +3751,11 @@
     "videoUrl": "https://youtu.be/iGXF9liOZzc",
     "sources": [
       "https://youtu.be/iGXF9liOZzc"
-    ]
+    ],
+    "channelTitle": "TPE48 - Topic",
+    "channelId": "UCUXnPQ1QnmZ3BlquLZ2IUgA",
+    "publisher": "TPE48 - Topic",
+    "publishedAt": "2022-04-30T10:04:32Z"
   },
   {
     "id": "work-nikita-drama-pmam",
@@ -3208,7 +3790,11 @@
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
     ],
     "videoUrl": "https://youtu.be/n02PUOEj_78",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "channelTitle": "大愛劇場 DaAiDrama",
+    "channelId": "UCWiS6QxFGFK-LKwwHzSsmHQ",
+    "publisher": "大愛劇場 DaAiDrama",
+    "publishedAt": "2017-08-21T11:30:01Z"
   },
   {
     "id": "work-nikita-film-wind",
@@ -3225,7 +3811,12 @@
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
     ],
     "videoUrl": "https://youtu.be/iWnJQJs73EQ",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "channelTitle": "牽猴子電影粉絲俱樂部",
+    "channelId": "UCcp3RXC_w3-rbzqSPODzi7w",
+    "publisher": "牽猴子電影粉絲俱樂部",
+    "publishedAt": "2016-06-16T04:47:56Z",
+    "programName": "風雲高手"
   },
   {
     "id": "work-nikita-film-big-tail",
@@ -3242,7 +3833,11 @@
       "https://www.mirrormedia.mg/story/amp/20200313ent024"
     ],
     "videoUrl": "https://www.youtube.com/watch?v=_2xrVLttIHE",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "channelTitle": "DavidLoman2013",
+    "channelId": "UCZZ-q10cD8jJZXdAti0v9FA",
+    "publisher": "DavidLoman2013",
+    "publishedAt": "2016-01-04T10:47:52Z"
   },
   {
     "id": "work-nikita-photobook-2017",
@@ -3409,14 +4004,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
+    "programName": "Dragon Beauties小龍女 - 琪琪,小蛙,小映,林襄",
     "date": "2026-08-24",
     "videoUrl": "https://www.youtube.com/watch?v=Z97oKmkMtTo",
     "sources": [
       "https://www.youtube.com/watch?v=Z97oKmkMtTo"
     ],
-    "verificationStatus": "影片標題與 YouTube Data API 發布日期已核對；成員歸屬依使用者提供資料保留。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "ofiii 歐飛 all free",
+    "channelId": "UCC8vFOkoUCV1QbRV-O_VuMA",
+    "publisher": "ofiii 歐飛 all free",
+    "publishedAt": "2026-08-24T10:00:14Z"
   },
   {
     "id": "work-cute-wa-program-03",
@@ -3426,14 +4025,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
+    "programName": "正妹",
     "date": "2024-10-24",
     "videoUrl": "https://www.youtube.com/watch?v=r5N4BRPI06Q",
     "sources": [
       "https://www.youtube.com/watch?v=r5N4BRPI06Q"
     ],
-    "verificationStatus": "影片標題與 YouTube Data API 發布日期已核對；成員歸屬依使用者提供資料保留。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "威廉沈歡樂送",
+    "channelId": "UC7BBS4heCewLPBYou8wUAhw",
+    "publisher": "威廉沈歡樂送",
+    "publishedAt": "2024-10-24T13:01:07Z"
   },
   {
     "id": "work-cute-wa-program-04",
@@ -3443,14 +4046,18 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
+    "programName": "閨蜜有料Ep.06",
     "date": "2023-08-17",
     "videoUrl": "https://www.youtube.com/watch?v=FKFihIMYPJU",
     "sources": [
       "https://www.youtube.com/watch?v=FKFihIMYPJU"
     ],
-    "verificationStatus": "影片標題與 YouTube Data API 發布日期已核對；成員歸屬依使用者提供資料保留。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "星岑要去哪",
+    "channelId": "UCHDPLylB6LW0BzEXllsHQBA",
+    "publisher": "星岑要去哪",
+    "publishedAt": "2023-08-17T13:00:11Z"
   },
   {
     "id": "work-cute-wa-program-05",
@@ -3460,21 +4067,25 @@
     ],
     "type": "program",
     "category": "節目",
-    "programName": "",
+    "programName": "頻道會員專屬節目",
     "date": "2026-08-24",
     "videoUrl": "https://www.youtube.com/watch?v=DzfHhYbmXbQ",
     "sources": [
       "https://www.youtube.com/watch?v=DzfHhYbmXbQ"
     ],
-    "verificationStatus": "影片標題與 YouTube Data API 發布日期已核對；成員歸屬依使用者提供資料保留。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-08-24T04:31:46Z"
   },
   {
     "id": "work-cute-wa-iLCMQoP8dLY",
     "title": "小蛙專訪",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2024-05-21",
     "memberIds": [
       "cutewa555"
     ],
@@ -3484,15 +4095,19 @@
     ],
     "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "專訪"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "專訪",
+    "channelTitle": "NOWNEWS",
+    "channelId": "UCg8EwsqYmiw7G267xxPyXsg",
+    "publisher": "NOWNEWS",
+    "publishedAt": "2024-05-21T11:48:31Z"
   },
   {
     "id": "work-cute-wa-ArSyx_qyXLA",
     "title": "小蛙專訪",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2026-05-29",
     "memberIds": [
       "cutewa555"
     ],
@@ -3502,15 +4117,19 @@
     ],
     "creditStatus": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "專訪"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "專訪",
+    "channelTitle": "緯來體育台",
+    "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+    "publisher": "緯來體育台",
+    "publishedAt": "2026-05-29T14:37:33Z"
   },
   {
     "id": "work-cute-wa-YNX0aUL1YUI",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2022-11-22",
     "memberIds": [
       "cutewa555"
     ],
@@ -3520,15 +4139,20 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2022-11-22T05:47:49Z",
+    "programName": "2022感謝祭"
   },
   {
     "id": "work-cute-wa-STXJjvHwSmE",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2025-08-06",
     "memberIds": [
       "cutewa555"
     ],
@@ -3538,8 +4162,13 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2025-08-06T12:47:20Z",
+    "programName": "2025比賽嗨賴"
   },
   {
     "id": "work-cute-wa-xLMiVluLCfU",
@@ -3556,8 +4185,13 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G2。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-18T09:09:18Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "work-cute-wa-_thRjw1_5HA",
@@ -3574,15 +4208,20 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G6。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-26T06:57:03Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "work-cute-wa-mdh0oslJmik",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2026-10-17",
     "memberIds": [
       "cutewa555"
     ],
@@ -3592,8 +4231,13 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-17T08:49:59Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "work-cute-wa-qzqSsDydnb8",
@@ -3610,15 +4254,20 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女比賽嗨賴；依原始影片說明及公開貼文補入。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-05-30T09:26:23Z",
+    "programName": "2026比賽嗨賴"
   },
   {
     "id": "work-cute-wa-90yXLekPoSg",
     "title": "小蛙小龍女嗨賴",
     "type": "program",
     "category": "其他作品",
-    "date": "",
+    "date": "2026-09-08",
     "memberIds": [
       "cutewa555"
     ],
@@ -3628,8 +4277,13 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "僅依使用者提供的分類與連結登錄；正式影片標題、日期及小蛙出鏡畫面待逐支確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-09-08T10:32:56Z",
+    "programName": "2026比賽嗨賴"
   },
   {
     "id": "work-cute-wa-y9sQO42aMBg",
@@ -3646,8 +4300,13 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體比賽嗨賴；依公開貼文辨識為台灣大賽 G5。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
-    "subCategory": "小龍女嗨賴"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "subCategory": "小龍女嗨賴",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-25T08:58:02Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "work-cute-wa-zr6-rFWvNcs",
@@ -3664,7 +4323,11 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2025-08-29T05:00:06Z"
   },
   {
     "id": "work-cute-wa-BIgIue8cx2g",
@@ -3681,7 +4344,12 @@
     ],
     "creditStatus": "Dragon Beauties 小龍女團體 MV；小蛙以團體成員身分列入參與紀錄，不列為個人 MV。",
     "updatedAt": "2026-12-17",
-    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。"
+    "verificationStatus": "影片名稱／活動日期依公開來源交叉核對；小蛙個人出鏡畫面仍應以原片確認。",
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2024-05-31T04:00:27Z",
+    "programName": "Dragon Beauties小龍女2024全新單曲-愛的奇蹟"
   },
   {
     "id": "work-cutewa555-photoshoot-202408142",
@@ -3963,37 +4631,45 @@
   },
   {
     "id": "work-natalia-program-E47MF1EhvY0",
-    "title": "節目影片",
+    "title": "《俄國人間芭比在台引起旋風》 Luxy Girl From Russia",
     "memberIds": [
       "natali.manikhina"
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2023-03-12",
     "videoUrl": "https://www.youtube.com/watch?v=E47MF1EhvY0",
     "sources": [
       "https://www.youtube.com/watch?v=E47MF1EhvY0"
     ],
-    "verificationStatus": "依使用者指定收錄為 Natalia 節目；YouTube metadata audit 尚未取得影片標題、頻道名稱及發布日期，待自動同步核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "依使用者指定列入 Natalia 節目參與紀錄；實際參與形式待原片確認。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-17",
+    "channelTitle": "Stopkiddinstudio",
+    "channelId": "UCBgdVDkSsiPBVop4-Ms0ihQ",
+    "publisher": "Stopkiddinstudio",
+    "publishedAt": "2023-03-12T13:00:15Z"
   },
   {
     "id": "work-natalia-program-HL2k-6oapo4",
-    "title": "節目影片",
+    "title": "外國人在台灣#1｜跟Luxy Girls的俄羅斯美女Natalia過一天！",
     "memberIds": [
       "natali.manikhina"
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2023-08-02",
     "videoUrl": "https://www.youtube.com/watch?v=HL2k-6oapo4",
     "sources": [
       "https://www.youtube.com/watch?v=HL2k-6oapo4"
     ],
-    "verificationStatus": "依使用者指定收錄為 Natalia 節目；YouTube metadata audit 尚未取得影片標題、頻道名稱及發布日期，待自動同步核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "依使用者指定列入 Natalia 節目參與紀錄；實際參與形式待原片確認。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-17",
+    "channelTitle": "Hi,我是Masha",
+    "channelId": "UCMnaia5IiCH5r7H1RRusm-A",
+    "publisher": "Hi,我是Masha",
+    "publishedAt": "2023-08-02T12:00:21Z"
   },
   {
     "id": "work-program-zoey-MiVrCky-wwo",
@@ -4004,13 +4680,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-02-12",
     "videoUrl": "https://www.youtube.com/watch?v=MiVrCky-wwo",
     "sources": [
       "https://www.youtube.com/watch?v=MiVrCky-wwo"
     ],
-    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2025-02-12T02:00:12Z"
   },
   {
     "id": "work-program-zoey-kU4IpNzjaBM",
@@ -4021,13 +4701,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-04-09",
     "videoUrl": "https://www.youtube.com/watch?v=kU4IpNzjaBM",
     "sources": [
       "https://www.youtube.com/watch?v=kU4IpNzjaBM"
     ],
-    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2025-04-09T02:00:37Z"
   },
   {
     "id": "work-program-zoey-p6JrLwBoyBQ",
@@ -4044,8 +4728,11 @@
       "https://www.youtube.com/watch?v=p6JrLwBoyBQ"
     ],
     "publisher": "一起看電視",
-    "verificationStatus": "搜尋到的影片資料顯示此標題與日期，但公開來賓名單未列出 Zoey；成員關聯依使用者提供，仍需核對影片內容。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publishedAt": "2026-10-14T02:00:27Z"
   },
   {
     "id": "work-program-zoey-9D9q-ExVF_Y",
@@ -4056,13 +4743,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-09-24",
     "videoUrl": "https://www.youtube.com/watch?v=9D9q-ExVF_Y",
     "sources": [
       "https://www.youtube.com/watch?v=9D9q-ExVF_Y"
     ],
-    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2025-09-24T02:00:09Z"
   },
   {
     "id": "work-program-zoey-WX5Xjy0FMQ4",
@@ -4079,8 +4770,11 @@
       "https://www.youtube.com/watch?v=WX5Xjy0FMQ4"
     ],
     "publisher": "一起看電視",
-    "verificationStatus": "搜尋資料可核對標題、日期及來賓名單含 Zoey。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publishedAt": "2026-06-24T02:00:35Z"
   },
   {
     "id": "work-program-zoey-LsQ_Gckq3fY",
@@ -4091,13 +4785,17 @@
     "type": "program",
     "category": "節目",
     "programName": "",
-    "date": "",
+    "date": "2025-04-07",
     "videoUrl": "https://www.youtube.com/watch?v=LsQ_Gckq3fY",
     "sources": [
       "https://www.youtube.com/watch?v=LsQ_Gckq3fY"
     ],
-    "verificationStatus": "YouTube 標題、頻道及發布日期尚未取得；先依使用者指定歸入 Zoey 節目。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2025-04-07T04:01:01Z"
   },
   {
     "id": "work-program-zoey-fjNWj2YJwA0",
@@ -4107,13 +4805,17 @@
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2025-11-07",
     "videoUrl": "https://www.youtube.com/watch?v=fjNWj2YJwA0",
     "sources": [
       "https://www.youtube.com/watch?v=fjNWj2YJwA0&t=228s"
     ],
-    "verificationStatus": "依使用者指定收錄為 Zoey 節目；YouTube 正式標題、頻道名稱及發布日期尚未取得，待 metadata audit 自動同步核對。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "同學來了",
+    "channelId": "UCYu7Fc1bLWCL81kzpzIaIYA",
+    "publisher": "同學來了",
+    "publishedAt": "2025-11-07T11:01:19Z"
   },
   {
     "id": "work-program-zoey-QR2fBbeexIA",
@@ -4123,13 +4825,17 @@
     ],
     "type": "program",
     "category": "節目",
-    "date": "",
+    "date": "2023-12-26",
     "videoUrl": "https://www.youtube.com/watch?v=QR2fBbeexIA",
     "sources": [
       "https://www.youtube.com/watch?v=QR2fBbeexIA&t=10s"
     ],
-    "verificationStatus": "依使用者指定收錄為 Zoey 節目；YouTube 正式標題、頻道名稱及發布日期尚未取得，待 metadata audit 自動同步核對。",
-    "updatedAt": "2026-12-17"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "updatedAt": "2026-12-17",
+    "channelTitle": "娛樂星聞",
+    "channelId": "UC2hslcZZSHF1u_KW4LPrRPA",
+    "publisher": "娛樂星聞",
+    "publishedAt": "2023-12-26T12:30:20Z"
   },
   {
     "id": "work-kaiqi-dance-WDB0M5Imxb4",
@@ -4145,7 +4851,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Joy Ha",
+    "channelId": "UCgug_K3WeJMkcpelkNHC9oA",
+    "publisher": "Joy Ha",
+    "publishedAt": "2026-12-04T12:00:09Z",
+    "date": "2026-12-04"
   },
   {
     "id": "work-kaiqi-dance-onLCVI-f0IU",
@@ -4161,7 +4872,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-08-29T12:00:07Z",
+    "date": "2026-08-29"
   },
   {
     "id": "work-kaiqi-dance-DntSSOqGIwA",
@@ -4177,7 +4893,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-07-31T10:00:06Z",
+    "date": "2026-07-31"
   },
   {
     "id": "work-kaiqi-dance-mbmWeRuzXFk",
@@ -4193,7 +4914,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-05-24T10:00:06Z",
+    "date": "2026-05-24"
   },
   {
     "id": "work-kaiqi-dance-SCTg_WrOZUI",
@@ -4209,7 +4935,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-04-22T10:00:06Z",
+    "date": "2026-04-22"
   },
   {
     "id": "work-kaiqi-dance-qc7W91raYTI",
@@ -4225,7 +4956,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-03-26T10:30:06Z",
+    "date": "2026-03-26"
   },
   {
     "id": "work-kaiqi-dance-SfRzdUiC7IM",
@@ -4241,7 +4977,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2026-02-18T04:00:06Z",
+    "date": "2026-02-18"
   },
   {
     "id": "work-kaiqi-dance-7yS1pcbv3N0",
@@ -4257,7 +4998,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2025-06-19T12:00:06Z",
+    "date": "2025-06-19"
   },
   {
     "id": "work-kaiqi-dance-drBZ1dA47XA",
@@ -4273,7 +5019,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2024-06-23T10:00:06Z",
+    "date": "2024-06-23"
   },
   {
     "id": "work-kaiqi-dance-M8V4J8Zm2Tk",
@@ -4289,7 +5040,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-12-14T10:00:12Z",
+    "date": "2023-12-14"
   },
   {
     "id": "work-kaiqi-dance-KxhtRd4T7k8",
@@ -4305,7 +5061,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-11-07T10:00:09Z",
+    "date": "2023-11-07"
   },
   {
     "id": "work-kaiqi-dance-wdtX0gwevQs",
@@ -4321,7 +5082,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-10-03T10:00:08Z",
+    "date": "2023-10-03"
   },
   {
     "id": "work-kaiqi-dance-C4C6SL3ZAMs",
@@ -4337,7 +5103,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-08-29T10:00:07Z",
+    "date": "2023-08-29"
   },
   {
     "id": "work-kaiqi-dance-sKLalqYE4lU",
@@ -4353,7 +5124,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-08-08T09:00:09Z",
+    "date": "2023-08-08"
   },
   {
     "id": "work-kaiqi-dance-IiBZBxDtA88",
@@ -4369,7 +5145,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-07-16T12:00:08Z",
+    "date": "2023-07-16"
   },
   {
     "id": "work-kaiqi-dance-B7aRSMS2Ygg",
@@ -4385,7 +5166,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-06-28T10:00:10Z",
+    "date": "2023-06-28"
   },
   {
     "id": "work-kaiqi-dance-RattkX8BNE0",
@@ -4401,7 +5187,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-06-27T04:30:11Z",
+    "date": "2023-06-27"
   },
   {
     "id": "work-kaiqi-dance-LP-0r9nCZG4",
@@ -4417,7 +5208,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-06-13T10:00:08Z",
+    "date": "2023-06-13"
   },
   {
     "id": "work-kaiqi-dance-nbBMANBBZDk",
@@ -4433,7 +5229,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-05-15T10:00:07Z",
+    "date": "2023-05-15"
   },
   {
     "id": "work-kaiqi-dance-2I8AwtpO0DQ",
@@ -4449,7 +5250,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-04-10T12:00:11Z",
+    "date": "2023-04-10"
   },
   {
     "id": "work-kaiqi-dance-MCcDntZlhmc",
@@ -4465,7 +5271,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-02-08T10:00:06Z",
+    "date": "2023-02-08"
   },
   {
     "id": "work-kaiqi-dance-7sk1SwxpAX4",
@@ -4481,7 +5292,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2023-02-06T10:00:07Z",
+    "date": "2023-02-06"
   },
   {
     "id": "work-kaiqi-dance-qeHFSc6GHNI",
@@ -4497,7 +5313,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2022-11-16T11:00:10Z",
+    "date": "2022-11-16"
   },
   {
     "id": "work-kaiqi-dance-6YhT9zvfBkA",
@@ -4513,7 +5334,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2022-11-02T12:00:10Z",
+    "date": "2022-11-02"
   },
   {
     "id": "work-kaiqi-dance-CX5tI6MAZ4E",
@@ -4529,7 +5355,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2022-10-16T10:00:16Z",
+    "date": "2022-10-16"
   },
   {
     "id": "work-kaiqi-dance-D6P9WAQ2Ar8",
@@ -4545,7 +5376,12 @@
     ],
     "verificationStatus": "由使用者提供之愷琪舞蹈影片連結；影片正式標題與發布日期待逐支核對，暫以序號識別，不視為影片原始標題。",
     "updatedAt": "2026-12-17",
-    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。"
+    "creditStatus": "依使用者提供名單歸入愷琪 Qiyana 個人舞蹈作品；影片內容及實際演出者待逐支核對。",
+    "channelTitle": "Peachü",
+    "channelId": "UC9Fpwy2zUV_X2Ow6YmveHTg",
+    "publisher": "Peachü",
+    "publishedAt": "2022-10-04T12:00:17Z",
+    "date": "2022-10-04"
   },
   {
     "id": "work-acat0324-iling-1133",
@@ -4664,10 +5500,14 @@
     "sources": [
       "https://www.youtube.com/watch?v=ySwSAS1J3t8"
     ],
-    "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱、發布日期及成員姓名拼寫待核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "使用者標註：舒子晨、克拉拉、Zoey。",
     "updatedAt": "2026-12-19",
-    "programName": "怪客臨門"
+    "programName": "怪客臨門",
+    "channelTitle": "客家電視 HakkaTV",
+    "channelId": "UCyGUGDvCeXapYlu8FYZHFag",
+    "publisher": "客家電視 HakkaTV",
+    "publishedAt": "2024-12-15T13:00:06Z"
   },
   {
     "id": "work-program-MOwFDM3KtZo",
@@ -4685,13 +5525,14 @@
     "sources": [
       "https://www.youtube.com/watch?v=MOwFDM3KtZo"
     ],
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "使用者標註：夏芝、Zoey、克啦啦。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2023-03-23T17:00:19Z",
     "channelTitle": "我愛小明星大跟班",
     "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
-    "programName": "小明星大跟班"
+    "programName": "小明星大跟班",
+    "publisher": "我愛小明星大跟班"
   },
   {
     "id": "work-program-nosB1nqZDs4",
@@ -4708,10 +5549,14 @@
     "sources": [
       "https://www.youtube.com/watch?v=nosB1nqZDs4"
     ],
-    "verificationStatus": "依使用者提供影片及出演成員名單收錄；影片正式標題、頻道名稱及發布日期待核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "creditStatus": "使用者標註：Zoey、Ivanka。",
     "updatedAt": "2026-12-19",
-    "programName": "百變智多星"
+    "programName": "百變智多星",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2024-07-23T14:00:26Z"
   },
   {
     "id": "work-nikita-other-xZQDKlOMTaM",
@@ -4721,14 +5566,18 @@
     ],
     "type": "other",
     "category": "其他作品",
-    "date": "",
+    "date": "2026-08-13",
     "videoUrl": "https://www.youtube.com/watch?v=xZQDKlOMTaM",
     "image": "https://img.youtube.com/vi/xZQDKlOMTaM/hqdefault.jpg",
     "sources": [
       "https://www.youtube.com/watch?v=xZQDKlOMTaM"
     ],
     "verificationStatus": "依使用者提供影片連結及舒子晨成員歸屬收錄；影片正式標題、內容及發布日期待核對。",
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-19",
+    "channelTitle": "地球黃金線",
+    "channelId": "UCI4i_uldRR6zTLjWTEL8glQ",
+    "publisher": "地球黃金線",
+    "publishedAt": "2026-08-13T15:00:06Z"
   },
   {
     "id": "work-nikita-program-Uz1H-dpEnKw",
@@ -4745,7 +5594,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Uz1H-dpEnKw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2026-10-19T11:00:08Z"
   },
   {
     "id": "work-nikita-program-6oHX_HEhBFA",
@@ -4762,7 +5615,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=6oHX_HEhBFA"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2026-10-26T11:00:09Z"
   },
   {
     "id": "work-nikita-program-HChJtnRCuvs",
@@ -4779,7 +5636,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=HChJtnRCuvs"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2025-09-29T11:00:06Z"
   },
   {
     "id": "work-nikita-program-MYQR0U-BqWE",
@@ -4796,7 +5657,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=MYQR0U-BqWE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2025-10-06T11:00:06Z"
   },
   {
     "id": "work-nikita-program-HyFZL7Yb9pQ",
@@ -4813,7 +5678,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=HyFZL7Yb9pQ"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2024-03-25T12:42:41Z"
   },
   {
     "id": "work-nikita-program-bSSQ51DwNE0",
@@ -4830,7 +5699,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=bSSQ51DwNE0"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝玩很大 Mr.Player",
+    "channelId": "UCQU5uVTG8h9LToACKrm1LMA",
+    "publisher": "綜藝玩很大 Mr.Player",
+    "publishedAt": "2024-04-01T12:41:37Z"
   },
   {
     "id": "work-nikita-program-n0ynQEiU-zA",
@@ -4847,7 +5720,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=n0ynQEiU-zA"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2022-06-08T17:00:25Z"
   },
   {
     "id": "work-nikita-program-OEXsj7FoBfk",
@@ -4864,7 +5741,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=OEXsj7FoBfk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-06-07T17:00:25Z"
   },
   {
     "id": "work-nikita-program-mmvDvG_E6nE",
@@ -4881,7 +5762,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=mmvDvG_E6nE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2024-11-06T17:00:06Z"
   },
   {
     "id": "work-nikita-program-p8NofNp4bRg",
@@ -4898,7 +5783,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=p8NofNp4bRg"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2024-10-09T17:00:06Z"
   },
   {
     "id": "work-nikita-program-Ln6hUjVJwgw",
@@ -4915,7 +5804,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Ln6hUjVJwgw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-11-02T17:00:19Z"
   },
   {
     "id": "work-nikita-program-aPK6oXUo8dE",
@@ -4932,7 +5825,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=aPK6oXUo8dE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-09-07T17:00:00Z"
   },
   {
     "id": "work-nikita-program-rNpWmGQ3CHw",
@@ -4949,7 +5846,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=rNpWmGQ3CHw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-07-18T17:00:28Z"
   },
   {
     "id": "work-nikita-program--u934iU6zYk",
@@ -4966,7 +5867,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=-u934iU6zYk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-05-23T17:00:00Z"
   },
   {
     "id": "work-nikita-program-0mHSZRmumg4",
@@ -4983,7 +5888,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=0mHSZRmumg4"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "我愛小明星大跟班",
+    "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
+    "publisher": "我愛小明星大跟班",
+    "publishedAt": "2023-03-28T17:00:01Z"
   },
   {
     "id": "work-nikita-program-9NT8N_K76V0",
@@ -5000,7 +5909,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=9NT8N_K76V0"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2024-03-25T14:00:07Z"
   },
   {
     "id": "work-nikita-program-bR9bql6W8gE",
@@ -5017,7 +5930,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=bR9bql6W8gE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2025-06-10T14:00:06Z"
   },
   {
     "id": "work-nikita-program-0wAvcR9h0AY",
@@ -5034,7 +5951,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=0wAvcR9h0AY"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2024-12-18T14:00:06Z"
   },
   {
     "id": "work-nikita-program-Rv0BkBGHuFk",
@@ -5051,7 +5972,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Rv0BkBGHuFk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-04-22T14:00:06Z"
   },
   {
     "id": "work-nikita-program-0Dn4v451uHI",
@@ -5068,7 +5993,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=0Dn4v451uHI"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2025-03-26T14:00:06Z"
   },
   {
     "id": "work-nikita-program-OnAOi6jXv5A",
@@ -5085,7 +6014,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=OnAOi6jXv5A"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2023-12-26T14:00:10Z"
   },
   {
     "id": "work-nikita-program-YEN_Ky0w2Gk",
@@ -5102,7 +6035,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=YEN_Ky0w2Gk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2025-08-18T14:00:06Z"
   },
   {
     "id": "work-nikita-program-r5Fm6E8-4g4",
@@ -5119,7 +6056,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=r5Fm6E8-4g4"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "百變智多星",
+    "channelId": "UCds1m1VHRZFHmhAxzdASLOw",
+    "publisher": "百變智多星",
+    "publishedAt": "2026-01-06T14:00:06Z"
   },
   {
     "id": "work-nikita-program-T9WC02EpQgU",
@@ -5136,7 +6077,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=T9WC02EpQgU"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "小姐不熙娣",
+    "channelId": "UC-H0vfujGN6LDf8VW9YY2Eg",
+    "publisher": "小姐不熙娣",
+    "publishedAt": "2026-08-05T05:00:09Z"
   },
   {
     "id": "work-nikita-program-EwN78CKF03g",
@@ -5153,7 +6098,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=EwN78CKF03g"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "小姐不熙娣",
+    "channelId": "UC-H0vfujGN6LDf8VW9YY2Eg",
+    "publisher": "小姐不熙娣",
+    "publishedAt": "2023-11-09T05:00:06Z"
   },
   {
     "id": "work-nikita-program-smEHY3ivbwc",
@@ -5170,7 +6119,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=smEHY3ivbwc"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-10-28T02:00:37Z"
   },
   {
     "id": "work-nikita-program-wz1WlBL-iVg",
@@ -5187,7 +6140,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=wz1WlBL-iVg"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-07-01T02:00:22Z"
   },
   {
     "id": "work-nikita-program-jpow8Umszn0",
@@ -5204,7 +6161,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=jpow8Umszn0"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-05-06T02:00:42Z"
   },
   {
     "id": "work-nikita-program-UWvTuUb19Do",
@@ -5221,7 +6182,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=UWvTuUb19Do"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-03-18T02:00:25Z"
   },
   {
     "id": "work-nikita-program-fkiGGP2YRog",
@@ -5238,7 +6203,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=fkiGGP2YRog"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2025-04-16T02:00:43Z"
   },
   {
     "id": "work-nikita-program-RpFlVDOlafw",
@@ -5255,7 +6224,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=RpFlVDOlafw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2024-05-29T02:00:20Z"
   },
   {
     "id": "work-nikita-program-6Wf7b0q_ujU",
@@ -5272,7 +6245,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=6Wf7b0q_ujU"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2024-01-24T02:00:02Z"
   },
   {
     "id": "work-nikita-program-sPKRzl3fBh8",
@@ -5289,7 +6266,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=sPKRzl3fBh8"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2023-11-22T02:00:30Z"
   },
   {
     "id": "work-nikita-program-guUkxb9L7Rk",
@@ -5306,7 +6287,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=guUkxb9L7Rk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2021-01-06T02:00:04Z"
   },
   {
     "id": "work-nikita-program-5KsjhPDFZOk",
@@ -5323,7 +6308,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=5KsjhPDFZOk"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2020-05-06T02:00:00Z"
   },
   {
     "id": "work-nikita-program-Fal7l561_M8",
@@ -5340,7 +6329,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Fal7l561_M8"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2020-01-30T06:26:35Z"
   },
   {
     "id": "work-nikita-program-jdk3Z-R0xZs",
@@ -5357,7 +6350,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=jdk3Z-R0xZs"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2019-05-22T02:00:06Z"
   },
   {
     "id": "work-nikita-program-CZe7NPVI_Kw",
@@ -5374,7 +6371,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=CZe7NPVI_Kw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2025-03-28T16:00:06Z"
   },
   {
     "id": "work-nikita-program-yNGYWyJE3CE",
@@ -5391,7 +6392,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=yNGYWyJE3CE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2021-04-07T16:00:24Z"
   },
   {
     "id": "work-nikita-program-ds4eIZg-_Vc",
@@ -5408,7 +6413,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=ds4eIZg-_Vc"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2021-10-01T16:00:12Z"
   },
   {
     "id": "work-nikita-program-bWyIX14P42I",
@@ -5425,7 +6434,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=bWyIX14P42I"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2021-11-24T16:00:17Z"
   },
   {
     "id": "work-nikita-program-Xo8s6Rb2UmM",
@@ -5442,7 +6455,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Xo8s6Rb2UmM"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2022-01-11T16:00:11Z"
   },
   {
     "id": "work-nikita-program-Xgk_fyQPwSE",
@@ -5459,7 +6476,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Xgk_fyQPwSE"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2022-02-11T16:00:13Z"
   },
   {
     "id": "work-nikita-program-6XLiZd81u4g",
@@ -5476,7 +6497,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=6XLiZd81u4g"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2022-03-23T16:00:13Z"
   },
   {
     "id": "work-nikita-program-6h2te23mivI",
@@ -5493,7 +6518,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=6h2te23mivI"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2022-03-30T16:00:11Z"
   },
   {
     "id": "work-nikita-program--e0vUmBNekw",
@@ -5510,7 +6539,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=-e0vUmBNekw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2022-05-19T16:00:00Z"
   },
   {
     "id": "work-nikita-program-eS18r6wOozs",
@@ -5527,7 +6560,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=eS18r6wOozs"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2023-02-01T16:00:20Z"
   },
   {
     "id": "work-nikita-program-qPOGcw5NUQI",
@@ -5544,7 +6581,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=qPOGcw5NUQI"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2023-06-15T16:00:41Z"
   },
   {
     "id": "work-nikita-program-QNOXxm7Juyc",
@@ -5561,7 +6602,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=QNOXxm7Juyc"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2024-02-06T16:00:16Z"
   },
   {
     "id": "work-nikita-program-w630ST4UtMQ",
@@ -5578,7 +6623,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=w630ST4UtMQ"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2024-06-25T16:00:49Z"
   },
   {
     "id": "work-nikita-program-zMLfKVJqN2k",
@@ -5595,7 +6644,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=zMLfKVJqN2k"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2024-10-23T16:01:05Z"
   },
   {
     "id": "work-nikita-program-ts6eaYdCUCY",
@@ -5612,7 +6665,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=ts6eaYdCUCY"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2024-11-29T16:00:06Z"
   },
   {
     "id": "work-nikita-program-PnyrcLlYKxc",
@@ -5629,7 +6686,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=PnyrcLlYKxc"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "綜藝大熱門 Hot Door Night",
+    "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
+    "publisher": "綜藝大熱門 Hot Door Night",
+    "publishedAt": "2025-03-21T16:00:06Z"
   },
   {
     "id": "work-nikita-program-2OfuiQzQl9U",
@@ -5646,7 +6707,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=2OfuiQzQl9U"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2020-03-30T04:00:00Z"
   },
   {
     "id": "work-nikita-program-3fbQaQiQWTY",
@@ -5663,7 +6728,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=3fbQaQiQWTY"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2020-05-18T04:15:01Z"
   },
   {
     "id": "work-nikita-program-Q0TrJpQdSy8",
@@ -5680,7 +6749,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=Q0TrJpQdSy8"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2020-08-10T04:15:00Z"
   },
   {
     "id": "work-nikita-program-jTH0MRDsM2c",
@@ -5697,7 +6770,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=jTH0MRDsM2c"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2021-01-25T04:15:00Z"
   },
   {
     "id": "work-nikita-program-j4a4bbSs9uw",
@@ -5714,7 +6791,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=j4a4bbSs9uw"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2021-02-15T04:00:12Z"
   },
   {
     "id": "work-nikita-program-dweXeWa3f1U",
@@ -5731,7 +6812,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=dweXeWa3f1U"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2021-03-08T04:14:53Z"
   },
   {
     "id": "work-nikita-program-kbt7KM2QkvY",
@@ -5748,7 +6833,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=kbt7KM2QkvY"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2021-04-05T04:00:07Z"
   },
   {
     "id": "work-nikita-program-QUcvKaa5gPs",
@@ -5765,7 +6854,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=QUcvKaa5gPs"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2021-05-17T04:15:01Z"
   },
   {
     "id": "work-nikita-program-_hqWylPtFn0",
@@ -5782,7 +6875,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=_hqWylPtFn0"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
+    "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments",
+    "publishedAt": "2024-10-14T04:15:01Z"
   },
   {
     "id": "work-nikita-program-wzHUEqi0UUs",
@@ -5799,7 +6896,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=wzHUEqi0UUs"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-03-26T12:01:29Z"
   },
   {
     "id": "work-nikita-program-i3LWgDizxOA",
@@ -5816,7 +6917,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=i3LWgDizxOA"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-04-02T12:00:00Z"
   },
   {
     "id": "work-nikita-program-DQlrRZZR6M8",
@@ -5833,7 +6938,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=DQlrRZZR6M8"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-04-09T12:00:31Z"
   },
   {
     "id": "work-nikita-program-sbBzKhFP20k",
@@ -5850,11 +6959,12 @@
     "sources": [
       "https://www.youtube.com/watch?v=sbBzKhFP20k"
     ],
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "publishedAt": "2026-04-23T12:01:37Z",
     "channelTitle": "華視綜藝頻道",
     "channelId": "UCdpxNQgqL3276yjrK03gMXA",
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-20",
+    "publisher": "華視綜藝頻道"
   },
   {
     "id": "work-nikita-program-xMAOhICxtu4",
@@ -5871,7 +6981,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=xMAOhICxtu4"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-06-04T12:00:38Z"
   },
   {
     "id": "work-nikita-program-bcHbRfKcHEY",
@@ -5888,7 +7002,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=bcHbRfKcHEY"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-06-04T12:01:34Z"
   },
   {
     "id": "work-nikita-program-O7oAX0aezhg",
@@ -5905,7 +7023,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=O7oAX0aezhg"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-06-11T12:01:04Z"
   },
   {
     "id": "work-nikita-program-U-qF-B04ROg",
@@ -5922,7 +7044,11 @@
     "sources": [
       "https://www.youtube.com/watch?v=U-qF-B04ROg"
     ],
-    "verificationStatus": "使用者提供影片連結；影片標題與播出日期待核對"
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
+    "channelTitle": "華視綜藝頻道",
+    "channelId": "UCdpxNQgqL3276yjrK03gMXA",
+    "publisher": "華視綜藝頻道",
+    "publishedAt": "2026-06-18T12:02:39Z"
   },
   {
     "id": "work-nikita-hsu-program-sjCupmHsTMs",
@@ -5938,12 +7064,13 @@
     ],
     "date": "2026-05-07",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2026-05-07T12:01:42Z",
     "channelTitle": "華視綜藝頻道",
     "channelId": "UCdpxNQgqL3276yjrK03gMXA",
-    "programName": "週末最強大"
+    "programName": "週末最強大",
+    "publisher": "華視綜藝頻道"
   },
   {
     "id": "work-nikita-hsu-program-vhy6VuFhVB4",
@@ -5959,12 +7086,13 @@
     ],
     "date": "2026-05-14",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2026-05-14T12:01:15Z",
     "channelTitle": "華視綜藝頻道",
     "channelId": "UCdpxNQgqL3276yjrK03gMXA",
-    "programName": "週末最強大"
+    "programName": "週末最強大",
+    "publisher": "華視綜藝頻道"
   },
   {
     "id": "work-nikita-hsu-program-x1B-ZXNG2PQ",
@@ -5980,12 +7108,13 @@
     ],
     "date": "2026-12-18",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2026-12-18T15:00:08Z",
     "channelTitle": "百分百娛樂",
     "channelId": "UCJ-caEph1hDsywpaJKwHgOQ",
-    "programName": "百分百娛樂"
+    "programName": "百分百娛樂",
+    "publisher": "百分百娛樂"
   },
   {
     "id": "work-nikita-hsu-program-pOgBaTek_1Q",
@@ -6001,12 +7130,13 @@
     ],
     "date": "2025-04-28",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2025-04-28T07:42:58Z",
     "channelTitle": "民視綜藝娛樂 Formosa TV Entertainments",
     "channelId": "UCU7fH2nrs8HNAfWBp9iQASA",
-    "programName": "綜藝大集合"
+    "programName": "綜藝大集合",
+    "publisher": "民視綜藝娛樂 Formosa TV Entertainments"
   },
   {
     "id": "work-nikita-hsu-program-T9PLAW4RqaE",
@@ -6022,12 +7152,13 @@
     ],
     "date": "2024-09-17",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2024-09-17T17:00:32Z",
     "channelTitle": "我愛小明星大跟班",
     "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
-    "programName": "小明星大跟班"
+    "programName": "小明星大跟班",
+    "publisher": "我愛小明星大跟班"
   },
   {
     "id": "work-nikita-hsu-program-iWwgEViigi4",
@@ -6043,12 +7174,13 @@
     ],
     "date": "2023-11-07",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2023-11-07T17:00:41Z",
     "channelTitle": "我愛小明星大跟班",
     "channelId": "UCCiV0FmfqgLRC9zYjj1Q4IA",
-    "programName": "小明星大跟班"
+    "programName": "小明星大跟班",
+    "publisher": "我愛小明星大跟班"
   },
   {
     "id": "work-acat0324-program-OKA71m9HO2Q",
@@ -6064,12 +7196,13 @@
     ],
     "date": "2024-12-20",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2024-12-20T16:00:06Z",
     "channelTitle": "綜藝大熱門 Hot Door Night",
     "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
-    "programName": "綜藝大熱門"
+    "programName": "綜藝大熱門",
+    "publisher": "綜藝大熱門 Hot Door Night"
   },
   {
     "id": "work-acat0324-program-X9lMll1t8ro",
@@ -6085,12 +7218,13 @@
     ],
     "date": "2024-12-27",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2024-12-27T16:00:06Z",
     "channelTitle": "綜藝大熱門 Hot Door Night",
     "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
-    "programName": "綜藝大熱門"
+    "programName": "綜藝大熱門",
+    "publisher": "綜藝大熱門 Hot Door Night"
   },
   {
     "id": "work-zoeycho--program-xdtciTIyCck",
@@ -6106,11 +7240,12 @@
     ],
     "date": "2023-12-19",
     "creditStatus": "依使用者指定收錄於成員個人介紹；YouTube 標題、節目名稱及發布日期待 metadata audit 核對。",
-    "verificationStatus": "影片標題、頻道名稱及 YouTube 公開發布日期已由 YouTube Data API 核對。",
+    "verificationStatus": "影片標題、頻道名稱及發布日期已由 YouTube Data API 核對；既有成員關聯與人工校正資料保留。",
     "updatedAt": "2026-12-20",
     "publishedAt": "2023-12-19T16:00:39Z",
     "channelTitle": "綜藝大熱門 Hot Door Night",
     "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
-    "programName": "綜藝大熱門"
+    "programName": "綜藝大熱門",
+    "publisher": "綜藝大熱門 Hot Door Night"
   }
 ]

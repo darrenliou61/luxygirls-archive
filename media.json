@@ -368,7 +368,7 @@
     "id": "media-cute-wa-iLCMQoP8dLY",
     "title": "小蛙專訪",
     "type": "影音專訪",
-    "date": "",
+    "date": "2024-05-21",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=iLCMQoP8dLY",
     "description": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
@@ -378,13 +378,17 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=iLCMQoP8dLY"
-    ]
+    ],
+    "channelTitle": "NOWNEWS",
+    "channelId": "UCg8EwsqYmiw7G267xxPyXsg",
+    "publisher": "NOWNEWS",
+    "publishedAt": "2024-05-21T11:48:31Z"
   },
   {
     "id": "media-cute-wa-ArSyx_qyXLA",
     "title": "小蛙專訪",
     "type": "影音專訪",
-    "date": "",
+    "date": "2026-05-29",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=ArSyx_qyXLA",
     "description": "小蛙個人專訪影音；正式標題與日期以原始影片資訊為準。",
@@ -394,13 +398,17 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=ArSyx_qyXLA"
-    ]
+    ],
+    "channelTitle": "緯來體育台",
+    "channelId": "UC3P83RUWwKbZ4bkhNti4ZuQ",
+    "publisher": "緯來體育台",
+    "publishedAt": "2026-05-29T14:37:33Z"
   },
   {
     "id": "media-cute-wa-YNX0aUL1YUI",
     "title": "小蛙小龍女嗨賴",
     "type": "活動影音",
-    "date": "",
+    "date": "2022-11-22",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=YNX0aUL1YUI",
     "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
@@ -410,13 +418,18 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=YNX0aUL1YUI"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2022-11-22T05:47:49Z",
+    "programName": "2022感謝祭"
   },
   {
     "id": "media-cute-wa-STXJjvHwSmE",
     "title": "小蛙小龍女嗨賴",
     "type": "活動影音",
-    "date": "",
+    "date": "2025-08-06",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=STXJjvHwSmE",
     "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
@@ -426,7 +439,12 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=STXJjvHwSmE"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2025-08-06T12:47:20Z",
+    "programName": "2025比賽嗨賴"
   },
   {
     "id": "media-cute-wa-xLMiVluLCfU",
@@ -442,7 +460,12 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=xLMiVluLCfU"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-18T09:09:18Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "media-cute-wa-_thRjw1_5HA",
@@ -458,13 +481,18 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=_thRjw1_5HA"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-26T06:57:03Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "media-cute-wa-mdh0oslJmik",
     "title": "小蛙小龍女嗨賴",
     "type": "活動影音",
-    "date": "",
+    "date": "2026-10-17",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=mdh0oslJmik",
     "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
@@ -474,7 +502,12 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=mdh0oslJmik"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-17T08:49:59Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "media-cute-wa-qzqSsDydnb8",
@@ -490,13 +523,18 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=qzqSsDydnb8"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-05-30T09:26:23Z",
+    "programName": "2026比賽嗨賴"
   },
   {
     "id": "media-cute-wa-90yXLekPoSg",
     "title": "小蛙小龍女嗨賴",
     "type": "活動影音",
-    "date": "",
+    "date": "2026-09-08",
     "platform": "YouTube",
     "url": "https://www.youtube.com/watch?v=90yXLekPoSg",
     "description": "Dragon Beauties 小龍女團體活動嗨賴；此筆係小蛙參與影音紀錄，不代表個人作品。",
@@ -506,7 +544,12 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=90yXLekPoSg"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-09-08T10:32:56Z",
+    "programName": "2026比賽嗨賴"
   },
   {
     "id": "media-cute-wa-y9sQO42aMBg",
@@ -522,7 +565,12 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=y9sQO42aMBg"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2026-10-25T08:58:02Z",
+    "programName": "2026台灣大賽嗨賴"
   },
   {
     "id": "media-cute-wa-zr6-rFWvNcs",
@@ -538,7 +586,11 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=zr6-rFWvNcs"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2025-08-29T05:00:06Z"
   },
   {
     "id": "media-cute-wa-BIgIue8cx2g",
@@ -554,6 +606,11 @@
     "eventIds": [],
     "sources": [
       "https://www.youtube.com/watch?v=BIgIue8cx2g"
-    ]
+    ],
+    "channelTitle": "Dragons味全龍官方頻道",
+    "channelId": "UCz7KmzFeewFNZDVoRdM5I_Q",
+    "publisher": "Dragons味全龍官方頻道",
+    "publishedAt": "2024-05-31T04:00:27Z",
+    "programName": "Dragon Beauties小龍女2024全新單曲-愛的奇蹟"
   }
 ]
