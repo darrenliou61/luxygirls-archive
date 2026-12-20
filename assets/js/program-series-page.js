@@ -12,7 +12,7 @@ try{
  const [members,works]=await LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}}]);
  const member=members.find(x=>x.handle===handle);
  if(!member)throw new Error('找不到成員資料。');
- const rows=works.filter(w=>Array.isArray(w.memberIds)&&w.memberIds.includes(handle)&&String(w.category||'').trim()==='節目'&&String(w.programName||'').trim()===program&&w.id!=='work-program-ZIAUf8H6NoM'&&!(Array.isArray(w.sources)&&w.sources.includes('https://www.cna.com.tw/news/amov/201911100176.aspx')));
+ const rows=works.filter(w=>Array.isArray(w.memberIds)&&w.memberIds.includes(handle)&&String(w.category||'').trim()==='節目'&&String(w.programName||'').trim()===program&&youtubeId(externalUrl(w))&&w.id!=='work-program-ZIAUf8H6NoM'&&w.id!=='work-nikita-program-big-shot'&&!(Array.isArray(w.sources)&&w.sources.includes('https://www.cna.com.tw/news/amov/201911100176.aspx')));
  if(!rows.length)throw new Error('目前沒有這個節目的紀錄。');
  $('program-title').textContent=program;
  $('program-description').textContent=(member.display||handle)+' 的節目參與紀錄，共 '+rows.length+' 筆。點選單集卡片即可前往原始影片或來源。';
