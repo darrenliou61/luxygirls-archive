@@ -67,7 +67,7 @@ function renderMemberWorks(works,handle){
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
  const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
  const grouped=new Map(),others=[];
- const excludedNikitaProgramIds=new Set(['work-program-ZIAUf8H6NoM']);
+ const excludedNikitaProgramIds=new Set(['work-program-ZIAUf8H6NoM','work-nikita-hsu-program-x1B-ZXNG2PQ','work-nikita-program-big-shot']);
  const cnaSource='https://www.cna.com.tw/news/amov/201911100176.aspx';
  works.forEach(w=>{
   const isProgram=workCategory(w)==='節目';
@@ -250,7 +250,7 @@ async function applyYouTubeTitles(){
   const program=card.dataset.programName||'';
   const result=await window.LuxyYouTubeMetadata.fetch(link);
   // Podcast episode titles are curated in podcasts.json; never replace them with channel/video metadata.
-  if(result.title&&card.dataset.workCategory!=='Podcast')heading.textContent=result.title;
+  // Keep the curated works.json title; YouTube metadata must not overwrite archive card titles.
   if(result.channelImage&&!card.querySelector('.work-gallery-image')){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=result.channelImage;img.alt=(result.author||'Podcast')+' 頻道圖片';img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
   const date=storedDate||result.date||'';
   const channel=result.author||program||'YouTube';
@@ -276,7 +276,7 @@ async function applyExternalSourceMetadata(){
   try{
    const api='https://api.microlink.io/?url='+encodeURIComponent(url.href)+'&meta.title=true&meta.date=true&meta.author=true&meta.publisher=true&meta.image=true&filter=title,date,author,publisher,image';
    const response=await fetch(api); if(!response.ok)return; const result=await response.json(); if(result.status!=='success'||!result.data)return;
-   const data=result.data; if(data.title)heading.textContent=data.title;
+   const data=result.data; // Keep the curated works.json title; use external metadata only for supporting metadata.
    if(card.dataset.workCategory==='Podcast'&&data.image?.url){const fallback=card.querySelector('.work-gallery-podcast-fallback');if(fallback&&!card.querySelector('.work-gallery-image')){const img=document.createElement('img');img.className='work-gallery-image';img.src=data.image.url;img.alt=heading.textContent;img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}}
    if(card.dataset.workCategory==='Podcast')return;
    const date=data.date?new Date(data.date):null; const dateText=date&&!Number.isNaN(date.getTime())?date.getFullYear()+'.'+String(date.getMonth()+1).padStart(2,'0')+'.'+String(date.getDate()).padStart(2,'0'):'';
