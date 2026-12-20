@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T18:05:48.396Z",
+  "generatedAt": "2026-12-20T12:06:57.912Z",
   "purpose": "Extract Dcard CDN images from article HTML using multiple sources, validate image availability, and sync only unambiguous usable covers.",
   "rule": "Prefer preload imageSrcSet, then Open Graph/Twitter metadata, image src/srcset/data attributes, then any embedded matching Dcard CDN URL. Prefer 1280.webp; validate the image URL before syncing.",
   "articleAccess": "Lightweight public HTTP HTML only. No Chromium, browser automation, external rendering service, or challenge handling; blocked articles are marked failed and original covers are preserved.",
   "selection": {
-    "worksScanned": 272,
+    "worksScanned": 351,
     "dcardSourceCount": 6,
     "uniqueDcardURLCount": 6
   },
