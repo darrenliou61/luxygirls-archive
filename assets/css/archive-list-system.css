@@ -173,3 +173,12 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
 .work-gallery-overlay small.lga-card-meta-line .lga-card-meta-date{
   flex:0 0 auto!important;min-width:max-content!important;white-space:nowrap!important;
 }
+
+/* All archive-card subtitles stay on one line and truncate consistently. */
+body.archive-member-page .work-gallery-overlay>small,
+.work-gallery-overlay>small{
+  display:block!important;
+  width:100%!important;min-width:0!important;max-width:100%!important;
+  white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
+  line-height:1.5!important;
+}
