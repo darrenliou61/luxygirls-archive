@@ -140,7 +140,7 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
 }
 
 
-/* Global card metadata row: program name may truncate; episode and date remain complete.
+/* Canonical card metadata row: context name may truncate; episode and date remain complete.
    Use this structure for podcast, video, work and other dated archive cards. */
 .lga-card-meta-line{
   display:flex!important;align-items:center!important;gap:6px!important;
@@ -159,20 +159,6 @@ body.archive-member-page .works-grid .work-meta{font-size:13px!important;line-he
 }
 .lga-card-meta-date{font-variant-numeric:tabular-nums!important}
 
-
-/* Member YouTube cards: channel may truncate, date must remain fully visible. */
-.work-gallery-overlay small.lga-card-meta-line{
-  display:flex!important;align-items:center!important;gap:6px!important;
-  width:100%!important;min-width:0!important;max-width:100%!important;
-  overflow:hidden!important;white-space:nowrap!important;
-}
-.work-gallery-overlay small.lga-card-meta-line .lga-card-meta-name{
-  flex:1 1 auto!important;min-width:0!important;overflow:hidden!important;
-  text-overflow:ellipsis!important;white-space:nowrap!important;
-}
-.work-gallery-overlay small.lga-card-meta-line .lga-card-meta-date{
-  flex:0 0 auto!important;min-width:max-content!important;white-space:nowrap!important;
-}
 
 /* Plain subtitles stay one line; enriched metadata uses the flex row above. */
 .work-gallery-overlay>small:not(.lga-card-meta-line){
