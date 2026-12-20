@@ -61,7 +61,7 @@ python -m http.server 8000
 - `assets/css/design-system.css`：頁尾與網站導覽頁等共用結構。
 - `assets/css/site-shell.css`：全站深色主題、字體、共用導覽列與頁尾外觀。
 - `assets/js/common.js`：內頁共用導覽列、頁尾及索引狀態記憶；載入共用索引 CSS。
-- `ASSET_VERSION.md`：本機 CSS／JavaScript 快取版本同步規範；目前版本為 `20261216-24`。修改共用資源時，需同步更新所有引用頁面與 `common.js` 動態載入的索引 CSS。
+- `ASSET_VERSION.md`：本機 CSS／JavaScript 快取版本同步規範；目前版本為 `20261220-26`。修改共用資源時，需同步更新所有引用頁面與 `common.js` 動態載入的索引 CSS。
 - `assets/js/data.js`：統一 JSON 載入、HTTP 狀態與資料格式檢查；必要資料失敗時回報錯誤，選用資料可設定備援值。
 - `members.json` 僅保存人物資料；`works.json` 是所有成員作品的唯一資料來源，避免成員資料內重複保存不完整的作品 ID。
 - 各頁保留自己的呈現邏輯；人物、經歷、作品及節目資料仍以 JSON 為準。
