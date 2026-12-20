@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:08:04.267Z",
+  "generatedAt": "2026-12-20T12:31:46.023Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
-  "syncedFiles": [
-    "works.json",
-    "media.json",
-    "podcasts.json"
-  ],
+  "syncedFiles": [],
   "sourceFiles": [
     "works.json",
     "media.json",
@@ -6670,7 +6666,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-natalia-program-E47MF1EhvY0",
-      "recordTitle": "節目影片",
+      "recordTitle": "《俄國人間芭比在台引起旋風》 Luxy Girl From Russia",
       "recordType": "program",
       "memberIds": [
         "natali.manikhina"
@@ -6697,7 +6693,7 @@
     {
       "sourceFile": "works.json",
       "recordId": "work-natalia-program-HL2k-6oapo4",
-      "recordTitle": "節目影片",
+      "recordTitle": "外國人在台灣#1｜跟Luxy Girls的俄羅斯美女Natalia過一天！",
       "recordType": "program",
       "memberIds": [
         "natali.manikhina"
