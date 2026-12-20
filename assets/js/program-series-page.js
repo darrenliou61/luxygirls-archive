@@ -27,8 +27,8 @@ try{
   });
   $('program-count').textContent='目前顯示 '+filtered.length+' / '+rows.length+' 筆紀錄'+(q?'（搜尋結果）':'');
   $('program-episodes').innerHTML=filtered.length?filtered.map((w,i)=>{
-   const title=w.title||program+' 節目紀錄',url=externalUrl(w),image=imageFor(w),meta=[program,w.date?dateText(w.date):'日期待確認'].filter(Boolean).join(' · ');
-   const card='<div class="program-episode-fallback" aria-hidden="true"></div>'+(image?'<img class="program-episode-image" src="'+esc(image)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<div class="program-episode-overlay"><h2>'+esc(title)+'</h2><small>'+esc(meta)+'</small></div>';
+   const title=w.title||program+' 節目紀錄',url=externalUrl(w),image=imageFor(w),date=w.date?dateText(w.date):'日期待確認';
+   const card='<div class="program-episode-fallback" aria-hidden="true"></div>'+(image?'<img class="program-episode-image" src="'+esc(image)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<div class="program-episode-overlay"><h2>'+esc(title)+'</h2><p class="program-episode-subtitle">'+esc(program)+'</p><small class="program-episode-date">'+esc(date)+'</small></div>';
    return url?'<a class="program-episode-card" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+card+'</a>':'<article class="program-episode-card">'+card+'</article>';
   }).join(''):'<div class="program-empty">找不到符合搜尋條件的紀錄。</div>';
  }
