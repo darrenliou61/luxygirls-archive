@@ -204,6 +204,7 @@ applyYouTubeTitles();
 async function applyExternalSourceMetadata(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
  await Promise.all(cards.map(async card=>{
+  if(card.classList.contains('program-group-card'))return;
   const link=card.getAttribute('href')||''; let url; try{url=new URL(link,location.href);}catch(error){return;}
   if(url.hostname==='youtu.be'||url.hostname.endsWith('youtube.com')||url.hostname.endsWith('youtube-nocookie.com'))return;
   // FURUKE metadata has already been verified and stored in works.json.
