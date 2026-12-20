@@ -61,21 +61,13 @@ function renderMemberWorks(works,handle){
   const imageReferrerPolicy=String(cover).startsWith('https://cdn.furuke.com/')?' referrerpolicy="no-referrer"':'';
   const imageHTML=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(w.title)+'" loading="lazy"'+imageReferrerPolicy+' onerror="this.remove()">':'';
   const media=isPodcast?fallback+imageHTML:(cover?imageHTML:'<div class="work-gallery-no-image" aria-hidden="true"></div>');
-  const dateLabel=w.date?fmtDate(w.date):'日期待確認';
-  const episodeLabel=[w.episode,w.part].filter(Boolean).join(' ');
-  // Card title always uses the curated episode/work title. Programme and episode context belong in the one-line metadata row.
-  const rawTitle=String(w.title||'未命名作品');
-  const cardTitle=isPodcast&&w.episode&&!rawTitle.toLocaleLowerCase().includes(String(w.episode).toLocaleLowerCase())
-    ?w.episode+'｜'+rawTitle:rawTitle;
-  const metaParts=isPodcast
-    ?[w.series,episodeLabel,dateLabel].filter(Boolean)
-    :cat==='節目'
-      ?[w.programName||w.publisher||'綜藝節目',dateLabel].filter(Boolean)
-      :[(cat==='寫真拍攝'?'':cat),w.publisher||w.photographer||w.author||'',dateLabel].filter(Boolean);
-  const metaHTML=(isPodcast||cat==='節目')
-    ?'<small class="lga-card-meta-line"><span class="lga-card-meta-name">'+esc(metaParts[0]||'')+'</span>'+(metaParts.length>2?'<span class="lga-card-meta-episode">'+esc(metaParts[1])+'</span>':'')+'<span class="lga-card-meta-date">'+esc(metaParts[metaParts.length-1]||dateLabel)+'</span></small>'
-    :'<small>'+esc(metaParts.join(' · '))+'</small>';
-  return '<a class="work-gallery-card" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(cardTitle)+'</h3>'+metaHTML+'</div></a>';
+  const metaText=isPodcast?[w.series,w.episode,w.part,w.date?fmtDate(w.date):''].filter(Boolean).join(' · '):[(cat==='寫真拍攝'?'':cat),w.publisher||w.photographer||w.author||'',w.date?fmtDate(w.date):'日期待確認'].filter(Boolean).join(' · ');
+  // Only Nikita's programme cards use the programme/date metadata row. Other members and categories retain their own card format.
+  const isNikitaProgram=handle==='nikita.hsu'&&cat==='節目';
+  const metaHTML=isNikitaProgram
+    ?'<small class="lga-card-meta-line"><span class="lga-card-meta-name">'+esc(w.programName||w.publisher||'綜藝節目')+'</span><span class="lga-card-meta-date">'+esc(w.date?fmtDate(w.date):'日期待確認')+'</span></small>'
+    :'<small>'+esc(metaText)+'</small>';
+  return '<a class="work-gallery-card" data-member-handle="'+esc(handle)+'" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true")+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title||'未命名作品')+'</h3>'+metaHTML+'</div></a>';
  };
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
  const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
@@ -262,15 +254,13 @@ async function applyYouTubeTitles(){
   const storedDate=card.dataset.recordDate||'';
   const program=card.dataset.programName||'';
   const result=await window.LuxyYouTubeMetadata.fetch(link);
-  // Podcast and programme cards already have curated episode titles and metadata; never replace them with YouTube channel metadata.
-  if(card.dataset.workCategory==='Podcast'){
-   if(result.channelImage&&!card.querySelector('.work-gallery-image')){
-    const fallback=card.querySelector('.work-gallery-podcast-fallback');
-    if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=result.channelImage;img.alt=(result.author||'Podcast')+' 頻道圖片';img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}
-   }
-   return;
+  // Podcast artwork may be enriched, but title/meta rendering remains owned by each card's page-specific rule.
+  if(card.dataset.workCategory==='Podcast'&&result.channelImage&&!card.querySelector('.work-gallery-image')){
+   const fallback=card.querySelector('.work-gallery-podcast-fallback');
+   if(fallback){const img=document.createElement('img');img.className='work-gallery-image';img.src=result.channelImage;img.alt=(result.author||'Podcast')+' 頻道圖片';img.loading='lazy';img.onerror=()=>img.remove();fallback.insertAdjacentElement('afterend',img);}
   }
-  if(card.dataset.workCategory==='節目')return;
+  // Suppress automatic YouTube metadata replacement only for Nikita's programme cards.
+  if(card.dataset.memberHandle==='nikita.hsu'&&card.dataset.workCategory==='節目')return;
   const date=storedDate||result.date||'';
   const channel=result.author||program||'YouTube';
   const dateLabel=date?window.LuxyYouTubeMetadata.formatDate(date):'日期待確認';
