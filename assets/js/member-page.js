@@ -105,11 +105,8 @@ const groupCards=programs.map(name=>{
   const channelUrl=channelByProgram[name]||'';
   const cardCover=coverByProgram[name]||fallbackCover;
   const thumb=cardCover?'<img class="work-gallery-image" src="'+esc(cardCover)+'" alt="'+esc(name)+'節目封面" loading="lazy" referrerpolicy="no-referrer">':'<div class="work-gallery-no-image" aria-hidden="true"></div>';
-  const episodes=videos.map((w,i)=>{
-   const url=w.videoUrl||w.audioUrl||'',vid=url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]||'',img=w.image||(vid?'https://img.youtube.com/vi/'+vid+'/mqdefault.jpg':'');
-   return '<a class="program-episode-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(img)+'" alt="" loading="lazy"><span>'+(i+1).toString().padStart(2,'0')+'　'+esc(w.title||'節目影片')+'</span><span class="program-episode-arrow">↗</span></a>';
-  }).join('');
-  return '<details class="work-gallery-card program-group-card" data-work-category="節目" data-program-group="'+esc(name)+'"><summary>'+thumb+'<div class="work-gallery-overlay"><h3>'+esc(name)+'</h3><small>'+esc(cardMeta)+' · 點選展開</small></div></summary><div class="program-episode-list">'+(episodes||'<p>目前尚無影片連結。</p>')+'</div></details>';
+  const cardHref='program-series.html?handle='+encodeURIComponent(handle)+'&program='+encodeURIComponent(name);
+  return '<a class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" href="'+esc(cardHref)+'">'+thumb+'<div class="work-gallery-overlay"><h3>'+esc(name)+'</h3><small>'+esc('綜藝節目 · '+items.length+' 筆紀錄'+(latestDate?' · '+fmtDate(latestDate):''))+' · 查看節目列表 ↗</small></div></a>';
  });
  return [...others.map(makeCard),...groupCards].join('');
 }
