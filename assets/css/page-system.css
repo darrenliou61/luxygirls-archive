@@ -698,7 +698,7 @@ body.archive-group-page .timeline-item{
   margin-bottom:8px!important;
   border-bottom:0!important;
 }
-body.archive-group-page .timeline-item:last-child{padding-bottom:0!important;margin-bottom:0!important}
+
 body.archive-group-page .roster{padding-top:28px!important;padding-bottom:34px!important}
 @media(max-width:760px){
   body.archive-group-page .archive-intro-block{margin-bottom:18px!important}
