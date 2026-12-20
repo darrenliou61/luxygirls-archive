@@ -75,7 +75,7 @@ async function load(){
   entries=works.filter(x=>['music','group-music','program','dance-video','collab-mv'].includes(x.type)).map(x=>{
    const mv=x.type==='collab-mv'||x.id==='work-mv-buyaoquclub',bucket=mv?'collab-mv':x.type==='music'||x.type==='group-music'?'single':x.type==='program'?'program':'dance';
    const kind=bucket==='single'?'單曲':bucket==='program'?'綜藝節目':bucket==='dance'?'舞蹈作品':'MV 合作';
-   return{id:x.id,title:x.title,kind,bucket,date:x.date,image:youtubeThumb(x.videoUrl,x.url,x.sources||[])||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:channelByRecordId.get(x.id)||x.platform||'',members:names(x.memberIds),memberCount:new Set(Array.isArray(x.memberIds)?x.memberIds:[]).size};
+   return{id:x.id,title:x.title,kind,bucket,date:x.date,image:youtubeThumb(x.videoUrl,x.url,x.sources||[])||x.image||'',url:(Array.isArray(x.sources)?x.sources.find(u=>/^https?:\/\//i.test(u)):'')||x.url||x.videoUrl||'',platform:channelByRecordId.get(x.id)||x.platform||'',members:names(x.memberIds),memberCount:new Set(Array.isArray(x.memberIds)?x.memberIds:[]).size,featuredInGroupProgram:x.featuredInGroupProgram===true};
   });
   // 僅限制「精彩影音」頁面的顯示，不刪除或修改 works.json 原始作品資料。
   entries=entries.filter(x=>{
