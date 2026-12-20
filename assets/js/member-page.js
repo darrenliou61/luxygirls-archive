@@ -67,7 +67,7 @@ function renderMemberWorks(works,handle){
   const metaHTML=isNikitaProgram
     ?'<small class="lga-card-meta-line"><span class="lga-card-meta-name">'+esc(w.programName||w.publisher||'綜藝節目')+'</span><span class="lga-card-meta-date">'+esc(w.date?fmtDate(w.date):'日期待確認')+'</span></small>'
     :'<small>'+esc(metaText)+'</small>';
-  return '<a class="work-gallery-card" data-member-handle="'+esc(handle)+'" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true")+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title||'未命名作品')+'</h3>'+metaHTML+'</div></a>';
+  return '<a class="work-gallery-card" data-member-handle="'+esc(handle)+'" data-work-category="'+esc(cat)+'" data-work-subcategory="'+esc(w.subCategory||'')+'" data-program-name="'+esc(w.programName||'')+'" data-record-date="'+esc(w.date||'')+'" data-youtube-url="'+esc(youtubeUrl)+'" href="'+esc(href||'#')+'" '+(href?'target="_blank" rel="noopener noreferrer"':'aria-disabled="true"')+'>'+media+'<div class="work-gallery-overlay"><h3>'+esc(w.title||'未命名作品')+'</h3>'+metaHTML+'</div></a>';
  };
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
  const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
