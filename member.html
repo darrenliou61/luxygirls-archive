@@ -245,6 +245,22 @@ main{max-width:var(--max);margin:auto;padding:32px 28px 100px}.back{display:inli
  .portrait-column .portrait-column-back{display:none!important}
 }
 @media(max-width:560px){.mobile-profile-back{font-size:15px!important;margin-bottom:4px!important}}
+
+/* Grouped television programme cards on Nikita's profile */
+.program-group-card{display:block;position:relative;overflow:hidden;color:#25282b;background:#e9edef}
+.program-group-card>summary{position:relative;display:block;list-style:none;cursor:pointer;width:100%;aspect-ratio:1.25/1;min-height:220px;overflow:hidden}
+.program-group-card>summary::-webkit-details-marker{display:none}
+.program-group-card>summary:after{content:"＋";position:absolute;right:14px;top:14px;width:28px;height:28px;border:1px solid rgba(255,255,255,.75);border-radius:50%;display:grid;place-items:center;color:#fff;background:rgba(9,14,17,.48);font-size:18px;z-index:2}
+.program-group-card[open]>summary:after{content:"－"}
+.program-group-card .work-gallery-overlay{position:absolute;left:0;right:0;bottom:0;padding:10px 13px 11px;background:rgba(9,14,17,.76);color:#fff;min-height:48px;display:flex;flex-direction:column;justify-content:center}
+.program-group-card .work-gallery-overlay h3{font:500 16px/1.55 "Noto Sans TC",sans-serif;color:#fff;margin:0;min-height:0}
+.program-group-card .program-episode-list{position:relative;max-height:340px;overflow:auto;background:#171b1d;padding:8px 12px}
+.program-episode-link{display:grid;grid-template-columns:76px minmax(0,1fr) 18px;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.13);color:#f4f4f1;text-decoration:none;font:400 12px/1.5 "Noto Sans TC",sans-serif}
+.program-episode-link:last-child{border-bottom:0}
+.program-episode-link img{width:76px;height:43px;object-fit:cover;background:#333}
+.program-episode-link span{min-width:0}
+.program-episode-arrow{color:#cdbda8;text-align:right}
+@media(max-width:560px){.program-group-card>summary{aspect-ratio:auto;height:clamp(220px,calc((100vw - 34px)/1.55),360px);min-height:220px}.program-group-card .program-episode-list{max-height:300px}}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/design-system.css?v=20261216-25">
 <link rel="stylesheet" href="assets/css/site-shell.css?v=20261216-25"><link rel="stylesheet" href="assets/css/page-system.css?v=20261218-brand-original-font">
