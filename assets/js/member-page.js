@@ -73,10 +73,20 @@ function renderMemberWorks(works,handle){
    grouped.get(w.programName).push(w);
   }else others.push(w);
  });
+ const channelByProgram={
+  '綜藝玩很大':'https://www.youtube.com/@Mr.Player',
+  '小明星大跟班':'https://www.youtube.com/@我愛小明星大跟班',
+  '百變智多星':'https://www.youtube.com/@百變智多星',
+  '小姐不熙娣':'https://www.youtube.com/@deegirlstalk',
+  '天才衝衝衝':'https://www.youtube.com/@CTSSHOW',
+  '綜藝大熱門':'https://www.youtube.com/@HotDoorNight',
+  '綜藝大集合':'https://www.youtube.com/@FTV_Show'
+ };
  const groupCards=programs.filter(name=>grouped.has(name)).map(name=>{
   const items=grouped.get(name),videos=items.filter(w=>w.videoUrl||w.audioUrl).sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
-  const first=videos[0],id=first?.videoUrl?.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]||'',cover=first?.image||(id?'https://img.youtube.com/vi/'+id+'/hqdefault.jpg':'');
-  const thumb=cover?'<img class="work-gallery-image" src="'+esc(cover)+'" alt="'+esc(name)+'" loading="lazy">':'<div class="work-gallery-no-image"></div>';
+  const first=videos[0],id=first?.videoUrl?.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]||'',fallbackCover=first?.image||(id?'https://img.youtube.com/vi/'+id+'/hqdefault.jpg':'');
+  const channelUrl=channelByProgram[name]||'';
+  const thumb='<img class="work-gallery-image program-channel-avatar" src="'+esc(fallbackCover)+'" data-channel-url="'+esc(channelUrl)+'" alt="'+esc(name)+'頻道頭像" loading="lazy">';
   const episodes=videos.map((w,i)=>{
    const url=w.videoUrl||w.audioUrl||'',vid=url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]||'',img=w.image||(vid?'https://img.youtube.com/vi/'+vid+'/mqdefault.jpg':'');
    return '<a class="program-episode-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(img)+'" alt="" loading="lazy"><span>'+(i+1).toString().padStart(2,'0')+'　'+esc(w.title||'節目影片')+'</span><span class="program-episode-arrow">↗</span></a>';
@@ -176,6 +186,34 @@ if(portraitCarousel){
   render(false);
  }
 }
+
+async function applyProgramChannelAvatars(){
+ const cards=[...profile.querySelectorAll('.program-channel-avatar[data-channel-url]')];
+ if(!cards.length)return;
+ const endpoints=['https://pipedapi.ducks.party','https://api.piped.private.coffee'];
+ await Promise.all(cards.map(async img=>{
+  const url=img.dataset.channelUrl||'';
+  const handle=(url.match(/youtube\.com\/@([^/?#]+)/i)||[])[1];
+  if(!handle)return;
+  const cacheKey='lga-channel-avatar:'+handle;
+  try{
+   const cached=JSON.parse(localStorage.getItem(cacheKey)||'null');
+   if(cached&&cached.avatar&&cached.expires>Date.now()){img.src=cached.avatar;return;}
+  }catch(_){}
+  for(const base of endpoints){
+   try{
+    const response=await fetch(base+'/channel/'+encodeURIComponent('@'+decodeURIComponent(handle)),{headers:{Accept:'application/json'}});
+    if(!response.ok)continue;
+    const data=await response.json(),avatar=data.avatarUrl||data.thumbnail||'';
+    if(!avatar)continue;
+    img.src=avatar;
+    try{localStorage.setItem(cacheKey,JSON.stringify({avatar,expires:Date.now()+86400000}));}catch(_){}
+    return;
+   }catch(_){}
+  }
+ }));
+}
+
 async function applyYouTubeTitles(){
  const cards=[...profile.querySelectorAll('.work-gallery-card')];
  if(!window.LuxyYouTubeMetadata)return;
@@ -343,4 +381,4 @@ if(workFilters){
  window.addEventListener("pagehide",saveState);
 }
 }
-if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}},{path:'./experiences.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./sources.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./podcasts.json',options:{expected:'array'}}]).then(async ([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}const relatedPodcasts=podcasts.filter(p=>(p.hostIds||[]).includes(handle)||(p.memberIds||[]).includes(handle));await window.LuxyPodcastMetadata?.enrich(relatedPodcasts,[]);show(m,works,experiences,sources,relatedPodcasts);window.scrollTo(0,0)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
+if(!handle){profile.innerHTML='<p class="empty">缺少成員帳號參數，請從成員總覽進入個人頁。</p>';}else LuxyData.loadMany([{path:'./members.json',options:{expected:'array'}},{path:'./works.json',options:{expected:'array'}},{path:'./experiences.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./sources.json',options:{optional:true,fallback:[],expected:'array'}},{path:'./podcasts.json',options:{expected:'array'}}]).then(async ([members,works,experiences,sources,podcasts])=>{const m=members.find(x=>x.handle===handle&&x.status==='現役');if(!m){profile.innerHTML='<p class="empty">找不到這位成員的資料。<a href="./members.html">返回成員總覽</a></p>';return;}const relatedPodcasts=podcasts.filter(p=>(p.hostIds||[]).includes(handle)||(p.memberIds||[]).includes(handle));await window.LuxyPodcastMetadata?.enrich(relatedPodcasts,[]);show(m,works,experiences,sources,relatedPodcasts);applyProgramChannelAvatars();window.scrollTo(0,0)}).catch(()=>profile.innerHTML='<p class="empty">無法載入成員資料，請確認 members.json、works.json 與 experiences.json。</p>');
