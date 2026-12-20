@@ -67,8 +67,13 @@ function renderMemberWorks(works,handle){
  if(handle!=='nikita.hsu')return works.map(makeCard).join('');
  const programs=['綜藝玩很大','小明星大跟班','百變智多星','小姐不熙娣','天才衝衝衝','綜藝大熱門','綜藝大集合','週末最強大','同學！搞什麼鬼','環遊世界800天','上班這黨事','食尚玩家','全明星電競女神'];
  const grouped=new Map(),others=[];
+ const excludedNikitaProgramIds=new Set(['work-program-ZIAUf8H6NoM']);
+ const cnaSource='https://www.cna.com.tw/news/amov/201911100176.aspx';
  works.forEach(w=>{
-  if(workCategory(w)==='節目'&&programs.includes(String(w.programName||'').trim())){
+  const isProgram=workCategory(w)==='節目';
+  const hasCnaSource=Array.isArray(w.sources)&&w.sources.includes(cnaSource);
+  if(isProgram&&(excludedNikitaProgramIds.has(w.id)||hasCnaSource))return;
+  if(isProgram&&programs.includes(String(w.programName||'').trim())){
    if(!grouped.has(w.programName))grouped.set(w.programName,[]);
    grouped.get(w.programName).push(w);
   }else others.push(w);
@@ -109,7 +114,7 @@ const groupCards=programs.map(name=>{
   const cardBody=thumb+'<div class="work-gallery-overlay"><h3>'+esc(name)+'</h3><small>'+esc('綜藝節目 · '+items.length+' 筆紀錄'+(latestDate?' · '+fmtDate(latestDate):''))+( ["綜藝玩很大","小明星大跟班","百變智多星","小姐不熙娣","天才衝衝衝","綜藝大熱門","綜藝大集合","週末最強大"].includes(name)?' · 查看節目列表 ↗':'')+'</small></div>';
   return ["綜藝玩很大","小明星大跟班","百變智多星","小姐不熙娣","天才衝衝衝","綜藝大熱門","綜藝大集合","週末最強大"].includes(name)
    ? '<a class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" href="'+esc(cardHref)+'">'+cardBody+'</a>'
-   : '<div class="work-gallery-card" data-work-category="節目" data-program-group="'+esc(name)+'" aria-disabled="true">'+cardBody+'</div>';
+   : '<div class="work-gallery-card program-card-disabled" data-work-category="節目" data-program-group="'+esc(name)+'" aria-disabled="true" style="opacity:.38;filter:grayscale(.9);cursor:default;pointer-events:none">'+cardBody+'</div>';
  });
  return [...others.map(makeCard),...groupCards].join('');
 }
