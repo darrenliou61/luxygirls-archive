@@ -72,8 +72,9 @@ function render(){
  count.textContent=rows.length+' / '+members.length+' MEMBERS';
  grid.innerHTML=rows.map(m=>{
   const initial=(m.display||'L').replace(/[^A-Za-z\u4e00-\u9fff]/g,'').slice(0,1)||'L';
-  const urls=[m.image,m.photo,m.avatar,...(Array.isArray(m.images)?m.images.map(x=>x&&x.image):[])].filter((url,i,all)=>typeof url==='string'&&/^https?:\/\//i.test(url)&&all.indexOf(url)===i);
-  const image=urls.length?'<img src="'+esc(urls[0])+'" data-fallbacks="'+esc(JSON.stringify(urls))+'" data-fallback-index="0" data-initial="'+esc(initial)+'" alt="'+esc(m.display)+'" loading="lazy" onerror="window.lgaMemberImageFallback(this)">':'<div class="photo-placeholder" aria-hidden="true">'+esc(initial)+'</div>';
+  const en=String(m.display||'').trim().split(/\s+/).slice(1).join(' ');
+  const localImage=en?'./assets/images/members/'+en+'_01.jpeg':'';
+  const image=localImage?'<img src="'+esc(localImage)+'" alt="'+esc(m.display)+'" loading="lazy">':'<div class="photo-placeholder" aria-hidden="true">'+esc(initial)+'</div>';
   return '<a class="member-card" href="./member.html?handle='+encodeURIComponent(m.handle||'')+'"><div class="member-visual">'+image+'<span class="member-open" aria-hidden="true">↗</span></div><div class="member-info"><div><h3>'+esc(m.display)+'</h3><p>@'+esc(m.handle||'')+'</p></div></div></a>';
  }).join('')||'<p class="empty">找不到符合條件的成員。</p>';
 }
