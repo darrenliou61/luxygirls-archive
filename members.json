@@ -791,7 +791,7 @@
     "role": "經紀人（官方企劃工作人員名單）",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "LuxyGirls 團隊經紀工作人員。2026 年官方 Y2K 舞蹈企劃工作人員名單明確標註經紀人職務；目前沒有足夠資料證明她是固定舞蹈演出成員或〈Luxy Light〉演唱成員，因此不將幕後工作延伸認定為台前表演。",
+    "bio": "LuxyGirls 團隊經紀工作人員。2026 年官方 Y2K 舞蹈企劃工作人員名單標註經紀人職務。",
     "socials": {
       "instagram": "https://www.instagram.com/jchiayu/"
     },
@@ -805,7 +805,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "依原始人物資料整理；未確認項目保留空白或待確認",
+    "profileStatus": "",
     "sourceIds": [
       "source-013"
     ],
