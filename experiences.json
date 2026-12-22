@@ -2142,5 +2142,23 @@
     "description": "Luxy Girls 團體大型演出：使用者提供的參與線索包含黃明志《大飛機》世界巡迴演唱會（高雄場及澳洲巡演）、第六屆走鐘獎開場表演，以及企業商演與品牌活動。各場次日期、演出名單及 Zoey 個人參與情形待逐項核實。",
     "date": "",
     "certainty": "依使用者提供資料整理；場次及個人參與名單待核實"
+  },
+  {
+    "id": "exp-pjchen0524-10",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "《綜藝菲常讚》冠軍。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供資料。"
+  },
+  {
+    "id": "exp-pjchen0524-11",
+    "memberId": "pjchen0524",
+    "category": "personal",
+    "description": "《好樂迪之星》冠軍。",
+    "date": "",
+    "sourceIds": [],
+    "certainty": "依使用者提供資料。"
   }
 ]
