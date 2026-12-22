@@ -805,17 +805,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-jchiayu-03",
-    "memberId": "jchiayu",
-    "category": "note",
-    "description": "目前沒有足夠資料證明她參與〈Luxy Light〉演唱，不列為該作品演唱成員。",
-    "date": "",
-    "sourceIds": [
-      "source-013"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-zoeycho_-01",
     "memberId": "zoeycho_",
     "category": "personal",
