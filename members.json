@@ -585,7 +585,7 @@
     "status": "現役",
     "image": "",
     "birthday": "05-15",
-    "height": "154 cm",
+    "height": "154",
     "role": "表演者、小龍女舞蹈總監、舞者",
     "joinDate": "",
     "group": "LuxyGirls；Dragon Beauties（小龍女）",
@@ -599,7 +599,7 @@
       "https://www.nownews.com/news/6413947",
       "https://17.live/zh-Hant/live/29498498"
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "roleIds": [
       "role-16",
       "role-07",
