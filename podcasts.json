@@ -3027,14 +3027,14 @@
   },
   {
     "id": "podcast-guest-zoey-youtube-fjzblplv",
-    "category": "guest",
-    "series": "外部 Podcast",
+    "category": "program",
+    "series": "為所欲為 EL SQUAD",
     "seriesEn": "",
     "episode": "",
     "part": "",
-    "title": "ZOEY PODCAST",
-    "audioTitle": "ZOEY PODCAST",
-    "date": "2025-08-27",
+    "title": "能不能接受開放式關係（ft. Zoey）",
+    "audioTitle": "能不能接受開放式關係（ft. Zoey）",
+    "date": "2025-08-20",
     "platform": "YouTube",
     "videoUrl": "https://www.youtube.com/watch?v=fJZblpLVmhM",
     "audioUrl": "",
@@ -3044,7 +3044,7 @@
     "imageSource": "YouTube",
     "imageStatus": "YouTube 封面，待確認",
     "imageAlt": "Zoey Podcast 單集封面",
-    "description": "依使用者提供的 YouTube 連結及標示收錄；節目正式標題、發布日期及訪談內容待核對。",
+    "description": "Zoey 受邀參與《為所欲為 EL SQUAD》，討論開放式關係與親密關係中的相處模式。",
     "hostIds": [],
     "memberIds": [
       "zoeycho_"
@@ -3056,11 +3056,12 @@
       "https://www.youtube.com/watch?v=fJZblpLVmhM"
     ],
     "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-22",
     "channelTitle": "為所欲為EL SQUAD",
     "channelId": "UCFUAAYdhohqWWKbHfElAGtA",
     "publisher": "為所欲為EL SQUAD",
-    "publishedAt": "2025-08-27T17:00:53Z"
+    "publishedAt": "2025-08-27T17:00:53Z",
+    "workCategory": "節目"
   },
   {
     "id": "podcast-guest-realfake-rf105-zoey",
@@ -3101,13 +3102,13 @@
   },
   {
     "id": "podcast-guest-zoey-youtube-qw7sqyhmmm8",
-    "category": "guest",
+    "category": "program",
     "series": "外部 Podcast",
     "seriesEn": "",
     "episode": "",
     "part": "",
-    "title": "ZOEY PODCAST",
-    "audioTitle": "ZOEY PODCAST",
+    "title": "Zoey 專訪",
+    "audioTitle": "Zoey 專訪",
     "date": "2025-04-07",
     "platform": "YouTube",
     "videoUrl": "https://www.youtube.com/watch?v=QW7SQyhMmM8",
@@ -3118,7 +3119,7 @@
     "imageSource": "YouTube",
     "imageStatus": "YouTube 封面，待確認",
     "imageAlt": "Zoey Podcast 單集封面",
-    "description": "依使用者提供連結及分類收錄；節目正式標題、發布日期與頻道待核對。",
+    "description": "Zoey 參與華視綜藝頻道節目。",
     "hostIds": [],
     "memberIds": [
       "zoeycho_"
@@ -3130,32 +3131,33 @@
       "https://www.youtube.com/watch?v=QW7SQyhMmM8"
     ],
     "verificationStatus": "已收錄使用者提供的影片連結及成員關聯；YouTube metadata 尚待核對。",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "channelTitle": "華視綜藝頻道",
     "channelId": "UCdpxNQgqL3276yjrK03gMXA",
     "publisher": "華視綜藝頻道",
-    "publishedAt": "2025-04-07T12:00:39Z"
+    "publishedAt": "2025-04-07T12:00:39Z",
+    "workCategory": "節目"
   },
   {
     "id": "podcast-guest-zoey-spotify-3bkhruevmfpitchx9tkjwe",
     "category": "guest",
-    "series": "外部 Podcast",
+    "series": "珍心話大冒險",
     "seriesEn": "",
     "episode": "",
     "part": "",
-    "title": "Podcast 單集（標題待核對）",
-    "audioTitle": "Podcast 單集（標題待核對）",
+    "title": "珍心話大冒險｜Zoey 卓穎專訪",
+    "audioTitle": "珍心話大冒險｜Zoey 卓穎專訪",
     "date": "",
-    "platform": "Spotify",
+    "platform": "Apple Podcasts",
     "videoUrl": "",
-    "audioUrl": "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE",
+    "audioUrl": "https://podcasts.apple.com/tw/podcast/1/id1813703077?i=1000802558344",
     "image": "",
     "imageBackup": "",
     "imageType": "external",
     "imageSource": "",
     "imageStatus": "待確認",
     "imageAlt": "Zoey Spotify Podcast 單集封面",
-    "description": "依使用者提供的 Spotify 單集連結收錄；正式節目名稱、單集標題、發布日期及 Zoey 參與資訊待核對。",
+    "description": "Zoey 卓穎受邀參與《珍心話大冒險》專訪。",
     "hostIds": [],
     "memberIds": [
       "zoeycho_"
@@ -3164,10 +3166,10 @@
       "Zoey"
     ],
     "sources": [
-      "https://open.spotify.com/episode/3BKhrUEvMfpItChX9TkJWE"
+      "https://podcasts.apple.com/tw/podcast/1/id1813703077?i=1000802558344"
     ],
     "verificationStatus": "已收錄使用者提供的 Spotify 連結；尚未確認與其他 YouTube Podcast 影片是否為同一集。",
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "podcast-guest-katrina-icecream-yHPLIe38Yws",
