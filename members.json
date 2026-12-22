@@ -834,7 +834,7 @@
     "status": "現役",
     "image": "",
     "birthday": "08-29",
-    "height": "",
+    "height": "166",
     "role": "舞蹈老師、編舞者、啦啦隊成員、直播主、歌唱表演者",
     "joinDate": "",
     "group": "LuxyGirls",
@@ -847,7 +847,7 @@
       "https://ctinews.com/news/items/JpnqNqVOWM",
       "https://17.live/zh-Hant/live/407458"
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "roleIds": [
       "role-16",
       "role-09",
@@ -880,7 +880,8 @@
         "image": "https://instagram.fkhh1-2.fna.fbcdn.net/v/t51.82787-15/893234011_18649964107016632_8786253729957596473_n.jpg?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTg5NDU4OTgxNzA3NjU0OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5fUyJ9&_nc_ohc=T8yc4xxBIe4Q7kNvwFyiHsB&_nc_oc=Adp4XZuLx9L3C4rS1zvdXz-yyiBybrbZueJwyhd-pPLhXQRy1qtUtu5BPojRUW-4UT0&_nc_zt=23&_nc_ht=instagram.fkhh1-2.fna&_nc_gid=piw8R3nq1UXP5IDdioYxZQ&_nc_ss=7a3a8&oh=00_AQVKc7W2jIRAjbwuZxsxol3DIMMsusChB0AOv-zvrnFAvA&oe=6B29E32A",
         "link": "https://www.instagram.com/zoeycho_/p/Dfe2mynGa-p/"
       }
-    ]
+    ],
+    "weight": "50"
   },
   {
     "handle": "_kaiqi29_",
