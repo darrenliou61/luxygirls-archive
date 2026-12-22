@@ -172,7 +172,7 @@
     "status": "現役",
     "image": "",
     "birthday": "01-31",
-    "height": "",
+    "height": "168",
     "role": "DJ、舞者、啦啦隊成員",
     "joinDate": "",
     "group": "LuxyGirls",
@@ -187,7 +187,7 @@
       "https://www.youtube.com/@djbubble2753",
       "https://news.nextapple.com/entertainment/20250509/133D187F73A39DD29C31D5B30A7AE69C"
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "roleIds": [
       "role-16",
       "role-01",
@@ -218,7 +218,8 @@
         "image": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/877517006_18669935830016367_1105487609079272795_n.jpg?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAyMDgzMDMxOTc1ODE1MDI1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjQwMC5zZHIucmVndWxhcl9waG90by5DMy5fUyJ9&_nc_ohc=njbF64jNJiUQ7kNvwFjbDKU&_nc_oc=AdpfK26l_Mg5YFKHJKV7xLiWHpY9Xtt69ZXOijptP25ut1o--ZqiR-heRcdljamNM734p7vF9BbmPVPIf4D_6v8W&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=TpnpVahrJ11biWD4a_I3WA&_nc_ss=7a7a8&oh=00_AQV2CjqCCQ6Psi8U84Q9VGCppzh-tkb3WNTniA83Laf-vg&oe=6B29C982",
         "link": "https://www.instagram.com/djbubbletw/p/DfM5G5Kk2Vb/"
       }
-    ]
+    ],
+    "weight": "50"
   },
   {
     "handle": "ivankahua",
