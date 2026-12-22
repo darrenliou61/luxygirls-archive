@@ -7260,5 +7260,21 @@
     "channelId": "UCkELMMBdy4gPj6ooQwYJ-yg",
     "programName": "綜藝大熱門",
     "publisher": "綜藝大熱門 Hot Door Night"
+  },
+  {
+    "id": "work-nikita-gq-beauty-01",
+    "title": "舒子晨 Nikita｜GQ Beauty",
+    "memberIds": [
+      "nikita.hsu"
+    ],
+    "type": "photoshoot",
+    "category": "寫真拍攝",
+    "date": "",
+    "publisher": "GQ Beauty",
+    "sources": [
+      "https://www.gq.com.tw/women/content-41161"
+    ],
+    "image": "https://media.gq.com.tw/photos/5dbc202d801fc800083ef8df/16:9/w_1920,c_limit/2019103167329345.jpg",
+    "updatedAt": "2026-12-22"
   }
 ]
