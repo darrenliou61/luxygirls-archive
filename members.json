@@ -691,16 +691,16 @@
     "status": "現役",
     "image": "",
     "birthday": "06-25",
-    "height": "",
+    "height": "166",
     "role": "模特兒、舞者、活動表演者",
     "joinDate": "",
     "group": "LuxyGirls",
-    "bio": "克啦啦 Clara 是台灣模特兒、舞者及活動表演者，工作領域涵蓋平面與商業活動、舞蹈表演及現場舞台。近年亦分享運動與生活內容，包含匹克球、網球、健身及體能活動。現為 LuxyGirls 成員，",
+    "bio": "克啦啦 Clara 是台灣模特兒、舞者及活動表演者，工作領域涵蓋平面與商業活動、舞蹈表演及現場舞台。近年亦分享運動與生活內容，包含匹克球、網球、健身及體能活動。現為 LuxyGirls 成員。",
     "socials": {
       "instagram": "https://www.instagram.com/clara62555/"
     },
     "sources": [],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "roleIds": [
       "role-16",
       "role-17",
@@ -709,7 +709,7 @@
     "groupIds": [
       "luxygirls"
     ],
-    "profileStatus": "簡介僅保留人物身分、專業定位及整體特色；模特兒工作、舞蹈演出、團體活動與運動參與等具體經歷統一記錄於 experiences.json 或相應作品資料檔。",
+    "profileStatus": "",
     "sourceIds": [],
     "images": [
       {
@@ -728,7 +728,8 @@
         "image": "https://instagram.fkhh1-2.fna.fbcdn.net/v/t51.82787-15/835640431_18434609911194070_8551528262208626574_n.jpg?stp=dst-jpg_e35_p1080x1080_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTgyMTA2NDM1MDUwMzM0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5fUyJ9&_nc_ohc=UqsTwna8BcQQ7kNvwGpYww5&_nc_oc=AdpRuC1PiZvUf13weazpeiW_nxiYnK8HvlIb--Dwqpxc7s8h8qBHPdldqtOAFPNIAHQ&_nc_zt=23&_nc_ht=instagram.fkhh1-2.fna&_nc_gid=B46q0AA9aUBiGAHzcW7g9w&_nc_ss=7a7a8&oh=00_AQVkzgwin97qZUKoSg5DudggkR4EY8jEhtGWp7JyL11MXA&oe=6B29BE4E",
         "link": "https://www.instagram.com/clara62555/p/DeJVtgfExDL/"
       }
-    ]
+    ],
+    "weight": "46"
   },
   {
     "handle": "natali.manikhina",
