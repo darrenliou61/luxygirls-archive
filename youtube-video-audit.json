@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:27:04.501Z",
+  "generatedAt": "2026-12-22T03:54:35.706Z",
   "purpose": "YouTube metadata audit plus safe sync into empty/placeholder metadata fields. Manual member credits and curated values are preserved.",
   "syncedFiles": [],
   "sourceFiles": [
@@ -814,8 +814,8 @@
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-zoey-youtube-fjzblplv",
-      "recordTitle": "ZOEY PODCAST",
-      "recordType": "guest",
+      "recordTitle": "能不能接受開放式關係（ft. Zoey）",
+      "recordType": "program",
       "memberIds": [
         "zoeycho_"
       ],
@@ -838,8 +838,8 @@
     {
       "sourceFile": "podcasts.json",
       "recordId": "podcast-guest-zoey-youtube-qw7sqyhmmm8",
-      "recordTitle": "ZOEY PODCAST",
-      "recordType": "guest",
+      "recordTitle": "Zoey 專訪",
+      "recordType": "program",
       "memberIds": [
         "zoeycho_"
       ],
