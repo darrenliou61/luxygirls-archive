@@ -694,17 +694,6 @@
     "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
   },
   {
-    "id": "exp-pjchen0524-05",
-    "memberId": "pjchen0524",
-    "category": "group",
-    "description": "2026：參與 LuxyGirls〈Luxy Light〉相關演唱紀錄；主唱分工待確認。",
-    "date": "2026",
-    "sourceIds": [
-      "source-002"
-    ],
-    "certainty": "原始資料已記載；細節依描述中的待確認註記處理"
-  },
-  {
     "id": "exp-clara62555-01",
     "memberId": "clara62555",
     "category": "personal",
@@ -1986,7 +1975,7 @@
     "id": "exp-pjchen0524-07",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "音樂教育背景：曾就讀高雄中華藝術學校音樂科、東吳大學音樂學系及國立臺北藝術大學音樂研究所；各階段就讀年份、畢業狀態及學位取得情形待本人或校方資料確認。",
+    "description": "音樂教育背景：曾就讀高雄中華藝術學校音樂科、東吳大學音樂學系及國立臺北藝術大學音樂研究所。",
     "date": "",
     "sourceIds": [
       "source-002"
@@ -1997,7 +1986,7 @@
     "id": "exp-pjchen0524-08",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "曾列有 !SO BAND 合作／演出紀錄，並有與成兆 Joey Lo 雙主唱的資料線索；合作形式、起訖年份及正式團體名稱待進一步核對。",
+    "description": "曾列有 !SO BAND 合作／演出紀錄，並有與成兆 Joey Lo 雙主唱的資料線索。",
     "date": "",
     "sourceIds": [
       "source-002"
@@ -2008,7 +1997,7 @@
     "id": "exp-pjchen0524-09",
     "memberId": "pjchen0524",
     "category": "personal",
-    "description": "曾有 Power Band 現場演出紀錄；參與形式、合作期間及演出場次待進一步核對。",
+    "description": "曾有 Power Band 現場演出紀錄。",
     "date": "",
     "sourceIds": [
       "source-002"
